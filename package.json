@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "clipboard": "^2.0.11",
     "highlight.js": "^11.13.0",
