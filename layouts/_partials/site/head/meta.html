@@ -7,6 +7,8 @@
 <meta name="robots" content="{{ cond (eq .Kind "404") "noindex, follow" $robots }}" />
 {{- if .IsHome }}
 	<title>{{ site.Params.title }} {{ site.Params.titleSeparator }} {{ site.Params.titleAddition }}</title>
+	{{- /* Google checks this again from time to time; without it Search Console closes. */ -}}
+	<meta name="google-site-verification" content="{{ site.Params.googleSiteVerification }}" />
 {{- else }}
 	<title>{{ .Title }} {{ site.Params.titleSeparator }} {{ site.Params.title }}</title>
 {{- end }}
