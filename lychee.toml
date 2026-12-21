@@ -4,6 +4,9 @@ scheme = ["http", "https"]
 no_progress = true
 max_concurrency = 16
 timeout = 20
+# Some university servers never answer a CI runner. A timeout is listed in the
+# report and does not fail the scan; a missing page or a dead domain does.
+accept_timeouts = true
 # A connection reset on one request should not fail the weekly scan.
 retry_wait_time = 5
 
@@ -45,6 +48,7 @@ exclude = [
   '^https://physics\.dfa\.unipd\.it/index\.php\?id=143',
 
   # ECONNRESET
+  '^https://www\.chompchomp\.com/',
   '^https://dictionary\.cambridge\.org/es/diccionario/espanol-ingles/',
 
   # CERT_HAS_EXPIRED
