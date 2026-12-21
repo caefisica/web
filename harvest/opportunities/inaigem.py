@@ -48,6 +48,7 @@ def record(c):
     degrees = common.degree_text(text)
     fields = common.physics(degrees)
     title = " ".join((c.get("cargo") or c["nombre"]).split())
+    published = datetime.datetime.fromtimestamp(c["createdAt"] / 1000, datetime.UTC).date().isoformat()
     number = re.sub(r"^CONVOCATORIA (DE )?", "", " ".join(c["nombre"].split()), flags=re.I)
     return {
         "id": f"inaigem-{c['id']}",
@@ -56,8 +57,8 @@ def record(c):
         "kind": kind(c["tipoconvocatoria"]["tipo"]),
         "number": number,
         "title": title,
-        "published": datetime.datetime.fromtimestamp(c["createdAt"] / 1000, datetime.UTC).date().isoformat(),
-        "closes": "",
+        "published": published,
+        "closes": common.closes(text, published),
         "place": "Huaraz",
         "unit": "",
         "degrees": common.excerpt(degrees) if fields else "",
