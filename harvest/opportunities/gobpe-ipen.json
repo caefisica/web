@@ -1,37 +1,5 @@
 [
  {
-  "id": "gobpe-ipen-8703940-0",
-  "source": "gobpe-ipen",
-  "employer": "IPEN",
-  "kind": "Otro",
-  "number": "Convocatoria para la presentación de resúmenes al III Congreso Internacional de Energía Nuclear – CIEN 2027",
-  "title": "Convocatoria iii congreso internacional de energia nuclear 2027",
-  "published": "2026-10-09",
-  "closes": "",
-  "place": "",
-  "unit": "",
-  "degrees": "brovasculares. • Radiofármacos, dosimetría y teranósticos para diagnóstico y tratamiento. • Medicina nuclear, imágenes diagnósticas y equipos híbridos. • Formación y fortalecimiento de capacidades en física médica. • Radioterapia y braquiterapia, adecuación tecnológica y uso seguro del equipamiento. • Gestión de la calidad en medicina de las radiaciones. • Intervenciones para mejorar el estado nut",
-  "physics": true,
-  "fields": [
-   "Física médica"
-  ],
-  "skills": [
-   "Protección radiológica",
-   "Dosimetría",
-   "Radioterapia",
-   "Física nuclear",
-   "Inglés"
-  ],
-  "stipend": null,
-  "vacancies": null,
-  "state": "",
-  "url": "https://cdn.www.gob.pe/uploads/document/file/10769323/8703940-convocatoria-iii-congreso-internacional-de-energia-nuclear-2027.pdf",
-  "duties": [],
-  "knowledge": [],
-  "stages": [],
-  "days": null
- },
- {
   "id": "gobpe-ipen-8019550-0",
   "source": "gobpe-ipen",
   "employer": "IPEN",
@@ -1762,7 +1730,7 @@
   "number": "Convocatoria Practicas IPEN 2023",
   "title": "Convocatoria Practicas IPEN 2023",
   "published": "2023-09-28",
-  "closes": "",
+  "closes": "2023-10-13",
   "place": "",
   "unit": "",
   "degrees": "",
