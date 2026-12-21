@@ -2,10 +2,10 @@
 
 [English](../en/oportunidades.md)
 
-`/oportunidades/` es un archivo de convocatorias, no una bolsa de trabajo. Dice
-quién contrata físicos en el Perú, qué carreras y habilidades pide y en qué
-meses suele convocar prácticas. Guarda también las convocatorias cerradas y las
-de años anteriores, porque el calendario sale de ellas.
+`/oportunidades/` muestra las convocatorias abiertas que piden física. Dice
+también quién contrata físicos en el Perú, qué carreras y habilidades pide y en
+qué meses suele convocar prácticas. Guarda las convocatorias cerradas y las de
+años anteriores, porque el calendario sale de ellas.
 
 ## Datos
 
@@ -83,6 +83,11 @@ hay una señal de carrera, como «bachiller», «egresado», «carrera», «doce
 
 ## Vistas
 
+- **Abiertas**: las convocatorias que piden física y siguen abiertas el día de
+  la publicación del sitio, en trabajo y prácticas. `open.html` las elige por su
+  fecha de cierre y su estado, y cuenta una vez el aviso que un empleador repite
+  con el mismo título. La portada muestra las tres más recientes. Una
+  convocatoria sin `closes` no aparece aquí.
 - **Piden física**: las convocatorias que piden física, por empleador. Un
   empleador con menos de tres entra en «Otros empleadores», donde cada fila dice
   su empleador.

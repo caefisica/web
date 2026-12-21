@@ -18,9 +18,32 @@
 <div class="py-page">
 	<div class="views">
 		{{ partial "ui/index-head.html" (dict "page" .
-			"tabs" (slice (dict "value" "fisica" "label" "Piden física") (dict "value" "calendario" "label" "Calendario de prácticas") (dict "value" "habilidad" "label" "Habilidades") (dict "value" "empleador" "label" "Empleadores"))
+			"tabs" (slice (dict "value" "abiertas" "label" "Abiertas") (dict "value" "fisica" "label" "Piden física") (dict "value" "calendario" "label" "Calendario de prácticas") (dict "value" "habilidad" "label" "Habilidades") (dict "value" "empleador" "label" "Empleadores"))
 		)
 		}}
+
+		<div class="view" data-view="abiertas">
+			{{- $jobs := slice }}
+			{{- $internships := slice }}
+			{{- range partial "oportunidades/open.html" . }}
+				{{- if hasPrefix .kind "Prácticas" }}{{ $internships = $internships | append . }}{{ else }}{{ $jobs = $jobs | append . }}{{ end }}
+			{{- end }}
+			{{- range slice (dict "label" "Trabajo" "rows" $jobs) (dict "label" "Prácticas" "rows" $internships) }}
+				{{- $label := .label }}
+				{{- with .rows }}
+					<section class="section-group band">
+						<h2>{{ $label }} <span class="count">{{ len . }}</span></h2>
+						<ul class="rows">
+							{{- range . }}{{ partial "oportunidades/row.html" (dict "posting" . "open" true) }}{{ end }}
+						</ul>
+					</section>
+				{{- end }}
+			{{- end }}
+			{{- if not (or $jobs $internships) }}
+				<p class="text-muted">Hoy no hay convocatorias abiertas que pidan física.</p>
+			{{- end }}
+			<p class="text-muted">Solo Bumeran, el IGP y el SENAMHI publican la fecha de cierre, así que las convocatorias de otras entidades no salen aquí.</p>
+		</div>
 
 		<div class="view" data-view="fisica">
 			{{- range $groups }}
