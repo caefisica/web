@@ -1,7 +1,8 @@
-{{- /* One posting in a list on /oportunidades/: title, kind, careers and pay under it, month on the right. The title opens the posting's summary on its employer's page, or the ad itself for an employer with no page. A withdrawn ad has no page left to open, so its title is plain text. Context: dict with posting and optional note, which replaces the employer. */ -}}
+{{- /* One posting in a list on /oportunidades/: title, kind, careers and pay under it, month on the right. An open call shows its place under the title and its closing day on the right. The title opens the posting's summary on its employer's page, or the ad itself for an employer with no page. A withdrawn ad has no page left to open, so its title is plain text. Context: dict with posting, optional note, which replaces the employer, and optional open. */ -}}
 {{- $p := .posting -}}
 {{- $page := site.GetPage (printf "/oportunidades/%s" (urlize $p.employer)) -}}
 {{- $bits := slice (.note | default $p.employer) $p.kind -}}
+{{- if .open }}{{ with $p.place }}{{ $bits = $bits | append (strings.TrimSuffix ", Peru" .) }}{{ end }}{{ end -}}
 {{- with $p.fields }}{{ $bits = $bits | append (delimit . ", ") }}{{ end -}}
 {{- with $p.stipend }}{{ $bits = $bits | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}
 {{- if eq $p.state "retirado" }}{{ $bits = $bits | append "aviso retirado" }}{{ end -}}
@@ -17,6 +18,10 @@
 		<p>{{ delimit $bits " · " }}</p>
 		{{- with $p.skills }}<p class="opp-skills">{{ delimit . ", " }}</p>{{ end }}
 	</div>
-	{{- with $p.published }}<span class="row-meta">{{ partial "oportunidades/month.html" . }}</span>{{ end }}
+	{{- if .open }}
+		<span class="row-meta">Hasta el {{ partial "ui/date.html" (time.AsTime $p.closes) }}</span>
+	{{- else }}
+		{{- with $p.published }}<span class="row-meta">{{ partial "oportunidades/month.html" . }}</span>{{ end }}
+	{{- end }}
 </li>
 {{- /**/ -}}

@@ -2078,6 +2078,7 @@
   .views:has([value="sustentacion"]:checked) > [data-view="sustentacion"],
   .views:has([value="numero"]:checked) > [data-view="numero"],
   .views:has([value="autor"]:checked) > [data-view="autor"],
+  .views:has([value="abiertas"]:checked) > [data-view="abiertas"],
   .views:has([value="fisica"]:checked) > [data-view="fisica"],
   .views:has([value="calendario"]:checked) > [data-view="calendario"],
   .views:has([value="habilidad"]:checked) > [data-view="habilidad"],

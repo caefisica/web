@@ -1,0 +1,13 @@
+{{- /* The physics calls that still take applications on the build day, newest first, as a slice. A portal can keep the closing date of a call it cancelled, so the state counts too. An ad an employer repeats under the same title counts once, with the newest. */ -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $over := slice "retirado" "offline" "vencido" "Finalizado" "Desierto" "Cancelado" "Suspendido" -}}
+{{- $seen := slice -}}
+{{- $open := slice -}}
+{{- range sort (where (where (where hugo.Data.opportunities "physics" true) "published" "le" $today) "closes" "ge" $today) "published" "desc" -}}
+	{{- $key := printf "%s|%s" .employer (lower .title) -}}
+	{{- if not (or (in $over .state) (in $seen $key)) -}}
+		{{- $seen = $seen | append $key -}}
+		{{- $open = $open | append . -}}
+	{{- end -}}
+{{- end -}}
+{{- return $open -}}

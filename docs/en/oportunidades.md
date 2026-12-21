@@ -2,7 +2,7 @@
 
 [Español](../es/oportunidades.md)
 
-`/oportunidades/` is an archive of job calls, not a job board. It shows who
+`/oportunidades/` shows the open calls that ask for physics. It also shows who
 hires physicists in Peru, which degrees and skills they ask for, and in which
 months they usually open internships. It keeps closed calls and calls from past
 years too, because the calendar is built from them.
@@ -79,6 +79,11 @@ datos físico», «tienda física» and «información geoquímica y geofísica�
 
 ## Views
 
+- **Abiertas**: the calls that ask for physics and are still open on the day the
+  site is built, in jobs and internships. `open.html` picks them by closing date
+  and state, and counts an ad once when an employer repeats it under the same
+  title. The home page shows the newest three. A call without `closes` does not
+  appear here.
 - **Piden física**: the calls that ask for physics, by employer. An employer
   with fewer than three joins «Otros empleadores», where each row names its
   employer.
