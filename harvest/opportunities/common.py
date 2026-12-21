@@ -199,7 +199,7 @@ BEFORE = re.compile(
     r"inventario|acondicionamiento|esfuerzo|archivo|document|formato|medio|espacio|avance|estado|"
     r"condicion|aptitud|rehabilit|entrenamiento|preparacion|salud|bienestar|integridad|fisioterap|"
     r"ejecucion|meta|infraestructura|soporte|expediente|copia|via|forma|persona|deporte|recurso|"
-    r"agente|riesgo|carga|ambiente|entorno|acceso|control|verificacion|mesa|planilla|disfuncion|funcionalidad|ubicacion|equipo|geoquimic|instrumentacion)[a-z]* (de |del |en |y |o )?"
+    r"agente|riesgo|carga|ambiente|entorno|acceso|control|verificacion|mesa|planilla|disfuncion|funcionalidad|ubicacion|equipo|geoquimic|instrumentacion|metodo)[a-z]* (de|del |en |y |o )?"
     r"(la |el |los |las )?$")
 AFTER = re.compile(r"^(-| )?(legal|quimic|de bien|y (rehabilit|deport|mental|virtual|digital|electronic|logic)|"
                    r"o (virtual|digital)|y/o (virtual|digital))")
@@ -228,6 +228,7 @@ CUE = re.compile(r"\b(carrera|bachiller|egresad|titulad|licenciad|profesional|es
                  r"docente|profesor|ensenanza|especialidad|ingenier|ing\.)")
 TEACH = re.compile(r"docente|profesor|ensenanza")
 SUBJECT = re.compile(r"\b(asignaturas?|cursos?|materias?|nivelacion)\b")
+EXPERIENCE = re.compile(r"\bexperiencia\b")
 SENTENCE = re.compile(r"(?<!\bing)[.;!?] ")
 
 
@@ -236,14 +237,17 @@ def _career(t, m, reach=60):
 
     A subject word after the cue ("estudiantes en las asignaturas de química,
     física") names what the job tutors, not a degree, unless the cue is a
-    teaching post: a docente of physics courses is a physics hire.
+    teaching post: a docente of physics courses is a physics hire. The subject
+    of the experience asked ("ingeniero con experiencia docente en física") is
+    not a degree either.
     """
     before = SENTENCE.split(t[max(0, m.start() - reach):m.start()])[-1]
-    cues = list(CUE.finditer(before))
+    cues = [c for c in CUE.finditer(before)
+            if not (TEACH.match(c.group(1)) and re.search(r"\bexperiencia (como |de |en )?$", before[:c.start()]))]
     if not cues:
         return None
     last = cues[-1]
-    if not TEACH.match(last.group(1)) and SUBJECT.search(before, last.end()):
+    if not TEACH.match(last.group(1)) and (SUBJECT.search(before, last.end()) or EXPERIENCE.search(before, last.end())):
         return None
     return _label(t, m)
 
@@ -396,6 +400,37 @@ def _schedule(text):
     t = fold(text)
     i = t.find("cronograma")
     return t[i:i + 6000] if i >= 0 else ""
+
+
+# The schedule row where the candidate applies, then its date or range. INAIGEM
+# often drops the second slash ("27/102026").
+APPLY = re.compile(r"\b(?:presentacion|recepcion|registro|inscripcion)\d? (?:de|del|virtual)\b[^.]{0,120}?\bpostula")
+DAY = r"\b(\d{1,2})[/.-](\d{1,2})[/.-]?(20\d\d)\b"
+APPLY_DATE = re.compile(rf"{DAY}(?: (?:al?|hasta(?: el)?|-|–) (?:el )?{DAY})?")
+OTHER_STAGE = re.compile(r"\b(evaluacion|resultados?|entrevista|suscripcion|publicacion)\b")
+
+
+def closes(text, published=""):
+    """The last day to apply in the schedule of the bases, as ISO; "" when it is not clear.
+
+    A date before the publication, or over 90 days after it, was misread.
+    """
+    t = fold(text)
+    start = t.find("cronograma")
+    if start < 0:
+        return ""
+    for row in APPLY.finditer(t, start):
+        found = APPLY_DATE.search(t, row.end(), row.end() + 900)
+        if not found or OTHER_STAGE.search(t, row.end(), found.start()):
+            continue
+        day, month, year = found.groups()[3:] if found[4] else found.groups()[:3]
+        try:
+            last = datetime.date(int(year), int(month), int(day))
+            first = datetime.date.fromisoformat(published) if published else last
+        except ValueError:
+            return ""
+        return last.isoformat() if 0 <= (last - first).days <= 90 else ""
+    return ""
 
 
 def stages(text):

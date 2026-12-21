@@ -85,7 +85,7 @@ def records(e):
             "number": e["number"],
             "title": title,
             "published": date,
-            "closes": "",
+            "closes": common.closes(text, date),
             "place": e["place"],
             "unit": "",
             "degrees": common.excerpt(degrees) if fields else "",

@@ -67,6 +67,7 @@ def record(group, number, title, files):
     text = "\n".join(common.pdf_text(u) for u in urls)
     degrees = common.degree_text(text)
     fields = common.physics(degrees)
+    published = first_date(text, year)
     return {
         "id": "itp-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
         "source": "itp",
@@ -74,8 +75,8 @@ def record(group, number, title, files):
         "kind": kind(group, title),
         "number": f"{group} {number}-{year}",
         "title": title,
-        "published": first_date(text, year),
-        "closes": "",
+        "published": published,
+        "closes": common.closes(text, published),
         "place": "",
         "unit": "",
         "degrees": common.excerpt(degrees) if fields else "",

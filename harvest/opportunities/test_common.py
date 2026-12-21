@@ -6,7 +6,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import (WITHDRAWN, career_physics, degree_text, excerpt, pay, physics, process,  # noqa: E402
+from common import (WITHDRAWN, career_physics, closes, degree_text, excerpt, pay, physics, process,  # noqa: E402
                     lexicon, recase, repair,
                     skills, iso, iso_es, write)
 from gobpe import label  # noqa: E402
@@ -38,6 +38,18 @@ a) Conocimientos técnicos: (***)
 - Conocimientos y manejo de lenguaje de programación (python).
 b) Cursos y/o programas de especialización
 """
+INAIGEM = """CRONOGRAMA Y ETAPAS DEL PROCESO
+Publicación de la convocatoria en la página institucional: www.gob.pe/inaigem 07/10/2026 al 21/10/2026
+Presentación de anexos y documentos solicitados para la postulación de acuerdo a las bases de la convocatoria.
+22/10/2026 Único día POSTULANTE
+Evaluación curricular 23/10/2026
+"""
+INGEMMET = """según el cronograma. Cronograma del proceso
+1. Publicación en el portal Talento Perú del 16/12/2026 al 30/12/2026
+2. Recepción1 del expediente de postulación documentado mediante ventanilla virtual
+(https://www.ingemmet.gob.pe/) del 28/12/2026 al 30/12/2026
+3. Evaluación de expedientes 31/12/2026
+"""
 
 for name, want in [  # file names gob.pe publishes
     ("15%20-tecnico%20investigador_vi%5br%5d%5br%5d(2).pdf", "Tecnico investigador vi"),
@@ -65,6 +77,7 @@ CASES = [
     ("Digitar información desde las planillas físicas", []),
     ("Bachiller en ingeniería civil, mecánica de fluidos y conocimiento básico", []),
     ("Ingeniero físico o electrónico", ["Ingeniería física"]),
+    ("Ingeniería Geológica o Ambiental, con curso de métodos geofísicos", []),
     ("alista Contable os y 00/100 S Jr. Telé 1570 www físico de bien la institució", []),
 ]
 
@@ -89,6 +102,9 @@ AD_CASES = [
     ("Brindar tutoría a los estudiantes en las asignaturas de civil, química, matemáticas, física.", []),
     ("Estudiante del 7mo ciclo de las carreras de Matemática, Física o afines.", ["Física"]),
     ("Docente para los cursos de Física General y Cálculo.", ["Física"]),
+    ("Licenciado(a) en Educación o ingeniero(a) con experiencia docente en Matemática y Física.", []),
+    ("Experiencia mínima de un año. Bachiller en Física.", ["Física"]),
+    ("Con experiencia de un año, bachiller en Física.", ["Física"]),
     ("Requisitos: Profesional Titulado en Medicina Profesional Titulado en Física.", ["Física"]),
     ("Requisitos: Titulado en Ing. Química, Ing. de Materiales, Física o carreras afines.", ["Física"]),
 ]
@@ -133,6 +149,11 @@ for got, want in [
     (process(IGP)["knowledge"], ["Manejo de Linux y Terminal", "Conocimientos y manejo de lenguaje de programación (python)"]),
     (process(IGP)["duties"], []),
     (process("Sin cronograma. Entrevista 40%")["days"], None),
+    (closes(INAIGEM, "2026-10-07"), "2026-10-22"),
+    (closes(INGEMMET, "2026-12-16"), "2026-12-30"),
+    (closes(INAIGEM.replace("22/10/2026", "22/102026"), "2026-10-07"), "2026-10-22"),
+    (closes(INAIGEM, "2025-10-07"), ""),
+    (closes(SENAMHI, "2026-11-04"), ""),
 ]:
     if got != want:
         fails += 1

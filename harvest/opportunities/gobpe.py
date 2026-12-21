@@ -16,6 +16,7 @@ page with neither gives one record read from all its PDFs.
 """
 
 import html
+import json
 import os
 import re
 import sys
@@ -29,7 +30,7 @@ SITE = "https://www.gob.pe"
 TERMS = ["concurso público", "convocatoria", "prácticas", "CAS"]
 JOB = re.compile(r"concurso|convocatoria|practica|\bcas\b|cpm|seleccion|proceso")
 NOT_JOB = re.compile(r"^resultado|^comunicado|^fe de erratas|^acta|tupa|normativ|dispositivos|"
-                     r"oiea|iaea|conferencia|taller|reunion|curso|simposio|webinar")
+                     r"oiea|iaea|conferencia|taller|reunion|curso|simposio|webinar|congreso")
 PDF = re.compile(r"https://cdn\.www\.gob\.pe/uploads/document/file/\d+/(\d+-)?([^\"?/]+?\.pdf)", re.I)
 PROFILE = re.compile(r"perfil")
 BASES = re.compile(r"bases|tdr|terminos-de-referencia|requisitos")
@@ -60,8 +61,12 @@ def search(slug):
                     new += 1
             if not new:
                 break
-    return {pid: v for pid, v in found.items()
-            if JOB.search(common.fold(v[1])) and not NOT_JOB.search(common.fold(v[1]))}
+    return {pid: v for pid, v in found.items() if is_posting(v[1])}
+
+
+def is_posting(title):
+    t = common.fold(title)
+    return bool(JOB.search(t)) and not NOT_JOB.search(t)
 
 
 def pdfs(page):
@@ -126,7 +131,7 @@ def records(slug, employer, pid, path, title):
             "number": title,
             "title": name or title,
             "published": published,
-            "closes": "",
+            "closes": common.closes(text, published),
             "place": "",
             "unit": "",
             "degrees": common.excerpt(degrees) if fields else "",
@@ -149,7 +154,10 @@ def main():
     out = []
     for pid, (path, title) in found.items():
         out += records(slug, employer, pid, path, title)
-    common.write(os.path.join(os.path.dirname(os.path.abspath(__file__)), f"gobpe-{slug}.json"), out)
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), f"gobpe-{slug}.json")
+    old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
+    # The stored title, since the page of a real posting is later renamed "Resultado final ...".
+    common.write(path, out, {r["id"] for r in old if not is_posting(r["number"])})
 
 
 if __name__ == "__main__":
