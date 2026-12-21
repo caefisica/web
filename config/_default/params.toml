@@ -31,6 +31,8 @@ schemaTwitter = "https://twitter.com/caefisica"
 schemaLinkedIn = "https://www.linkedin.com/company/caefisica/"
 schemaGitHub = "https://github.com/caefisica/web"
 
+googleSiteVerification = "3aA1To6uG7SjKXcHPC2zun6BeIcdSThNJfAKSH2BGYk"
+
 themeColor = "#fff"
 
 landscapePhotoWidths = [900, 800, 700, 600, 500]
