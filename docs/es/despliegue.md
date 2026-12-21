@@ -33,6 +33,19 @@ días y las que no encontraron nada. Necesita `CLOUDFLARE_ANALYTICS_TOKEN`, un
 token con el permiso de cuenta **Account Analytics: Read**. El token de
 despliegue no lo necesita.
 
+## Registro de visitas
+
+En producción, cada página envía al cargar una vista a `POST /api/visit`, desde
+`visit.ts`: su ruta y el host del sitio que la enlazó. El Worker añade el país
+que informa Cloudflare y escribe la vista en el dataset `visits`, enlazado como
+`VISITS`. Descarta los bots que se declaran en el user agent. No guarda IP,
+cookies, user agent ni nada que una dos visitas, así que cuenta vistas, no
+personas. La [política de privacidad](../../content/privacidad/index.md) lo
+describe; cámbiala si cambia lo que se guarda.
+
+`bun run visits [días]` imprime las vistas por día, país, sitio de origen y
+página, con el mismo token.
+
 ## Publicación
 
 El trabajo `deploy` de [`ci.yml`](../../.github/workflows/ci.yml) publica el

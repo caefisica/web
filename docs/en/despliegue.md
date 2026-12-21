@@ -33,6 +33,19 @@ and those that found nothing. It needs `CLOUDFLARE_ANALYTICS_TOKEN`, a token
 with the account permission **Account Analytics: Read**. The deploy token does
 not need it.
 
+## Visit log
+
+In production, each page sends one view on load to `POST /api/visit`, from
+`visit.ts`: its path and the host of the site that linked to it. The Worker adds
+the country Cloudflare reports and writes the view to the `visits` dataset,
+bound as `VISITS`. It drops bots that name themselves in the user agent. It
+stores no IP, cookie, user agent or anything that joins two visits, so it counts
+views, not people. The [privacy policy](../../content/privacidad/index.md)
+describes this; change it when what is stored changes.
+
+`bun run visits [days]` prints the views by day, country, linking site and page,
+with the same token.
+
 ## Publishing
 
 The `deploy` job of [`ci.yml`](../../.github/workflows/ci.yml) publishes the

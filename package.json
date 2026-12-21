@@ -38,6 +38,7 @@
     "researchers": "bun scripts/openalex.ts",
     "playlists": "bun scripts/playlists.ts",
     "searches": "bun scripts/searches.ts",
+    "visits": "bun scripts/visits.ts",
     "landmask": "bun scripts/landmask.ts",
     "harvest": "uvx --with pypdf python -I harvest/opportunities/run.py",
     "links": "lychee 'content/**/*.md'",

@@ -13,6 +13,10 @@ run_worker_first = ["/api/*"]
 binding = "SEARCHES"
 dataset = "searches"
 
+[[analytics_engine_datasets]]
+binding = "VISITS"
+dataset = "visits"
+
 [observability]
 enabled = false
 head_sampling_rate = 1

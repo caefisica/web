@@ -8,6 +8,7 @@
 {{- $parts := slice "navigation" "scroll-focus" -}}
 {{- if and site.Params.options.clipBoard (or $hasCode (.Store.Get "copy")) }}{{ $parts = $parts | append "clipboard" }}{{ end -}}
 {{- if site.Params.options.instantPage }}{{ $parts = $parts | append "instant-page" }}{{ end -}}
+{{- if and hugo.IsProduction (ne .Kind "404") }}{{ $parts = $parts | append "visit" }}{{ end -}}
 {{- $bundle := slice -}}
 {{- range $parts }}{{ $bundle = $bundle | append (resources.Get (printf "js/%s.ts" .) | js.Build $build) }}{{ end -}}
 {{- partial "site/load-after.html" ($bundle | resources.Concat (printf "js/%s.js" (delimit $parts "-"))) -}}
