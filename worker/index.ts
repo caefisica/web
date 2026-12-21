@@ -3,10 +3,20 @@
 
 type Env = {
   ASSETS: { fetch(request: Request): Promise<Response> };
-  SEARCHES: {
-    writeDataPoint(point: { blobs?: string[]; doubles?: number[] }): void;
-  };
+  SEARCHES: Dataset;
+  VISITS: Dataset;
 };
+
+type Dataset = {
+  writeDataPoint(point: { blobs?: string[]; doubles?: number[] }): void;
+};
+
+// Only a beacon from the site's own pages is a reader's event.
+function refuse(request: Request): Response | undefined {
+  if (request.method !== "POST") return new Response(null, { status: 405 });
+  if (request.headers.get("sec-fetch-site") !== "same-origin")
+    return new Response(null, { status: 403 });
+}
 
 // A reader's query is a few words. The cap stops a scripted post from storing a page of text.
 const MAX_QUERY = 100;
@@ -37,10 +47,8 @@ function parse(body: unknown): Search | undefined {
 
 // Stores the words and the counts only: no IP, cookie, user agent or page.
 async function logSearch(request: Request, env: Env): Promise<Response> {
-  if (request.method !== "POST") return new Response(null, { status: 405 });
-  // A beacon from the site's own pages; anything else is not a reader's search.
-  if (request.headers.get("sec-fetch-site") !== "same-origin")
-    return new Response(null, { status: 403 });
+  const refusal = refuse(request);
+  if (refusal) return refusal;
   const search = parse(await request.json().catch(() => undefined));
   if (!search) return new Response(null, { status: 400 });
   env.SEARCHES.writeDataPoint({
@@ -50,10 +58,33 @@ async function logSearch(request: Request, env: Env): Promise<Response> {
   return new Response(null, { status: 204 });
 }
 
+const BOT = /bot|crawl|spider|lighthouse|headless/i;
+
+// Stores the page, the linking site and the country: no IP, cookie, user agent
+// or anything that joins two visits.
+async function logVisit(request: Request, env: Env): Promise<Response> {
+  const refusal = refuse(request);
+  if (refusal) return refusal;
+  const body: unknown = await request.json().catch(() => undefined);
+  const { path, from } = (body ?? {}) as Record<string, unknown>;
+  if (typeof path !== "string" || !path.startsWith("/"))
+    return new Response(null, { status: 400 });
+  if (!BOT.test(request.headers.get("user-agent") ?? ""))
+    env.VISITS.writeDataPoint({
+      blobs: [
+        path.slice(0, 200),
+        typeof from === "string" ? from.slice(0, 100) : "",
+        request.headers.get("cf-ipcountry") ?? "",
+      ],
+    });
+  return new Response(null, { status: 204 });
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(request.url);
     if (pathname === "/api/search") return logSearch(request, env);
+    if (pathname === "/api/visit") return logVisit(request, env);
     if (pathname.startsWith("/api/"))
       return new Response(null, { status: 404 });
     return env.ASSETS.fetch(request);
