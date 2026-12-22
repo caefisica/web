@@ -238,13 +238,13 @@
         margin: 1rem 0 0.5rem;
       }
 
-      & p:last-child,
-      & :is(ul, ol) {
-        margin-bottom: 0;
+      & pre {
+        margin: 1rem 0;
       }
 
-      & pre {
-        margin: 0;
+      & p:last-child,
+      & > :is(ul, ol, pre):last-child {
+        margin-bottom: 0;
       }
     }
 
