@@ -306,6 +306,128 @@ velocidad térmica. Entonces $\ell = v_F\tau = 38\ \text{nm}$, unas 150 veces la
 distancia entre átomos vecinos. El electrón pasa junto a muchísimos iones sin
 chocar con ninguno.
 
+## Una carga dentro del metal
+
+Los electrones libres también se reacomodan alrededor de una carga. Pon una
+impureza de carga $Q$ dentro del metal. Los electrones se acercan a ella si es
+positiva, o se alejan si es negativa, hasta que el nivel de Fermi es el mismo en
+todo el metal. Donde el potencial electrostático es $\varphi$, las energías
+bajan $e\varphi$ y se llenan más estados. Si $e\varphi \ll E_F$, la densidad de
+electrones aumenta en
+
+$$
+\delta n = g(E_F)\,e\varphi. \tag{8}
+$$
+
+La carga de estos electrones es $-e\,\delta n$. Con ella, fuera de la impureza,
+la ecuación de Poisson queda
+
+$$
+\nabla^2\varphi = \frac{e\,\delta n}{\varepsilon_0} = \frac{\varphi}{\lambda^2}, \qquad \lambda^2 = \frac{\varepsilon_0}{e^2\,g(E_F)}, \tag{9}
+$$
+
+y su solución es
+
+$$
+\varphi(r) = \frac{Q}{4\pi\varepsilon_0\,r}\,e^{-r/\lambda}. \tag{10}
+$$
+
+El potencial de la carga se apaga en una distancia $\lambda$, la **longitud de
+Thomas y Fermi**. Este efecto se llama **apantallamiento**. En el cobre, el gas
+de electrones libres da $\lambda = 0.55\ \text{Å}$, menos que la distancia entre
+átomos.
+
+{{< svg src="apantallado.typ" alt="Energía potencial de un electrón cerca de una carga positiva, según la distancia. La curva a trazos, de la carga sola, vale unos −14 eV a 1 ångström y sigue siendo apreciable a 3. La curva del cobre sube mucho más rápido y ya es casi cero a 2 ångströms. Una línea de puntos marca la longitud de Thomas y Fermi, 0.55 ångströms." caption="Energía de un electrón junto a una carga $+e$, sola y dentro del cobre. A dos ångströms, el apantallamiento la reduce casi 40 veces." >}}
+
+Con distancias tan cortas, la aproximación (8) solo da el orden de magnitud. Aun
+así, explica por qué cada electrón puede moverse casi como si los demás no
+estuvieran: a unos pocos ångströms, su carga ya no se nota.
+
+### La transición de Mott
+
+El apantallamiento también decide si un material es metálico. Con la densidad de
+estados (6), la longitud de Thomas y Fermi es
+
+$$
+\frac{1}{\lambda^2} = 4\left(\frac{3}{\pi}\right)^{1/3}\frac{n^{1/3}}{a_0}, \tag{11}
+$$
+
+donde $a_0 = 0.529\ \text{Å}$ es el radio de Bohr. Si separas los átomos de un
+metal, $n$ disminuye y $\lambda$ aumenta. Llega un momento en que el potencial
+de cada ion puede volver a atrapar un electrón. Todos los electrones quedan
+ligados y el material pasa de metal a aislante. Es la **transición de Mott**.
+
+Una estimación sencilla dice que hay un estado ligado cuando $\lambda > a_0$.
+Con la ecuación (11), el material es metálico si
+
+$$
+n^{-1/3} < 4\left(\frac{3}{\pi}\right)^{1/3}a_0 \simeq 4\,a_0. \tag{12}
+$$
+
+El cálculo exacto para el potencial (10) pide $\lambda > 0.84\,a_0$, y el límite
+baja a $2.8\,a_0$. La estimación es burda, pero la idea se cumple: algunos
+óxidos de metales de transición y el silicio con impurezas cambian de aislante a
+metal cuando aumenta la densidad de electrones.
+
+## Cómo sale un electrón del metal
+
+Para sacar un electrón hace falta energía. La mínima, desde el nivel de Fermi
+hasta el vacío, es la **función trabajo** $W$. Estos son algunos valores medidos
+(Ibach y Lüth, tabla 6.3):
+
+| Metal     | $W$ (eV) |
+| --------- | -------- |
+| Cesio     | 2.14     |
+| Sodio     | 2.75     |
+| Aluminio  | 4.28     |
+| Wolframio | 4.55     |
+| Cobre     | 4.65     |
+| Platino   | 5.65     |
+
+A temperatura alta, los electrones de la cola de la distribución de Fermi tienen
+energía suficiente para salir. Para ellos, $E - E_F \gg k_BT$ y $f \simeq
+e^{-(E - E_F)/k_BT}$. Sea $x$ la dirección perpendicular a la superficie, y mide
+la energía desde el fondo de la banda. Sale quien llega con $mv_x^2/2 > E_F +
+W$. La corriente por área es
+
+$$
+J = \frac{2e}{(2\pi)^3}\int_{\text{salen}} v_x\,e^{-(E - E_F)/k_BT}\,d^3k.
+$$
+
+La integral sobre $k_y$ y $k_z$ da $2\pi mk_BT/\hbar^2$. La integral sobre $k_x$
+da $(k_BT/\hbar)\,e^{-W/k_BT}$. El resultado es la ecuación de **Richardson y
+Dushman**:
+
+$$
+J = A\,T^2\,e^{-W/k_BT}, \qquad A = \frac{4\pi mek_B^2}{h^3}. \tag{13}
+$$
+
+La constante vale $A = 1.20\times 10^6\ \text{A}\,\text{m}^{-2}\,\text{K}^{-2}$.
+Al graficar $\ln(J/T^2)$ contra $1/T$ se obtiene una recta, y su pendiente da
+$W$. El $A$ medido suele ser menor, porque parte de los electrones se refleja en
+la superficie y porque $W$ cambia un poco con la temperatura.
+
+Un campo eléctrico que tira de los electrones hacia afuera baja la barrera. Un
+electrón a una distancia $x$ de la superficie siente la atracción de su carga
+imagen, y su energía respecto al vacío es
+
+$$
+U(x) = -\frac{e^2}{16\pi\varepsilon_0\,x} - eEx.
+$$
+
+El máximo está en $x = \sqrt{e/16\pi\varepsilon_0E}$, y la barrera disminuye en
+
+$$
+\Delta W = \sqrt{\frac{e^3E}{4\pi\varepsilon_0}}. \tag{14}
+$$
+
+{{< svg src="emision.typ" alt="Energía de un electrón cerca de la superficie de un metal. Dentro, los electrones llenan los estados hasta el nivel de Fermi. Fuera, sin campo, la energía sube hacia el nivel del vacío. Con un campo, la curva tiene un máximo a 0.6 nanómetros, por debajo del vacío, y después desciende." caption="La barrera en la superficie, con $W = 4.5$ eV. El campo de la curva naranja es de $10^9$ V/m y la baja 1.2 eV." >}}
+
+Es el **efecto Schottky**. Con $10^7$ V/m, $\Delta W = 0.12\ \text{eV}$. Con
+unos $10^9$ V/m, la barrera es tan delgada que los electrones la atraviesan por
+efecto túnel, incluso en frío. Los microscopios electrónicos obtienen su haz por
+estos dos caminos.
+
 ## Lo que falta explicar
 
 El modelo de electrones libres describe bien los metales alcalinos, pero deja
@@ -328,9 +450,166 @@ responde en el capítulo de
 
 ## En el libro
 
-La corrección de Sommerfeld sigue las secciones 6.1 a 6.4 de Ibach y Lüth, y el
-efecto Hall, su panel XIV. El libro casi no trata el modelo de Drude; esa parte
-sigue el capítulo 1 de Ashcroft y Mermin.
+Desde la corrección de Sommerfeld, el capítulo sigue el capítulo 6 de Ibach y
+Lüth. El efecto Hall está en su panel XIV. El libro casi no trata el modelo de
+Drude; esa parte sigue el capítulo 1 de Ashcroft y Mermin.
+
+## Preguntas
+
+**1.** En la unión de dos semiconductores, GaAs y AlGaAs, los electrones se
+mueven solo en un plano, con $n = 5\times 10^{15}\ \text{m}^{-2}$ y $m^* =
+0.067\,m$. Halla la densidad de estados, $E_F$ y la longitud de onda de Fermi.
+
+{{< details "Solución" >}}
+
+En dos dimensiones, los estados por área con dos espines cumplen $n = 2\cdot\pi
+k^2/(2\pi)^2 = k^2/2\pi$. Como $E = \hbar^2k^2/2m^*$,
+
+$$
+n(E) = \frac{m^*E}{\pi\hbar^2}, \qquad g(E) = \frac{m^*}{\pi\hbar^2}.
+$$
+
+La densidad de estados no depende de la energía. Entonces $E_F =
+\pi\hbar^2n/m^* = 18\ \text{meV}$ y $\lambda_F = \sqrt{2\pi/n} = 35\ \text{nm}$.
+A 300 K, $k_BT = 26\ \text{meV}$ es mayor que $E_F$, y el gas ya no es
+degenerado. Por eso estos sistemas se estudian a pocos kelvin.
+
+{{< /details >}}
+
+**2.** El número de electrones no cambia al calentar el metal. Usa el desarrollo
+de Sommerfeld para hallar cuánto se mueve $\mu$ en el cobre entre 0 y 300 K.
+
+{{< details "Solución" >}}
+
+Hasta segundo orden en $T$,
+
+$$
+n = \int_0^{\mu}g(E)\,dE + \frac{\pi^2}{6}(k_BT)^2g'(E_F).
+$$
+
+Como $n$ es fijo, $(\mu - E_F)\,g(E_F) = -\frac{\pi^2}{6}(k_BT)^2g'(E_F)$. Con
+$g \propto \sqrt{E}$, $g'/g = 1/2E_F$ y
+
+$$
+\mu = E_F\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right].
+$$
+
+Con $T_F = 8.16\times 10^4\ \text{K}$, la corrección relativa es $1.1\times
+10^{-5}$, unos 78 µeV. Tomar $\mu = E_F$ es una aproximación excelente.
+
+{{< /details >}}
+
+**3.** A temperatura cero, la energía media por electrón es $\frac{3}{5}E_F$.
+Calcula el módulo de compresión del gas para el potasio ($E_F = 2.12$ eV), el
+cobre y el aluminio. Los valores medidos son 3.1, 140 y 76 GPa.
+
+{{< details "Solución" >}}
+
+La energía total es $U = \frac{3}{5}NE_F \propto V^{-2/3}$. La presión es $P =
+-dU/dV = \frac{2}{5}nE_F$, y como $P \propto V^{-5/3}$,
+
+$$
+K = -V\frac{dP}{dV} = \frac{5}{3}P = \frac{2}{3}\,nE_F.
+$$
+
+Obtienes 3.2 GPa para el potasio, 64 GPa para el cobre y 225 GPa para el
+aluminio. El acuerdo es bueno solo en el potasio. El modelo olvida la atracción
+de los iones y la energía de intercambio. En el cobre olvida también la
+repulsión entre las capas $d$ llenas, que lo hace más rígido.
+
+{{< /details >}}
+
+**4.** ¿A qué temperatura son iguales el calor específico de los electrones y el
+de la red en el cobre? Usa $\gamma = 0.69\times 10^{-3}\ \text{J
+mol}^{-1}\,\text{K}^{-2}$ y $\Theta_D = 343\ \text{K}$.
+
+{{< details "Solución" >}}
+
+A temperatura baja, el calor de la red es $\frac{12\pi^4}{5}R\,(T/\Theta_D)^3$,
+como verás en el capítulo de
+[vibraciones]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
+Al igualarlo con $\gamma T$,
+
+$$
+T = \sqrt{\frac{5\,\gamma\,\Theta_D^3}{12\pi^4R}} = 3.8\ \text{K}.
+$$
+
+Los electrones dominan solo por debajo de unos 4 K. Por eso $\gamma$ se mide con
+helio líquido.
+
+{{< /details >}}
+
+**5.** El betacaroteno tiene una cadena de 22 átomos de carbono, y cada uno
+aporta un electrón que se mueve por toda ella. Trátala como una caja de una
+dimensión, con enlaces de 1.40 Å. ¿Qué luz absorbe? La medida es cercana a 450
+nm.
+
+{{< details "Solución" >}}
+
+Los 22 electrones llenan 11 niveles. La caja mide $L = 21\times 1.40\ \text{Å} =
+2.94\ \text{nm}$, y el salto menor va del nivel 11 al 12:
+
+$$
+\Delta E = \frac{h^2}{8mL^2}\left(12^2 - 11^2\right) = 1.0\ \text{eV}, \qquad \lambda = 1240\ \text{nm}.
+$$
+
+La absorción real es de 2.8 eV. En la molécula se alternan enlaces cortos y
+largos. Ese potencial periódico abre un gap justo entre los niveles llenos y los
+vacíos, como verás en el capítulo de
+[bandas]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}).
+
+{{< /details >}}
+
+**6.** Integra la densidad inducida alrededor de una impureza de carga $Q$ y
+muestra que la carga total de esos electrones es $-Q$. ¿Qué fracción del
+potencial queda en el átomo vecino del cobre, a 2.56 Å?
+
+{{< details "Solución" >}}
+
+Por la ecuación (9), la densidad de carga inducida es
+$-\varepsilon_0\varphi/\lambda^2$. Entonces
+
+$$
+-\frac{\varepsilon_0}{\lambda^2}\int_0^\infty\frac{Q\,e^{-r/\lambda}}{4\pi\varepsilon_0r}\,4\pi r^2\,dr = -\frac{Q}{\lambda^2}\int_0^\infty r\,e^{-r/\lambda}\,dr = -Q.
+$$
+
+Los electrones neutralizan toda la carga. En el átomo vecino queda
+$e^{-2.56/0.553} = 1\,\%$ del potencial.
+
+{{< /details >}}
+
+**7.** En el silicio con fósforo, el electrón de cada impureza gira en una
+órbita de radio $a^* \simeq 1.7\ \text{nm}$. Usa el criterio (12) para estimar
+desde qué concentración conduce como un metal.
+
+{{< details "Solución" >}}
+
+El radio $a^_$ ocupa el lugar de $a_0$. La condición $n^{-1/3} = 4a^_$ da
+
+$$
+n = \frac{1}{(4a^*)^3} = 3.2\times 10^{18}\ \text{cm}^{-3}.
+$$
+
+La transición se mide cerca de $3.5\times 10^{18}\ \text{cm}^{-3}$. Un acuerdo
+tan bueno tiene algo de suerte, porque el criterio es una estimación.
+
+{{< /details >}}
+
+**8.** Un filamento de wolframio trabaja a 2500 K. Calcula la corriente por área
+con la ecuación (13). ¿Cuánto cambia a 2000 K? ¿Y a 2500 K con un campo de
+$10^7$ V/m? ¿Por qué se cubren los cátodos con materiales de $W$ pequeña?
+
+{{< details "Solución" >}}
+
+A 2500 K, $J = 5.0\times 10^3\ \text{A/m}^2$. A 2000 K baja a 16 A/m², unas 300
+veces menos. El campo reduce la barrera 0.12 eV y multiplica la corriente por
+$e^{\Delta W/k_BT} = 1.75$.
+
+Con $W = 2.7\ \text{eV}$, a 1800 K se obtienen $1.1\times 10^5\ \text{A/m}^2$.
+El wolframio solo daría 0.7 A/m² a esa temperatura. Una $W$ pequeña permite
+trabajar más frío, y el cátodo dura más.
+
+{{< /details >}}
 
 ## Para practicar
 

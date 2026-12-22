@@ -272,6 +272,167 @@ veces menor que a 0 °C. A temperaturas aún más bajas dominan los defectos. Su
 choques son elásticos, relajan las dos corrientes por igual y la ley vuelve a
 cumplirse.
 
+## Calor que produce voltaje
+
+Calienta un extremo de un metal. Los electrones que vienen del lado caliente
+llevan más energía que los que vienen del frío, y las dos corrientes no se
+cancelan. Si el circuito está abierto, se acumula carga hasta que un campo
+detiene el flujo. Es el **efecto Seebeck**:
+
+$$
+\mathbf{E} = S\,\nabla T, \tag{12}
+$$
+
+donde $S$ es el **poder termoeléctrico**. La ecuación de Boltzmann permite
+calcularlo. Sea $\sigma(E)$ el valor de la conductividad (5) si la superficie de
+Fermi estuviera en la energía $E$. Con un campo y un gradiente de temperatura,
+
+$$
+\mathbf{J} = \int \sigma(E)\left(-\frac{\partial f_0}{\partial E}\right)\left[\mathbf{E} + \frac{E - \mu}{eT}\,\nabla T\right]dE.
+$$
+
+El gradiente empuja en sentidos opuestos a los electrones que están por encima y
+por debajo de $\mu$. Solo queda la diferencia entre los dos grupos. Con
+$\mathbf{J} = 0$ y el desarrollo de Sommerfeld,
+
+$$
+S = -\frac{\pi^2}{3}\,\frac{k_B^2T}{e}\,\frac{\sigma'(E_F)}{\sigma(E_F)}. \tag{13}
+$$
+
+Para electrones libres con $\tau$ constante, $\sigma \propto E^{3/2}$ y
+
+$$
+S = -\frac{\pi^2}{2}\,\frac{k_B}{e}\,\frac{k_BT}{E_F}. \tag{14}
+$$
+
+El factor $k_B/e$ vale 86 µV/K, pero $k_BT/E_F$ es muy pequeño. A 300 K, la
+ecuación (14) da $-0.9$ µV/K para el aluminio y $-1.6$ µV/K para el cobre. Los
+valores medidos son cercanos a $-1.8$ y $+1.8$ µV/K. El orden de magnitud es
+correcto, pero **el signo del cobre no**. Según la ecuación (13), eso significa
+que en el cobre $\sigma(E)$ disminuye al aumentar la energía, por la forma de su
+superficie de Fermi y por cómo varía $\tau$. A temperaturas bajas hay otra
+contribución: los fonones también van del lado caliente al frío y arrastran a
+los electrones.
+
+En un semiconductor, la energía de los portadores se aparta de $\mu$ mucho más
+que $k_BT$, y $S$ llega a cientos de µV/K. Su signo indica si conducen
+electrones o huecos.
+
+**El termopar.** No puedes medir $S$ con dos cables del mismo metal, porque sus
+voltajes se cancelan. Con dos metales distintos queda la diferencia:
+
+$$
+|U| = \left|\int_{T_1}^{T_2}(S_A - S_B)\,dT\right|. \tag{15}
+$$
+
+La temperatura $T_0$ del voltímetro no importa. El cobre y el constantán, una
+aleación de cobre y níquel, dan unos 42 µV por kelvin cerca de la temperatura
+ambiente.
+
+{{< svg src="termopar.typ" alt="Circuito de un termopar. Un alambre del metal A une dos contactos a temperaturas T1 y T2. De cada contacto sale un alambre del metal B hacia un voltímetro, que está a temperatura T0." caption="Un termopar. El voltaje depende de $T_1$, de $T_2$ y de los dos metales." >}}
+
+**El efecto Peltier** es el inverso. Una corriente $I$ transporta calor $\Pi I$,
+y $\Pi$ es distinto en cada metal. En el contacto, la diferencia $(\Pi_A -
+\Pi_B)I$ se absorbe o se libera según el sentido de la corriente. Thomson
+relacionó los dos efectos:
+
+$$
+\Pi = S\,T. \tag{16}
+$$
+
+Así funcionan los refrigeradores sin partes móviles, hechos de semiconductores.
+
+## Saltos entre estados localizados
+
+En un [sólido
+amorfo]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía#sólidos-amorfos" >}}),
+el nivel de Fermi puede caer entre estados localizados. A cero kelvin no hay
+corriente. A mayor temperatura, un fonón puede dar a un electrón la energía para
+saltar de un estado a otro.
+
+Un salto de longitud $R$ exige que las dos funciones de onda se solapen, y eso
+aporta un factor $e^{-\alpha R}$. También exige una energía $\Delta E$, que
+aporta $e^{-\Delta E/k_BT}$. Si buscas en una esfera de radio $R$, la diferencia
+menor que esperas encontrar es
+
+$$
+\Delta E \simeq \frac{3}{4\pi R^3\,g(E_F)}.
+$$
+
+Un salto corto cuesta más energía, y uno largo tiene menos solapamiento. La suma
+de los dos exponentes es mínima en
+
+$$
+R = \left[\frac{9}{4\pi\alpha\,g(E_F)\,k_BT}\right]^{1/4},
+$$
+
+y la conductividad queda como la **ley de Mott**:
+
+$$
+\sigma \propto e^{-(T_0/T)^{1/4}}, \qquad T_0 = \frac{64\,\alpha^3}{9\pi\,k_B\,g(E_F)}. \tag{17}
+$$
+
+Al enfriar, los saltos se alargan. La conductividad baja, al revés que en un
+metal, y más despacio que en un semiconductor cristalino.
+
+## Conductores muy pequeños
+
+La ley de Ohm supone que la muestra es mucho más grande que el recorrido libre
+medio. Hay dos longitudes que conviene separar:
+
+- **Recorrido elástico.** Es la distancia entre choques con defectos. Cambian la
+  dirección del electrón, pero no su energía, y su fase sigue siendo predecible.
+- **Longitud de coherencia de fase.** Es la distancia que recorre antes de un
+  choque inelástico, con un fonón o con otro electrón, que borra su fase. A
+  temperaturas menores que 1 K puede superar un micrómetro.
+
+### La conductancia avanza a pasos
+
+Une dos contactos con un canal más corto que el recorrido libre medio. No hay
+choques, pero la corriente no es infinita. El ancho $a$ del canal limita los
+estados posibles, como en una caja: $k_y = n\pi/a$. Cada valor de $n$ es un
+canal de una dimensión. En él, el número de estados por energía es inversamente
+proporcional a la velocidad, y la velocidad se cancela en la corriente. Con un
+voltaje $U$ entre los contactos,
+
+$$
+I = \frac{2e}{h}\,(eU) \quad \text{por canal}, \qquad G = \frac{2e^2}{h}\sum_nT_n, \tag{18}
+$$
+
+donde $T_n$ es la probabilidad de que el electrón cruce por el canal $n$. Si
+$T_n = 1$, cada canal aporta el **cuanto de conductancia**, $G_0 = 2e^2/h =
+7.75\times 10^{-5}\ \text{S}$, es decir, una resistencia de 12.9 kΩ. No depende
+del material. Al ensanchar el canal, la conductancia sube un paso cada vez que
+el ancho aumenta media longitud de onda de Fermi.
+
+{{< svg src="pasos.typ" alt="Conductancia de un canal estrecho, en unidades de dos e cuadrado sobre h, según el ancho en medias longitudes de onda de Fermi. Es una escalera: sube un paso cada vez que el ancho crece media longitud de onda. Una recta a trazos marca la tendencia." caption="Conductancia (18) de un canal de ancho $a$, calculada con una transmisión que pasa de 0 a 1 de forma suave. La recta a trazos es $2a/\lambda_F$." >}}
+
+Estos pasos se midieron en 1988 en el gas de electrones de dos dimensiones del
+GaAs.
+
+### Interferencia en un anillo
+
+{{< svg src="anillo.typ" alt="Un anillo conductor entre dos contactos. La corriente entra por la izquierda, se divide en un camino superior y otro inferior, y sale por la derecha. Un flujo magnético atraviesa el agujero." caption="Dos caminos alrededor de un flujo $\Phi$. El campo cambia la fase de uno respecto al otro." >}}
+
+En un anillo más pequeño que la longitud de coherencia, el electrón pasa por los
+dos brazos a la vez y las dos ondas interfieren. Un flujo magnético $\Phi$ en el
+agujero cambia la diferencia de fase en
+
+$$
+\Delta\phi = 2\pi\,\frac{\Phi}{h/e}. \tag{19}
+$$
+
+La resistencia oscila con el campo, y el periodo es un flujo $h/e$. Es el
+**efecto Aharonov y Bohm**. En 1985 se midió en un anillo de oro de 0.82 µm de
+diámetro. Su área pide un periodo de 7.8 mT, y el espectro de las oscilaciones
+tiene su pico cerca de $131\ \text{T}^{-1}$, es decir, 7.6 mT.
+
+La interferencia también actúa en un metal con defectos. Un electrón puede dar
+una vuelta cerrada en los dos sentidos. Los dos caminos tienen la misma longitud
+y siempre se refuerzan en el punto de partida. El electrón regresa con más
+probabilidad de la que da la ecuación de Boltzmann, y la resistencia sube un
+poco. Es la **localización débil**, y un campo magnético pequeño la destruye.
+
 ## Las cuatro preguntas
 
 El modelo de electrones libres dejó cuatro preguntas. Estas son las respuestas:
@@ -290,8 +451,130 @@ el [último capítulo]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}
 
 ## En el libro
 
-Este capítulo sigue las secciones 9.3 a 9.5 y 9.7 de Ibach y Lüth. El efecto
-Hall con dos portadores está en el panel XIV.
+Este capítulo sigue las secciones 9.3 a 9.9 de Ibach y Lüth. El efecto Hall con
+dos portadores está en el panel XIV.
+
+## Preguntas
+
+**1.** En cada choque elástico, un electrón se desvía un ángulo $\theta$.
+Muestra que el tiempo que decide la conductividad es $\tau = \tau_c/(1 -
+\langle\cos\theta\rangle)$, donde $\tau_c$ es el tiempo entre choques. ¿Cuánto
+vale $\tau/\tau_c$ si todas las desviaciones son de 10°?
+
+{{< details "Solución" >}}
+
+Un choque deja en promedio una fracción $\langle\cos\theta\rangle$ de la
+velocidad en la dirección inicial. Por unidad de tiempo se pierde
+
+$$
+\frac{d\langle v_x\rangle}{dt} = -\frac{1 - \langle\cos\theta\rangle}{\tau_c}\,\langle v_x\rangle,
+$$
+
+y esa es la definición de $1/\tau$. Con 10°, $\tau/\tau_c = 1/(1 - 0.985) = 66$.
+Los choques de ángulo pequeño casi no frenan la corriente.
+
+{{< /details >}}
+
+**2.** En un campo magnético, los electrones giran con frecuencia $\omega_c =
+eB/m^_$. Un cristal absorbe microondas de 23 GHz cuando $B = 0.16$ T. Halla
+$m^_$ y la movilidad mínima para ver la absorción.
+
+{{< details "Solución" >}}
+
+$$
+m^* = \frac{eB}{2\pi\nu} = 0.19\,m.
+$$
+
+El electrón debe girar antes de chocar: $\omega_c\tau > 1$, así que $\tau >
+6.9\times 10^{-12}\ \text{s}$. La movilidad mínima es $e\tau/m^* = 1/B = 6.2\
+\text{m}^2/\text{Vs}$. El silicio a temperatura ambiente tiene 0.15. Por eso se
+usan cristales puros y helio líquido.
+
+{{< /details >}}
+
+**3.** La resistividad de un alambre de cobre baja 100 veces entre 300 K y 4 K.
+A 300 K, $\ell = 38$ nm. ¿Cuánto vale $\ell$ a 4 K y qué lo limita? ¿Qué pasa si
+el alambre mide 1 µm de diámetro?
+
+{{< details "Solución" >}}
+
+Como $\rho \propto 1/\ell$, a 4 K $\ell = 3.8$ µm. A esa temperatura casi no hay
+fonones, y solo queda el término de los defectos de la ecuación (9). En un
+alambre de 1 µm, los electrones chocarían antes con la superficie, y la
+resistividad sería mayor.
+
+{{< /details >}}
+
+**4.** En el silicio puro a 300 K hay $10^{16}$ electrones y otros tantos huecos
+por metro cúbico, con $\mu_e = 0.15$ y $\mu_h = 0.045\ \text{m}^2/\text{Vs}$.
+Calcula $\sigma$ y $R_H$. ¿Por qué $R_H$ no es cero?
+
+{{< details "Solución" >}}
+
+$$
+\sigma = ne(\mu_e + \mu_h) = 3.1\times 10^{-4}\ \text{S/m}, \qquad R_H = \frac{1}{ne}\,\frac{\mu_h - \mu_e}{\mu_h + \mu_e} = -336\ \text{m}^3/\text{C}.
+$$
+
+Hay igual número de portadores, pero los electrones se mueven más rápido y el
+campo los desvía más. Domina su signo.
+
+{{< /details >}}
+
+**5.** Un termopar de cobre y constantán tiene un contacto a 20 °C y marca 1.2
+mV. ¿A qué temperatura está el otro? ¿Qué error causa que el voltímetro se
+caliente 10 °C?
+
+{{< details "Solución" >}}
+
+Con 42 µV/K, la diferencia es $1200/42 = 29\ \text{K}$. El otro contacto está a
+49 °C, si es el caliente. Si los dos cables que llegan al voltímetro son del
+mismo metal y sus terminales están a igual temperatura, calentarlo no cambia
+nada: por la ecuación (15), $T_0$ se cancela.
+
+{{< /details >}}
+
+**6.** En un sólido amorfo, $\alpha = 10^9\ \text{m}^{-1}$ y $g(E_F) = 10^{18}$
+estados por eV y cm³. Calcula la longitud del salto a 300 K. ¿Cuánto baja
+$\sigma$ al enfriar a 150 K?
+
+{{< details "Solución" >}}
+
+La longitud es $R = 13\ \text{nm}$, mucho mayor que la distancia entre átomos.
+El exponente $(T_0/T)^{1/4} = \frac{4}{3}\alpha R$ vale 17.2. A 150 K crece en
+$2^{1/4} = 1.19$ y vale 20.5. La conductividad baja $e^{3.3} \simeq 26$ veces.
+
+{{< /details >}}
+
+**7.** Un canal de 200 nm de ancho se abre en un gas de dos dimensiones con $n =
+3.6\times 10^{15}\ \text{m}^{-2}$. ¿Cuántos canales conducen? ¿Cuál es la
+resistencia?
+
+{{< details "Solución" >}}
+
+$\lambda_F = \sqrt{2\pi/n} = 42\ \text{nm}$ y $2a/\lambda_F = 9.6$. Conducen 9
+canales, y $R = 12.9\ \text{kΩ}/9 = 1.43\ \text{kΩ}$, aunque el electrón no
+choque dentro del canal.
+
+{{< /details >}}
+
+**8.** Un electrón se mueve en un anillo de radio $r = 50$ nm con $m^* =
+0.026\,m$ y un flujo $\Phi$ en su centro. Halla sus energías. ¿Con qué periodo
+cambian al variar $B$? ¿A qué temperatura se borra el efecto?
+
+{{< details "Solución" >}}
+
+La función de onda gana una fase $2\pi\Phi/(h/e)$ en cada vuelta. Los niveles
+son
+
+$$
+E_l = \frac{\hbar^2}{2m^*r^2}\left(l + \frac{\Phi}{h/e}\right)^2, \qquad l = 0, \pm 1, \pm 2, \ldots
+$$
+
+Al sumar un flujo $h/e$, el conjunto de niveles se repite. El periodo es $\Delta
+B = (h/e)/\pi r^2 = 0.53\ \text{T}$. El factor de energía es 0.59 meV, que
+equivale a 6.8 K. Hay que medir muy por debajo de esa temperatura.
+
+{{< /details >}}
 
 ## Para practicar
 
