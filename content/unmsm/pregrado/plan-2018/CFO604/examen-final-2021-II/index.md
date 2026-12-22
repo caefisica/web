@@ -1,7 +1,7 @@
 ---
-title: "Termodinámica: examen final 2021-II"
+title: "Termodinámica: examen final 2021-II (Félix)"
 layout: "exam"
-exam: "Examen final"
+exam: "Examen final (Félix)"
 semester: "2021-II"
 author: "jesus-felix-sanchez-ortiz"
 original: "https://drive.google.com/file/d/1nAnbEKfKH5X8n2DQqnE8zsuPT6oPkDYA/view"

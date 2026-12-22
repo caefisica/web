@@ -1,7 +1,7 @@
 ---
-title: "Termodinámica: examen parcial 2021-II"
+title: "Termodinámica: examen parcial 2021-II (Félix)"
 layout: "exam"
-exam: "Examen parcial"
+exam: "Examen parcial (Félix)"
 semester: "2021-II"
 author: "jesus-felix-sanchez-ortiz"
 original: "https://drive.google.com/file/d/1ouTa6Wl2PkuyeC3M8A51B-c8OVtkcWPu/view"
