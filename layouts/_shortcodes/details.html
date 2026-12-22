@@ -1,4 +1,5 @@
 <details{{ with .Get 1 }} {{ . | safeHTML }}{{ end -}}>
 	<summary>{{ with .Get 0 -}}{{ . | safeHTML }}{{ else -}}{{ errorf "No summary provided" }}{{ end -}}</summary>
-	{{ with .Inner -}}{{ . | markdownify }}{{ else -}}{{ errorf "No details provided" }}{{ end -}}
+	{{- /* markdownify renders outside the page, which loses its math: true. */ -}}
+	{{ with .Inner -}}{{ $.Page.RenderString (dict "display" "block") . }}{{ else -}}{{ errorf "No details provided" }}{{ end -}}
 </details>

@@ -279,8 +279,8 @@ en $p$,
 
 $$\mathrm{d}f_p : T_p\mathcal{M} \to T_{f(p)}\mathcal{N},$$
 
-es definido como $(\mathrm{d}f_p)(v) = \beta'(0)$, donde $\beta = f \circ \gamma
-: (-\varepsilon, \varepsilon) \to \mathcal{N}$.
+es definido como $(\mathrm{d}f_p)(v) = \beta'(0)$, donde $\beta : (-\varepsilon,
+\varepsilon) \to \mathcal{N}$ es $\beta = f \circ \gamma$.
 
 **Proposición (regla de la cadena).** Sean $\mathcal{M}$, $\mathcal{N}$ y
 $\mathcal{P}$ variedades, y sean $f : \mathcal{M} \to \mathcal{N}$ y $g :
