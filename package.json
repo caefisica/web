@@ -43,7 +43,8 @@
     "visits": "bun scripts/visits.ts",
     "landmask": "bun scripts/landmask.ts",
     "harvest": "uvx --with pypdf python -I harvest/opportunities/run.py",
-    "links": "lychee 'content/**/*.md'",
+    "harvest:age": "bun scripts/harvest-age.ts",
+    "links": "bun scripts/links.ts",
     "drive": "bun scripts/drive.ts",
     "clean": "shx rm -rf public resources node_modules"
   },
