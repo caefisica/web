@@ -1,0 +1,57 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: coordenadas
+    title: "Coordenadas y vectores"
+  - id: dalembert
+    title: "Trabajo virtual y principio de D'Alembert"
+  - id: lagrange
+    title: "Ecuaciones de Lagrange"
+    notes:
+      [
+        "/apuntes/mecánica-clásica/2-principios-variacionales",
+        "/apuntes/mecánica-analítica/3-coordenadas-generalizadas",
+      ]
+  - id: variacional
+    title: "Cálculo variacional"
+    notes: ["/apuntes/mecánica-clásica/2-principios-variacionales"]
+  - id: integrales-de-movimiento
+    title: "Integrales de movimiento"
+    notes: ["/apuntes/mecánica-analítica/4-momento-y-energía"]
+  - id: oscilaciones
+    title: "Oscilaciones"
+  - id: no-inercial
+    title: "Sistemas no inerciales"
+    notes: ["/apuntes/mecánica-analítica/8-sistemas-no-inerciales"]
+  - id: solido-rigido
+    title: "Sólido rígido"
+    notes: ["/apuntes/mecánica-analítica/6-rotaciones-y-momento-angular"]
+  - id: hamilton
+    title: "Ecuaciones de Hamilton"
+    notes:
+      [
+        "/apuntes/mecánica-clásica/3-ecuaciones-de-hamilton",
+        "/apuntes/mecánica-analítica/9-mecánica-hamiltoniana",
+      ]
+  - id: poisson
+    title: "Corchetes de Poisson"
+  - id: canonicas
+    title: "Transformaciones canónicas"
+  - id: hamilton-jacobi
+    title: "Ecuación de Hamilton-Jacobi"
+exams:
+  examen-final-2018-II:
+    coordenadas*6 lagrange*7 integrales-de-movimiento*11 oscilaciones*13
+    hamilton*7 poisson*4 integrales-de-movimiento*11 canonicas*12
+    hamilton-jacobi*8
+  examen-final-2021-I: hamilton canonicas hamilton+canonicas hamilton-jacobi*2
+  examen-final-2022-I: hamilton canonicas hamilton+canonicas hamilton-jacobi*2
+  examen-parcial-2020-I: lagrange*4
+  examen-parcial-2021-I: lagrange*3 integrales-de-movimiento solido-rigido
+  examen-parcial-2022-I: lagrange*3 integrales-de-movimiento+lagrange lagrange
+  practica-1-2018-I: lagrange*4
+  practica-1-2020-I: dalembert lagrange*2 no-inercial
+  practica-1-2021-I: dalembert lagrange*2 no-inercial
+  practica-dirigida-1-2020-I: lagrange*4
+  practica-dirigida-2-2020-I: lagrange*3
+  practica-dirigida-3-2020-I: variacional*5
+  practica-dirigida-4-2020-I: hamilton*4

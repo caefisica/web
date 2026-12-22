@@ -1,0 +1,20 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: campo-magnetico
+    title: "Campo magnético"
+  - id: materiales
+    title: "Materiales magnéticos y superconductores"
+  - id: induccion
+    title: "Inducción electromagnética"
+  - id: maxwell
+    title: "Ecuaciones de Maxwell"
+  - id: ondas
+    title: "Ondas y radiación"
+exams:
+  examen-final-2022-I: induccion*3 campo-magnetico maxwell
+  examen-final-2023-I: maxwell*2 ondas induccion campo-magnetico maxwell
+  examen-final-bustamante-2019-I: ondas induccion ondas
+  examen-parcial-2022-I: campo-magnetico*4 materiales
+  examen-parcial-2023-II:
+    campo-magnetico*2 materiales campo-magnetico materiales campo-magnetico
+  examen-parcial-bustamante-2019-I: induccion ondas materiales

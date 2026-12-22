@@ -1,0 +1,29 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: campo-electrico
+    title: "Carga y campo eléctrico"
+    notes:
+      [
+        "/apuntes/electromagnetismo/2-carga-eléctrica",
+        "/apuntes/electromagnetismo/3-electrostática",
+      ]
+  - id: potencial
+    title: "Potencial eléctrico"
+  - id: capacitores
+    title: "Capacitores y dieléctricos"
+  - id: circuitos
+    title: "Corriente y circuitos"
+  - id: campo-magnetico
+    title: "Campo magnético"
+  - id: induccion
+    title: "Inducción y ondas electromagnéticas"
+exams:
+  examen-final-2020-II:
+    potencial campo-electrico+potencial capacitores*2 circuitos
+  examen-final-2023-I: induccion campo-magnetico*2 induccion circuitos
+  examen-final-laboratorio-2021-II:
+    campo-electrico*2 circuitos campo-electrico circuitos*2 campo-magnetico*2
+    circuitos induccion circuitos
+  examen-sustitutorio-2020-II: circuitos capacitores potencial*2 campo-electrico
+  practica-1-2020-II: campo-electrico*7
+  practica-2-2020-II: potencial*3 capacitores potencial*3

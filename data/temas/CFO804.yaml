@@ -1,0 +1,15 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: tierra
+    title: "Estructura de la Tierra y sismos"
+  - id: gravedad
+    title: "Gravedad y forma de la Tierra"
+  - id: atmosfera
+    title: "Atmósfera"
+  - id: oceano
+    title: "Océano"
+exams:
+  examen-final-2022-II: tierra*2 atmosfera*2 gravedad*2 oceano
+  examen-parcial-2022-II: gravedad*2 oceano atmosfera*3 oceano tierra
+  examen-parcial-2023-II: gravedad*2 oceano atmosfera*3 tierra*2
+  practica-dirigida-1-2022-II: atmosfera*4

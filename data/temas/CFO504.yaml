@@ -1,0 +1,55 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: ecuaciones-parciales
+    title: "Clasificación y método de las características"
+    notes: ["/apuntes/física-matemática/2-clasificación"]
+  - id: contorno
+    title: "Problemas de contorno"
+  - id: sturm-liouville
+    title: "Problemas de Sturm-Liouville"
+  - id: funciones-especiales
+    title: "Funciones de Bessel y polinomios de Legendre"
+  - id: transformadas
+    title: "Transformadas de Laplace y de Fourier"
+  - id: green
+    title: "Funciones de Green"
+    notes: ["/apuntes/física-matemática/3-funciones-de-green"]
+  - id: variacional
+    title: "Cálculo variacional"
+    notes: ["/apuntes/mecánica-clásica/2-principios-variacionales"]
+  - id: mecanica
+    title: "Ecuaciones de Lagrange y de Hamilton"
+    notes:
+      [
+        "/apuntes/mecánica-clásica/2-principios-variacionales",
+        "/apuntes/mecánica-clásica/3-ecuaciones-de-hamilton",
+      ]
+  - id: perturbaciones
+    title: "Teoría de perturbaciones"
+  - id: vectores-y-tensores
+    title: "Vectores, coordenadas curvilíneas y tensores"
+    notes: ["/apuntes/electromagnetismo/1-análisis-vectorial"]
+exams:
+  examen-final-2018-II: green*4
+  examen-final-2021-I:
+    green variacional+mecanica perturbaciones vectores-y-tensores
+  examen-final-2022-I: mecanica variacional vectores-y-tensores*2
+  examen-final-2022-II:
+    contorno funciones-especiales green transformadas green*2
+  examen-final-guzman-2022-I: perturbaciones
+  examen-parcial-2021-I: transformadas*2 funciones-especiales
+  examen-parcial-2022-I: green*2 variacional green
+  examen-parcial-2022-II:
+    ecuaciones-parciales*2 funciones-especiales funciones-especiales+contorno*2
+  examen-parcial-guzman-2022-I: green*2
+  practica-1-2021-I: transformadas*4
+  practica-1-2022-I: green*4
+  practica-1-2022-II: contorno*5 ecuaciones-parciales
+  practica-2-2021-I: funciones-especiales*2
+  practica-2-2022-II: sturm-liouville*2 funciones-especiales*4
+  practica-3-2021-I: green*2 variacional variacional+mecanica
+  practica-3-2022-II: green*3
+  practica-4-2021-I: perturbaciones*2 vectores-y-tensores*2
+  practica-dirigida-2022-I:
+    green*13 variacional*8 mecanica variacional mecanica*11
+    vectores-y-tensores*11

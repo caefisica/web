@@ -1,0 +1,33 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: raices
+    title: "Raíces y mínimos"
+  - id: interpolacion
+    title: "Interpolación"
+  - id: sistemas-lineales
+    title: "Sistemas de ecuaciones lineales"
+  - id: derivacion-e-integracion
+    title: "Derivación e integración numérica"
+  - id: ecuaciones-diferenciales
+    title: "Ecuaciones diferenciales"
+  - id: monte-carlo
+    title: "Método de Monte Carlo"
+  - id: programacion
+    title: "Programación"
+exams:
+  examen-final-2019-II:
+    monte-carlo+derivacion-e-integracion monte-carlo+derivacion-e-integracion
+    ecuaciones-diferenciales*2
+  examen-final-2020-I: monte-carlo
+  examen-final-2021-I: ecuaciones-diferenciales monte-carlo*2
+  examen-final-manrique-2022-I: ecuaciones-diferenciales*2 monte-carlo*2
+  examen-final-rojas-2022-I: monte-carlo*2
+  examen-parcial-2019-II:
+    raices derivacion-e-integracion interpolacion sistemas-lineales
+  examen-parcial-2020-I: ecuaciones-diferenciales
+  examen-parcial-2021-I: ecuaciones-diferenciales
+  examen-parcial-manrique-2022-I:
+    raices interpolacion programacion ecuaciones-diferenciales
+  examen-parcial-rojas-2022-I: ecuaciones-diferenciales
+  examen-sustitutorio-2022-I:
+    derivacion-e-integracion ecuaciones-diferenciales*2 monte-carlo

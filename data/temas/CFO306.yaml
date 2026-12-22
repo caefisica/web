@@ -1,0 +1,28 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: programacion
+    title: "Programación en Fortran"
+  - id: interpolacion
+    title: "Interpolación"
+  - id: raices
+    title: "Raíces de ecuaciones"
+  - id: integracion
+    title: "Integración numérica"
+  - id: ecuaciones-diferenciales
+    title: "Ecuaciones diferenciales"
+exams:
+  examen-final-arbanil-2020-I: ecuaciones-diferenciales
+  examen-final-arbanil-2021-I: ecuaciones-diferenciales integracion
+  examen-final-rojas-2020-I: programacion
+  examen-final-rojas-2021-I: programacion
+  examen-parcial-arbanil-2020-I: interpolacion raices
+  examen-parcial-arbanil-2021-I: interpolacion raices
+  examen-parcial-rojas-2020-I: programacion
+  examen-parcial-rojas-2021-I: programacion
+  examen-sustitutorio-arbanil-2020-I: raices ecuaciones-diferenciales
+  examen-sustitutorio-arbanil-2021-I: raices ecuaciones-diferenciales
+  practica-1-arbanil-2020-I: programacion*2
+  practica-1-arbanil-2021-I: programacion*2
+  practica-1-rojas-2021-I: programacion
+  practica-2-arbanil-2021-I: integracion*2 ecuaciones-diferenciales
+  practica-2-rojas-2021-I: programacion

@@ -1,0 +1,12 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: esfera
+    title: "Trigonometría esférica"
+  - id: coordenadas
+    title: "Coordenadas celestes"
+  - id: tiempo
+    title: "Medida del tiempo"
+exams:
+  practica-1-guevara-2022-II: esfera*5
+  practica-2-guevara-2022-II: coordenadas*13
+  practica-3-guevara-2022-II: coordenadas*2 tiempo*14

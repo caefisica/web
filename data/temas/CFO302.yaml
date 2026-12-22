@@ -1,0 +1,38 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: primer-orden
+    title: "Ecuaciones de primer orden"
+  - id: orden-superior
+    title: "Ecuaciones lineales de orden superior"
+  - id: aplicaciones
+    title: "Osciladores, circuitos y otras aplicaciones"
+  - id: series
+    title: "Soluciones en series"
+  - id: laplace
+    title: "Transformada de Laplace"
+  - id: sistemas
+    title: "Sistemas de ecuaciones"
+  - id: vectores-y-complejos
+    title: "Vectores, estructuras algebraicas y variable compleja"
+exams:
+  examen-final-arbanil-2020-I: laplace series series+laplace series
+  examen-final-arbanil-2021-I: laplace+sistemas laplace*6 laplace+aplicaciones
+  examen-final-toribio-2020-I: series*2 sistemas*3
+  examen-parcial-arbanil-2020-I: aplicaciones orden-superior*4
+  examen-parcial-arbanil-2021-I: orden-superior*5 primer-orden+aplicaciones
+  examen-parcial-toribio-2020-I:
+    primer-orden+aplicaciones primer-orden*2 orden-superior+aplicaciones
+  examen-parcial-toribio-2021-I:
+    aplicaciones primer-orden orden-superior orden-superior+aplicaciones
+  examen-sustitutorio-2020-II: vectores-y-complejos*4
+  examen-sustitutorio-arbanil-2021-I:
+    orden-superior primer-orden*3 aplicaciones laplace+aplicaciones
+    orden-superior
+  practica-1-arbanil-2021-I: primer-orden*2
+  practica-1-toribio-2020-I: primer-orden*2 orden-superior*2 aplicaciones
+  practica-1-toribio-2021-I: aplicaciones primer-orden aplicaciones*3
+  practica-2-arbanil-2020-I: aplicaciones*3
+  practica-2-arbanil-2021-I: laplace*3
+  practica-2-toribio-2021-I: aplicaciones orden-superior series aplicaciones
+  practica-3-arbanil-2020-I: laplace*3 laplace+sistemas laplace+aplicaciones
+  practica-4-arbanil-2020-I: series laplace series

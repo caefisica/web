@@ -1,0 +1,22 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: operadores
+    title: "Operadores y mediciones"
+    notes: ["/apuntes/cuántica/1-operadores-de-posición-y-momento"]
+  - id: pozos
+    title: "Pozos y barreras de potencial"
+  - id: oscilador
+    title: "Oscilador armónico"
+  - id: espin
+    title: "Espín"
+  - id: hidrogeno
+    title: "Átomo de hidrógeno"
+exams:
+  examen-final-2015-I: hidrogeno operadores hidrogeno operadores+espin
+  examen-final-2018-II: oscilador pozos*2 oscilador
+  examen-parcial-2015-I: operadores oscilador pozos
+  examen-parcial-2018-II: operadores espin*2 espin+hidrogeno
+  examen-parcial-2021-II: operadores espin*4
+  examen-parcial-2022-I: oscilador operadores*2 pozos
+  examen-parcial-2022-II: operadores*2 espin*3
+  examen-sustitutorio-2022-II: pozos espin*3

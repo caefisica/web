@@ -1,0 +1,24 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: campo
+    title: "Campo y potencial electrostático"
+    notes: ["/apuntes/electromagnetismo/3-electrostática"]
+  - id: contorno
+    title: "Problemas de contorno"
+  - id: imagenes
+    title: "Método de las imágenes"
+  - id: multipolos
+    title: "Desarrollo multipolar"
+  - id: dielectricos
+    title: "Dieléctricos"
+  - id: corrientes
+    title: "Corrientes y magnetostática"
+exams:
+  examen-final-2018-II: dielectricos imagenes corrientes*2
+  examen-final-2021-II: dielectricos*2 corrientes*2
+  examen-final-2022-II: dielectricos imagenes corrientes*2
+  examen-parcial-2018-II: contorno multipolos contorno*2
+  examen-parcial-2021-II: contorno*4 imagenes
+  examen-parcial-2022-II:
+    contorno multipolos contorno+dielectricos contorno imagenes
+  practica-1-2018-II: campo*2 contorno campo*2
