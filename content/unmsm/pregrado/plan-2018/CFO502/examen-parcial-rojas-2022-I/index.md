@@ -57,7 +57,7 @@ a) Con $F_v$ como fuerza horizontal del viento, que es cero en las partes b) y
 c):
 
 $$
-\begin{aligned} \frac{dx}{dt} &= v_x, & \frac{dv_x}{dt} &= \frac{F_v-kv_x}{m}\\ \frac{dz}{dt} &= v_z, & \frac{dv_z}{dt} &= -g-\frac{kv_z}{m} \end{aligned}
+\begin{aligned} \frac{dx}{dt} &= v_x, & \qquad \frac{dv_x}{dt} &= \frac{F_v-kv_x}{m}\\ \frac{dz}{dt} &= v_z, & \qquad \frac{dv_z}{dt} &= -g-\frac{kv_z}{m} \end{aligned}
 $$
 
 Las condiciones iniciales son $x=0$, $z=1{,}8$ m y $v_x=v_z=v_0\cos45^\circ$. En
