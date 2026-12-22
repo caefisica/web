@@ -337,6 +337,126 @@ problemas 1.2 y 1.6. El libro da 3.71 eV para la afinidad del cloro, y aquí se
 usa el valor aceptado, 3.61 eV. La estimación del metal y la del argón no están
 en el libro. Están en los capítulos 19 y 20 de Ashcroft y Mermin.
 
+## Preguntas
+
+**1.** Compara la energía electrostática de las estructuras del CsCl, el NaCl y
+la blenda (ZnS) cuando el anión tiene radio $r_-$ y el catión, $r_+$. ¿Para qué
+cocientes $r_+/r_-$ gana cada una? Las constantes de Madelung son 1.763, 1.748 y
+1.638.
+
+{{< details "Solución" >}}
+
+La energía es proporcional a $-\alpha/R$. Mientras el catión toca a los aniones,
+$R = r_+ + r_-$ es igual en las tres y gana la de mayor $\alpha$: el CsCl.
+
+Si el catión es pequeño, los aniones se tocan entre sí y $R$ deja de disminuir.
+En el CsCl eso ocurre cuando $R = \sqrt{3}\,r_-$, es decir, $r_+/r_- = 0.73$.
+Por debajo, el NaCl lo iguala cuando
+
+$$
+\frac{1.748}{r_+ + r_-} = \frac{1.763}{\sqrt{3}\,r_-}, \qquad \frac{r_+}{r_-} = 0.717.
+$$
+
+En el NaCl, los aniones se tocan cuando $R = \sqrt{2}\,r_-$. La blenda lo iguala
+cuando $1.638/(r_+ + r_-) = 1.748/(\sqrt{2}\,r_-)$, y resulta $r_+/r_- = 0.33$.
+El CsCl gana por encima de 0.717, la blenda por debajo de 0.33 y el NaCl entre
+los dos.
+
+{{< /details >}}
+
+**2.** El agua tiene una constante dieléctrica $\varepsilon = 80$. Repite el
+cálculo de la ecuación (6) para el NaCl con la atracción dividida entre 80, la
+misma repulsión y $n = 8$. Compara el resultado con la energía térmica a 300 K.
+
+{{< details "Solución" >}}
+
+En el equilibrio, $R_0^{n - 1} \propto C/\alpha e^2$. Con la atracción 80 veces
+menor, $R_0$ crece en un factor $80^{1/7} = 1.87$ y pasa de 2.82 a 5.27 Å. La
+energía por par es
+
+$$
+\frac{1.748\times 14.4\ \text{eV Å}}{80\times 5.27\ \text{Å}}\left(1 - \frac{1}{8}\right) = 0.052\ \text{eV}.
+$$
+
+En el cristal seco son 7.8 eV. La energía térmica de los dos iones es
+$2\times\frac{3}{2}k_BT = 0.078\ \text{eV}$, mayor que la de enlace, y la sal se
+disuelve. El cálculo es burdo, porque a distancias de un átomo el agua no es un
+medio continuo.
+
+{{< /details >}}
+
+**3.** Llena los orbitales moleculares del O₂ con los ocho electrones $2p$. El
+orden es $\sigma$, dos $\pi$, dos $\pi^_$, $\sigma^_$. ¿Cuántos enlaces hay?
+¿Por qué un imán atrae el oxígeno líquido? ¿Qué le pasa al enlace del ion O₂⁺?
+
+{{< details "Solución" >}}
+
+Seis electrones llenan los orbitales enlazantes $\sigma$ y $\pi$. Los otros dos
+van a los $\pi^*$. El orden de enlace es $(6 - 2)/2 = 2$.
+
+Los dos orbitales $\pi^*$ tienen la misma energía. Por la regla de Hund, cada
+electrón ocupa uno, con espines paralelos. La molécula tiene un momento
+magnético y el oxígeno es paramagnético.
+
+El O₂⁺ pierde un electrón $\pi^*$. Su orden sube a 2.5, y el enlace es más corto
+y más fuerte.
+
+{{< /details >}}
+
+**4.** Phillips separó el gap medio de un cristal en una parte covalente $E_h$ y
+una iónica $C$, con $E_g^2 = E_h^2 + C^2$. Relaciónalas con la ecuación (2) y
+calcula la ionicidad $f = C^2/E_g^2$ del GaAs ($E_h = 4.32$, $C = 2.90$ eV) y
+del ZnSe (4.29 y 5.60 eV).
+
+{{< details "Solución" >}}
+
+En la ecuación (2), la separación entre los dos niveles es $2\sqrt{\Delta^2 +
+H_{AB}^2}$. Entonces $E_h = 2|H_{AB}|$ y $C = 2\Delta$. Por la ecuación (3), la
+diferencia de carga entre los átomos es $C/E_g = \sqrt{f}$.
+
+| Cristal | $E_g$ (eV) | $f$  | $\sqrt{f}$ |
+| ------- | ---------- | ---- | ---------- |
+| GaAs    | 5.20       | 0.31 | 0.56       |
+| ZnSe    | 7.05       | 0.63 | 0.79       |
+
+$E_h$ es casi igual porque los cuatro elementos están en la misma fila de la
+tabla periódica. El ZnSe es más iónico porque sus átomos difieren más. Este gap
+medio no es el mínimo, que en el GaAs vale 1.4 eV.
+
+{{< /details >}}
+
+**5.** En un cristal de gas noble centrado en las caras, cuenta solo los 12
+vecinos cercanos del potencial (10). Halla $R_0$ y la energía por átomo, y
+compara con la suma completa: $R_0 = 1.09\,\sigma$ y $-8.61\,\varepsilon$.
+
+{{< details "Solución" >}}
+
+Cada átomo tiene la mitad de 12 enlaces, así que $U = 6\,u(R)$. El mínimo es el
+de un solo par, $R_0 = 2^{1/6}\sigma = 1.12\,\sigma$, con $U = -6\,\varepsilon$.
+
+Los átomos lejanos se atraen. Aportan el 30 % de la energía y acercan los
+vecinos un 3 %.
+
+{{< /details >}}
+
+**6.** Elimina de la ecuación (8) el término del corazón iónico, $r_c = 0$.
+Halla $r_s$ en el equilibrio y la energía. ¿Qué dice el resultado sobre los
+metales reales?
+
+{{< details "Solución" >}}
+
+Queda $E = 2.21/r_s^2 - 2.72/r_s$. El mínimo está en
+
+$$
+r_s = \frac{2\times 2.21}{2.72} = 1.6, \qquad E = -\frac{2.72^2}{4\times 2.21} = -0.84\ \text{Ry} = -11.4\ \text{eV}.
+$$
+
+Todos los metales tendrían la misma densidad, y mayor que la real: en los
+alcalinos, $r_s$ va de 3 a 6. El corazón impide que los electrones se acerquen
+al ion y es lo que distingue un metal de otro.
+
+{{< /details >}}
+
 ## Para practicar
 
 Estos problemas de prácticas del curso tienen solución:

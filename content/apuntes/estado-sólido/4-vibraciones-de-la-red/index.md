@@ -207,16 +207,17 @@ v_L = \sqrt{\frac{c_{11} + c_{12} + 2c_{44}}{2\rho}}, \qquad v_{T1} = \sqrt{\fra
 $$
 
 Las velocidades son iguales en todas las direcciones solo si $2c_{44} = c_{11} -
-c_{12}$. La última columna mide cuánto se aparta cada cristal de esa condición
+c_{12}$. La última columna es el cociente $2c_{44}/(c_{11} - c_{12})$ y mide
+cuánto se aparta cada cristal de esa condición. Las constantes están en GPa
 (Ibach y Lüth, tabla 4.1):
 
-| Cristal   | $c_{11}$ (GPa) | $c_{44}$ (GPa) | $c_{12}$ (GPa) | $2c_{44}/(c_{11} - c_{12})$ |
-| --------- | -------------- | -------------- | -------------- | --------------------------- |
-| Cobre     | 168            | 75.4           | 121            | 3.2                         |
-| Aluminio  | 112            | 28             | 66             | 1.2                         |
-| Wolframio | 501            | 151            | 205            | 1.0                         |
-| Silicio   | 165.7          | 79.6           | 63.9           | 1.56                        |
-| NaCl      | 48.7           | 12.6           | 12.4           | 0.69                        |
+| Cristal   | $c_{11}$ | $c_{44}$ | $c_{12}$ | Cociente |
+| --------- | -------- | -------- | -------- | -------- |
+| Cobre     | 168      | 75.4     | 121      | 3.2      |
+| Aluminio  | 112      | 28       | 66       | 1.2      |
+| Wolframio | 501      | 151      | 205      | 1.0      |
+| Silicio   | 165.7    | 79.6     | 63.9     | 1.56     |
+| NaCl      | 48.7     | 12.6     | 12.4     | 0.69     |
 
 {{< svg src="sonido.typ" alt="Velocidad del sonido en el cobre según la dirección, en una cara del cubo. La curva exterior, casi longitudinal, va de 4.3 a 5.0 kilómetros por segundo. Una circunferencia marca 2.9. La tercera curva coincide con ella en los ejes y baja a 1.6 en las diagonales." caption="Velocidad del sonido en el cobre, en km/s, para cada dirección dentro de una cara del cubo. En la dirección $[110]$, una de las ondas transversales es casi dos veces más lenta que la otra." >}}
 

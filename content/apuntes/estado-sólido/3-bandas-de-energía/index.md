@@ -362,6 +362,74 @@ Por eso el hierro y el níquel tienen un calor electrónico entre diez y quince
 veces mayor que el de los electrones libres. Su nivel de Fermi cae dentro de una
 banda $d$, estrecha y con muchos estados.
 
+## Sólidos amorfos
+
+El vidrio y el silicio depositado en frío no tienen una red periódica. No hay
+teorema de Bloch y $\mathbf{k}$ ya no sirve para nombrar los estados. Aun así,
+el vidrio es transparente: tiene un gap.
+
+La razón es el orden local. En el silicio amorfo, casi todos los átomos
+conservan cuatro vecinos, a casi la misma distancia y con casi los mismos
+ángulos que en el cristal. El gap viene de la separación entre los orbitales
+enlazantes y los antienlazantes, y esa separación depende sobre todo de los
+vecinos. Lo que cambia es el borde de las bandas:
+
+- **Colas de estados.** Los ángulos y las distancias varían un poco de un átomo
+  a otro. Los enlaces más deformados dan energías dentro del gap. La densidad de
+  estados no termina de golpe, sino que cae de forma casi exponencial.
+- **Estados localizados.** Un electrón de la cola queda atrapado en una zona de
+  unos pocos átomos. Más adentro de la banda, los estados siguen extendidos por
+  todo el sólido. La energía que separa los dos tipos es el **borde de
+  movilidad**.
+- **Enlaces sueltos.** Algunos átomos tienen solo tres vecinos. Les sobra un
+  orbital, con una energía cercana al centro del gap. El hidrógeno se une a esos
+  orbitales y los quita del gap. Por eso el silicio amorfo de las celdas solares
+  contiene hidrógeno.
+
+{{< svg src="amorfo.typ" alt="Esquema del logaritmo de la densidad de estados según la energía. En el cristal, a trazos, las dos bandas terminan de golpe en los bordes del gap. En el sólido amorfo, dos rectas inclinadas entran en el gap desde cada banda. Los estados de esas colas son localizados y los de las bandas son extendidos." caption="Esquema de los bordes de las bandas en un cristal (a trazos) y en un sólido amorfo. La escala vertical es logarítmica, y una cola exponencial se ve como una recta." >}}
+
+## Cómo se miden las bandas
+
+La **fotoemisión** mide la energía de los estados ocupados. Un fotón de energía
+$h\nu$ saca un electrón del cristal. Si el electrón estaba a una energía $E_B$
+por debajo del nivel de Fermi, sale con
+
+$$
+E_{\text{cin}} = h\nu - W - E_B, \tag{13}
+$$
+
+donde $W$ es la [función
+trabajo]({{< relref "/apuntes/estado-sólido/1-electrones-libres#cómo-sale-un-electrón-del-metal" >}}).
+El espectro de $E_{\text{cin}}$ reproduce, de forma aproximada, la densidad de
+estados ocupados. Con luz ultravioleta (21.2 eV en una lámpara de helio) se
+estudian las bandas de valencia. Con rayos X (1487 eV con un tubo de aluminio)
+se ven también los niveles internos, que identifican cada elemento.
+
+Si además mides el ángulo de salida $\theta$, obtienes $E(\mathbf{k})$. La
+superficie conserva la periodicidad en su plano, así que la componente de
+$\mathbf{k}$ paralela a ella no cambia al salir, salvo un vector de la red
+recíproca de la superficie:
+
+$$
+k_\parallel = \frac{\sqrt{2mE_{\text{cin}}}}{\hbar}\,\operatorname{sen}\theta. \tag{14}
+$$
+
+La componente perpendicular sí cambia, porque la superficie frena al electrón.
+Para hallarla se suele suponer que dentro del cristal el electrón es casi libre,
+en un pozo de profundidad $V_0$:
+
+$$
+k_\perp = \frac{1}{\hbar}\sqrt{2m\left(E_{\text{cin}}\cos^2\theta + V_0\right)}. \tag{15}
+$$
+
+{{< svg src="fotoemision.typ" alt="Un fotón llega a la superficie del cristal. Dentro, el vector de onda del electrón apunta hacia la superficie, cerca de la normal. Fuera es más corto y se aleja más de la normal. La componente paralela a la superficie es igual en los dos lados." caption="El electrón conserva $k_\parallel$ al salir y pierde parte de $k_\perp$. Es la refracción de una onda." >}}
+
+El electrón solo conserva su energía si no choca antes de salir. A estas
+energías su recorrido libre es de unos 3 a 30 Å. La fotoemisión ve las primeras
+capas de átomos y necesita una superficie limpia, en ultra alto vacío. Los
+estados vacíos se estudian con el proceso inverso: entra un electrón y sale un
+fotón.
+
 ## Lo que falta
 
 Los iones de este capítulo están quietos. Si el cristal fuera perfecto y sus
@@ -371,9 +439,146 @@ vibre]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
 
 ## En el libro
 
-Este capítulo sigue el capítulo 7 de Ibach y Lüth y las secciones 9.1, 9.2 y
-12.1. El libro escribe $D(E)$ para la densidad de estados y $\mathbf{r}_n$ para
-los vectores de la red.
+Este capítulo sigue el capítulo 7 de Ibach y Lüth, su panel V y las secciones
+9.1, 9.2 y 12.1. El libro escribe $D(E)$ para la densidad de estados y
+$\mathbf{r}_n$ para los vectores de la red.
+
+## Preguntas
+
+**1.** ¿Con cuántos electrones libres por átomo toca la esfera de Fermi el borde
+de la zona de Brillouin en una red fcc? ¿Y en una bcc? ¿Qué fracción de esa
+distancia alcanza la esfera del cobre?
+
+{{< details "Solución" >}}
+
+En la fcc, la cara más cercana está en $\frac{2\pi}{a}(\frac{1}{2}, \frac{1}{2},
+\frac{1}{2})$, con $k = \sqrt{3}\,\pi/a$, y hay 4 átomos por cubo. En la bcc
+está en $\frac{2\pi}{a}(\frac{1}{2}, \frac{1}{2}, 0)$, con $k =
+\sqrt{2}\,\pi/a$, y hay 2. Los electrones por átomo son
+
+$$
+\frac{(\sqrt{3}\,\pi)^3}{3\pi^2\cdot 4} = 1.36, \qquad \frac{(\sqrt{2}\,\pi)^3}{3\pi^2\cdot 2} = 1.48.
+$$
+
+En el cobre, con un electrón por átomo, $k_Fa = (12\pi^2)^{1/3} = 4.91$, el 90 %
+de $\sqrt{3}\,\pi = 5.44$. El potencial del cristal deforma la esfera, que en el
+cobre real sí toca las caras hexagonales.
+
+{{< /details >}}
+
+**2.** Un campo constante lleva a un electrón de un borde de la zona al otro, y
+su velocidad oscila. Calcula el periodo con $E = 10^6$ V/m y $a = 3$ Å. ¿Por qué
+no se ve en un metal?
+
+{{< details "Solución" >}}
+
+Por la ecuación (9), $k$ recorre $2\pi/a$ en un tiempo
+
+$$
+T = \frac{2\pi\hbar}{eEa} = \frac{h}{eEa} = 1.4\times 10^{-11}\ \text{s}.
+$$
+
+En un metal, el electrón choca cada $10^{-14}$ s y nunca completa la oscilación.
+Además, un campo así fundiría el metal. Las **oscilaciones de Bloch** se
+observan en superredes de semiconductores: su periodo espacial es mucho mayor, y
+$T$, menor.
+
+{{< /details >}}
+
+**3.** Cerca del fondo de la banda de conducción del silicio, las superficies de
+energía son seis elipsoides, con masas $0.92\,m$, $0.19\,m$ y $0.19\,m$. ¿Qué
+masa debe tener una banda esférica única con la misma densidad de estados?
+
+{{< details "Solución" >}}
+
+El volumen de un elipsoide de energía $E$ es proporcional a
+$\sqrt{m_1m_2m_3}\,E^{3/2}$. Cada uno equivale a una esfera de masa
+
+$$
+m_d = \left(0.92\times 0.19^2\right)^{1/3}m = 0.32\,m.
+$$
+
+La densidad de estados es proporcional a $m^{3/2}$, y hay seis elipsoides. La
+masa total es $6^{2/3}\,m_d = 1.06\,m$. Esta masa cuenta estados. La que decide
+la aceleración es otra.
+
+{{< /details >}}
+
+**4.** ¿Por qué el cobre es rojizo y la plata no tiene color? Las bandas $d$ del
+cobre terminan unos 2 eV por debajo del nivel de Fermi, y las de la plata, unos
+4 eV.
+
+{{< details "Solución" >}}
+
+Un fotón puede llevar un electrón de la banda $d$ a un estado vacío solo si su
+energía supera esa distancia. En el cobre, 2 eV corresponden al naranja, 620 nm.
+El metal absorbe parte del verde y del azul y refleja bien el rojo. En la plata,
+4 eV están en el ultravioleta, así que refleja por igual toda la luz visible.
+
+{{< /details >}}
+
+**5.** El gap del silicio es 1.17 eV a 0 K y 1.12 eV a 300 K. ¿Qué error cometes
+en el número de electrones a 300 K si usas el valor de 0 K en la ecuación (8)?
+
+{{< details "Solución" >}}
+
+El cociente es $e^{-0.05\ \text{eV}/2k_BT} = 0.38$. Obtendrías casi tres veces
+menos electrones. El gap disminuye porque la red se dilata y porque los átomos
+vibran.
+
+{{< /details >}}
+
+**6.** Iluminas cobre ($W = 4.65$ eV) con fotones de 21.22 eV. Un electrón que
+estaba 2 eV por debajo del nivel de Fermi sale a 30° de la normal. Halla
+$E_{\text{cin}}$, $k_\parallel$ y $k_\perp$. Supón $V_0 = 13.5$ eV.
+
+{{< details "Solución" >}}
+
+La ecuación (13) da $E_{\text{cin}} = 21.22 - 4.65 - 2 = 14.57\ \text{eV}$.
+Fuera, $k = 1.96\ \text{Å}^{-1}$ y
+
+$$
+k_\parallel = 1.96\,\operatorname{sen}30° = 0.98\ \text{Å}^{-1}.
+$$
+
+Con la ecuación (15), $k_\perp = 2.53\ \text{Å}^{-1}$. Son los valores de la
+figura. El dato menos seguro es $V_0$, que se ajusta comparando medidas con
+distintos $h\nu$.
+
+{{< /details >}}
+
+**7.** En la superficie (111) del cobre hay electrones que solo se mueven en
+ella. Su banda empieza 0.44 eV por debajo del nivel de Fermi y tiene $m^* =
+0.41\,m$. ¿En qué ángulo cruza el nivel de Fermi con luz de 21.22 eV y $W =
+4.94$ eV?
+
+{{< details "Solución" >}}
+
+La banda cruza el nivel de Fermi en
+
+$$
+k_F = \frac{\sqrt{2m^*(0.44\ \text{eV})}}{\hbar} = 0.22\ \text{Å}^{-1}.
+$$
+
+Ahí $E_B = 0$ y $E_{\text{cin}} = 16.28\ \text{eV}$, con $k = 2.07\
+\text{Å}^{-1}$. El ángulo es $\operatorname{arcsen}(0.22/2.07) = 6°$. Como el
+estado no se extiende hacia dentro, su energía no depende de $k_\perp$, y se
+reconoce porque no cambia con $h\nu$.
+
+{{< /details >}}
+
+**8.** La cola de un sólido amorfo cae como $e^{-E/E_0}$, con $E_0 = 50$ meV. ¿A
+qué distancia del borde ha bajado mil veces la densidad de estados? ¿Qué le hace
+esa cola a la absorción de luz?
+
+{{< details "Solución" >}}
+
+La distancia es $E_0\ln 1000 = 0.35\ \text{eV}$. La absorción empieza por debajo
+del gap y crece de forma exponencial con la energía del fotón, en lugar de
+comenzar de golpe. El borde es borroso, y el valor del gap depende de cómo lo
+definas.
+
+{{< /details >}}
 
 ## Para practicar
 
