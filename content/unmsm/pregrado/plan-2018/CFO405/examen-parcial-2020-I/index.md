@@ -105,6 +105,39 @@ la partícula se despegue de la trayectoria parabólica. (1 punto)
 c) La ecuación que permite calcular la altura a la que la partícula se despega
 de la trayectoria parabólica. (2 puntos)
 
+{{< details "Solución" >}}
+
+En la figura la curva sale del origen con tangente vertical, así que es $y^2 =
+ax$ y el punto de partida es $P(y_0^2/a,\, y_0)$. La hoja escribe $y_0/a$ en la
+primera coordenada.
+
+**a)** El vínculo es $y^2 - ax = 0$. Con el multiplicador $\lambda$,
+
+$$ L = \tfrac12 m\left(\dot x^2 + \dot y^2\right) - mgy +
+\lambda\left(y^2 - ax\right),$$
+
+$$m\ddot x = -a\lambda,\qquad m\ddot y = -mg + 2y\lambda,\qquad y^2 = ax.$$
+
+**b)** La fuerza de vínculo es $\lambda\,(-a,\, 2y)$: el multiplicador es
+proporcional a la normal, con $N = \lambda\sqrt{a^2 + 4y^2}$. La superficie solo
+puede empujar. La partícula se despega cuando $N = 0$, es decir, cuando
+$\lambda = 0$.
+
+**c)** Si $\lambda = 0$, entonces $\ddot x = 0$ y $\ddot y = -g$. Al derivar dos
+veces el vínculo, $2\dot y^2 + 2y\ddot y = a\ddot x$, de donde $\dot y^2 = gy$.
+Con $\dot x = 2y\dot y/a$, la conservación de la energía da
+
+$$\dot y^2\left(1 + \frac{4y^2}{a^2}\right) = 2g(y_0 - y).$$
+
+Reemplazamos $\dot y^2 = gy$:
+
+$$4y^3 + 3a^2y - 2a^2y_0 = 0.$$
+
+El lado izquierdo crece con $y$, es negativo en $y = 0$ y positivo en $y = y_0$.
+Hay una sola altura de despegue, entre $0$ e $y_0$.
+
+{{< /details >}}
+
 ## Problema 4
 
 Si $T$ es la energía cinética de un sistema de partículas, demostrar que:
@@ -136,3 +169,4 @@ q_\beta$. Por eso $\dfrac{\partial\dot{\vec r}_\nu}{\partial\dot q_\alpha} =
 \dfrac{\partial\vec r_\nu}{\partial q_\alpha}$, y al reemplazar queda la
 expresión pedida.
 {{< /details >}}
+$$
