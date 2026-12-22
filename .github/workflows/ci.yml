@@ -43,15 +43,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Require a harvest of every source in the last three days
-        run: |
-          limit=$(date -u -d '3 days ago' +%F)
-          stale=$(awk -v limit="$limit" '$2 < limit' harvest/opportunities/harvested.tsv)
-          if [ -n "$stale" ]; then
-            echo "::error::Fuentes sin recolectar desde $limit:"
-            echo "$stale"
-            exit 1
-          fi
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+
+      - run: bun run harvest:age
 
   deploy:
     needs: check
@@ -69,11 +63,7 @@ jobs:
 
     steps:
       - name: Require the deploy credentials
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "::error::The CLOUDFLARE_API_TOKEN secret is not set. Add it under Settings > Secrets and variables > Actions."
-            exit 1
-          fi
+        run: test -n "$CLOUDFLARE_API_TOKEN"
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

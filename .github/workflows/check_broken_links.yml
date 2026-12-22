@@ -13,7 +13,6 @@ on:
 
 permissions:
   contents: read
-  pull-requests: read
 
 jobs:
   check-links:
@@ -23,24 +22,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # A pull request is checked out as a merge, compared with its base.
+          fetch-depth: 2
 
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
 
-      # lychee reads GITHUB_TOKEN to raise the rate limit on github.com links.
-      - if: github.event_name == 'pull_request'
-        run: |
-          # gh pr diff refuses a pull request of more than 300 files.
-          changed=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --jq '.[].filename')
-          if grep -qx lychee.toml <<<"$changed"; then exec bun run links; fi
-          grep -E '^content/.*\.md$' <<<"$changed" | while read -r f; do
-            [ -f "$f" ] && printf '%s\0' "$f"
-          done | xargs -0 -r lychee
+      - run:
+          bun run links ${{ github.event_name == 'pull_request' && 'HEAD^1' ||
+          '' }}
         env:
-          GH_TOKEN: ${{ github.token }}
-          GITHUB_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.number }}
-
-      - if: github.event_name != 'pull_request'
-        run: bun run links
-        env:
+          # lychee reads it to raise the rate limit on github.com links.
           GITHUB_TOKEN: ${{ github.token }}
