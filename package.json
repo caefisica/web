@@ -25,7 +25,7 @@
     "test": "uvx --with pypdf python -I harvest/opportunities/test_common.py",
     "csp": "bun scripts/csp.ts",
     "views": "bun scripts/views.ts",
-    "fix": "bun run deps && gotmplfmt -w layouts data && oxfmt . && markdownlint-cli2 --fix '**/*.md' '!node_modules/**'",
+    "fix": "bun run deps && gotmplfmt -w layouts data && bun scripts/fences.ts && oxfmt . && markdownlint-cli2 --fix '**/*.md' '!node_modules/**'",
     "lint": "bun run deps && bun run --parallel --no-exit-on-error 'lint:*'",
     "lint:scripts": "oxlint --deny-warnings assets/js config scripts worker",
     "lint:markdown": "markdownlint-cli2 '**/*.md' '!node_modules/**'",

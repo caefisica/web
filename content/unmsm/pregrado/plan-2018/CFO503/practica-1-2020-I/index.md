@@ -26,8 +26,10 @@ Sea $s$ la distancia que baja $m_1$ por su plano. La cuerda no se estira, así
 que $m_2$ sube la misma distancia por el suyo. Las normales y la tensión no
 hacen trabajo virtual. El principio de D'Alembert da
 
-$$ \left(m_1 g\sin\alpha - m_1\ddot s\right)\delta s -
-\left(m_2 g\sin\beta + m_2\ddot s\right)\delta s = 0.$$
+$$
+\left(m_1 g\sin\alpha - m_1\ddot s\right)\delta s -
+\left(m_2 g\sin\beta + m_2\ddot s\right)\delta s = 0.
+$$
 
 Como $\delta s$ es arbitrario,
 
@@ -41,8 +43,8 @@ $m_2$.
 ## Problema 2
 
 Una partícula se desliza sin fricción sobre un cable rígido vertical, ubicado en
-el plano $x$-$z$, doblado formando una curva descrita por
-$z = \lambda x^4 - x^2$. Haciendo uso del método de Euler-Lagrange:
+el plano $x$-$z$, doblado formando una curva descrita por $z = \lambda x^4 -
+x^2$. Haciendo uso del método de Euler-Lagrange:
 
 a) Halle las ecuaciones de movimiento.
 
@@ -50,22 +52,28 @@ b) Encuentre una constante de movimiento.
 
 {{< details "Solución" >}}
 
-**a)** La única coordenada libre es $x$. Con $\dot z = (4\lambda x^3 -
-2x)\,\dot x$, el lagrangiano es
+**a)** La única coordenada libre es $x$. Con $\dot z = (4\lambda x^3 - 2x)\,\dot
+x$, el lagrangiano es
 
-$$L = \tfrac12 m\dot x^2\left[1 + (4\lambda x^3 - 2x)^2\right] -
-mg\left(\lambda x^4 - x^2\right).$$
+$$
+L = \tfrac12 m\dot x^2\left[1 + (4\lambda x^3 - 2x)^2\right] -
+mg\left(\lambda x^4 - x^2\right).
+$$
 
 La ecuación de Euler-Lagrange queda
 
-$$\left[1 + (4\lambda x^3 - 2x)^2\right]\ddot x + (4\lambda x^3 - 2x)
-(12\lambda x^2 - 2)\,\dot x^2 + g\,(4\lambda x^3 - 2x) = 0.$$
+$$
+\left[1 + (4\lambda x^3 - 2x)^2\right]\ddot x + (4\lambda x^3 - 2x)
+(12\lambda x^2 - 2)\,\dot x^2 + g\,(4\lambda x^3 - 2x) = 0.
+$$
 
 **b)** El lagrangiano no depende del tiempo de forma explícita y la energía
 cinética es cuadrática en $\dot x$. Por eso se conserva la energía:
 
-$$E = \tfrac12 m\dot x^2\left[1 + (4\lambda x^3 - 2x)^2\right] +
-mg\left(\lambda x^4 - x^2\right).$$
+$$
+E = \tfrac12 m\dot x^2\left[1 + (4\lambda x^3 - 2x)^2\right] +
+mg\left(\lambda x^4 - x^2\right).
+$$
 
 {{< /details >}}
 
@@ -85,11 +93,13 @@ b) Encuentre las ecuaciones de movimiento de la partícula.
 {{< details "Solución" >}}
 
 **a)** Sea $r$ el radio del aro y $\theta$ el ángulo medido desde el punto más
-bajo. La partícula tiene velocidad $r\dot\theta$ a lo largo del aro y
-$\omega r\sin\theta$ por la rotación, y las dos son perpendiculares:
+bajo. La partícula tiene velocidad $r\dot\theta$ a lo largo del aro y $\omega
+r\sin\theta$ por la rotación, y las dos son perpendiculares:
 
-$$L = \tfrac12 mr^2\left(\dot\theta^2 + \omega^2\sin^2\theta\right) +
-mgr\cos\theta.$$
+$$
+L = \tfrac12 mr^2\left(\dot\theta^2 + \omega^2\sin^2\theta\right) +
+mgr\cos\theta.
+$$
 
 **b)** La ecuación de Euler-Lagrange da
 
@@ -115,15 +125,19 @@ b) Cuando los orígenes no coinciden.
 **a)** Sea $O$ el sistema inercial y $O'$ el que gira. Para cualquier vector
 $\vec A$, las derivadas vistas en cada sistema cumplen
 
-$$\left(\frac{d\vec A}{dt}\right)_O = \left(\frac{d\vec A}{dt}\right)_{O'} +
-\vec\omega\times\vec A.$$
+$$
+\left(\frac{d\vec A}{dt}\right)_O = \left(\frac{d\vec A}{dt}\right)_{O'} +
+\vec\omega\times\vec A.
+$$
 
 Aplicada a la posición, da $\vec v = \vec v\,' + \vec\omega\times\vec r\,'$.
 Aplicada otra vez a $\vec v$, da
 
-$$\vec a = \vec a\,' + 2\vec\omega\times\vec v\,' +
+$$
+\vec a = \vec a\,' + 2\vec\omega\times\vec v\,' +
 \dot{\vec\omega}\times\vec r\,' + \vec\omega\times\left(\vec\omega\times
-\vec r\,'\right).$$
+\vec r\,'\right).
+$$
 
 Los tres últimos términos son la aceleración de Coriolis, la de Euler y la
 centrípeta.
@@ -131,9 +145,10 @@ centrípeta.
 **b)** Si $\vec R$ es la posición del origen $O'$ vista desde $O$, entonces
 $\vec r = \vec R + \vec r\,'$. Se suma la aceleración del origen:
 
-$$\vec a = \ddot{\vec R} + \vec a\,' + 2\vec\omega\times\vec v\,' +
+$$
+\vec a = \ddot{\vec R} + \vec a\,' + 2\vec\omega\times\vec v\,' +
 \dot{\vec\omega}\times\vec r\,' + \vec\omega\times\left(\vec\omega\times
-\vec r\,'\right).$$
+\vec r\,'\right).
+$$
 
 {{< /details >}}
-$$

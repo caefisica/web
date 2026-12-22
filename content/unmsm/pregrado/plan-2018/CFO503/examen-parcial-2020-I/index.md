@@ -113,8 +113,10 @@ primera coordenada.
 
 **a)** El vínculo es $y^2 - ax = 0$. Con el multiplicador $\lambda$,
 
-$$ L = \tfrac12 m\left(\dot x^2 + \dot y^2\right) - mgy +
-\lambda\left(y^2 - ax\right),$$
+$$
+L = \tfrac12 m\left(\dot x^2 + \dot y^2\right) - mgy +
+\lambda\left(y^2 - ax\right),
+$$
 
 $$m\ddot x = -a\lambda,\qquad m\ddot y = -mg + 2y\lambda,\qquad y^2 = ax.$$
 
@@ -169,4 +171,3 @@ q_\beta$. Por eso $\dfrac{\partial\dot{\vec r}_\nu}{\partial\dot q_\alpha} =
 \dfrac{\partial\vec r_\nu}{\partial q_\alpha}$, y al reemplazar queda la
 expresión pedida.
 {{< /details >}}
-$$

@@ -30,8 +30,10 @@ espacio.
 **1.** La simetría es esférica, así que la ley de Gauss para $\vec D$ da, fuera
 de la esfera,
 
-$$ \vec D=\frac{Q}{4\pi r^2}\,\hat r,\qquad
-\vec E=\frac{\vec D}{\varepsilon(r)}=\frac{Q}{4\pi\varepsilon_0 r^2(1+ar)}\,\hat r.$$
+$$
+\vec D=\frac{Q}{4\pi r^2}\,\hat r,\qquad
+\vec E=\frac{\vec D}{\varepsilon(r)}=\frac{Q}{4\pi\varepsilon_0 r^2(1+ar)}\,\hat r.
+$$
 
 Con el potencial nulo en el infinito,
 
@@ -53,15 +55,19 @@ Si $a\to0$ se recupera el potencial en el vacío, $Q/4\pi\varepsilon_0 r$.
 
 **2.** La polarización es
 
-$$\vec P=\vec D-\varepsilon_0\vec E
+$$
+\vec P=\vec D-\varepsilon_0\vec E
 =\frac{Q}{4\pi r^2}\left(1-\frac{1}{1+ar}\right)\hat r
-=\frac{aQ}{4\pi r(1+ar)}\,\hat r.$$
+=\frac{aQ}{4\pi r(1+ar)}\,\hat r.
+$$
 
 La densidad volumétrica de carga de polarización es
 
-$$\rho_p=-\nabla\cdot\vec P=-\frac{1}{r^2}\frac{d}{dr}\left(r^2P\right)
+$$
+\rho_p=-\nabla\cdot\vec P=-\frac{1}{r^2}\frac{d}{dr}\left(r^2P\right)
 =-\frac{1}{r^2}\frac{d}{dr}\left[\frac{aQr}{4\pi(1+ar)}\right]
-=-\frac{aQ}{4\pi r^2(1+ar)^2}.$$
+=-\frac{aQ}{4\pi r^2(1+ar)^2}.
+$$
 
 En la superficie $r=R$ la normal que sale del dieléctrico es $-\hat r$, de modo
 que
@@ -70,8 +76,10 @@ $$\sigma_p=\vec P\cdot(-\hat r)=-\frac{aQ}{4\pi R(1+aR)}.$$
 
 Las cargas totales son
 
-$$Q_\text{sup}=4\pi R^2\sigma_p=-\frac{aRQ}{1+aR},\qquad
-Q_\text{vol}=\int_R^\infty\rho_p\,4\pi r^2\,dr=-\frac{Q}{1+aR}.$$
+$$
+Q_\text{sup}=4\pi R^2\sigma_p=-\frac{aRQ}{1+aR},\qquad
+Q_\text{vol}=\int_R^\infty\rho_p\,4\pi r^2\,dr=-\frac{Q}{1+aR}.
+$$
 
 Su suma es $-Q$. La permitividad crece sin límite al alejarse, y por eso el
 medio apantalla por completo la carga de la esfera.
@@ -83,14 +91,14 @@ medio apantalla por completo la carga de la esfera.
 Un condensador de placas paralelas conductoras tiene sus dos placas
 perpendiculares a la dirección del eje $z$. Una de las placas, localizada en
 $z=0$, tiene un potencial $V=0$; la otra placa, localizada en $z=d$, tiene un
-potencial $V=V_0$, donde $V_0$ es una constante. El espacio entre las placas está
-lleno de un dieléctrico de permitividad $\varepsilon$, y la densidad de carga
-libre está dada por $\rho(z)=\rho_0e^{-\alpha z}$, donde $\rho_0$ y $\alpha$ son
-constantes.
+potencial $V=V_0$, donde $V_0$ es una constante. El espacio entre las placas
+está lleno de un dieléctrico de permitividad $\varepsilon$, y la densidad de
+carga libre está dada por $\rho(z)=\rho_0e^{-\alpha z}$, donde $\rho_0$ y
+$\alpha$ son constantes.
 
-1. Demuestre que el potencial entre las placas está dado por
-   $$V(z)=A+Bz-\frac{\rho_0}{\varepsilon\alpha^2}e^{-\alpha z},$$
-   donde $A$ y $B$ son constantes.
+1. Demuestre que el potencial entre las placas está dado
+   por $$V(z)=A+Bz-\frac{\rho_0}{\varepsilon\alpha^2}e^{-\alpha z},$$ donde $A$
+   y $B$ son constantes.
 2. Determine las constantes $A$ y $B$.
 3. Determine el vector campo eléctrico entre las placas.
 
@@ -119,9 +127,11 @@ $$B=\frac1d\left[V_0-\frac{\rho_0}{\varepsilon\alpha^2}\left(1-e^{-\alpha d}\rig
 
 **3.** El campo es $\vec E=-\dfrac{dV}{dz}\,\hat z$:
 
-$$\vec E=\left[-\frac{V_0}{d}
+$$
+\vec E=\left[-\frac{V_0}{d}
 +\frac{\rho_0}{\varepsilon\alpha^2d}\left(1-e^{-\alpha d}\right)
--\frac{\rho_0}{\varepsilon\alpha}e^{-\alpha z}\right]\hat z.$$
+-\frac{\rho_0}{\varepsilon\alpha}e^{-\alpha z}\right]\hat z.
+$$
 
 Sin carga libre ($\rho_0=0$) queda el campo uniforme $-V_0/d$ del condensador
 ordinario.
@@ -137,9 +147,9 @@ la densidad de corriente en cualquier punto del interior de la esfera.
 
 {{< details "Solución" >}}
 
-En régimen estacionario $\nabla\cdot\vec J=0$. Como $\vec J=g\vec E=-g\nabla\varphi$
-y $g$ es constante, el potencial cumple la ecuación de Laplace dentro de la
-esfera:
+En régimen estacionario $\nabla\cdot\vec J=0$. Como $\vec J=g\vec
+E=-g\nabla\varphi$ y $g$ es constante, el potencial cumple la ecuación de
+Laplace dentro de la esfera:
 
 $$\nabla^2\varphi=0.$$
 
@@ -156,8 +166,8 @@ La densidad de corriente es
 
 $$\vec J=-g\nabla\varphi=-\frac{g\varphi_0}{a}\,\hat z.$$
 
-Es uniforme. En coordenadas esféricas,
-$\vec J=-\dfrac{g\varphi_0}{a}\left(\cos\theta\,\hat r-\sin\theta\,\hat\theta\right)$.
+Es uniforme. En coordenadas esféricas, $\vec
+J=-\dfrac{g\varphi_0}{a}\left(\cos\theta\,\hat r-\sin\theta\,\hat\theta\right)$.
 
 {{< /details >}}
 
@@ -199,4 +209,3 @@ El enunciado no da la permitividad; si se toma la del vacío,
 $\sigma=-\varepsilon_0\varphi_0/d$.
 
 {{< /details >}}
-$$

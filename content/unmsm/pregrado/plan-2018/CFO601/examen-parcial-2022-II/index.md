@@ -17,7 +17,7 @@ Tiempo de duración: 3 horas.
 Una superficie esférica de radio $a$, a la que le falta un casquete como se
 indica en la figura, tiene una distribución superficial de carga $\sigma$.
 
-{{< img src="casquete.png" alt="Esfera de radio a con densidad de carga σ a la que le falta el casquete superior, de semiángulo θ medido desde el eje z" >}}
+{{< img src="esfera-sin-casquete.png" alt="Esfera de radio a con densidad de carga σ a la que le falta el casquete superior, de semiángulo θ medido desde el eje z" >}}
 
 1. Halle el campo eléctrico en los puntos sobre el eje $z$. (2 puntos)
 2. Halle el potencial eléctrico en los puntos del eje $z$. (1 punto)

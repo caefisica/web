@@ -29,14 +29,18 @@ espacio.
 
 **1.** La ley de Gauss para $\vec D$ da, fuera de la esfera,
 
-$$ \vec D=\frac{Q}{4\pi r^2}\,\hat r,\qquad
-\vec E=\frac{\vec D}{\varepsilon(r)}=\frac{Q}{4\pi\varepsilon_0\,r(r+a)}\,\hat r.$$
+$$
+\vec D=\frac{Q}{4\pi r^2}\,\hat r,\qquad
+\vec E=\frac{\vec D}{\varepsilon(r)}=\frac{Q}{4\pi\varepsilon_0\,r(r+a)}\,\hat r.
+$$
 
 Con el potencial nulo en el infinito, para $r\ge R$,
 
-$$V(r)=\frac{Q}{4\pi\varepsilon_0}\int_r^\infty\frac{dr'}{r'(r'+a)}
+$$
+V(r)=\frac{Q}{4\pi\varepsilon_0}\int_r^\infty\frac{dr'}{r'(r'+a)}
 =\frac{Q}{4\pi\varepsilon_0a}\left[\ln\frac{r'}{r'+a}\right]_r^\infty
-=\frac{Q}{4\pi\varepsilon_0a}\ln\left(1+\frac ar\right).$$
+=\frac{Q}{4\pi\varepsilon_0a}\ln\left(1+\frac ar\right).
+$$
 
 Dentro del conductor el potencial es constante:
 
@@ -46,15 +50,19 @@ Si $a\to0$ se recupera $Q/4\pi\varepsilon_0r$.
 
 **2.** La polarización es
 
-$$\vec P=\vec D-\varepsilon_0\vec E
+$$
+\vec P=\vec D-\varepsilon_0\vec E
 =\frac{Q}{4\pi r^2}\left(1-\frac{r}{r+a}\right)\hat r
-=\frac{aQ}{4\pi r^2(r+a)}\,\hat r.$$
+=\frac{aQ}{4\pi r^2(r+a)}\,\hat r.
+$$
 
 La densidad volumétrica de carga de polarización es
 
-$$\rho_p=-\frac{1}{r^2}\frac{d}{dr}\left(r^2P\right)
+$$
+\rho_p=-\frac{1}{r^2}\frac{d}{dr}\left(r^2P\right)
 =-\frac{1}{r^2}\frac{d}{dr}\left[\frac{aQ}{4\pi(r+a)}\right]
-=\frac{aQ}{4\pi r^2(r+a)^2}.$$
+=\frac{aQ}{4\pi r^2(r+a)^2}.
+$$
 
 En $r=R$ la normal que sale del dieléctrico es $-\hat r$:
 
@@ -62,8 +70,10 @@ $$\sigma_p=-P(R)=-\frac{aQ}{4\pi R^2(R+a)}.$$
 
 Las cargas totales son
 
-$$Q_\text{sup}=4\pi R^2\sigma_p=-\frac{aQ}{R+a},\qquad
-Q_\text{vol}=\int_R^\infty\rho_p\,4\pi r^2\,dr=\frac{aQ}{R+a}.$$
+$$
+Q_\text{sup}=4\pi R^2\sigma_p=-\frac{aQ}{R+a},\qquad
+Q_\text{vol}=\int_R^\infty\rho_p\,4\pi r^2\,dr=\frac{aQ}{R+a}.
+$$
 
 Su suma es cero, porque lejos de la esfera el medio se comporta como el vacío.
 
@@ -87,24 +97,30 @@ línea y a su imagen, el potencial es
 
 $$V=\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{r_2}{r_1}.$$
 
-En el plano $x=0$ se tiene $r_1=r_2$ y $V=0$, como se pide. Falta elegir $s$ para
-que el cilindro sea una equipotencial. Un punto de su superficie está en
+En el plano $x=0$ se tiene $r_1=r_2$ y $V=0$, como se pide. Falta elegir $s$
+para que el cilindro sea una equipotencial. Un punto de su superficie está en
 $x=h+a\cos\phi$, $y=a\sin\phi$, y
 
-$$r_1^2=a^2+(h-s)^2+2a(h-s)\cos\phi,\qquad
-r_2^2=a^2+(h+s)^2+2a(h+s)\cos\phi.$$
+$$
+r_1^2=a^2+(h-s)^2+2a(h-s)\cos\phi,\qquad
+r_2^2=a^2+(h+s)^2+2a(h+s)\cos\phi.
+$$
 
 Tomamos $s=\sqrt{h^2-a^2}$, de modo que $(h-s)(h+s)=a^2$. Entonces
 $a^2+(h-s)^2=(h-s)(h+s)+(h-s)^2=2h(h-s)$ y, del mismo modo,
 $a^2+(h+s)^2=2h(h+s)$. Por lo tanto
 
-$$\frac{r_2^2}{r_1^2}=\frac{2(h+s)(h+a\cos\phi)}{2(h-s)(h+a\cos\phi)}
-=\frac{h+s}{h-s}=\frac{(h+s)^2}{a^2}.$$
+$$
+\frac{r_2^2}{r_1^2}=\frac{2(h+s)(h+a\cos\phi)}{2(h-s)(h+a\cos\phi)}
+=\frac{h+s}{h-s}=\frac{(h+s)^2}{a^2}.
+$$
 
 El cociente no depende de $\phi$, así que el cilindro es una equipotencial con
 
-$$V=\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{h+\sqrt{h^2-a^2}}{a}
-=\frac{\lambda}{2\pi\varepsilon_0}\cosh^{-1}\frac ha,$$
+$$
+V=\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{h+\sqrt{h^2-a^2}}{a}
+=\frac{\lambda}{2\pi\varepsilon_0}\cosh^{-1}\frac ha,
+$$
 
 donde usamos $\cosh^{-1}u=\ln\left(u+\sqrt{u^2-1}\right)$. Por unicidad, este es
 el potencial del problema original fuera del cilindro, y la carga del cilindro
@@ -137,4 +153,3 @@ diferencia de potencial entre los electrodos es $\varphi_0$, halle:
 
 Este problema también se tomó en 2021-II; su solución está en el
 [problema 4 del examen final 2021-II](../examen-final-2021-ii/#problema-4).
-$$

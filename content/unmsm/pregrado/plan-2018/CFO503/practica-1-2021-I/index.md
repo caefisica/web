@@ -65,18 +65,22 @@ abertura completa, hay que cambiar $\alpha$ por $\alpha/2$ en los resultados.
 **a)** Sea $s$ la distancia de $m_1$ al vértice y $\varphi$ su ángulo alrededor
 del eje. La masa $m_2$ cuelga a una distancia $l - s$ debajo del vértice:
 
-$$ L = \tfrac12(m_1 + m_2)\dot s^2 + \tfrac12 m_1 s^2\sin^2\alpha\,\dot\varphi^2
-\;-\; m_1 gs\cos\alpha + m_2 g(l - s).$$
+$$
+L = \tfrac12(m_1 + m_2)\dot s^2 + \tfrac12 m_1 s^2\sin^2\alpha\,\dot\varphi^2
+\;-\; m_1 gs\cos\alpha + m_2 g(l - s).
+$$
 
 Las ecuaciones de movimiento son
 
-$$(m_1 + m_2)\ddot s = m_1 s\sin^2\alpha\,\dot\varphi^2 - (m_1\cos\alpha +
-m_2)\,g,$$
+$$
+(m_1 + m_2)\ddot s = m_1 s\sin^2\alpha\,\dot\varphi^2 - (m_1\cos\alpha +
+m_2)\,g,
+$$
 
 $$m_1 s^2\sin^2\alpha\,\dot\varphi = L_z = \text{constante}.$$
 
-**b)** En equilibrio $\ddot s = 0$, y $m_1$ describe un círculo de radio
-$r_0 = s_0\sin\alpha$ con velocidad angular $\dot\varphi$:
+**b)** En equilibrio $\ddot s = 0$, y $m_1$ describe un círculo de radio $r_0 =
+s_0\sin\alpha$ con velocidad angular $\dot\varphi$:
 
 $$r_0 = \frac{(m_1\cos\alpha + m_2)\,g}{m_1\dot\varphi^2\sin\alpha}.$$
 
@@ -90,9 +94,9 @@ $$r_0^3 = \frac{L_z^2\sin\alpha}{m_1 g\,(m_1\cos\alpha + m_2)}.$$
 
 Se tiene un péndulo simple plano acoplado a la parte inferior de un resorte de
 longitud natural $y_0$ y constante elástica $K$. El resorte está obligado a
-moverse en una recta vertical, como se muestra en la figura. Si el punto superior
-de soporte del resorte se mueve verticalmente hacia arriba con velocidad
-constante de magnitud $v$:
+moverse en una recta vertical, como se muestra en la figura. Si el punto
+superior de soporte del resorte se mueve verticalmente hacia arriba con
+velocidad constante de magnitud $v$:
 
 {{< img src="pendulo-resorte.png" alt="Resorte de constante k que cuelga del techo. De su extremo inferior cuelga un péndulo de longitud l y masa m, que forma un ángulo θ con la vertical. Sobre la masa actúa el peso mg." >}}
 
@@ -112,14 +116,18 @@ $$x = l\sin\theta,\qquad z = vt - y - l\cos\theta.$$
 
 La lagrangiana es
 
-$$\begin{aligned} L ={}& \tfrac12 m\left[l^2\dot\theta^2 + (v - \dot y)^2 +
+$$
+\begin{aligned} L ={}& \tfrac12 m\left[l^2\dot\theta^2 + (v - \dot y)^2 +
 2(v - \dot y)\,l\sin\theta\,\dot\theta\right] \\ & - mg\,(vt - y - l\cos\theta)
-\;-\; \tfrac12 K(y - y_0)^2. \end{aligned}$$
+\;-\; \tfrac12 K(y - y_0)^2. \end{aligned}
+$$
 
 **b)** Para $y$ y para $\theta$ se obtiene
 
-$$m\left(\ddot y - l\sin\theta\,\ddot\theta - l\cos\theta\,\dot\theta^2\right) =
-mg - K(y - y_0),$$
+$$
+m\left(\ddot y - l\sin\theta\,\ddot\theta - l\cos\theta\,\dot\theta^2\right) =
+mg - K(y - y_0),
+$$
 
 $$l\ddot\theta - \ddot y\sin\theta + g\sin\theta = 0.$$
 
@@ -129,9 +137,11 @@ sistema inercial.
 **c)** En el sistema que se mueve con el soporte nada depende del tiempo. Se
 conserva la energía medida en ese sistema:
 
-$$\begin{aligned} E' ={}& \tfrac12 m\left[l^2\dot\theta^2 + \dot y^2 -
+$$
+\begin{aligned} E' ={}& \tfrac12 m\left[l^2\dot\theta^2 + \dot y^2 -
 2l\sin\theta\,\dot y\dot\theta\right] \\ & - mg\,(y + l\cos\theta) +
-\tfrac12 K(y - y_0)^2. \end{aligned}$$
+\tfrac12 K(y - y_0)^2. \end{aligned}
+$$
 
 La energía medida en el laboratorio no se conserva, porque el soporte hace
 trabajo con potencia $K(y - y_0)\,v$. Ninguna de las dos coordenadas es cíclica:
@@ -146,25 +156,28 @@ que caerá en un punto desplazado hacia el oeste a una distancia igual a
 
 $$\frac43\,\omega\cos\lambda\sqrt{\frac{8h^3}{g}},$$
 
-siendo $\omega$ la velocidad angular de la Tierra, $\lambda$ el ángulo de latitud
-y $h = v_0^2/2g$.
+siendo $\omega$ la velocidad angular de la Tierra, $\lambda$ el ángulo de
+latitud y $h = v_0^2/2g$.
 
 {{< details "Solución" >}}
 
 Tomamos $x$ hacia el este, $y$ hacia el norte y $z$ hacia arriba. En esos ejes
-$\vec\omega = \omega\,(0, \cos\lambda, \sin\lambda)$. A primer orden en $\omega$,
-la velocidad que entra en la fuerza de Coriolis es la vertical:
+$\vec\omega = \omega\,(0, \cos\lambda, \sin\lambda)$. A primer orden en
+$\omega$, la velocidad que entra en la fuerza de Coriolis es la vertical:
 
-$$\ddot x = -2\omega\cos\lambda\,\dot z,\qquad \dot x =
--2\omega\cos\lambda\, z,\qquad z = v_0 t - \tfrac12 gt^2.$$
+$$
+\ddot x = -2\omega\cos\lambda\,\dot z,\qquad \dot x =
+-2\omega\cos\lambda\, z,\qquad z = v_0 t - \tfrac12 gt^2.
+$$
 
 El cuerpo vuelve al suelo en $T = 2v_0/g$. Integramos hasta ese instante:
 
-$$x(T) = -2\omega\cos\lambda\left(\frac{v_0T^2}{2} - \frac{gT^3}{6}\right) =
--\frac43\,\omega\cos\lambda\,\frac{v_0^3}{g^2}.$$
+$$
+x(T) = -2\omega\cos\lambda\left(\frac{v_0T^2}{2} - \frac{gT^3}{6}\right) =
+-\frac43\,\omega\cos\lambda\,\frac{v_0^3}{g^2}.
+$$
 
 Con $v_0^2 = 2gh$ se tiene $v_0^3/g^2 = \sqrt{8h^3/g}$. El signo negativo indica
 que el desplazamiento es hacia el oeste, y su magnitud es la pedida.
 
 {{< /details >}}
-$$
