@@ -19,6 +19,15 @@ description = "Una guía por curso, por plan y ciclo"
 suggest = true
 
 [[main]]
+name = "Exámenes"
+pageRef = "/unmsm/examenes"
+parent = "estudiar"
+weight = 15
+[main.params]
+description = "Prácticas, parciales y finales, con soluciones"
+suggest = true
+
+[[main]]
 name = "Apuntes"
 pageRef = "/apuntes"
 parent = "estudiar"

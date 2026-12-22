@@ -194,7 +194,8 @@ layout: "exam"
 
 `author` is the slug of the lecturer who set it. Do not use `professor`: that
 field marks a syllabus. `original` links the file it was transcribed from. The
-course guide lists its exams by term, newest first.
+course guide lists its exams by term, newest first, and `/unmsm/examenes/` lists
+the courses that have any.
 
 - Publish only the blank paper. An exam solved by a student, or one with a name
   or a grade, is not published.

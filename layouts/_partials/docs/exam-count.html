@@ -1,0 +1,3 @@
+{{- /* How many past exams a course has, in words, or "" for none. Context: the course page. */ -}}
+{{- $count := len (where .Pages "Layout" "exam") -}}
+{{- return cond (gt $count 0) (printf "%d %s" $count (cond (eq $count 1) "examen" "exámenes")) "" -}}

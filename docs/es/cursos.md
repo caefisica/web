@@ -197,7 +197,8 @@ layout: "exam"
 
 `author` es el slug del docente que lo tomó. No uses `professor`: ese campo
 marca un sílabo. `original` enlaza el archivo del que se transcribió. La guía
-del curso lista sus exámenes por semestre, del más reciente al más antiguo.
+del curso lista sus exámenes por semestre, del más reciente al más antiguo, y
+`/unmsm/examenes/` lista los cursos que tienen alguno.
 
 - Publica solo el enunciado en blanco. Un examen resuelto por un estudiante, con
   nombre o con nota, no se publica.

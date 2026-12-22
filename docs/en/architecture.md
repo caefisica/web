@@ -77,8 +77,11 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
 - The exam `examen-parcial-2022-II/index.md` uses `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) passes the body of
   `docs/exam.html`, which shows the facts, the statement and the authorship
-  notice. `docs/exams.html` lists the exams on the course guide and
-  `docs/children.html` leaves them out of the other lists.
+  notice. `docs/exams.html` lists the exams on the course guide, before the
+  text, and `docs/children.html` leaves them out of the other lists.
+  `/unmsm/examenes/`
+  ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) gathers the
+  courses that have exams.
 
 **The shortcodes.** The body uses `infobox-alert` and `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), see
