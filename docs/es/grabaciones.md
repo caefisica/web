@@ -54,6 +54,9 @@ invitación y el resumen de Educast. Según el origen:
   quedan los controles del navegador. La miniatura es la imagen de la página de
   Educast.
 - **Invitación**: un aviso de que no hay video, con el enlace a la invitación.
+  Si hay videos del ponente sobre el mismo tema en otros eventos, la página los
+  lista en «Grabaciones en otros eventos». Un video que ya tiene página en el
+  sitio enlaza esa página; los demás, YouTube.
 
 El ancho del reproductor se ajusta para que entre entero bajo el título en la
 altura de la ventana.
@@ -75,7 +78,7 @@ ponentes. El id de un registro es único sin distinguir mayúsculas.
 | `youtube`    | Videos de 15 minutos o más de cada canal que es una serie; sin clases ni talleres. Una charla suelta de otro canal entra en divulgación. | `invitation`, si el video corresponde a una.       |
 | `educast`    | El archivo de videos de la PUCP.                                                                                                         | `url` (mp4), `page` (página de Educast), `poster`. |
 | `drive`      | Grabaciones que un sitio de seminarios enlaza en su página de grabaciones.                                                               | `url` (reproductor de Drive), `page`.              |
-| `invitation` | Charlas anunciadas sin video, con título y ponente.                                                                                      | `invitation`: el enlace a la invitación.           |
+| `invitation` | Charlas anunciadas sin video, con título y ponente.                                                                                      | `elsewhere`: videos del ponente en otros eventos.  |
 
 Reglas comunes:
 
@@ -86,6 +89,11 @@ Reglas comunes:
 - Una invitación no entra si un video de la misma serie, con menos de tres meses
   de diferencia, ya tiene un ponente con el mismo primer nombre y otra palabra
   en común.
+- Una invitación cuyo video está en un canal que no es una serie se empareja a
+  mano. El registro conserva su id y su título, y pasa a tener video.
+- `elsewhere` se elige a mano: hasta tres videos públicos de la misma persona
+  sobre el mismo tema o uno cercano. Cada uno tiene título, evento, fecha,
+  minutos y enlace, y `recording` si ese video también es un registro.
 - `date` es el día que dice la invitación, si lo dice; si no, la fila muestra el
   mes. El mes sale de la fecha de la publicación o, si la copia no la tiene, del
   número de la foto, como en las sustentaciones (ver [tesis](tesis.md)).

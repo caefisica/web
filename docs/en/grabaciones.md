@@ -53,7 +53,9 @@ Educast summary. By origin:
   one or two hours. Without JavaScript the browser's controls remain. The
   thumbnail is the Educast page's image.
 - **Invitation**: a notice that there is no video, with the link to the
-  invitation.
+  invitation. When there are videos of the speaker on the same subject at other
+  events, the page lists them under "Grabaciones en otros eventos". A video that
+  already has a page on the site links that page; the others link YouTube.
 
 The player's width adjusts so it fits whole under the title within the window's
 height.
@@ -76,7 +78,7 @@ speakers. A record's id is unique ignoring case.
 | `youtube`    | Videos of 15 minutes or more from each channel that is a series; no classes or workshops. A single talk on another channel enters outreach. | `invitation`, if the video matches one.       |
 | `educast`    | The PUCP video archive.                                                                                                                     | `url` (mp4), `page` (Educast page), `poster`. |
 | `drive`      | Recordings that a seminar site links on its recordings page.                                                                                | `url` (Drive player), `page`.                 |
-| `invitation` | Talks announced without video, with title and speaker.                                                                                      | `invitation`: the link to the invitation.     |
+| `invitation` | Talks announced without video, with title and speaker.                                                                                      | `elsewhere`: the speaker's videos elsewhere.  |
 
 Common rules:
 
@@ -87,6 +89,11 @@ Common rules:
 - An invitation does not enter if a video of the same series, less than three
   months apart, already has a speaker with the same first name and another word
   in common.
+- An invitation whose video is on a channel that is not a series is matched by
+  hand. The record keeps its id and title, and now has video.
+- `elsewhere` is chosen by hand: up to three public videos of the same person on
+  the same subject or a close one. Each has title, event, date, minutes and
+  link, and `recording` when that video is also a record.
 - `date` is the day the invitation states, if it does; otherwise the row shows
   the month. The month comes from the post's date or, if the copy has none, from
   the photo's number, as for defences (see [theses](tesis.md)).

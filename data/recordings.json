@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-22",
   "series": [
     {
       "id": "coloquio",
@@ -112,6 +112,17 @@
       "last": "2023"
     },
     {
+      "id": "conferencias",
+      "name": "Conferencias",
+      "organiser": "Facultad de Ciencias Físicas",
+      "one": "charla",
+      "unit": "charlas",
+      "talks": 10,
+      "videos": 1,
+      "first": "2020",
+      "last": "2026"
+    },
+    {
       "id": "ieee-nano",
       "name": "Coloquio IEEE Nano Perú",
       "organiser": "Capítulo Perú del IEEE Nanotechnology Council",
@@ -142,17 +153,6 @@
       "talks": 10,
       "videos": 0,
       "first": "2025",
-      "last": "2026"
-    },
-    {
-      "id": "conferencias",
-      "name": "Conferencias",
-      "organiser": "Facultad de Ciencias Físicas",
-      "one": "charla",
-      "unit": "charlas",
-      "talks": 10,
-      "videos": 0,
-      "first": "2020",
       "last": "2026"
     }
   ],
@@ -483,6 +483,15 @@
           "affiliation": "PUCP",
           "slug": "alberto-martin-gago-medina"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Alberto Gago, doctor en física, investigador sobre los neutrinos",
+          "event": "Encuentro con la Ciencia",
+          "date": "2011-10-24",
+          "minutes": 23,
+          "url": "https://www.youtube.com/watch?v=1c1-Oa0dGus"
+        }
       ]
     },
     {
@@ -498,6 +507,29 @@
         {
           "name": "Jean-Marc Greneche"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "The contribution of 57Fe Mössbauer spectrometry in Solid State Physics",
+          "event": "Vebleo",
+          "date": "2022-10-20",
+          "minutes": 27,
+          "url": "https://www.youtube.com/watch?v=RsmHi1xF6eg"
+        },
+        {
+          "title": "Contributions de la spectrométrie Mössbauer en chimie du solide et minéralogie",
+          "event": "cienciaperu",
+          "date": "2019-06-08",
+          "minutes": 15,
+          "url": "https://www.youtube.com/watch?v=u3pYrnWq0E0"
+        },
+        {
+          "title": "Magnetic nanostructures investigated by Mössbauer spectrometry",
+          "event": "Encuentro Científico Internacional, París",
+          "date": "2018-06-28",
+          "minutes": 26,
+          "url": "https://www.youtube.com/watch?v=5z23BhC2oj0"
+        }
       ]
     },
     {
@@ -512,6 +544,15 @@
       "speakers": [
         {
           "name": "Jean-Marc Greneche"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Contributions de la spectrométrie Mössbauer en chimie du solide et minéralogie",
+          "event": "cienciaperu",
+          "date": "2019-06-08",
+          "minutes": 15,
+          "url": "https://www.youtube.com/watch?v=u3pYrnWq0E0"
         }
       ]
     },
@@ -2167,6 +2208,15 @@
           "name": "Adolfo Poma",
           "slug": "adolfo-maximo-poma-bernaola"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Advancing the GōMartini 3 Approach for Conformational Dynamics of Protein Assemblies",
+          "event": "IPPT PAN, Academia Polaca de Ciencias",
+          "date": "2026-01-27",
+          "minutes": 58,
+          "url": "https://www.youtube.com/watch?v=FSZ6NBg3TTY"
+        }
       ]
     },
     {
@@ -2263,6 +2313,15 @@
           "name": "Trenton E. Franz",
           "affiliation": "Universidad de Nebraska-Lincoln"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Ecosystem scale measurements of water using cosmic-ray neutrons",
+          "event": "CUAHSI",
+          "date": "2013-03-29",
+          "minutes": 43,
+          "url": "https://www.youtube.com/watch?v=U0jPsOxt_1g"
+        }
       ]
     },
     {
@@ -2340,6 +2399,15 @@
       "speakers": [
         {
           "name": "José Miguel García-Martin"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Nanocolumnar thin films for a wide range of applications",
+          "event": "Cátedra SAMCA de Nanotecnología",
+          "date": "2026-05-28",
+          "minutes": 65,
+          "url": "https://www.youtube.com/watch?v=3pD_pyTkzqE"
         }
       ]
     },
@@ -2450,6 +2518,15 @@
         {
           "name": "Will Thompson"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Searching for Tau Neutrinos in the Peruvian Andes with TAMBO",
+          "event": "Latin American Webinars on Physics",
+          "date": "2024-04-25",
+          "minutes": 72,
+          "url": "https://www.youtube.com/watch?v=ye2TXHW0niI"
+        }
       ]
     },
     {
@@ -2511,6 +2588,22 @@
         {
           "name": "Susana J. Landau",
           "affiliation": "IFIBA, CONICET y Universidad de Buenos Aires"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "El lado oscuro del Universo: materia oscura y energía oscura",
+          "event": "Laboratorio Cero",
+          "date": "2022-06-25",
+          "minutes": 141,
+          "url": "https://www.youtube.com/watch?v=KGaZFV4tf-I"
+        },
+        {
+          "title": "El lado oscuro del Universo",
+          "event": "Planetario de la Universidad Nacional de La Plata",
+          "date": "2021-06-25",
+          "minutes": 77,
+          "url": "https://www.youtube.com/watch?v=drnFxrjrEV4"
         }
       ]
     },
@@ -2836,6 +2929,30 @@
           "name": "Ana Champi",
           "slug": "ana-champi"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Graphene derivatives and its applications in portable biosensors to detection biological systems",
+          "event": "Red LAFMAT",
+          "date": "2025-03-22",
+          "minutes": 114,
+          "url": "https://www.youtube.com/watch?v=XG4k_gaiZa4",
+          "recording": "yt-XG4k_gaiZa4"
+        },
+        {
+          "title": "Graphene Oxide films for electrochemical portable biosensor for SARS-CoV-2",
+          "event": "PPG Nano, Universidade Federal do ABC",
+          "date": "2022-06-29",
+          "minutes": 55,
+          "url": "https://www.youtube.com/watch?v=k0VbryweWRs"
+        },
+        {
+          "title": "Materiales de carbón y sus potenciales aplicaciones tecnológicas: el grafeno",
+          "event": "INGEMMET",
+          "date": "2014-09-09",
+          "minutes": 36,
+          "url": "https://www.youtube.com/watch?v=_lid7sKLqcc"
+        }
       ]
     },
     {
@@ -3106,6 +3223,15 @@
           "name": "Andrés Burton",
           "affiliation": "Universidad de Tarapacá"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Inflation and quantum cosmology in gravity's rainbow",
+          "event": "Cosmograv, Universidad de Tarapacá",
+          "date": "2025-04-09",
+          "minutes": 48,
+          "url": "https://www.youtube.com/watch?v=ccD2_baeDqE"
+        }
       ]
     },
     {
@@ -3122,6 +3248,16 @@
           "name": "Kelvin Ramos",
           "affiliation": "Instituto Balseiro",
           "slug": "kelvin-ramos-villalobos"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Detectores de fotones telecom basados en resonadores superconductores",
+          "event": "Red LAFMAT",
+          "date": "2026-06-07",
+          "minutes": 49,
+          "url": "https://www.youtube.com/watch?v=1tNoXyo6x6k",
+          "recording": "yt-1tNoXyo6x6k"
         }
       ]
     },
@@ -3187,6 +3323,22 @@
         {
           "name": "Jorge Linares",
           "affiliation": "Universidad de Versalles"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Nanopartículas con transición de espín: teoría y aplicaciones",
+          "event": "cienciaperu",
+          "date": "2016-04-16",
+          "minutes": 40,
+          "url": "https://www.youtube.com/watch?v=R-3kObON5Po"
+        },
+        {
+          "title": "Monte Carlo entropic sampling applied to Ising-like model for 2D Spin Crossover nanoparticles",
+          "event": "cienciaperu",
+          "date": "2017-08-03",
+          "minutes": 20,
+          "url": "https://www.youtube.com/watch?v=57F5SaRmhVg"
         }
       ]
     },
@@ -3323,6 +3475,22 @@
         {
           "name": "Onno Muller"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Measuring and quantifying spatio-temporal dynamics of photosynthesis",
+          "event": "International Plant Phenotyping Network",
+          "date": "2019-11-22",
+          "minutes": 50,
+          "url": "https://www.youtube.com/watch?v=oJRYSaB9qXo"
+        },
+        {
+          "title": "Field Phenotyping Photosynthesis",
+          "event": "International Plant Phenotyping Network",
+          "date": "2019-02-08",
+          "minutes": 17,
+          "url": "https://www.youtube.com/watch?v=5R5Z1FHAMB4"
+        }
       ]
     },
     {
@@ -3404,6 +3572,22 @@
         {
           "name": "Gabriela Barenboim",
           "affiliation": "Universidad de Valencia"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Benditos neutrinos",
+          "event": "Instituto de Física Corpuscular (IFIC)",
+          "date": "2025-06-19",
+          "minutes": 95,
+          "url": "https://www.youtube.com/watch?v=wvICc1_3G-4"
+        },
+        {
+          "title": "Neutrinos within and beyond the standard model",
+          "event": "CQUeST",
+          "date": "2022-11-10",
+          "minutes": 91,
+          "url": "https://www.youtube.com/watch?v=4IppyZO9db0"
         }
       ]
     },
@@ -3673,6 +3857,15 @@
         {
           "name": "Andres. H. la Rosa"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Near-field acoustic characterization of confined mesoscopic fluids",
+          "event": "Universidade Federal de Mato Grosso",
+          "date": "2020-07-18",
+          "minutes": 73,
+          "url": "https://www.youtube.com/watch?v=AL8htd6lPzY"
+        }
       ]
     },
     {
@@ -3775,6 +3968,22 @@
         {
           "name": "Miguel V. Andrés",
           "affiliation": "Universidad de Valencia"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Resonancias opto-mecánicas acopladas en fibra óptica",
+          "event": "Coloquios del Instituto Balseiro",
+          "date": "2023-10-21",
+          "minutes": 72,
+          "url": "https://www.youtube.com/watch?v=dauhCbCxELI"
+        },
+        {
+          "title": "Resonancias acústicas transversales en una fibra óptica",
+          "event": "Centro de Investigaciones en Óptica, México",
+          "date": "2021-08-02",
+          "minutes": 106,
+          "url": "https://www.youtube.com/watch?v=KTYEf2dqlTc"
         }
       ]
     },
@@ -4157,15 +4366,16 @@
       "title": "Modelamiento numérico de vórtices superconductores en láminas mesoscópicas",
       "date": "2024-07-04",
       "month": "2024-07",
-      "minutes": null,
-      "url": "https://www.facebook.com/photo/?fbid=894662616011250&set=a.463310019146514",
-      "host": "Invitación",
+      "minutes": 74,
+      "url": "https://www.youtube.com/watch?v=JAKNQqYoFK4",
+      "host": "YouTube",
       "speakers": [
         {
           "name": "D. André Orna T",
           "affiliation": "Universidad Nacional Mayor de San Marcos, Lima, Perú"
         }
-      ]
+      ],
+      "invitation": "https://www.facebook.com/photo/?fbid=894662616011250&set=a.463310019146514"
     },
     {
       "id": "ig-C8rzkl8s-rn",
@@ -4181,6 +4391,15 @@
           "name": "Marco Milla",
           "affiliation": "Instituto de Radioastronomía de la PUCP",
           "slug": "marco-antonio-milla-bravo"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Aeronomía: ciencia del espacio al servicio del Perú",
+          "event": "Encuentro con la Ciencia",
+          "date": "2012-07-06",
+          "minutes": 20,
+          "url": "https://www.youtube.com/watch?v=BJ_lqC8TaKg"
         }
       ]
     },
@@ -4297,6 +4516,22 @@
         {
           "name": "Luis Delgado-Aparicio",
           "affiliation": "Laboratorio de Física de Plasmas de Princeton"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Fusión nuclear",
+          "event": "Encuentro Científico Internacional",
+          "date": "2015-07-31",
+          "minutes": 27,
+          "url": "https://www.youtube.com/watch?v=me1DX5EOi40"
+        },
+        {
+          "title": "Cómo obtener energía limpia creando un sol en la tierra",
+          "event": "TEDxTukuy",
+          "date": "2020-04-06",
+          "minutes": 18,
+          "url": "https://www.youtube.com/watch?v=svicI9OiFxA"
         }
       ]
     },
@@ -4449,6 +4684,31 @@
           "affiliation": "Universidad de Harvard",
           "slug": "carlos-arguelles-delgado"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "High-energy neutrinos: a new trail towards new physics",
+          "event": "Instituto de Física Corpuscular (IFIC)",
+          "date": "2026-05-29",
+          "minutes": 70,
+          "url": "https://www.youtube.com/watch?v=qOIampy2Xhs",
+          "recording": "yt-qOIampy2Xhs"
+        },
+        {
+          "title": "Searching for new physics with high-energy astrophysical neutrinos",
+          "event": "Sydney CPPC",
+          "date": "2025-05-22",
+          "minutes": 67,
+          "url": "https://www.youtube.com/watch?v=t14PC8x-jqY"
+        },
+        {
+          "title": "Neutrinos: una ventana al universo oscuro",
+          "event": "Academia Nacional de Ciencias del Perú",
+          "date": "2022-12-14",
+          "minutes": 94,
+          "url": "https://www.youtube.com/watch?v=LG4p2vWJ8Yo",
+          "recording": "yt-LG4p2vWJ8Yo"
+        }
       ]
     },
     {
@@ -4532,6 +4792,16 @@
           "name": "Kelvin Ramos",
           "slug": "kelvin-ramos-villalobos"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Detectores de fotones telecom basados en resonadores superconductores",
+          "event": "Red LAFMAT",
+          "date": "2026-06-07",
+          "minutes": 49,
+          "url": "https://www.youtube.com/watch?v=1tNoXyo6x6k",
+          "recording": "yt-1tNoXyo6x6k"
+        }
       ]
     },
     {
@@ -4594,6 +4864,15 @@
         {
           "name": "Alexander Trigoso",
           "slug": "alexander-antonio-trigoso-sulca"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Una aplicación del principio de acción cuántica de Schwinger al efecto Stark",
+          "event": "Alexander Trigoso Sulca",
+          "date": "2024-12-23",
+          "minutes": 38,
+          "url": "https://www.youtube.com/watch?v=kUdBoSGaOrA"
         }
       ]
     },
@@ -4927,6 +5206,22 @@
           "affiliation": "Universidad Autónoma de México",
           "slug": "andres-aaron-argandona-villavicencio"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Geometric dependence of the holographic entanglement entropy for quark-antiquark",
+          "event": "GravUC",
+          "date": "2024-08-16",
+          "minutes": 71,
+          "url": "https://www.youtube.com/watch?v=66vIqYBx6PI"
+        },
+        {
+          "title": "Aspects of Holographic Entanglement Entropy in Cubic Curvature Gravity",
+          "event": "Graviticulas UC",
+          "date": "2021-12-16",
+          "minutes": 41,
+          "url": "https://www.youtube.com/watch?v=fMiH0SOZgc0"
+        }
       ]
     },
     {
@@ -5027,6 +5322,15 @@
           "name": "Rivaldo Duran",
           "affiliation": "Instituto Politécnico Nacional"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "¿Cómo sería vivir en Marte?",
+          "event": "Semana Mundial del Espacio, IEEE AESS UNI",
+          "date": "2023-10-14",
+          "minutes": 57,
+          "url": "https://www.youtube.com/watch?v=v9B8ZZojAI0"
+        }
       ]
     },
     {
@@ -5112,6 +5416,22 @@
           "name": "Jorge Linares",
           "affiliation": "Universidad de Versalles"
         }
+      ],
+      "elsewhere": [
+        {
+          "title": "Nanopartículas con transición de espín: teoría y aplicaciones",
+          "event": "cienciaperu",
+          "date": "2016-04-16",
+          "minutes": 40,
+          "url": "https://www.youtube.com/watch?v=R-3kObON5Po"
+        },
+        {
+          "title": "Monte Carlo entropic sampling applied to Ising-like model for 2D Spin Crossover nanoparticles",
+          "event": "cienciaperu",
+          "date": "2017-08-03",
+          "minutes": 20,
+          "url": "https://www.youtube.com/watch?v=57F5SaRmhVg"
+        }
       ]
     },
     {
@@ -5127,6 +5447,29 @@
         {
           "name": "Jorge Linares",
           "affiliation": "Universidad de Versalles"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Becas de Doctorado en Francia, 2.ª edición",
+          "event": "Cooperación Científica Perú-Francia",
+          "date": "2025-04-10",
+          "minutes": 114,
+          "url": "https://www.youtube.com/watch?v=rwAM35IPCjU"
+        },
+        {
+          "title": "Becas de Doctorado en Francia",
+          "event": "Cooperación Científica Perú-Francia",
+          "date": "2025-03-22",
+          "minutes": 96,
+          "url": "https://www.youtube.com/watch?v=HCVq9z_iBTs"
+        },
+        {
+          "title": "Investigación, innovación y becas en Francia",
+          "event": "cienciaperu",
+          "date": "2016-04-19",
+          "minutes": 28,
+          "url": "https://www.youtube.com/watch?v=Nwc9fjEbadI"
         }
       ]
     },
@@ -5196,6 +5539,15 @@
           "name": "Víctor Valera",
           "affiliation": "Instituto Niels Bohr, Universidad de Copenhague",
           "slug": "victor-branco-valera-baca"
+        }
+      ],
+      "elsewhere": [
+        {
+          "title": "Ultra-High-Energy Neutrinos: los mensajeros más poderosos del Universo",
+          "event": "Grupo Astronomía UNI",
+          "date": "2022-03-27",
+          "minutes": 94,
+          "url": "https://www.youtube.com/watch?v=3Sak0T7zJDU"
         }
       ]
     },
