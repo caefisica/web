@@ -78,8 +78,10 @@ sus páginas. `single.html` llama a
 - El examen `examen-parcial-2022-II/index.md` usa `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) pasa el cuerpo de
   `docs/exam.html`, que muestra los datos, el enunciado y el aviso de autoría.
-  `docs/exams.html` lista los exámenes en la guía del curso y
-  `docs/children.html` los deja fuera de las demás listas.
+  `docs/exams.html` lista los exámenes en la guía del curso, antes del texto, y
+  `docs/children.html` los deja fuera de las demás listas. `/unmsm/examenes/`
+  ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) reúne los
+  cursos que tienen exámenes.
 
 **Los shortcodes.** El cuerpo usa `infobox-alert` y `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), ver

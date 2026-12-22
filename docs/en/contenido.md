@@ -15,6 +15,7 @@ content/
 ├── apuntes/<topic>/                   notes by topic
 ├── blog/<NNN-name>/index.md           blog posts
 ├── unmsm/docentes/_index.md           list of who teaches the syllabi
+├── unmsm/examenes/_index.md           list of the courses with exams
 ├── personas/_content.gotmpl           one page per person in the registries
 ├── personas/<slug>/index.md           written text about a person
 ├── fisicos/_index.md                  the map of Peruvian physicists

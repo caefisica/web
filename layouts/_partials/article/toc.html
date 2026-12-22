@@ -1,6 +1,10 @@
-{{- /* The right column from xl: the page's headings. Context: the page. */ -}}
+{{- /* The right column from xl: the page's headings. A course's past exams come from a template, not its Markdown, so their entry is added here. Context: the page. */ -}}
 {{- .Store.Set "toc" true -}}
+{{- $contents := .TableOfContents -}}
+{{- if where .Pages "Layout" "exam" -}}
+	{{- $contents = replace $contents "<ul>" `<ul><li><a href="#exams">Exámenes pasados</a></li>` 1 | safeHTML -}}
+{{- end -}}
 <aside class="toc" aria-labelledby="toc-title" data-pagefind-ignore="all">
 	<h2 id="toc-title">En esta página</h2>
-	{{ .TableOfContents }}
+	{{ $contents }}
 </aside>
