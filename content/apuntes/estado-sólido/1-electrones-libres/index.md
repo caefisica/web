@@ -269,8 +269,11 @@ cuatro preguntas:
 - ¿De qué depende $\tau$, y por qué disminuye cuando el metal se calienta?
 
 El error está en la primera regla de Drude. Los iones sí importan, y además
-están ordenados: forman un cristal. Ese orden responde las tres primeras
-preguntas. La última necesita también las vibraciones de la red.
+están ordenados: forman un
+[cristal]({{< relref "/apuntes/estado-sólido/2-cristales" >}}). Ese orden
+responde las tres primeras preguntas. La última necesita también las
+[vibraciones de la
+red]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
 
 ## Para practicar
 
