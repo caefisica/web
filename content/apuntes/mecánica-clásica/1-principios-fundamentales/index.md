@@ -152,11 +152,15 @@ $$
 Si $\vec{F}^{(e)} = 0$ entonces $\vec{p} = \mathrm{cte}$ y esto se conoce como
 la **conservación de la cantidad de movimiento de un sistema de partículas**.
 
-Por otra parte, sobre $i$ tenemos $\vec{r}_i \times \left( \sum_j \vec{F}_{ij} +
-\vec{F}_i^{(e)} \right) = \dot{\vec{L}}*i$. Suponemos la ley de acción y
-reacción en su forma fuerte: $\vec{F}*{ij} = -\vec{F}_{ji}$ y ambas fuerzas
-actúan sobre la recta que une las partículas. Así los torques internos se
-cancelan por pares y, sobre todo el sistema,
+Por otra parte, sobre $i$ tenemos
+
+$$
+\vec{r}_i \times \left( \sum_j \vec{F}_{ij} + \vec{F}_i^{(e)} \right) = \dot{\vec{L}}_i
+$$
+
+Suponemos la ley de acción y reacción en su forma fuerte: $\vec F_{ij} = -\vec
+F_{ji}$ y ambas fuerzas actúan sobre la recta que une las partículas. Así los
+torques internos se cancelan por pares y, sobre todo el sistema,
 
 $$
 \begin{aligned}

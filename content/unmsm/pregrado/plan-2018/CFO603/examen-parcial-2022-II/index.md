@@ -242,8 +242,8 @@ $S_z = +\hbar/2$, $S_z = -\hbar/2$ y $S_z = -3\hbar/2$.
 
 {{< details "Solución" >}}
 
-En la base de $\hat{S}_z$, ordenada de $m = 3/2$ a $m = -3/2$, la matriz de
-$\hat{S}_x$ sale de $\hat{S}*x = \frac{1}{2}(\hat{S}*+ + \hat{S}_-)$:
+En la base de $\hat S_z$, ordenada de $m = 3/2$ a $m = -3/2$, la matriz de $\hat
+S_x$ sale de $\hat S_x = \frac{1}{2}(\hat S_+ + \hat S_-)$:
 
 $$
 \hat{S}_x = \frac{\hbar}{2}\begin{pmatrix}

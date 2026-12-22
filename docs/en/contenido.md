@@ -150,9 +150,11 @@ For formulas, add `math: true` to the front matter and write LaTeX: `$...$` or
 `\(...\)` inside text, `$$...$$` or `\[...\]` for a block. Goldmark leaves what
 is between those delimiters alone, so write `\\` and `_` without escaping them.
 `bun run fix` can still read a formula as Markdown: write `\ast` for an
-asterisk, and do not start a line of a formula with `+` or `-`. The build fails
-on a block formula that has such a line. When a block spans several lines,
-`bun run fix` puts each `$$` on a line of its own.
+asterisk, `\vec r_1` instead of `\vec{r}_1` when another subscript follows in
+the paragraph, and do not start a line of a formula with `+` or `-`. The build
+fails on a block formula that has such a line and on a subscript that turned
+into an asterisk. When a block spans several lines, `bun run fix` puts each `$$`
+on a line of its own.
 
 Typst draws the formulas when the site is built. If it cannot read one, the
 build fails and names the file and the formula. Equations are not numbered
