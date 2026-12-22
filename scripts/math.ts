@@ -32,9 +32,9 @@ const DAMAGED_SUBSCRIPT = /(?<!\\[A-Za-z]+)(?<=[A-Za-z\d})'])\*(?=[\w{+-])/;
 // math/text.html takes the formulas out of a transcript before goldmark.
 const TRANSCRIPT = /^transcripts\//;
 // A bar on its own, or else one of the places where a bar has another meaning:
-// a sized delimiter, a double bar or the columns of an array.
+// a sized delimiter or the columns of an array. The double bar \| is separate.
 const BAR =
-  /(\\(?:left|right|middle|[bB]igg?[lrm]?)\s*(?:\||\\vert)|\\\||\\begin\{array\}\s*\{[^}]*\})|\||\\vert(?![a-zA-Z])/g;
+  /(\\(?:left|right|middle|[bB]igg?[lrm]?)\s*(?:\\?\||\\vert)|\\begin\{array\}\s*\{[^}]*\})|\\\||\||\\vert(?![a-zA-Z])/g;
 
 // The extra space of a row end such as \\[2pt]. MiTeX prints it as text, and
 // math.css already spaces the rows.
@@ -42,7 +42,9 @@ const ROW_GAP = /\\\\\s*\[\s*-?[\d.]+\s*(?:pt|em|ex|mm|cm)\s*\]/g;
 
 // MiTeX writes some commands with layout elements, which Typst leaves out of
 // MathML. The scope gives those commands a form that MathML has. math.css draws
-// the boxed, overline and underline rows. Typst splits the words of a \text at
+// the boxed, over-bar and under-bar rows. Typst leaves out the bars of an array
+// too, so a row names the columns that a bar follows and scripts/mathml.ts marks
+// their cells. Typst splits the words of a \text at
 // its punctuation and drops the spaces there, so prose writes them as one
 // element; a browser trims a plain space at its ends. MiTeX writes N_1! as
 // N_(1)!, where Typst reads the factorial as part of the subscript. MiTeX also
@@ -53,6 +55,8 @@ const PREAMBLE = String.raw`#import "@preview/mitex:0.2.7": mitex-convert, mitex
 #let operator(it) = { let name = letters(it); math.op(if name in (none, "") { math.upright(it) } else { name.trim() }) }
 #let sides = (l: left, c: center, r: right)
 #let side(columns) = { let first = letters(columns).clusters().find(it => it in sides); sides.at(first, default: center) }
+#let bars(columns) = { let (count, found) = (0, ()); for it in letters(columns).clusters() { if it in sides { count += 1 } else if it == "|" { found.push(str(count)) } }; found }
+#let array(columns, ..rows) = { let table = math.mat(delim: none, align: side(columns), ..rows); let found = bars(columns); if found == () { table } else { row("bars-" + found.join("-"), table) } }
 #let words(it) = if it.has("text") { it.text } else if it.has("children") { it.children.map(words).join(default: "") } else if it.func() == smartquote { if it.double { "\"" } else { "\u{2019}" } } else { " " }
 #let prose(it) = math.class("normal", words(it).replace(regex("^ | $"), "\u{a0}"))
 #let scope = mitex-scope + (
@@ -61,10 +65,10 @@ const PREAMBLE = String.raw`#import "@preview/mitex:0.2.7": mitex-convert, mitex
   operatorname: operator,
   aligned: it => math.display(it),
   alignedat: (arg0: none, it) => math.display(it),
-  mitexarray: (arg0: none, ..rows) => math.mat(delim: none, align: side(arg0), ..rows),
+  mitexarray: (arg0: none, ..rows) => array(arg0, ..rows),
 )
-#show math.overline: it => row("overline", it.body)
-#show math.underline: it => row("underline", it.body)
+#show math.overline: it => row("over-bar", it.body)
+#show math.underline: it => row("under-bar", it.body)
 #let convert(tex) = mitex-convert(mode: "math", tex).replace(regex("([^\\\\]\\))!"), it => it.captures.first() + " !").replace(regex(" +'"), "'")
 #let formula(tex, block) = html.elem("section", math.equation(block: block, eval("$" + convert(tex) + "$", scope: scope)))
 #let block(tex) = formula(tex, true)
@@ -171,7 +175,10 @@ const toMitex = (tex: string) =>
   tex
     .replace(TAG, "")
     .replace(ROW_GAP, "\\\\ ")
-    .replace(BAR, (_, other?: string) => other ?? "\\mathord{|}")
+    .replace(BAR, (bar, other?: string) => {
+      if (other) return other;
+      return bar === "\\|" ? "\\mathord{\\|}" : "\\mathord{|}";
+    })
     .replace(PRIMED, "$2$1")
     .replace(/\{,\}/g, "\\mathord{,}")
     .trim();
