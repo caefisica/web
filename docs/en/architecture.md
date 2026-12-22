@@ -159,7 +159,10 @@ and text.
   and run the script again. The script also seats each accent mark on the
   baseline with a width, and makes fraction and root bars one pixel thick:
   without this, Safari and Chrome draw a `\vec` beside its letter and Safari
-  drops the bars.
+  drops the bars. The width of each character is in the `hmtx` table and in its
+  outline, and the script makes them equal: Windows reads the one in the
+  outline. Each file name carries a hash of its content, because browsers keep
+  the fonts for a month.
 - No browser breaks a line inside `<math>`, so `scripts/mathml.ts` splits a long
   inline formula into several. A block formula wider than the column scrolls.
 - The site search leaves formulas out, because their letters in a row are not

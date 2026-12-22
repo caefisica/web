@@ -4,7 +4,7 @@
 @font-face {
   font-family: "caefisica Math";
   font-display: swap;
-  src: url("/fonts/math/regular.woff2") format("woff2");
+  src: url("/fonts/math/regular.4b53b9f6.woff2") format("woff2");
   unicode-range:
     U+0020-007E, U+00A0-00FF, U+02D9-02DC, U+0300-030C, U+0370-03FF,
     U+2010-2060, U+20D7, U+210E-210F, U+2113, U+2190-2194, U+21D2, U+21D4,
@@ -16,7 +16,7 @@
 @font-face {
   font-family: "caefisica Math";
   font-display: swap;
-  src: url("/fonts/math/bold.woff2") format("woff2");
+  src: url("/fonts/math/bold.75346cd9.woff2") format("woff2");
   unicode-range:
     U+1D400-1D433, U+1D468-1D49B, U+1D6A8-1D6E1, U+1D71C-1D755, U+1D7CE-1D7D7;
 }
@@ -24,7 +24,7 @@
 @font-face {
   font-family: "caefisica Math";
   font-display: swap;
-  src: url("/fonts/math/symbols.woff2") format("woff2");
+  src: url("/fonts/math/symbols.151c0a61.woff2") format("woff2");
   unicode-range:
     U+2100-210D, U+2110-2112, U+2114-214F, U+2195-21D1, U+21D3, U+21D5-21FF,
     U+222F-2233, U+223D-2242, U+226C-2281, U+2288-22BF, U+22F2-22FF,

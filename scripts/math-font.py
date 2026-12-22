@@ -1,15 +1,18 @@
 # Writes the math fonts in static/fonts/math from NewCMMath-Regular.otf, which is
 # in https://mirrors.ctan.org/fonts/newcomputermodern.zip. Each @font-face rule
 # of "caefisica Math" in math.css gives a file and its characters, so run this
-# again after you change a unicode-range:
+# again after you change a unicode-range. Browsers keep a font for a month, so
+# each file name carries a hash of its content, which this writes in math.css:
 #
 #   uvx --from 'fonttools[woff]==4.69.1' python scripts/math-font.py NewCMMath-Regular.otf
+import hashlib
 import re
 import sys
 from pathlib import Path
 
 from fontTools import subset
 from fontTools.misc.roundTools import otRound
+from fontTools.pens.basePen import NullPen
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.pens.transformPen import TransformPen
@@ -64,13 +67,30 @@ def seat_accents(font):
         left, bottom, right, _ = bounds.bounds
         width = otRound(max(glyphs[name].width, right - left + 40))
         shift = otRound((width - (right - left)) / 2 - left)
-        pen = T2CharStringPen(width, glyphs)
+        pen = T2CharStringPen(None, glyphs)
         glyphs[name].draw(TransformPen(pen, (1, 0, 0, 1, shift, -bottom)))
         old = charstrings[name]
         charstrings[name] = pen.getCharString(old.private, old.globalSubrs)
         font["hmtx"][name] = (width, otRound(left + shift))
         if name in positions:
             positions[name].Value += shift
+
+
+def match_outline_widths(font):
+    # Windows takes a width from the outline, and other systems from hmtx. An
+    # outline starts with its width less the nominal one, or has none when it is
+    # the default. This expects outlines without subroutines.
+    outlines = font["CFF "].cff.topDictIndex[0].CharStrings
+    for name, (width, _) in font["hmtx"].metrics.items():
+        outline = outlines[name]
+        outline.draw(NullPen())
+        if outline.width == width:
+            continue
+        operand = width - outline.private.nominalWidthX
+        if outline.width == outline.private.defaultWidthX:
+            outline.program.insert(0, operand)
+        else:
+            outline.program[0] = operand
 
 
 def thicken_rules(font):
@@ -98,10 +118,12 @@ def rename(font):
     cff.topDictIndex[0].FamilyName = FAMILY
 
 
-for rule in re.findall(r"@font-face \{(.*?)\}", CSS.read_text(), re.S):
+css = CSS.read_text()
+for rule in re.findall(r"@font-face \{(.*?)\}", css, re.S):
     if FAMILY not in rule:
         continue
-    target = STATIC / re.search(r'url\("/(.+?)"\)', rule)[1]
+    url = re.search(r'url\("/(.+?)"\)', rule)[1]
+    file = STATIC / url
     characters = re.search(r"unicode-range:(.+?);", rule, re.S)[1]
     font = TTFont(sys.argv[1])
     use_script_primes(font)
@@ -111,9 +133,15 @@ for rule in re.findall(r"@font-face \{(.*?)\}", CSS.read_text(), re.S):
     rename(font)
     options = subset.Options(layout_features=[], name_IDs=["*"], flavor="woff2")
     options.drop_tables += ["FFTM", "PfEd"]
+    options.desubroutinize = True
     subsetter = subset.Subsetter(options)
     subsetter.populate(unicodes=subset.parse_unicodes("".join(characters.split())))
     subsetter.subset(font)
-    target.parent.mkdir(parents=True, exist_ok=True)
-    subset.save_font(font, target, options)
+    match_outline_widths(font)
+    file.parent.mkdir(parents=True, exist_ok=True)
+    subset.save_font(font, file, options)
+    digest = hashlib.sha256(file.read_bytes()).hexdigest()[:8]
+    target = file.rename(file.with_name(f"{file.name.split('.')[0]}.{digest}.woff2"))
+    css = css.replace(url, target.relative_to(STATIC).as_posix())
     print(target, target.stat().st_size)
+CSS.write_text(css)

@@ -570,7 +570,13 @@
   /*
    * Docs frame. Below lg: the section bar, the article, no contents column.
    * From lg: a sticky section column beside the article. From xl a page with headings adds the contents column.
+   * The page frame is wider than on the rest of the site, so three columns leave the article its full width. It is set on the body for the header and the footer to line up.
    */
+  body:has(.docs-layout) {
+    --container-page: 92rem;
+    --page-gutter: 2rem;
+  }
+
   .docs-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -789,11 +795,26 @@
     padding-left: 0;
   }
 
+  /* The text keeps to 48rem, and a long formula can reach the edge of the article. */
   .docs-article {
+    --text-width: 48rem;
+
+    container-type: inline-size;
     width: 100%;
-    max-width: 48rem;
+    max-width: 54rem;
     margin-inline: auto;
     padding-block: 1.5rem 4rem;
+
+    & > :where(*) {
+      max-width: var(--text-width);
+    }
+
+    /* A short formula is centred on the text. One in a solution stays inside its box. */
+    & .math-block:not(details *) {
+      width: fit-content;
+      min-width: 100%;
+      max-width: calc(100% + max(0px, 100cqi - var(--text-width)));
+    }
 
     @media (width >= 62rem) {
       padding-top: 2rem;

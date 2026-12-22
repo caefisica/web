@@ -160,7 +160,10 @@ el MathML de cada fórmula, con una clave que sale de su tipo y su texto.
   rango y vuelve a ejecutar el script. El script también apoya cada acento en la
   línea base y le da un ancho, y engrosa a un píxel las líneas de fracciones y
   raíces: sin eso, Safari y Chrome dibujan un `\vec` al lado de su letra y
-  Safari no muestra las líneas.
+  Safari no muestra las líneas. El ancho de cada carácter va en la tabla `hmtx`
+  y en su trazo, y el script los iguala: Windows lee el del trazo. El nombre de
+  cada archivo lleva un hash de su contenido, porque el navegador guarda las
+  fuentes un mes.
 - Ningún navegador parte una línea dentro de `<math>`, así que
   `scripts/mathml.ts` divide en varias una fórmula larga dentro del texto. Una
   fórmula en bloque más ancha que la columna se desplaza.
