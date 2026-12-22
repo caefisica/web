@@ -1,0 +1,299 @@
+@layer base {
+  table {
+    width: 100%;
+    margin: 1rem 0 2rem;
+    caption-side: bottom;
+    border-collapse: collapse;
+  }
+
+  /* The site header is sticky and 3.5rem tall; a table header sticks right below it. */
+  thead {
+    position: sticky;
+    top: 3.5rem;
+    vertical-align: bottom;
+  }
+
+  tbody {
+    vertical-align: inherit;
+  }
+
+  /* The cell paints the background so rows that scroll under the sticky header stay hidden. */
+  th,
+  td {
+    padding: 0.5rem;
+    border-bottom: 1px dashed var(--dash);
+    background-color: var(--bg);
+    vertical-align: top;
+  }
+
+  th {
+    text-align: inherit;
+  }
+
+  pre,
+  code,
+  kbd,
+  samp {
+    border-radius: 0.375rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+  }
+
+  code {
+    padding: 0.125rem 0.375rem;
+    background: var(--code-bg);
+    color: var(--fg);
+  }
+
+  pre {
+    position: relative;
+    margin: 2rem 0;
+
+    @media (width < 36rem) {
+      margin-inline: -1rem;
+      border-radius: 0;
+    }
+  }
+
+  pre code {
+    display: block;
+    padding: 1.25rem 1.5rem;
+    overflow-x: auto;
+    line-height: 1.5;
+    tab-size: 4;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+
+    &:hover {
+      scrollbar-color: var(--color-moon-faint) transparent;
+    }
+
+    @media (width < 36rem) {
+      border-radius: 0;
+    }
+  }
+
+  figcaption {
+    margin: 0.25rem 0 0.75rem;
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+}
+
+@layer components {
+  /* Only on a narrow screen: inside a box that scrolls, a header sticks to the box and covers the first rows. */
+  .table-scroll {
+    @media (width < 48rem) {
+      overflow-x: auto;
+
+      & thead {
+        position: static;
+      }
+    }
+  }
+
+  .chart-figure {
+    max-width: 32rem;
+    margin: 1.5rem auto;
+
+    & svg {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  /* A Typst figure keeps its drawn size, so its text matches the page's. */
+  .typst-figure {
+    max-width: none;
+    text-align: center;
+
+    & svg {
+      width: auto;
+      max-width: 100%;
+    }
+  }
+
+  .markdown {
+    & img {
+      max-width: 100%;
+    }
+
+    & details {
+      display: block;
+      margin: 0.5rem 0;
+      padding: 0.5rem 1rem 0;
+      border: 1px solid var(--line);
+      border-radius: 0.375rem;
+
+      &[open] {
+        padding: 0.5rem 1rem;
+      }
+
+      & :is(h2, h3, h4) {
+        margin: 1rem 0 0.5rem;
+      }
+
+      & pre {
+        margin: 1rem 0;
+      }
+
+      & p:last-child,
+      & > :is(ul, ol, pre):last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    & summary {
+      display: block;
+      margin: -0.5rem -1rem 0;
+      padding: 0.5rem 0.75rem;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &::before {
+        display: inline-block;
+        width: 14px;
+        height: 14px;
+        margin-right: 0.375rem;
+        background-color: currentcolor;
+        content: "";
+        vertical-align: -2px;
+        opacity: 0.75;
+        mask: var(--icon-chevron) center / contain no-repeat;
+        transition: transform 0.25s var(--ease-snap);
+      }
+
+      &:hover {
+        background: var(--surface);
+      }
+    }
+
+    & details[open] > summary {
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid var(--line);
+
+      &::before {
+        transform: rotate(90deg);
+      }
+    }
+  }
+
+  /* A link in running text keeps the text colour and is marked by its underline (WCAG 1.4.1), which darkens on hover. */
+  .markdown
+    :is(p, li, td, dd)
+    a:not(.doc-btn, .cite a, .doc-meta a, .stop-head a),
+  .facts dd a,
+  p.text-muted a,
+  .opp-calls p a,
+  .byline a,
+  .person-note a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--underline);
+    text-decoration-thickness: from-font;
+    text-underline-offset: 0.175em;
+
+    &:hover {
+      text-decoration-color: currentcolor;
+    }
+  }
+
+  .markdown {
+    & :is(h2, h3, h4)[id] {
+      scroll-margin-top: 5rem;
+    }
+
+    /* The marker hangs centred in the indent. */
+    & > ul:not([class]) {
+      padding-left: 1.5rem;
+      list-style: none;
+
+      & > li {
+        position: relative;
+      }
+
+      & > li::before {
+        position: absolute;
+        right: calc(100% + 1.5px);
+        min-width: 1.5rem;
+        content: "•" / "";
+        text-align: center;
+      }
+    }
+
+    /* Without the gap, the limits of an integral touch the item below. */
+    &,
+    & details {
+      & > :is(ul, ol):not([class]) > li + li {
+        margin-top: 0.5rem;
+      }
+    }
+
+    & .anchor {
+      visibility: hidden;
+      padding-left: 0.5rem;
+      color: var(--muted);
+    }
+
+    & :is(h2, h3, h4):hover .anchor {
+      visibility: visible;
+    }
+  }
+
+  .img-simple {
+    margin-top: 0.375rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .callout {
+    display: flex;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border: 1px solid color-mix(in oklab, var(--link) 30%, transparent);
+    border-radius: 0.5rem;
+    background: color-mix(in oklab, var(--link) 6%, transparent);
+
+    & p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .callout-note {
+    border-color: var(--edge);
+    background: var(--surface);
+  }
+
+  .callout-icon {
+    flex: none;
+    color: var(--link);
+    line-height: 1.5;
+  }
+
+  .callout-title {
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+  }
+
+  /* Transcribed notes. Reviewed text is Markdown; the rest is plain text with its line breaks. */
+  .transcript-chunk {
+    margin-block: 1.25rem;
+
+    & > p {
+      margin-bottom: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    &:not([data-status="checked"]) {
+      padding-left: 1rem;
+      border-left: 3px solid var(--edge);
+
+      & .transcript-text {
+        white-space: pre-wrap;
+      }
+    }
+  }
+}
