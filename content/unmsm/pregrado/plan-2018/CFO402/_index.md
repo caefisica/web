@@ -13,7 +13,7 @@ semester: 4
 pdf: false
 draft: false
 weight: 402
-date: 2026-12-22T12:00:00
+date: 2026-12-22
 math: true
 ---
 
