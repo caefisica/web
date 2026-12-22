@@ -48,7 +48,11 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   the first section; breadcrumbs from below that section (one line; on narrow
   screens, only the link to the parent), title, body, footer, previous/next
   pagination, comments and, from `xl`, the table of contents
-  (`article/toc.html`), which `toc: false` hides.
+  (`article/toc.html`), which `toc: false` hides. The menu and the table of
+  contents sit at the edges of the window. The contents column is reserved even
+  when the page has no table of contents, so the text starts at the same point
+  on every page. The text is at most 48rem wide; only a wider formula grows, on
+  both sides.
 - [`docs/sidebar.html`](../../layouts/_partials/docs/sidebar.html) draws the
   menu with [`docs/tree.html`](../../layouts/_partials/docs/tree.html), which
   walks the section with

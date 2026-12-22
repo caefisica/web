@@ -569,15 +569,16 @@
 
   /*
    * Docs frame. Below lg: the section bar, the article, no contents column.
-   * From lg: a sticky section column beside the article. From xl a page with headings adds the contents column.
-   * The page frame is wider than on the rest of the site, so three columns leave the article its full width. It is set on the body for the header and the footer to line up.
+   * From lg: a sticky section column beside the article. From xl: a column for the contents on the other side.
+   * The side columns sit at the edges of the window. The contents column keeps its place on a page without contents, so the article starts at the same point on every page.
    */
-  body:has(.docs-layout) {
-    --container-page: 92rem;
+  main:has(> .docs-layout) {
+    --container-page: none;
     --page-gutter: 2rem;
   }
 
   .docs-layout {
+    container-type: inline-size;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
 
@@ -588,9 +589,7 @@
     }
 
     @media (width >= 75rem) {
-      &.has-toc {
-        grid-template-columns: 15rem minmax(0, 1fr) 13rem;
-      }
+      grid-template-columns: 15rem minmax(0, 1fr) 13rem;
     }
   }
 
@@ -795,25 +794,22 @@
     padding-left: 0;
   }
 
-  /* The text keeps to 48rem, and a long formula can reach the edge of the article. */
   .docs-article {
-    --text-width: 48rem;
-
-    container-type: inline-size;
     width: 100%;
-    max-width: 54rem;
+    max-width: 48rem;
     margin-inline: auto;
     padding-block: 1.5rem 4rem;
 
-    & > :where(*) {
-      max-width: var(--text-width);
-    }
-
-    /* A short formula is centred on the text. One in a solution stays inside its box. */
-    & .math-block:not(details *) {
-      width: fit-content;
-      min-width: 100%;
-      max-width: calc(100% + max(0px, 100cqi - var(--text-width)));
+    /* A formula wider than the text grows on both sides, into the space the side columns (28rem) and their gaps (6rem) leave free. One in a box stays inside it. */
+    @media (width >= 75rem) {
+      & .math-block:not(:is(details, blockquote, table, .callout) *) {
+        position: relative;
+        left: 50%;
+        width: fit-content;
+        min-width: 100%;
+        max-width: calc(100% + clamp(0rem, 100cqi - 34rem - 48rem, 12rem));
+        translate: -50%;
+      }
     }
 
     @media (width >= 62rem) {

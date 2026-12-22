@@ -49,7 +49,10 @@ sus páginas. `single.html` llama a
   primera sección; migas de pan desde debajo de esa sección (una línea; en
   pantallas angostas, solo el enlace al padre), título, cuerpo, pie, paginación
   anterior/siguiente, comentarios y, desde `xl`, el índice (`article/toc.html`),
-  que `toc: false` oculta.
+  que `toc: false` oculta. El menú y el índice van pegados a los bordes de la
+  ventana. La columna del índice se reserva aunque la página no tenga índice,
+  para que el texto empiece en el mismo punto en todas. El texto mide 48rem como
+  máximo; solo una fórmula más ancha crece hacia ambos lados.
 - [`docs/sidebar.html`](../../layouts/_partials/docs/sidebar.html) dibuja el
   menú con [`docs/tree.html`](../../layouts/_partials/docs/tree.html), que
   recorre la sección con
