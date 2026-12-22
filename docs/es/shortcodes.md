@@ -134,3 +134,21 @@ colores sigan el tema claro u oscuro. En el archivo usa las variables del sitio:
 | `src`     | Nombre del archivo. Si no existe, la compilación falla. |
 | `alt`     | Texto alternativo: describe lo que muestra el gráfico.  |
 | `caption` | Pie del gráfico, en texto simple.                       |
+
+## `reel`
+
+Video vertical de la
+[colección de animaciones](https://caefisica.github.io/animations/), con un
+enlace a ella. Usa la copia ligera que publica el repositorio
+[animations](https://github.com/caefisica/animations), y el navegador solo la
+descarga cuando alguien la reproduce.
+
+```markdown
+{{< reel slug="fermi" alt="Los estados electrónicos llenan una esfera" caption="La esfera de Fermi." >}}
+```
+
+| Parámetro | Valores                                                                     |
+| --------- | --------------------------------------------------------------------------- |
+| `slug`    | Nombre del video en `site/public/media/` de ese repositorio, sin extensión. |
+| `alt`     | Texto alternativo: describe lo que muestra el video.                        |
+| `caption` | Pie del video, en texto simple.                                             |
