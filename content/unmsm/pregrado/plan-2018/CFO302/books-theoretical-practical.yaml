@@ -10,8 +10,10 @@
   links:
     - edition: 6ta ed.
       year: "2005"
+      url: https://drive.google.com/file/d/1QfDoLKPO2ngG4TD_zix6WgBBudeR6riN/view?usp=sharing
     - edition: 7ma ed.
       year: "2013"
+      url: https://drive.google.com/file/d/1oIFQvD2f33mMb8w6bHnzJTBSSeopZYtP/view?usp=sharing
 - author: Santos Bravo Yuste
   title: Métodos Matemáticos Avanzados para científicos e ingenieros
   editorial: "España: Universidad de Extremadura"
@@ -23,6 +25,7 @@
   editorial: "USA: W.A. Benjamin"
   year: "1970"
   edition: 2da ed.
+  url: https://drive.google.com/file/d/1kbvOcfOC1RhCWwfeJp-7Hdh7MOoIsg0a/view?usp=sharing
 - author: Henry Edwards y David E. Penney
   title:
     Ecuaciones diferenciales y problemas con valores en la frontera Cómputo y
@@ -30,6 +33,7 @@
   editorial: "México: Pearson Educación"
   year: "2009"
   edition: 4ta ed.
+  url: https://drive.google.com/file/d/1YXtzmLMbfj6LYHEBH75rxPTX1O6m4XXd/view?usp=sharing
 - author: Kent Nagle, Edward Saff y David Snider
   title: Ecuaciones diferenciales y problemas con valores en la frontera
   editorial: "México: Pearson Educación"

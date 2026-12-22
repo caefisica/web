@@ -173,6 +173,11 @@ Sin `professor` el sílabo no muestra la fila «Docente». La página del sílab
 muestra el semestre, el docente y cada archivo `silabo*.pdf` en un visor. Sin
 PDF muestra «No hay sílabo disponible para este semestre».
 
+Si dos docentes dictaron el curso ese semestre, cada PDF se llama
+`silabo_<apellido>.pdf` y la página lo titula «Sílabo de Apellido». Antes de
+publicar un sílabo, quita del PDF los correos personales, también los que quedan
+en enlaces y metadatos.
+
 La página de la persona lista los cursos de los sílabos que la nombran en
 `professor`, con un enlace por semestre, y los exámenes que la nombran en
 `author`. `/unmsm/docentes/` lista a todos los que aparecen en uno de los dos.

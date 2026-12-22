@@ -1,11 +1,11 @@
 ---
-title: "Carga lectiva"
+title: "Carga lectiva 2022-II"
 description:
   "Horarios y docentes de los cursos de la Facultad de Ciencias Físicas en el
   semestre 2022-II."
 lead:
   "Horarios y docentes de los cursos del semestre 2022-II, publicados por la
-  Facultad en setiembre de 2022."
+  Facultad en setiembre de 2022. No son los del semestre actual."
 contributors: ["david-duran"]
 date: 2022-09-09T08:48:45+00:00
 draft: false

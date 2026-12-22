@@ -12,6 +12,10 @@ slug = "armando-marcelino-taco-llave"
 name = "Armando Marcelino Taco Llave"
 
 [[people]]
+slug = "blanca-delia-pasco-barriga"
+name = "Blanca Delia Pasco Barriga"
+
+[[people]]
 slug = "cesar-santiago-rojas-romero"
 name = "César Santiago Rojas Romero"
 
@@ -76,6 +80,10 @@ slug = "maximo-poma-torres"
 name = "Máximo Poma Torres"
 
 [[people]]
+slug = "miriam-pescoran-florencio"
+name = "Miriam Pescorán Florencio"
+
+[[people]]
 slug = "raul-felix-carita-montero"
 name = "Raúl Félix Carita Montero"
 
@@ -98,6 +106,10 @@ name = "Sofía Irena Durán Quiñones"
 [[people]]
 slug = "soledad-ramirez-carrasco"
 name = "Soledad Ramírez Carrasco"
+
+[[people]]
+slug = "wilfredo-mendoza-quispe"
+name = "Wilfredo Mendoza Quispe"
 
 [[people]]
 slug = "alvaro-siesquen"
