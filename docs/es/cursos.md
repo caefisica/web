@@ -171,3 +171,39 @@ PDF muestra «No hay sílabo disponible para este semestre».
 La página de la persona lista los cursos de los sílabos que la nombran en
 `professor`, con un enlace por semestre. `/unmsm/docentes/` lista a todos los
 docentes.
+
+## Exámenes
+
+Un examen pasado es una página dentro de la carpeta de su curso. La carpeta se
+llama `examen-parcial-2022-II`, `examen-final-2022-II` o `practica-1-2022-II`:
+
+```bash
+hugo new content --kind exam unmsm/pregrado/plan-2018/CFO405/examen-parcial-2022-II/index.md
+```
+
+```yaml
+---
+title: "Mecánica Clásica I: examen parcial 2022-II"
+exam: "Examen parcial"
+semester: "2022-II"
+author: "fulgencio-villegas-silva"
+original: "https://drive.google.com/file/d/ID/view"
+date: 2026-12-22
+draft: false
+math: true
+layout: "exam"
+---
+```
+
+`author` es el slug del docente que lo tomó. No uses `professor`: ese campo
+marca un sílabo. `original` enlaza el archivo del que se transcribió. La guía
+del curso lista sus exámenes por semestre, del más reciente al más antiguo.
+
+- Publica solo el enunciado en blanco. Un examen resuelto por un estudiante, con
+  nombre o con nota, no se publica.
+- Copia el enunciado sin cambiarlo. Si tiene un error, dilo en una nota aparte.
+- Escribe cada problema bajo `## Problema 1`.
+- Escribe la solución dentro de `{{< details "Solución" >}}`, para que el
+  estudiante intente el problema antes de verla. Comprueba el resultado por un
+  segundo camino. Un problema sin solución se publica sin ella.
+- Guarda cada figura como imagen en la carpeta y descríbela en `alt`.

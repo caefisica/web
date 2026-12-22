@@ -71,6 +71,11 @@ sus páginas. `single.html` llama a
   `docs/layout.html` el cuerpo de `docs/offering.html`, que muestra el docente
   con `docs/offering-info.html` y cada `silabo*.pdf` del bundle como documento
   (`media/document.html`, ver el visor de PDF más abajo).
+- El examen `examen-parcial-2022-II/index.md` usa `layout: "exam"`:
+  [`layouts/docs/exam.html`](../../layouts/docs/exam.html) pasa el cuerpo de
+  `docs/exam.html`, que muestra los datos, el enunciado y el aviso de autoría.
+  `docs/exams.html` lista los exámenes en la guía del curso y
+  `docs/children.html` los deja fuera de las demás listas.
 
 **Los shortcodes.** El cuerpo usa `infobox-alert` y `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), ver
@@ -250,6 +255,7 @@ una más por empleador con convocatorias de física (ver
 | bundle                 | Carpeta con un `index.md` y sus recursos (YAML, PDF, imágenes). Un branch bundle usa `_index.md`.         |
 | guía                   | El `_index.md` de un curso: sus datos, su texto y sus recursos.                                           |
 | sílabo (`offering`)    | Un semestre de un curso: carpeta `2022-I/` con `layout: "offering"` y sus `silabo*.pdf`.                  |
+| examen (`exam`)        | Un examen pasado transcrito: carpeta `examen-parcial-2022-II/` con `layout: "exam"`.                      |
 | parcial                | Plantilla reutilizable de `layouts/_partials/`, llamada con `partial`.                                    |
 | shortcode              | Etiqueta del cuerpo de Markdown, definida en `layouts/_shortcodes/`.                                      |
 | adaptador de contenido | `_content.gotmpl`: crea páginas desde un archivo de `data/` en vez de un `.md` por página.                |

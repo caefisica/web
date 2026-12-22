@@ -168,3 +168,40 @@ shows "No hay sílabo disponible para este semestre".
 
 The person's page lists the courses of the syllabi that name them in
 `professor`, with one link per term. `/unmsm/docentes/` lists every lecturer.
+
+## Exams
+
+A past exam is a page inside its course's folder. The folder is named
+`examen-parcial-2022-II`, `examen-final-2022-II` or `practica-1-2022-II`:
+
+```bash
+hugo new content --kind exam unmsm/pregrado/plan-2018/CFO405/examen-parcial-2022-II/index.md
+```
+
+```yaml
+---
+title: "Mecánica Clásica I: examen parcial 2022-II"
+exam: "Examen parcial"
+semester: "2022-II"
+author: "fulgencio-villegas-silva"
+original: "https://drive.google.com/file/d/ID/view"
+date: 2026-12-22
+draft: false
+math: true
+layout: "exam"
+---
+```
+
+`author` is the slug of the lecturer who set it. Do not use `professor`: that
+field marks a syllabus. `original` links the file it was transcribed from. The
+course guide lists its exams by term, newest first.
+
+- Publish only the blank paper. An exam solved by a student, or one with a name
+  or a grade, is not published.
+- Copy the statement without changing it. If it has an error, say so in a
+  separate note.
+- Write each problem under `## Problema 1`.
+- Write the solution inside `{{< details "Solución" >}}`, so the student tries
+  the problem before seeing it. Check the result a second way. A problem without
+  a solution is published without one.
+- Keep each figure as an image in the folder and describe it in `alt`.
