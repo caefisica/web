@@ -164,7 +164,7 @@ distancia euclidiana son los signos negativos de la parte espacial.
 Ya sabemos que
 
 $$
-\text{si } s = 0 \text{ en un sistema inercial, entonces } s' = 0 \text{ en cualquier otro.} \tag{12}
+s = 0 \text{ en } K \quad \Leftrightarrow \quad s' = 0 \text{ en } K'. \tag{12}
 $$
 
 Ahora veremos algo mucho más fuerte, de donde sale todo lo demás:
