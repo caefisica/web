@@ -13,6 +13,7 @@ contributors: ["sergio-cordero", "eduardo-gonzalo-villarreyes-pena"]
 pdf: True
 draft: false
 weight: 803
+notes: ["/apuntes/física-nuclear"]
 date: 2022-09-09T16:00:00
 ---
 
