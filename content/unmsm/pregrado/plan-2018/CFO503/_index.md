@@ -42,6 +42,10 @@ clásica, que usarás en mecánica cuántica y física teórica avanzada.
 
 {{< resource-table resource="books-notes.yaml" type="book" >}}
 
+Las notas de mecánica clásica de Gabriel Teixeira Landi están [en
+español]({{< relref "/apuntes/mecánica-analítica" >}}). Empiezan por el
+principio de mínima acción.
+
 ## Listas de reproducción
 
 {{< img-simple src="Guillermo_Abramson.jpeg" alt="Guillermo Abramson dando la introducción al curso de Mecánica Clásica." class="mx-auto block shadow-lg my-6" >}}
