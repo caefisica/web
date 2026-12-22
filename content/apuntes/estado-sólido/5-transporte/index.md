@@ -285,6 +285,9 @@ El modelo de electrones libres dejó cuatro preguntas. Estas son las respuestas:
 - **De qué depende $\tau$.** De los defectos y de los fonones, y el número de
   fonones crece con la temperatura.
 
+Queda una pregunta anterior a todas: qué mantiene unido el cristal. La responde
+el [último capítulo]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}).
+
 ## En el libro
 
 Este capítulo sigue las secciones 9.3 a 9.5 y 9.7 de Ibach y Lüth. El efecto
