@@ -2,16 +2,22 @@
 topics:
   - id: ondas
     title: "Ondas electromagnéticas"
+    notes: ["/apuntes/óptica/1-ondas-electromagnéticas"]
   - id: geometrica
     title: "Óptica geométrica"
+    notes: ["/apuntes/óptica/2-óptica-geométrica"]
   - id: polarizacion
     title: "Polarización"
+    notes: ["/apuntes/óptica/3-polarización"]
   - id: interferencia
     title: "Interferencia"
+    notes: ["/apuntes/óptica/4-interferencia"]
   - id: difraccion
     title: "Difracción"
+    notes: ["/apuntes/óptica/5-difracción"]
   - id: laser
     title: "Láser y coherencia"
+    notes: ["/apuntes/óptica/6-láser-y-coherencia"]
 exams:
   examen-final-2022-I:
     polarizacion*5 interferencia+difraccion difraccion*2 interferencia*2

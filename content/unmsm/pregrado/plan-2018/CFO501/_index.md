@@ -13,6 +13,7 @@ semester: 5
 contributors: ["sergio-cordero", "alvaro-siesquen", "david-duran"]
 pdf: false
 weight: 501
+notes: ["/apuntes/óptica"]
 date: 2022-02-01T11:00:00.000+00:00
 ---
 
