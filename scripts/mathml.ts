@@ -68,6 +68,29 @@ const isTall = (node: Node): boolean =>
     ? LARGE_OPERATOR.test(node)
     : TALL.has(node.tag) || node.children.some(isTall);
 
+// scripts/math.ts wraps an array that has bars in a row such as "bars-3", which
+// means a bar after the third column. The row goes away and math.css draws the
+// bar on the cells of that column.
+function markBars(node: Node): void {
+  if (typeof node === "string") return;
+  node.children = node.children.flatMap((child) => {
+    markBars(child);
+    if (!isElement(child, "mrow")) return child;
+    const bars = child.attributes.match(/class="bars-([\d-]+)"/)?.[1];
+    if (!bars) return child;
+    let table = child.children[0];
+    while (isElement(table, "mrow")) table = table.children[0];
+    for (const row of isElement(table, "mtable") ? table.children : []) {
+      if (typeof row === "string") continue;
+      for (const column of bars.split("-")) {
+        const cell = row.children[Number(column) - 1];
+        if (isElement(cell, "mtd")) cell.attributes += ' data-bar=""';
+      }
+    }
+    return child.children;
+  });
+}
+
 // A browser stretches a hat to the width of its letter and a bracket to the
 // exact height of its content. LaTeX keeps both at their normal size unless
 // the accent is a wide one or the content is tall.
@@ -191,6 +214,7 @@ function breakLines(math: Element): Element[] {
 
 export function adapt(html: string, type: "block" | "inline"): string {
   const root = parse(html);
+  markBars(root);
   keepSize(root);
   fixSizes(root);
   widenAccents(root);

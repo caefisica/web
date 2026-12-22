@@ -89,18 +89,18 @@
     flex: none;
   }
 
-  /* MathML has no element for these three. */
+  /* MathML has no element for these three. Tailwind has utilities called overline and underline, which would draw a second line on each letter. */
   math .boxed {
     padding: 0.4em 0.5em;
     border: 1px solid;
   }
 
-  math .overline {
+  math .over-bar {
     padding-top: 0.12em;
     border-top: 0.05em solid;
   }
 
-  math .underline {
+  math .under-bar {
     padding-bottom: 0.12em;
     border-bottom: 0.05em solid;
   }
@@ -126,6 +126,11 @@
   /* The browser's own padding, which Tailwind's reset removes. */
   mtd {
     padding: 0.5ex 0.4em;
+  }
+
+  /* The bar of an augmented matrix. */
+  mtd[data-bar] {
+    border-right: 0.05em solid;
   }
 
   /* The rest is the style sheet that Typst writes in the head of its own pages: the alignment, spacing and size of tables, fractions and accents. Here a table's class reaches only its own cells, so a matrix inside an aligned formula keeps its gaps. */
