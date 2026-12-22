@@ -1,0 +1,4 @@
+{{- /* Every place of data/physicists.json by id. Call with partialCached: the dictionary is the same on every page. */ -}}
+{{- $places := dict -}}
+{{- range hugo.Data.physicists.places }}{{ $places = merge $places (dict .id .) }}{{ end -}}
+{{- return $places -}}

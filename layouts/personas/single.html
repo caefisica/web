@@ -9,8 +9,7 @@
 {{- $works := index hugo.Data.researchers $slug -}}
 {{- $credit := index hugo.Data.photos $slug -}}
 {{- if and .Params.images (not $credit) }}{{ errorf "%s: the photo of %q is not in data/photos.yaml" .Path $slug }}{{ end -}}
-{{- $places := dict -}}
-{{- range $data.places }}{{ $places = merge $places (dict .id .) }}{{ end -}}
+{{- $places := partialCached "fisicos/places.html" . -}}
 {{- /* Research profiles join the source records under "Fichas"; any other link is a public channel under "En la web", named by its host when it is a site of its own. */ -}}
 {{- $research := dict "cti" "CTI Vitae" "renacyt" "RENACYT" "lattes" "Lattes" "scholar" "Google Académico" "inspire" "INSPIRE" "researchgate" "ResearchGate" "arxiv" "arXiv" "scopus" "Scopus" "wos" "Web of Science" -}}
 {{- $channels := dict "linkedin" "LinkedIn" "github" "GitHub" "youtube" "YouTube" -}}
