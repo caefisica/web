@@ -126,29 +126,32 @@
   color-scheme: light;
 }
 
-[data-dark-mode] {
-  --fg: var(--color-moon);
-  --bg: var(--color-night);
-  --surface: var(--color-night-raised);
-  --line: rgb(227 228 244 / 0.08);
-  --dash: rgb(227 228 244 / 0.06);
-  --card: var(--surface);
-  --wash: radial-gradient(
-    64rem 30rem at 50% 0,
-    rgb(94 106 210 / 0.18),
-    transparent 70%
-  );
-  /* #5e6ad2 is 4:1 on the night ground, so links use a lighter step. */
-  --link: var(--color-indigo-300);
-  --muted: var(--color-moon-faint);
-  --accent: var(--color-indigo-500);
-  --edge: rgb(227 228 244 / 0.09);
-  --hover: rgb(181 183 237 / 0.1);
-  --glass: rgb(15 16 23 / 0.76);
-  --code-bg: var(--surface);
-  --string: var(--color-sky-300);
-  --figure-warm: var(--color-orange-400);
-  color-scheme: dark;
+/* Paper is white, so a page in dark mode prints in the light colours. */
+@media not print {
+  [data-dark-mode] {
+    --fg: var(--color-moon);
+    --bg: var(--color-night);
+    --surface: var(--color-night-raised);
+    --line: rgb(227 228 244 / 0.08);
+    --dash: rgb(227 228 244 / 0.06);
+    --card: var(--surface);
+    --wash: radial-gradient(
+      64rem 30rem at 50% 0,
+      rgb(94 106 210 / 0.18),
+      transparent 70%
+    );
+    /* #5e6ad2 is 4:1 on the night ground, so links use a lighter step. */
+    --link: var(--color-indigo-300);
+    --muted: var(--color-moon-faint);
+    --accent: var(--color-indigo-500);
+    --edge: rgb(227 228 244 / 0.09);
+    --hover: rgb(181 183 237 / 0.1);
+    --glass: rgb(15 16 23 / 0.76);
+    --code-bg: var(--surface);
+    --string: var(--color-sky-300);
+    --figure-warm: var(--color-orange-400);
+    color-scheme: dark;
+  }
 }
 
 @theme inline {

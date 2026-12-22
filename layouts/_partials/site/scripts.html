@@ -27,6 +27,9 @@
 {{- if .Store.Get "toc" -}}
 	{{- partial "site/script.html" (dict "src" "js/toc.ts") -}}
 {{- end -}}
+{{- if .Store.Get "print" -}}
+	{{- partial "site/script.html" (dict "src" "js/print.ts") -}}
+{{- end -}}
 {{- if .Store.Get "filter" -}}
 	{{- partial "site/script.html" (dict "src" "js/list-filter.ts") -}}
 {{- end -}}
