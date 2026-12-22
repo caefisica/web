@@ -302,8 +302,6 @@ cuadrupolo. En 2015, el observatorio LIGO detectó por primera vez una onda
 gravitacional directamente, la señal GW150914 de la fusión de dos agujeros
 negros.
 
-{{< reel slug="pulsar" alt="Las ondas gravitacionales salen en espiral de las dos estrellas del púlsar binario." caption="Las ondas que emite el púlsar de Hulse y Taylor, en el plano de su órbita." >}}
-
 ## Problemas
 
 1. **Ondas gravitacionales en el vacío.** Para una descripción perturbativa de
