@@ -1,0 +1,14 @@
+{{- /* The courses with past exams that name each page of notes in `notes`, by the path of the notes. The result is the same on every page: call it with partialCached. */ -}}
+{{- $courses := dict -}}
+{{- with site.GetPage "/unmsm/pregrado/plan-2018" -}}
+	{{- range $course := partial "docs/children.html" . -}}
+		{{- if where .Pages "Layout" "exam" -}}
+			{{- range .Params.notes -}}
+				{{- with site.GetPage . -}}
+					{{- $courses = merge $courses (dict .Path (index $courses .Path | default slice | append $course)) -}}
+				{{- end -}}
+			{{- end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+{{- return $courses -}}

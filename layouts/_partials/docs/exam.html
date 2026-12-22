@@ -18,6 +18,7 @@
 				<dd><a href="{{ .RelPermalink }}">{{ .Title }}</a></dd>
 			</div>
 		{{- end }}
+		{{- partial "docs/notes-row.html" .Parent }}
 		{{- with .Params.original }}
 			<div>
 				<dt data-pagefind-ignore>Original</dt>

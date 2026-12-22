@@ -9,18 +9,13 @@ id: "CFO802"
 credits: 5
 prerequisites: ["Mecánica Cuántica I", "Física Estadística I"]
 semester: 8
+notes: ["/apuntes/estado-sólido"]
 contributors: ["david-duran"]
 pdf: false
 draft: false
 weight: 802
 date: 2022-11-11T16:00:00
 ---
-
-El curso estudia la estructura y las propiedades físicas de los sólidos
-cristalinos. Los [apuntes de estado
-sólido]({{< relref "/apuntes/estado-sólido" >}}) tratan los electrones libres,
-los cristales, las bandas de energía, las vibraciones de la red, el transporte y
-el enlace químico.
 
 ### Libros
 

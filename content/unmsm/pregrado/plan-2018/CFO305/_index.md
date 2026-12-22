@@ -10,6 +10,7 @@ id: "CFO305"
 credits: 4
 prerequisites: ["Cálculo II"]
 semester: 3
+notes: ["/apuntes/cálculo/2-vectorial"]
 contributors: ["richard-avalos", "david-duran"]
 pdf: false
 draft: false
