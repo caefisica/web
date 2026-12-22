@@ -163,11 +163,11 @@ No depende de la energía. Eso es muy particular del oscilador armónico.
 ### El mismo periodo con la integral
 
 Comprueba que la ecuación (7) da lo mismo. Los puntos de retorno son $\pm
-x^\ast$, con $E = \frac{1}{2} k {x^\ast}^2$. Por simetría basta integrar de $0$
+x^\ast$, con $E = \frac{1}{2} k (x^\ast)^2$. Por simetría basta integrar de $0$
 a $x^\ast$ y duplicar:
 
 $$
-T = 4 \int_0^{x^\ast} \frac{dx}{\sqrt{\frac{2}{m} \left[ \frac{1}{2} k {x^\ast}^2 - \frac{1}{2} k x^2 \right]}} = \frac{4}{\omega} \int_0^{x^\ast} \frac{dx}{\sqrt{{x^\ast}^2 - x^2}}.
+T = 4 \int_0^{x^\ast} \frac{dx}{\sqrt{\frac{2}{m} \left[ \frac{1}{2} k (x^\ast)^2 - \frac{1}{2} k x^2 \right]}} = \frac{4}{\omega} \int_0^{x^\ast} \frac{dx}{\sqrt{(x^\ast)^2 - x^2}}.
 $$
 
 Con el cambio $y = x / x^\ast$ queda
@@ -335,7 +335,7 @@ $$
 Otra vez basta el intervalo $[0, x^\ast]$. La ecuación (7) da
 
 $$
-T = 4 \sqrt{\frac{m \, n!}{2 k}} \int_0^{x^\ast} \frac{dx}{\sqrt{{x^\ast}^n - x^n}}.
+T = 4 \sqrt{\frac{m \, n!}{2 k}} \int_0^{x^\ast} \frac{dx}{\sqrt{(x^\ast)^n - x^n}}.
 $$
 
 Con $y = x / x^\ast$ sale fuera toda la dependencia de $x^\ast$:
