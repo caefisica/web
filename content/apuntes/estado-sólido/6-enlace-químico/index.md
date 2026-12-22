@@ -386,8 +386,9 @@ medio continuo.
 {{< /details >}}
 
 **3.** Llena los orbitales moleculares del O₂ con los ocho electrones $2p$. El
-orden es $\sigma$, dos $\pi$, dos $\pi^_$, $\sigma^_$. ¿Cuántos enlaces hay?
-¿Por qué un imán atrae el oxígeno líquido? ¿Qué le pasa al enlace del ion O₂⁺?
+orden es $\sigma$, dos $\pi$, dos $\pi^\ast$, $\sigma^\ast$. ¿Cuántos enlaces
+hay? ¿Por qué un imán atrae el oxígeno líquido? ¿Qué le pasa al enlace del ion
+O₂⁺?
 
 {{< details "Solución" >}}
 

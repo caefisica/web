@@ -584,7 +584,7 @@ desde qué concentración conduce como un metal.
 
 {{< details "Solución" >}}
 
-El radio $a^_$ ocupa el lugar de $a_0$. La condición $n^{-1/3} = 4a^_$ da
+El radio $a^\ast$ ocupa el lugar de $a_0$. La condición $n^{-1/3} = 4a^\ast$ da
 
 $$
 n = \frac{1}{(4a^*)^3} = 3.2\times 10^{18}\ \text{cm}^{-3}.

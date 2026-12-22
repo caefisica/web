@@ -443,8 +443,8 @@ Los pasos valen cuando el factor $q$ del paso 3 no depende de $x \in \partial
 - **Paso 1.** Construimos la solución fundamental de la ecuación de Laplace (6).
 
 - **Paso 2.** Colocamos en $\xi \in \Omega$ una carga unitaria y denotamos
-  $\xi^_$ el punto simétrico a $\xi$ con respecto a la superficie $\partial
-  \Omega$, y colocamos en $\xi^_$ una carga negativa $-q(\xi)$, con $q > 0$.
+  $\xi^\ast$ el punto simétrico a $\xi$ con respecto a la superficie $\partial
+  \Omega$, y colocamos en $\xi^\ast$ una carga negativa $-q(\xi)$, con $q > 0$.
 
 - **Paso 3.** Buscamos la solución del problema (8) de la forma
 
@@ -466,8 +466,8 @@ Los pasos valen cuando el factor $q$ del paso 3 no depende de $x \in \partial
   $$
 
 - **Paso 2.** Colocamos en $\xi \in \Omega$ una carga unitaria positiva.
-  Denotamos por $\xi^_$ el punto simétrico a $\xi$ con respecto a $\partial
-  \Omega$ y colocamos en $\xi^_$ la carga $-q(\xi)$.
+  Denotamos por $\xi^\ast$ el punto simétrico a $\xi$ con respecto a $\partial
+  \Omega$ y colocamos en $\xi^\ast$ la carga $-q(\xi)$.
 
 - **Paso 3.** Buscamos la solución de (8) de la forma
 
