@@ -2,16 +2,22 @@
 topics:
   - id: sistemas
     title: "Sistemas de ecuaciones lineales"
+    notes: ["/apuntes/álgebra-lineal/1-sistemas-lineales"]
   - id: matrices
     title: "Matrices y determinantes"
+    notes: ["/apuntes/álgebra-lineal/2-matrices-y-determinantes"]
   - id: espacios
     title: "Espacios vectoriales"
+    notes: ["/apuntes/álgebra-lineal/3-espacios-vectoriales"]
   - id: transformaciones
     title: "Transformaciones lineales"
+    notes: ["/apuntes/álgebra-lineal/4-transformaciones-lineales"]
   - id: producto-interno
     title: "Producto interno y espacio dual"
+    notes: ["/apuntes/álgebra-lineal/5-producto-interno"]
   - id: autovalores
     title: "Autovalores y formas canónicas"
+    notes: ["/apuntes/álgebra-lineal/6-autovalores-y-formas-canónicas"]
 exams:
   examen-final-2020-I: autovalores*5
   examen-final-2021-I: autovalores producto-interno autovalores*3
