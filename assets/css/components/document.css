@@ -1,0 +1,206 @@
+@layer components {
+  /* A PDF as a document: media/document.html. Consecutive documents share borders, so a list of them reads as one list. */
+  .doc {
+    margin: 1rem 0;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+
+    & + & {
+      margin-top: -1rem;
+      border-top: 0;
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+    }
+
+    &:has(+ .doc) {
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+  }
+
+  /* Books and playlists of a course: document rows joined into one bordered list. */
+  .shelf {
+    margin: 1rem 0 1.5rem;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    list-style: none;
+
+    & > li {
+      margin: 0;
+    }
+
+    & > li + li {
+      border-top: 1px solid var(--line);
+    }
+
+    /* Once the buttons wrap under the title, they line up with it, past the icon. */
+    & .doc-actions {
+      flex-wrap: wrap;
+
+      @media (width < 36rem) {
+        margin-left: calc(24px + 0.75rem);
+      }
+    }
+  }
+
+  /* A figcaption, so it drops the image caption's margin: the row's padding alone centres it in the border. */
+  .doc-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    align-items: center;
+    margin: 0;
+    padding: 0.75rem 1rem;
+  }
+
+  .doc-icon {
+    flex: none;
+    color: var(--accent);
+  }
+
+  .doc-name {
+    display: grid;
+    flex: 1 1 12rem;
+    min-width: 0;
+    line-height: 1.4;
+  }
+
+  .doc-title {
+    font-weight: 600;
+  }
+
+  .doc-meta {
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+
+  .doc-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+  }
+
+  .doc-btn {
+    display: inline-flex;
+    gap: 0.375rem;
+    align-items: center;
+    padding: 0.375rem 0.75rem;
+    border: 1px solid var(--edge);
+    border-radius: 0.375rem;
+    color: var(--fg);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    white-space: nowrap;
+
+    &:hover {
+      border-color: var(--link);
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    &[aria-expanded="true"] .doc-chevron {
+      rotate: 180deg;
+    }
+  }
+
+  .doc-gone {
+    border-style: dashed;
+    color: var(--muted);
+    font-weight: 400;
+
+    &:hover {
+      border-color: var(--edge);
+      color: var(--muted);
+    }
+  }
+
+  .doc-chevron {
+    transition: rotate 0.25s var(--ease-snap);
+  }
+
+  /* Before the first page draws, the stage holds the page's shape (--page-ratio, set by media/document.html and corrected by pdf-viewer.ts; A4 without it) so the layout does not jump. The line under the row is the stage's, inside the clipped disclosure body: on the body it would keep 1px of the closed viewer open. */
+  .doc-stage {
+    display: grid;
+    border-top: 1px solid var(--line);
+    background: var(--surface);
+
+    & > * {
+      grid-area: 1 / 1;
+    }
+
+    & canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .doc:not([data-state="ready"]) & {
+      aspect-ratio: var(--page-ratio, 210 / 297);
+      max-height: 70vh;
+
+      & canvas {
+        visibility: hidden;
+      }
+    }
+  }
+
+  /* A cached document draws in a fraction of a second, so the loading text waits before it shows and never flashes. An error shows at once. */
+  .doc-status {
+    place-self: center;
+    max-width: 24rem;
+    margin: 1rem;
+    color: var(--muted);
+    text-align: center;
+    opacity: 0;
+
+    .doc[data-state="loading"] & {
+      animation: doc-status-in 0.2s 0.8s forwards;
+    }
+
+    .doc[data-state="ready"] & {
+      display: none;
+    }
+
+    .doc[data-state="error"] & {
+      opacity: 1;
+      animation: none;
+    }
+  }
+
+  @keyframes doc-status-in {
+    to {
+      opacity: 1;
+    }
+  }
+
+  .doc-pager {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    border-top: 1px solid var(--line);
+    font-size: var(--text-sm);
+
+    & .icon-btn:disabled {
+      opacity: 0.35;
+      pointer-events: none;
+    }
+
+    .doc:not([data-state="ready"]) & > :not(.doc-open) {
+      display: none;
+    }
+  }
+
+  .doc-count {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .doc-open {
+    display: inline-flex;
+    gap: 0.25rem;
+    align-items: center;
+    margin-left: auto;
+  }
+}

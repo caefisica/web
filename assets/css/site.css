@@ -267,7 +267,7 @@
     background: color-mix(in oklab, var(--accent) 18%, transparent);
   }
 
-  /* Interface links show hover through colour or background. Only prose links carry an underline, set in docs.css. */
+  /* Interface links show hover through colour or background. Only prose links carry an underline, set in components/prose.css. */
   a {
     color: var(--link);
     text-decoration: none;
