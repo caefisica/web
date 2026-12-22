@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 212" font-size="13" fill="var(--muted)">
-<rect x="130" y="92" width="160" height="110" fill="var(--accent)" fill-opacity="0.14"/>
-<path d="M130 24V202H290V24" fill="none" stroke="var(--fg)" stroke-width="2.5"/>
-<rect x="132" y="48" width="156" height="12" fill="none" stroke="var(--muted)" stroke-dasharray="4 3"/>
-<rect x="132" y="80" width="156" height="12" fill="var(--fg)"/>
-<path d="M210.0 8.0L210.0 73.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M210.0 78.0L213.7 69.8L206.3 69.8Z" fill="var(--fg)"/>
-<text x="222.0" y="32.0" text-anchor="start" fill="var(--fg)">Fuerza</text>
-<text x="210.0" y="152.0" text-anchor="middle" font-weight="600" font-size="15" fill="var(--fg)">Gas</text>
-<path d="M296 60H330M296 92H330" stroke="var(--muted)"/>
-<path d="M316.0 60.0L316.0 87.0" stroke="var(--fg)" stroke-width="1.5"/><path d="M316.0 92.0L319.7 83.8L312.3 83.8Z" fill="var(--fg)"/>
-<text x="336.0" y="81.0" text-anchor="start" font-weight="600" fill="var(--fg)">Δx</text>
-<text x="120.0" y="90.0" text-anchor="end" fill="var(--fg)">Área A</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" fill="var(--muted)" font-size="13" viewBox="0 0 420 212"><rect width="160" height="110" x="130" y="92" fill="var(--accent)" fill-opacity=".14"/><path fill="none" stroke="var(--fg)" stroke-width="2.5" d="M130 24V202H290V24"/><rect width="156" height="12" x="132" y="48" fill="none" stroke="var(--muted)" stroke-dasharray="4 3"/><rect width="156" height="12" x="132" y="80" fill="var(--fg)"/><path stroke="var(--fg)" stroke-width="1.5" d="M210.0 8.0L210.0 73.0"/><path fill="var(--fg)" d="M210.0 78.0L213.7 69.8L206.3 69.8Z"/><text x="222" y="32" fill="var(--fg)" text-anchor="start">Fuerza</text><text x="210" y="152" fill="var(--fg)" font-size="15" font-weight="600" text-anchor="middle">Gas</text><path stroke="var(--muted)" d="M296 60H330M296 92H330"/><path stroke="var(--fg)" stroke-width="1.5" d="M316.0 60.0L316.0 87.0"/><path fill="var(--fg)" d="M316.0 92.0L319.7 83.8L312.3 83.8Z"/><text x="336" y="81" fill="var(--fg)" font-weight="600" text-anchor="start">Δx</text><text x="120" y="90" fill="var(--fg)" text-anchor="end">Área A</text></svg>
