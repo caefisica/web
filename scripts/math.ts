@@ -25,6 +25,10 @@ const TAG = /\\tag\{([^}]*)\}/;
 // looks for formulas, so the page prints the LaTeX source or drops it.
 const MARKDOWN_LINE =
   /\n[ \t]*(?:(?:[-+*]|1[.)]|#{1,6})[ \t].*|\{[ \t]*(?:[}#.]|[A-Za-z_:][\w:.-]*[ \t]*=).*|=+[ \t]*(?=\n)|(?=\n))/;
+// The formatter reads two underscores such as those of \vec{r}_1 and F_{ij} as
+// emphasis and writes an asterisk for each. A real one is a script, as in M^*
+// or f_*, or belongs to a command, as in \operatorname*{Res}.
+const DAMAGED_SUBSCRIPT = /(?<!\\[A-Za-z]+)(?<=[A-Za-z\d})'])\*(?=[\w{+-])/;
 // math/text.html takes the formulas out of a transcript before goldmark.
 const TRANSCRIPT = /^transcripts\//;
 // A bar on its own, or else one of the places where a bar has another meaning:
@@ -125,6 +129,12 @@ async function findFormulas(): Promise<Map<string, Source>> {
       if (split && !TRANSCRIPT.test(file)) {
         console.error(
           `${file}: Markdown splits a formula at "${split[0].trim()}". Join that line to the one before it.`,
+        );
+        process.exitCode = 1;
+      }
+      if (block === undefined && DAMAGED_SUBSCRIPT.test(tex)) {
+        console.error(
+          `${file}: The formatter changed "_" to "*" in ${tex}. Write \\vec r_1 instead of \\vec{r}_1.`,
         );
         process.exitCode = 1;
       }

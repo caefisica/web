@@ -1,10 +1,11 @@
-// Fails when a built page has a view radio that assets/css/docs.css does not
-// show. CSS cannot match a radio value to a view by itself, so docs.css lists
-// each value, and a value missing from that list leaves its view blank.
+// Fails when a built page has a view radio that the stylesheet does not show.
+// CSS cannot match a radio value to a view by itself, so STYLES lists each
+// value, and a value missing from that list leaves its view blank.
 import { Glob } from "bun";
 
 const PUBLIC = "public";
-const css = await Bun.file("assets/css/docs.css").text();
+const STYLES = "assets/css/components/lists.css";
+const css = await Bun.file(STYLES).text();
 
 const missing = new Map<string, string>();
 for await (const file of new Glob("**/*.html").scan(PUBLIC)) {
@@ -22,9 +23,7 @@ for await (const file of new Glob("**/*.html").scan(PUBLIC)) {
 }
 
 for (const [value, file] of missing) {
-  console.error(
-    `view "${value}" has no rule in assets/css/docs.css, e.g. ${file}`,
-  );
+  console.error(`view "${value}" has no rule in ${STYLES}, e.g. ${file}`);
 }
 if (missing.size) process.exit(1);
-console.log("Every view radio has its rule in assets/css/docs.css.");
+console.log(`Every view radio has its rule in ${STYLES}.`);

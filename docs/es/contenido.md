@@ -152,9 +152,11 @@ escapar (`unsafe = true`) y los identificadores de títulos al estilo de GitHub
 y escribe LaTeX: `$...$` o `\(...\)` dentro del texto, `$$...$$` o `\[...\]` en
 un bloque. Goldmark no toca lo que va entre esos delimitadores, así que escribe
 `\\` y `_` sin escapar. `bun run fix` sí puede confundir una fórmula con
-Markdown: escribe `\ast` para el asterisco y no empieces una línea de la fórmula
-con `+` o `-`. La compilación falla si un bloque tiene una línea así. Cuando un
-bloque ocupa varias líneas, `bun run fix` pone cada `$$` en su propia línea.
+Markdown: escribe `\ast` para el asterisco, `\vec r_1` en vez de `\vec{r}_1` si
+hay otro subíndice más adelante en el párrafo, y no empieces una línea de la
+fórmula con `+` o `-`. La compilación falla si un bloque tiene una línea así o
+si un subíndice se convirtió en asterisco. Cuando un bloque ocupa varias líneas,
+`bun run fix` pone cada `$$` en su propia línea.
 
 Typst dibuja las fórmulas al compilar el sitio. Si no puede leer una, la
 compilación falla y nombra el archivo y la fórmula. Las ecuaciones no se numeran

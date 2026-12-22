@@ -19,3 +19,7 @@ draft: false
 images: []
 weight: 20
 ---
+
+Estas notas parten de las leyes de Newton y las ligaduras. Si prefieres empezar
+por el principio de mínima acción, lee [Mecánica
+Analítica]({{< relref "/apuntes/mecánica-analítica" >}}).

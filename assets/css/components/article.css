@@ -1,0 +1,216 @@
+@layer components {
+  .avatar {
+    flex: none;
+    border-radius: 50%;
+    background: var(--surface);
+    object-fit: cover;
+  }
+
+  .avatar-initial {
+    display: grid;
+    place-items: center;
+    width: var(--avatar-size);
+    height: var(--avatar-size);
+    border: 1px solid var(--edge);
+    color: var(--muted);
+    font-size: calc(var(--avatar-size) * 0.4);
+    font-weight: 600;
+  }
+
+  .breadcrumbs {
+    margin-bottom: 0.45rem;
+  }
+
+  /* One line. A long section title truncates; below md only the parent shows, as a back link. */
+  .breadcrumbs ol {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    list-style: none;
+
+    & li {
+      min-width: 0;
+      max-width: 16rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    & li + li::before {
+      margin-inline: 0.5rem;
+      content: "/";
+      opacity: 0.6;
+    }
+
+    @media (width < 48rem) {
+      & li:not(:last-child) {
+        display: none;
+      }
+
+      & li:last-child {
+        max-width: none;
+
+        &::before {
+          margin-inline: 0 0.375rem;
+          content: "←";
+        }
+      }
+    }
+
+    & a {
+      color: var(--muted);
+
+      &:hover {
+        color: var(--link);
+      }
+    }
+  }
+
+  .byline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    margin: 0;
+    color: var(--muted);
+    font-size: var(--text-sm);
+
+    /* Each item's dot sits in the gap before it. The clip hides the dot of an item that starts a line. */
+    column-gap: 1rem;
+    clip-path: inset(-1rem -1rem -1rem 0);
+
+    & > span::before {
+      display: inline-block;
+      width: 1rem;
+      margin-left: -1rem;
+      content: "·";
+      text-align: center;
+    }
+
+    .docs-article > & {
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  .page-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px dashed var(--dash);
+    font-size: var(--text-sm);
+
+    & a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      color: var(--muted);
+
+      &:hover {
+        color: var(--link);
+      }
+    }
+  }
+
+  .pager {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    @media (width >= 36rem) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .pager-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: var(--fg);
+
+    &:hover {
+      color: var(--link);
+    }
+  }
+
+  .pager-next {
+    text-align: right;
+
+    @media (width >= 36rem) {
+      grid-column: 2;
+    }
+  }
+
+  .pager-label {
+    display: block;
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+
+  /* A quiet property list: a small label over label and value rows split by hairlines, with no box, so the facts read as reference beside the prose. */
+  .facts {
+    margin: 2rem 0;
+
+    & h2 {
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      letter-spacing: normal;
+    }
+
+    & dl {
+      display: grid;
+      grid-template-columns: 8rem minmax(0, 1fr);
+      margin: 0;
+      border-top: 1px solid var(--line);
+      font-size: var(--text-sm);
+    }
+
+    /* Each pair sits in a div so the search index separates the values; the subgrid keeps the columns aligned across rows. */
+    & dl > div {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: subgrid;
+      column-gap: 1rem;
+      padding-block: 0.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    & dt {
+      color: var(--muted);
+    }
+
+    & dd {
+      margin: 0;
+    }
+  }
+
+  /* The versions of a chapter, such as its Spanish text and its original. */
+  .view-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin-block: 0 1.5rem;
+    border-bottom: 1px solid var(--line);
+
+    & a {
+      margin-bottom: -1px;
+      padding-block: 0.625rem;
+      border-bottom: 2px solid transparent;
+      color: var(--muted);
+      font-size: 0.9375rem;
+
+      &:hover {
+        color: var(--fg);
+      }
+
+      &[aria-current="page"] {
+        border-bottom-color: var(--link);
+        color: var(--fg);
+      }
+    }
+  }
+}

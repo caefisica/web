@@ -29,7 +29,8 @@ jobs:
       # lychee reads GITHUB_TOKEN to raise the rate limit on github.com links.
       - if: github.event_name == 'pull_request'
         run: |
-          changed=$(gh pr diff "$PR" --name-only)
+          # gh pr diff refuses a pull request of more than 300 files.
+          changed=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --jq '.[].filename')
           if grep -qx lychee.toml <<<"$changed"; then exec bun run links; fi
           grep -E '^content/.*\.md$' <<<"$changed" | while read -r f; do
             [ -f "$f" ] && printf '%s\0' "$f"
