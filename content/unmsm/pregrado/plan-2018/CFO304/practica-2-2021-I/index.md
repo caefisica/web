@@ -81,7 +81,7 @@ $$
 (4 puntos) Dado el sistema de ecuaciones lineales:
 
 $$
-\left\{\begin{aligned}ax+by&=m\\cx+dy&=n\end{aligned}\right.\qquad a,b,c,d,m,n\in\mathbb{R}
+\begin{cases}ax+by=m\\cx+dy=n\end{cases}\qquad a,b,c,d,m,n\in\mathbb{R}
 $$
 
 Si $ad-bc\neq0$ y $D^{-1}=ad-bc$, halle el valor de $y$ que satisface el

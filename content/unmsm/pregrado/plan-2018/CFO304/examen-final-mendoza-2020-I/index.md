@@ -16,9 +16,9 @@ Resuelva:
 - i) (4 puntos) Sea $V$ un $\mathbb{Q}$-espacio vectorial (donde $\mathbb{Q}$ es
   el cuerpo de los números racionales) y $T:V\to V$ una aplicación tal que
   $T(x+y)=T(x)+T(y)$, $\forall x,y\in V$. Muestre que $T$ es lineal.
-- ii) (3 puntos) Sea $E=\{v_1=(1,1),\,v_2=(1,-1)\}$ y $S=\{w_1=x,\,w_2=1+x^2\}$.
-  Determinar una transformación lineal $T:\mathbb{R}^2\to P_2(\mathbb{R})$ tal
-  que $T(v_i)=w_i$, $i=1,2$.
+- ii) (3 puntos) Sea $E=\{v_1=(1,1),$ $v_2=(1,-1)\}$ y $S=\{w_1=x,$
+  $w_2=1+x^2\}$. Determinar una transformación lineal $T:\mathbb{R}^2\to
+  P_2(\mathbb{R})$ tal que $T(v_i)=w_i$, $i=1,2$.
 
 {{< details "Solución" >}}
 
@@ -123,13 +123,28 @@ las propiedades y la aplicación es un producto interno.
 
 Resuelva:
 
-- i) (3 puntos) Sea $B=\{(1,0,1)=v_1,\,(1,1,1)=v_2,\,(0,-1,1)=v_2\}$. Determinar
-  la base dual correspondiente a $B$.
-- ii) (3 puntos) Sea $V=\{f:\mathbb{R}\to\mathbb{R} \mid f\text{ es
-  derivable}\}$. Defínase $\varphi:V\times V\to\mathbb{R}$ como
-  $\varphi(f,g)=(f\circ g')(t)$ para $t\in\mathbb{R}$. Muestre que $\varphi$ es
-  bilineal. ¿Es acaso $\operatorname{Nuc}(\varphi)=\left\{(f,g)\in V^2:\int
-  f\circ g'=\text{constante}\right\}$? Justifique su respuesta.
+i) (3 puntos) Sea
+
+$$
+B=\{(1,0,1)=v_1,\,(1,1,1)=v_2,\,(0,-1,1)=v_2\}
+$$
+
+Determinar la base dual correspondiente a $B$.
+
+ii) (3 puntos) Sea
+
+$$
+V=\{f:\mathbb{R}\to\mathbb{R} \mid f\text{ es derivable}\}
+$$
+
+Defínase $\varphi:V\times V\to\mathbb{R}$ como $\varphi(f,g)=(f\circ g')(t)$
+para $t\in\mathbb{R}$. Muestre que $\varphi$ es bilineal. ¿Es acaso
+
+$$
+\operatorname{Nuc}(\varphi)=\left\{(f,g)\in V^2:\int f\circ g'=\text{constante}\right\}?
+$$
+
+Justifique su respuesta.
 
 **Nota:** en la parte i) el tercer vector figura como $v_2$ y debe ser $v_3$. En
 la parte ii) el símbolo $\circ$ debe leerse como producto,
