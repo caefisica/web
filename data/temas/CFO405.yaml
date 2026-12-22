@@ -1,0 +1,36 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: cinematica
+    title: "Cinemática y coordenadas curvilíneas"
+  - id: dinamica
+    title: "Dinámica de una partícula"
+    notes: ["/apuntes/mecánica-clásica/1-principios-fundamentales"]
+  - id: potencial
+    title: "Energía potencial y movimiento en una dimensión"
+    notes: ["/apuntes/mecánica-analítica/5-movimiento-en-una-dimensión"]
+  - id: oscilaciones
+    title: "Oscilaciones"
+    notes: ["/apuntes/mecánica-analítica/5-movimiento-en-una-dimensión"]
+  - id: fuerzas-centrales
+    title: "Fuerzas centrales"
+    notes: ["/apuntes/mecánica-analítica/7-fuerzas-centrales"]
+  - id: gravitacion
+    title: "Gravitación"
+  - id: colisiones
+    title: "Colisiones"
+  - id: solido-rigido
+    title: "Centro de masa y sólido rígido"
+  - id: lagrange
+    title: "Ecuaciones de Lagrange"
+    notes: ["/apuntes/mecánica-analítica/3-coordenadas-generalizadas"]
+exams:
+  examen-final-2021-II: lagrange fuerzas-centrales potencial lagrange
+  examen-final-2022-I: colisiones*2 solido-rigido*2 gravitacion*2
+  examen-parcial-2018-I: gravitacion+fuerzas-centrales lagrange*2 potencial
+  examen-parcial-2020-I: lagrange*4
+  examen-parcial-2020-II: lagrange*4 fuerzas-centrales*2
+  examen-parcial-2021-II: lagrange*2 potencial fuerzas-centrales*2
+  examen-parcial-2022-I: dinamica oscilaciones potencial fuerzas-centrales
+  examen-parcial-2022-II: dinamica*2 potencial oscilaciones fuerzas-centrales
+  practica-1-2018-I: cinematica*4
+  practica-1-2022-I: oscilaciones dinamica potencial dinamica

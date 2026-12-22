@@ -23,10 +23,10 @@ parte de la física clásica.
 {{< details "Acerca de los libros" >}} Muchos de los libros de Termodinámica
 suelen contener temas sobre física estadística. {{< /details >}}
 
-### Libros
+## Libros
 
 {{< resource-table resource="books.yaml" type="book" >}}
 
-### Listas de reproducción
+## Listas de reproducción
 
 {{< resource-table resource="playlists.yaml" type="playlist" >}}

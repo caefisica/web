@@ -1,0 +1,12 @@
+{{- /* One page per topic of a course, from data/temas/<course code>.yaml. See docs/es/cursos.md. */ -}}
+{{- range $code, $course := hugo.Data.temas -}}
+	{{- range $i, $topic := $course.topics -}}
+		{{- $.AddPage (dict
+			"path" (printf "%s/tema-%s" $code .id)
+			"title" .title
+			"layout" "topic"
+			"weight" (add $i 1)
+			"params" (dict "topic" .id "notes" .notes "math" true "toc" false)
+		) -}}
+	{{- end -}}
+{{- end -}}

@@ -1,14 +1,25 @@
-{{- /* Where to practise what a page of notes teaches: the past exams of the courses that name it, or name the subject it belongs to. Context: the page. */ -}}
-{{- $byNotes := partialCached "data/notes-courses.html" . -}}
-{{- $courses := index $byNotes .Path | default slice -}}
-{{- with .Parent }}{{ $courses = $courses | append (index $byNotes .Path | default slice) }}{{ end -}}
-{{- with $courses }}
+{{- /* Where to practise what a page of notes teaches: the exam topics that name it or, with none, the past exams of the courses that name it or the subject it belongs to. Context: the page. */ -}}
+{{- $links := slice -}}
+{{- $intro := "Practica con problemas de exámenes pasados:" -}}
+{{- range index (partialCached "data/notes-topics.html" .) .Path -}}
+	{{- $links = $links | append (dict "url" .RelPermalink "title" (printf "%s (%s)" .Title .Parent.Title)) -}}
+{{- end -}}
+{{- if not $links -}}
+	{{- $intro = "Practica con los exámenes pasados de" -}}
+	{{- $byNotes := partialCached "data/notes-courses.html" . -}}
+	{{- $courses := index $byNotes .Path | default slice -}}
+	{{- with .Parent }}{{ $courses = $courses | append (index $byNotes .Path | default slice) }}{{ end -}}
+	{{- range $courses -}}
+		{{- $links = $links | append (dict "url" (printf "%s#exams" .RelPermalink) "title" .Title) -}}
+	{{- end -}}
+{{- end -}}
+{{- with $links }}
 	<div class="markdown mt-8">
 		<p>
-			Practica con los exámenes pasados de
-			{{ range $i, $course := . -}}
-				{{- if $i }}{{ cond (eq (add $i 1) (len $courses)) " y " ", " }}{{ end -}}
-				<a href="{{ .RelPermalink }}#exams">{{ .Title }}</a>
+			{{ $intro }}
+			{{ range $i, $link := . -}}
+				{{- if $i }}{{ cond (eq (add $i 1) (len $links)) " y " ", " }}{{ end -}}
+				<a href="{{ .url }}">{{ .title }}</a>
 			{{- end }}.
 		</p>
 	</div>

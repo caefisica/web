@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{- $topic := false -}}
+{{- range partialCached "data/topics.html" .Parent .Parent.Path }}{{ if eq .id $.Params.topic }}{{ $topic = . }}{{ end }}{{ end -}}
+{{- $lead := printf "Problemas de exámenes pasados de %s: %s." .Parent.Title (partial "docs/problem-count.html" $topic.problems) -}}
+{{ partial "docs/layout.html" (dict "page" . "lead" $lead "body" (partial "docs/topic.html" (dict "page" . "topic" $topic))) }}
+{{ end }}

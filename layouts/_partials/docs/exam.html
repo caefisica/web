@@ -18,6 +18,21 @@
 				<dd><a href="{{ .RelPermalink }}">{{ .Title }}</a></dd>
 			</div>
 		{{- end }}
+		{{- $topics := slice }}
+		{{- range partialCached "data/topics.html" .Parent .Parent.Path }}
+			{{- if where .problems "exam" "eq" $ }}{{ $topics = $topics | append . }}{{ end }}
+		{{- end }}
+		{{- with $topics }}
+			<div>
+				<dt data-pagefind-ignore>Temas</dt>
+				<dd>
+					{{- range $i, $topic := . -}}
+						{{- if $i }} · {{ end -}}
+						<a href="{{ ($.Parent.GetPage (printf "tema-%s" .id)).RelPermalink }}">{{ .title }}</a>
+					{{- end -}}
+				</dd>
+			</div>
+		{{- end }}
 		{{- partial "docs/notes-row.html" .Parent }}
 		{{- with .Params.original }}
 			<div>

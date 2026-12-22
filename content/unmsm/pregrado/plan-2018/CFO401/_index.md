@@ -63,9 +63,9 @@ date: 2022-02-01T08:00:00
 
 {{< /details >}}
 
-### Libros
+## Libros
 
-#### Teóricos
+### Teóricos
 
 | Nombre                                                                              | Autor(es)                              | Año                                                                                                    | Editorial                      |
 | ----------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------ |
@@ -79,18 +79,12 @@ date: 2022-02-01T08:00:00
 | Física: Campo y Ondas (`Vol. 2`)                                                    | Alonso y Finn                          | 1970, 1a ed.                                                                                           | Fondo Educativo Interamericano |
 | Berkeley physics course: Electricidad y Magnetismo (`Vol. 2`)                       | Purcell                                | [2001, 2a ed.](https://drive.google.com/file/d/10kERfES9nvnWWy8doIfNszN5bZcE5Df0/view?usp=share_link)  | Reverté                        |
 
-#### Teórico-prácticos
+### Teórico-prácticos
 
 | Nombre   | Autor          | Año                                                                                                   | Editorial |
 | -------- | -------------- | ----------------------------------------------------------------------------------------------------- | --------- |
 | Física 3 | Hugo Medina    | [2009, 1a ed.](https://drive.google.com/file/d/1FVk9jrzYYZeFkgBQLxL-pxXtCGTP2h2o/view?usp=share_link) | PUCP      |
 | Física 3 | Humberto Leyva | 2016, 2a ed.                                                                                          | Moshera   |
-
-### Práctica
-
-| Nombre   | Autor   | Año | Editorial |
-| -------- | ------- | --- | --------- |
-| Nombre 1 | Autor 1 | Año | Editorial |
 
 ### Solucionarios
 
@@ -98,6 +92,6 @@ date: 2022-02-01T08:00:00
 | --------------------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | Instructor’s Solutions Manual of University Physics | Anderson y Ford | [2020, 15a ed.](https://drive.google.com/file/d/1s-T50PyZGRMJfQJrJg07988656U02IQg/view?usp=share_link)<br> [2016, 14a ed.](https://drive.google.com/file/d/16qQ7xbASKirsw_iB7cbarNiIstIEwCi6/view?usp=share_link)<br>[2012, 13a ed.](https://drive.google.com/file/d/1JWEXkm1-hYuYImH_HOGRwuh6pRISrUBM/view?usp=share_link) | Pearson Education |
 
-### Listas de reproducción
+## Listas de reproducción
 
 {{< resource-table resource="playlists.yaml" type="playlist" >}}

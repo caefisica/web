@@ -1,0 +1,14 @@
+{{- /* The topic pages of the courses that name each page of notes, by the path of the notes. The result is the same on every page: call it with partialCached. */ -}}
+{{- $topics := dict -}}
+{{- with site.GetPage "/unmsm/pregrado/plan-2018" -}}
+	{{- range partial "docs/children.html" . -}}
+		{{- range $topic := (where .Pages "Layout" "topic").ByWeight -}}
+			{{- range .Params.notes -}}
+				{{- with site.GetPage . -}}
+					{{- $topics = merge $topics (dict .Path (index $topics .Path | default slice | append $topic)) -}}
+				{{- end -}}
+			{{- end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+{{- return $topics -}}
