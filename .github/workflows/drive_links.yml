@@ -1,17 +1,10 @@
 name: drive links
 
 # A Drive file can turn private or vanish with no change in this repository,
-# so the check runs daily as well as on the files that hold the links.
+# so every link is checked daily. A pull request checks only the links it adds.
 on:
   workflow_dispatch:
   pull_request:
-    paths:
-      - "content/**"
-      - "config/**"
-      - "data/playlists/**"
-      - scripts/drive.ts
-  push:
-    branches: [master]
     paths:
       - "content/**"
       - "config/**"
@@ -29,10 +22,14 @@ jobs:
     timeout-minutes: 15
 
     steps:
+      # A pull request checks out its merge commit, whose first parent is the base.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          fetch-depth: 2
 
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
 
-      - run: bun run drive
+      - run:
+          bun run drive ${{ github.event_name == 'pull_request' && 'HEAD^1' ||
+          '' }}

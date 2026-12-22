@@ -8,7 +8,10 @@
 // 200 for a public item, 401 (file) or 302 to the login page (folder) for a
 // private one, and 404 for a deleted one. Only 200 passes. lychee skips
 // drive.google.com, so this script owns those links.
-import { Glob } from "bun";
+//
+// With a git ref as argument, only the links on lines added since that ref are
+// checked. Each lookup reads the drive index's database, which has a daily limit.
+import { $, Glob } from "bun";
 
 const TEXT = ["content/**/*.{md,yaml}", "config/**/*.toml"];
 const PLAYLISTS = "data/playlists/*.json";
@@ -46,6 +49,19 @@ for await (const file of new Glob(PLAYLISTS).scan(".")) {
   for (const lesson of data.lessons as { id: string }[]) {
     add(lesson.id, `https://drive.google.com/file/d/${lesson.id}/view`, file);
   }
+}
+
+const since = process.argv[2];
+if (since) {
+  const diff =
+    await $`git diff --unified=0 --no-ext-diff ${since} -- content config data/playlists`.text();
+  const added = new Set(
+    diff
+      .split("\n")
+      .filter((line) => line.startsWith("+"))
+      .flatMap((line) => line.match(/[\w-]+/g) ?? []),
+  );
+  for (const id of links.keys()) if (!added.has(id)) links.delete(id);
 }
 
 async function head(url: string): Promise<Response> {
