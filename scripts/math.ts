@@ -41,7 +41,8 @@ const ROW_GAP = /\\\\\s*\[\s*-?[\d.]+\s*(?:pt|em|ex|mm|cm)\s*\]/g;
 // the boxed, overline and underline rows. Typst splits the words of a \text at
 // its punctuation and drops the spaces there, so prose writes them as one
 // element; a browser trims a plain space at its ends. MiTeX writes N_1! as
-// N_(1)!, where Typst reads the factorial as part of the subscript.
+// N_(1)!, where Typst reads the factorial as part of the subscript. MiTeX also
+// writes y' as y ', where Typst attaches a power or a subscript to the prime.
 const PREAMBLE = String.raw`#import "@preview/mitex:0.2.7": mitex-convert, mitex-scope
 #let row(class, body) = html.elem("mrow", attrs: (class: class), math.equation(body))
 #let letters(it) = if it.has("text") { it.text } else if it.has("children") { it.children.map(letters).join() } else if it.has("body") { letters(it.body) }
@@ -60,7 +61,7 @@ const PREAMBLE = String.raw`#import "@preview/mitex:0.2.7": mitex-convert, mitex
 )
 #show math.overline: it => row("overline", it.body)
 #show math.underline: it => row("underline", it.body)
-#let convert(tex) = mitex-convert(mode: "math", tex).replace(regex("([^\\\\]\\))!"), it => it.captures.first() + " !")
+#let convert(tex) = mitex-convert(mode: "math", tex).replace(regex("([^\\\\]\\))!"), it => it.captures.first() + " !").replace(regex(" +'"), "'")
 #let formula(tex, block) = html.elem("section", math.equation(block: block, eval("$" + convert(tex) + "$", scope: scope)))
 #let block(tex) = formula(tex, true)
 #let inline(tex) = formula(tex, false)
@@ -153,12 +154,15 @@ async function findFormulas(): Promise<Map<string, Source>> {
 // | x |. An ordinary symbol has no such space. The tag is left out because the
 // page puts the number beside the formula. A braced comma, the decimal comma
 // 2{,}5, is an ordinary symbol in TeX, but MiTeX drops the braces and Typst
-// spaces it as punctuation.
+// spaces it as punctuation. Primes go before a subscript, because MiTeX writes
+// I_1' as I_(1)', where Typst reads the prime as part of the subscript.
+const PRIMED = /(_(?:\{(?:[^{}]|\{[^{}]*\})*\}|\\[A-Za-z]+|[^\s\\{}]))\s*('+)/g;
 const toMitex = (tex: string) =>
   tex
     .replace(TAG, "")
     .replace(ROW_GAP, "\\\\ ")
     .replace(BAR, (_, other?: string) => other ?? "\\mathord{|}")
+    .replace(PRIMED, "$2$1")
     .replace(/\{,\}/g, "\\mathord{,}")
     .trim();
 
