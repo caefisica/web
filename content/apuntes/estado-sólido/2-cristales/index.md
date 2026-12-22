@@ -292,8 +292,8 @@ También importa qué onda usas. Para una longitud de onda de 1 Å:
 
 Un electrón también es una onda. Según la ecuación (6), la red solo lo difracta
 si su $\mathbf{k}$ está en el borde de una zona de Brillouin. Lejos de los
-bordes, casi no nota los iones. El [capítulo
-siguiente]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}) parte de
+bordes, casi no nota los iones. El capítulo de
+[bandas]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}) parte de
 esa idea.
 
 ## En el libro

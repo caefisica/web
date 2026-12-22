@@ -260,8 +260,8 @@ encima es transparente.
 En el aluminio, tres electrones por átomo dan $\hbar\omega_p = 15.8$ eV. El
 valor medido está cerca de 15 eV. Todo el visible, entre 1.65 y 3.1 eV, queda
 muy por debajo: el aluminio es un buen espejo. La luz penetra solo $c/\omega_p =
-13$ nm. El metal real refleja un poco menos que la figura, unos puntos por
-debajo de 1, porque también tiene transiciones entre bandas cerca de 1.5 eV.
+13$ nm. El metal real refleja cerca del 92 % del visible, algo menos que la
+figura, porque también tiene transiciones entre bandas cerca de 1.5 eV.
 
 Con menos electrones, $\omega_p$ baja. El óxido de indio y estaño tiene unos
 $1.3\times 10^{21}$ electrones por cm³, y su $\omega_p$ cae en el infrarrojo, a
