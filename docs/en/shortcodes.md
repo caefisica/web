@@ -155,20 +155,4 @@ size of the page's text.
 | `alt`     | Alternative text: describes what the chart shows.  |
 | `caption` | Plain-text caption.                                |
 
-## `reel`
-
-A vertical video of the
-[animations collection](https://caefisica.github.io/animations/), with a link to
-it. It uses the light copy that the
-[animations](https://github.com/caefisica/animations) repository publishes, and
-the browser downloads it only when someone plays it.
-
-```markdown
-{{< reel slug="fermi" alt="Los estados electrónicos llenan una esfera" caption="La esfera de Fermi." >}}
-```
-
-| Parameter | Values                                                                     |
-| --------- | -------------------------------------------------------------------------- |
-| `slug`    | Name of the video in that repository's `site/public/media/`, no extension. |
-| `alt`     | Alternative text: describes what the video shows.                          |
-| `caption` | Plain-text caption.                                                        |
+| `caption` | Plain-text caption. |

@@ -5,6 +5,8 @@ needs:
     rows:
       - need: Preparar un curso
         menu: Plan de estudios
+      - need: Practicar con exámenes
+        menu: Exámenes
       - need: Repasar un tema
         menu: Apuntes
       - need: Ver una clase grabada

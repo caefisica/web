@@ -15,6 +15,7 @@ content/
 ├── apuntes/<tema>/                    apuntes por tema
 ├── blog/<NNN-nombre>/index.md         entradas del blog
 ├── unmsm/docentes/_index.md           lista de quienes dictan los sílabos
+├── unmsm/examenes/_index.md           lista de los cursos con exámenes
 ├── personas/_content.gotmpl           una página por persona de los registros
 ├── personas/<slug>/index.md           texto escrito sobre una persona
 ├── fisicos/_index.md                  el mapa de los físicos peruanos

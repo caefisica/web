@@ -10,7 +10,8 @@ math: true
 ---
 
 Transformaciones de Lorentz. Práctica del 23 de junio de 2020. El número entre
-paréntesis es el que lleva cada problema en el libro de texto.
+paréntesis es el que lleva cada problema en el _Curso de física moderna_ de
+Virgilio Acosta.
 
 En las soluciones, $S_2$ se mueve con velocidad $v$ en la dirección $+x_1$,
 $\beta=v/c$ y $\gamma=1/\sqrt{1-\beta^2}$.
@@ -224,8 +225,8 @@ $x_1$ a la velocidad de $c/2$. Determine la magnitud y dirección de la velocida
 de este electrón medida desde un sistema inercial que se mueve a la velocidad de
 $c/2$ como se ve en la figura 4-4.
 
-**Nota:** la figura 4-4 es del libro y no está en la hoja. La solución supone
-que el sistema se mueve en la dirección $+x_1$.
+**Nota:** la figura 4-4 es del libro y no está en la hoja. En ella, el sistema
+se mueve en la dirección $+x_1$.
 
 {{< details "Solución" >}}
 

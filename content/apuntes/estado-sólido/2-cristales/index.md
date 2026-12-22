@@ -54,8 +54,6 @@ La última columna supone esferas iguales que se tocan. El cobre, el aluminio y
 la plata tienen una red centrada en las caras. El sodio y el hierro, a
 temperatura ambiente, una centrada en el cuerpo.
 
-{{< reel slug="bravais" alt="Las 14 redes de Bravais, la red recíproca de una red centrada en las caras y los cristales de NaCl, silicio y magnesio." caption="De un punto y tres traslaciones a los cristales reales." >}}
-
 ### Una red con dos átomos por punto
 
 El silicio tiene una red centrada en las caras y una base de dos átomos, uno en
@@ -118,6 +116,22 @@ Brillouin**. En una dimensión, con átomos cada $a$, la red recíproca son los
 puntos $2\pi n/a$, y la zona va de $-\pi/a$ a $\pi/a$. En los capítulos que
 siguen, tanto los electrones como las vibraciones se describen dentro de ella.
 
+En tres dimensiones, la zona es un poliedro de volumen $(2\pi)^3/v$. El de una
+red centrada en las caras es un octaedro truncado, con seis caras cuadradas y
+ocho hexagonales:
+
+{{< svg src="zona.typ" alt="Octaedro truncado con seis caras cuadradas y ocho hexagonales. Están marcados el centro, gamma, y cuatro puntos de la superficie: L en el centro de un hexágono, X en el centro de un cuadrado, W en un vértice y K en la mitad de una arista entre dos hexágonos. Una línea los une en el orden L, gamma, X, W, K, gamma." caption="La primera zona de una red centrada en las caras. La línea es el camino que usan las figuras de bandas." >}}
+
+Los puntos con más simetría tienen nombre. En unidades de $2\pi/a$:
+
+| Punto    | Posición                                  | Dónde está                                 |
+| -------- | ----------------------------------------- | ------------------------------------------ |
+| $\Gamma$ | $(0, 0, 0)$                               | El centro                                  |
+| X        | $(0, 1, 0)$                               | El centro de un cuadrado                   |
+| L        | $(\frac{1}{2}, \frac{1}{2}, \frac{1}{2})$ | El centro de un hexágono                   |
+| W        | $(\frac{1}{2}, 1, 0)$                     | Un vértice                                 |
+| K        | $(\frac{3}{4}, \frac{3}{4}, 0)$           | La mitad de una arista entre dos hexágonos |
+
 ## La difracción
 
 Para ver los átomos necesitas una onda de longitud parecida a la distancia entre
@@ -151,21 +165,38 @@ Es el primer pico que aparece al medir polvo de silicio.
 ### La condición de Laue
 
 La ley de Bragg supone planos que reflejan. Puedes llegar a lo mismo sin esa
-idea. Una onda llega con vector $\mathbf{k}$ y sale con $\mathbf{k}'$. Las ondas
-que dispersan dos puntos de la red separados por $\mathbf{R}$ tienen una
-diferencia de fase $(\mathbf{k}' - \mathbf{k})\cdot\mathbf{R}$. Todas se suman
-si esa fase es un múltiplo de $2\pi$ para todo $\mathbf{R}$. Esa es la condición
-(2), así que
+idea. Una onda llega con vector $\mathbf{k}$ y sale con $\mathbf{k}'$. Cada
+volumen $d^3r$ del cristal dispersa en proporción a su densidad de electrones
+$\rho(\mathbf{r})$, con una fase que depende de su posición. Si la onda se
+dispersa una sola vez, la amplitud total es
+
+$$
+\mathcal{A}(\mathbf{K}) \propto \int\rho(\mathbf{r})\,e^{-i\mathbf{K}\cdot\mathbf{r}}\,d^3r, \qquad \mathbf{K} = \mathbf{k}' - \mathbf{k}.
+$$
+
+La densidad se repite con la red, así que $\rho(\mathbf{r}) =
+\sum_{\mathbf{G}}\rho_{\mathbf{G}}\,e^{i\mathbf{G}\cdot\mathbf{r}}$, y
+
+$$
+\mathcal{A}(\mathbf{K}) \propto \sum_{\mathbf{G}}\rho_{\mathbf{G}}\int e^{i(\mathbf{G} - \mathbf{K})\cdot\mathbf{r}}\,d^3r.
+$$
+
+En un cristal grande, cada integral es casi cero salvo que
 
 $$
 \mathbf{k}' - \mathbf{k} = \mathbf{G}. \tag{5}
 $$
 
-**Cada pico de difracción es un punto de la red recíproca.** La dispersión es
-elástica, $|\mathbf{k}'| = |\mathbf{k}|$. Si reemplazas $\mathbf{k}' =
-\mathbf{k} + \mathbf{G}$ y elevas al cuadrado, obtienes $2\mathbf{k}\cdot
-\mathbf{G} = -G^2$. Como $-\mathbf{G}$ también está en la red recíproca, puedes
-escribir
+**Cada pico de difracción es un punto de la red recíproca**, y su intensidad es
+proporcional a $|\rho_{\mathbf{G}}|^2$. Un experimento mide los módulos de los
+coeficientes de Fourier de la densidad, pero pierde sus fases. Por eso no basta
+con invertir la suma para obtener $\rho(\mathbf{r})$. Es el **problema de la
+fase**.
+
+La dispersión es elástica, $|\mathbf{k}'| = |\mathbf{k}|$. Si reemplazas
+$\mathbf{k}' = \mathbf{k} + \mathbf{G}$ y elevas al cuadrado, obtienes
+$2\mathbf{k}\cdot\mathbf{G} = -G^2$. Como $-\mathbf{G}$ también está en la red
+recíproca, puedes escribir
 
 $$
 \mathbf{k}\cdot\mathbf{G} = \frac{G^2}{2}. \tag{6}
@@ -177,24 +208,42 @@ una zona de Brillouin.
 
 ### El factor de estructura
 
-La red dice dónde puede haber picos. La base dice qué tan intensos son. Si los
-átomos de la base están en $\mathbf{r}_j$ y dispersan con amplitud $f_j$, la
-amplitud del pico es proporcional a
+La red dice dónde puede haber picos. La base dice qué tan intensos son. Escribe
+la densidad de la celda como una suma de átomos centrados en $\mathbf{r}_j$. La
+integral se separa en dos partes:
 
 $$
-S_{\mathbf{G}} = \sum_j f_j\, e^{-i\mathbf{G}\cdot\mathbf{r}_j}. \tag{7}
+\rho_{\mathbf{G}} = \frac{1}{v}\,S_{\mathbf{G}}, \qquad S_{\mathbf{G}} = \sum_j f_j(\mathbf{G})\,e^{-i\mathbf{G}\cdot\mathbf{r}_j}, \tag{7}
 $$
 
-En el silicio, los dos átomos de la base son iguales y
-
 $$
-S_{hkl} = f\left[1 + e^{-i\pi(h + k + l)/2}\right].
+f_j(\mathbf{G}) = \int\rho_j(\mathbf{r})\,e^{-i\mathbf{G}\cdot\mathbf{r}}\,d^3r.
 $$
 
-Para $(200)$ la suma $h + k + l$ es 2, la exponencial vale $-1$ y el pico
-desaparece. La red permite esa reflexión, pero los dos átomos la cancelan. Así
-se distingue la estructura del diamante de una red centrada en las caras con un
-solo átomo.
+$S_{\mathbf{G}}$ es el **factor de estructura** y depende de las posiciones.
+$f_j$ es el **factor de forma atómico** y depende de cada átomo. Con $G = 0$
+vale el número de electrones, y baja al crecer $G$, porque las ondas que salen
+de distintas partes del átomo se desfasan. Por eso los rayos X distinguen mal
+los átomos ligeros, como el hidrógeno.
+
+Tres ejemplos, con los índices del cubo:
+
+- **Red centrada en el cuerpo.** Trátala como un cubo con átomos en $(0, 0, 0)$
+  y $\frac{a}{2}(1, 1, 1)$. Resulta $S = f\left[1 + e^{-i\pi(h + k +
+  l)}\right]$, y desaparecen los picos con $h + k + l$ impar. En el CsCl los dos
+  átomos son distintos, y esos picos solo se debilitan.
+- **Red centrada en las caras.** Solo quedan los picos con $h$, $k$ y $l$ todos
+  pares o todos impares.
+- **Silicio.** La base añade a la condición anterior el factor
+
+  $$
+  S_{hkl} = f\left[1 + e^{-i\pi(h + k + l)/2}\right].
+  $$
+
+  Para $(200)$ la suma $h + k + l$ es 2, la exponencial vale $-1$ y el pico
+  desaparece. La red permite esa reflexión, pero los dos átomos la cancelan. Así
+  se distingue la estructura del diamante de una red centrada en las caras con
+  un solo átomo.
 
 ## Qué significa para los electrones
 
@@ -203,6 +252,12 @@ si su $\mathbf{k}$ está en el borde de una zona de Brillouin. Lejos de los
 bordes, casi no nota los iones. El [capítulo
 siguiente]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}) parte de
 esa idea.
+
+## En el libro
+
+Este capítulo sigue los capítulos 2 y 3 de Ibach y Lüth. El libro escribe
+$\mathbf{r}_n$ para los vectores de la red y $\mathbf{g}_i$ para los primitivos
+de la red recíproca.
 
 ## Para practicar
 

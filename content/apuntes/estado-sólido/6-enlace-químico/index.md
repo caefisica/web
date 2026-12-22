@@ -1,0 +1,358 @@
+---
+title: "Enlace químico"
+description:
+  "Qué mantiene unidos los átomos de un cristal: el enlace covalente, el iónico,
+  el metálico, el de van der Waals y el de hidrógeno, con su energía estimada."
+lead:
+  "Qué mantiene unidos los átomos de un cristal: el enlace covalente, el iónico,
+  el metálico, el de van der Waals y el de hidrógeno, con su energía estimada."
+date: 2026-12-22T00:00:00-05:00
+draft: false
+weight: 60
+types: ["física"]
+---
+
+Los capítulos anteriores tomaron el cristal como un hecho. Aquí verás por qué se
+forma. El capítulo va al final porque usa el [enlace
+fuerte]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía#enlace-fuerte" >}})
+y la energía de los [electrones
+libres]({{< relref "/apuntes/estado-sólido/1-electrones-libres" >}}).
+
+La **energía de cohesión** es la que hace falta para separar el cristal en
+partes aisladas y en reposo. Conviene decir siempre cuáles son esas partes:
+
+| Cristal  | Enlace           | Energía (eV) | Se separa en            |
+| -------- | ---------------- | ------------ | ----------------------- |
+| Diamante | Covalente        | 7.30         | Átomos, por átomo       |
+| Silicio  | Covalente        | 4.64         | Átomos, por átomo       |
+| NaCl     | Iónico           | 7.95         | Iones, por par          |
+| Sodio    | Metálico         | 1.11         | Átomos, por átomo       |
+| Argón    | De van der Waals | 0.08         | Átomos, por átomo       |
+| Hielo    | De hidrógeno     | 0.5          | Moléculas, por molécula |
+
+Todos los enlaces tienen el mismo origen: la fuerza de Coulomb y la mecánica
+cuántica de los electrones. Lo que cambia es dónde terminan los electrones.
+
+## El enlace covalente
+
+### La molécula más simple
+
+El ion $\text{H}_2^+$ tiene dos protones, A y B, separados una distancia $R$, y
+un electrón. Prueba una combinación de los estados $1s$ de cada átomo, $\psi =
+c_A\phi_A + c_B\phi_B$, y elige los coeficientes que minimizan la energía
+$\langle\psi|H|\psi\rangle/\langle\psi|\psi\rangle$. Obtienes
+
+$$
+\begin{aligned}
+(H_{AA} - E)\,c_A + (H_{AB} - ES)\,c_B &= 0,\\
+(H_{AB} - ES)\,c_A + (H_{BB} - E)\,c_B &= 0,
+\end{aligned}
+$$
+
+donde $H_{ij} = \langle\phi_i|H|\phi_j\rangle$ y $S =
+\langle\phi_A|\phi_B\rangle$ es el **traslape**. Los dos núcleos son iguales,
+así que $H_{AA} = H_{BB}$. El determinante se anula en
+
+$$
+E_\pm = \frac{H_{AA} \pm H_{AB}}{1 \pm S}, \qquad \psi_\pm \propto \phi_A \pm \phi_B. \tag{1}
+$$
+
+Como $H_{AB}$ es negativo, $\psi_+$ tiene la menor energía. Es el estado
+**enlazante**, y $\psi_-$ es el **antienlazante**. El primero acumula carga
+entre los núcleos. El segundo se anula en el plano medio.
+
+{{< svg src="molecula.typ" alt="Energía contra la distancia entre los dos protones. La curva del estado enlazante baja de cero, tiene un mínimo de menos 1.76 electronvoltios en 1.32 ángströms y vuelve a cero. La del antienlazante es siempre positiva y decreciente." caption="Energía de $\text{H}_2^+$ con los estados (1), incluida la repulsión de los protones. El cero es un átomo de hidrógeno y un protón lejano." >}}
+
+El mínimo está en $R = 1.32\ \text{Å}$, con una energía de enlace de 1.76 eV.
+Los valores exactos son 1.06 Å y 2.79 eV. La función de prueba es muy simple y,
+por el principio variacional, da una energía demasiado alta.
+
+La ecuación (1) contiene otro resultado. Por el denominador, $E_-$ sube más de
+lo que baja $E_+$. Si los dos estados están llenos, con cuatro electrones, la
+energía total aumenta. **Dos capas llenas que se traslapan se repelen**. Esta
+repulsión, consecuencia del principio de Pauli, frena el acercamiento de los
+átomos en todos los enlaces que siguen.
+
+### Cuatro enlaces por átomo
+
+El carbono aislado tiene la configuración $2s^2\,2p^2$, con solo dos electrones
+desapareados. En el diamante forma cuatro enlaces. Para eso, un electrón $2s$
+pasa a un estado $2p$ y los cuatro orbitales se combinan en **híbridos** $sp^3$:
+
+$$
+\begin{aligned}
+h_1 &= \tfrac{1}{2}(s + p_x + p_y + p_z),\\
+h_2 &= \tfrac{1}{2}(s + p_x - p_y - p_z),\\
+h_3 &= \tfrac{1}{2}(s - p_x + p_y - p_z),\\
+h_4 &= \tfrac{1}{2}(s - p_x - p_y + p_z).
+\end{aligned}
+$$
+
+Son ortogonales y apuntan a los vértices de un tetraedro. El ángulo entre dos de
+ellos cumple $\cos\theta = -\frac{1}{3}$, es decir, $\theta = 109.5^\circ$. La
+energía ganada con cuatro enlaces supera el costo de subir el electrón. Por eso
+el diamante, el silicio y el germanio son tan poco compactos: importa la
+dirección de los vecinos, no su número.
+
+En el cristal, cada par de híbridos que se miran forma un estado enlazante y uno
+antienlazante. Los ocho electrones de la celda llenan los cuatro enlazantes. Al
+ensancharse en bandas, dan la banda de valencia y la de conducción del silicio.
+
+El carbono también forma híbridos $sp^2$, a $120^\circ$ en un plano. Es el caso
+del grafito: enlaces fuertes dentro de cada capa y una unión débil entre capas.
+
+## Entre covalente e iónico
+
+Si los átomos son distintos, $H_{AA} \ne H_{BB}$. Llama $\Delta = (H_{AA} -
+H_{BB})/2$ a la mitad de la diferencia y desprecia $S$. Las energías son
+
+$$
+E_\pm = \frac{H_{AA} + H_{BB}}{2} \mp \sqrt{\Delta^2 + H_{AB}^2}. \tag{2}
+$$
+
+En el estado enlazante, las probabilidades de encontrar el electrón en B y en A
+difieren en
+
+$$
+|c_B|^2 - |c_A|^2 = \frac{\Delta}{\sqrt{\Delta^2 + H_{AB}^2}}. \tag{3}
+$$
+
+Con $\Delta = 0$ el enlace es covalente puro. Con $\Delta \gg |H_{AB}|$, el
+electrón pasa por completo al átomo B y el enlace es iónico. Los cristales
+reales ocupan todo el intervalo.
+
+La **electronegatividad** mide cuánto atrae un átomo los electrones de un
+enlace. En la escala de Pauling, el sodio tiene 0.9, el silicio 1.8, el carbono
+2.5 y el cloro 3.0. La diferencia es 0 en el silicio, 0.7 en el SiC y 2.1 en el
+NaCl.
+
+## El enlace iónico
+
+Quitar un electrón al sodio cuesta 5.14 eV, su **energía de ionización**. El
+cloro devuelve 3.61 eV al recibirlo, su **afinidad electrónica**. La
+transferencia cuesta 1.53 eV. La paga la atracción entre los iones, que en el
+cristal vale varias veces más.
+
+### La constante de Madelung
+
+Sea $R$ la distancia entre vecinos más cercanos, y $p_{ij}R$ la distancia entre
+los iones $i$ y $j$. La energía de Coulomb por par de iones es
+
+$$
+U_C = -\alpha\,\frac{e^2}{4\pi\varepsilon_0R}, \qquad \alpha = \sum_{j \ne i}\frac{\pm 1}{p_{ij}}, \tag{4}
+$$
+
+con signo positivo si $j$ tiene carga opuesta a la de $i$. El número $\alpha$ es
+la **constante de Madelung** y solo depende de la estructura:
+
+| Estructura | Vecinos | $\alpha$ |
+| ---------- | ------- | -------- |
+| CsCl       | 8       | 1.763    |
+| NaCl       | 6       | 1.748    |
+| ZnS        | 4       | 1.638    |
+
+En el NaCl, la suma empieza con 6 vecinos opuestos, 12 iguales y 8 opuestos:
+
+$$
+\alpha = 6 - \frac{12}{\sqrt{2}} + \frac{8}{\sqrt{3}} - \cdots = 6 - 8.49 + 4.62 - \cdots
+$$
+
+La serie es condicionalmente convergente: el resultado depende del orden en que
+la sumes. Hay que agrupar los iones en bloques casi neutros o usar el método de
+Ewald, que separa la suma en una parte rápida en el espacio real y otra en el
+recíproco.
+
+### La repulsión y la compresibilidad
+
+A distancias cortas, las capas llenas de los iones se repelen. Born representó
+esa repulsión con una potencia:
+
+$$
+U(R) = -\frac{\alpha e^2}{4\pi\varepsilon_0R} + \frac{C}{R^n}. \tag{5}
+$$
+
+En la distancia de equilibrio $R_0$, $U'(R_0) = 0$. Esa condición elimina $C$:
+
+$$
+U(R_0) = -\frac{\alpha e^2}{4\pi\varepsilon_0R_0}\left(1 - \frac{1}{n}\right). \tag{6}
+$$
+
+Falta $n$. La compresibilidad lo da, porque depende de la curvatura de $U$. En
+el NaCl, el volumen por par es $V = 2R^3$, y el módulo de compresión es
+
+$$
+K = V\frac{d^2U}{dV^2}\bigg|_{R_0} = \frac{U''(R_0)}{18R_0} = \frac{(n - 1)\,\alpha e^2}{4\pi\varepsilon_0\,18R_0^4}. \tag{7}
+$$
+
+**Ejemplo.** El NaCl tiene $R_0 = 2.82\ \text{Å}$ y $K = 24\ \text{GPa}$. Con
+$e^2/4\pi\varepsilon_0 = 14.40\ \text{eV·Å}$, la ecuación (7) da $K = (n -
+1)(3.54\ \text{GPa})$ y $n = 7.8$. Entonces
+
+$$
+U(R_0) = -(8.92\ \text{eV})\left(1 - \frac{1}{7.8}\right) = -7.78\ \text{eV}.
+$$
+
+El valor medido es $-7.95$ eV, una diferencia de 2 %. **Casi toda la energía del
+cristal es electrostática clásica**, y la repulsión solo resta una octava parte.
+
+{{< svg src="sal.typ" alt="Energía por par de iones contra la distancia entre vecinos. La atracción de Coulomb es negativa, la repulsión es positiva y crece muy rápido a distancias cortas. La suma tiene un mínimo de menos 7.8 electronvoltios en 2.82 ángströms." caption="La energía (5) del NaCl con $n = 7.8$. A trazos, sus dos términos." >}}
+
+Usar la energía para hallar $n$ es mucho menos preciso. Entre $n = 8$ y $n =
+12$, la ecuación (6) cambia solo un 5 %, así que un error pequeño en la energía
+cambia mucho el exponente.
+
+### Qué estructura elige
+
+A igual $R$, la estructura del CsCl tiene la mayor $\alpha$. Aun así, la mayoría
+de los haluros alcalinos prefiere la del NaCl. La razón es el tamaño. Si el
+catión es pequeño, los ocho aniones que lo rodean en el CsCl se tocan entre sí
+antes de tocarlo a él, y $R$ ya no puede bajar. Con esferas rígidas, eso ocurre
+si
+
+$$
+\frac{r_{\text{catión}}}{r_{\text{anión}}} < \sqrt{3} - 1 = 0.732.
+$$
+
+El límite inferior para seis vecinos es $\sqrt{2} - 1 = 0.414$. El cociente es
+0.56 en el NaCl y 0.92 en el CsCl, y cada uno tiene la estructura esperada. La
+regla es solo una guía: en el KF el cociente es cercano a 1, y su estructura es
+la del NaCl.
+
+## El enlace metálico
+
+En un metal, los estados de valencia se extienden sobre muchos átomos. El enlace
+no tiene dirección, y los iones se acomodan de forma compacta.
+
+Puedes estimar el tamaño de un metal simple con un electrón por átomo. Asigna a
+cada ion una esfera de radio $r_s$ con un electrón repartido de forma uniforme.
+La esfera es neutra, así que no interactúa con las demás. En rydbergs
+($13.6\ \text{eV}$) y con $r_s$ en radios de Bohr, la energía por electrón es
+
+$$
+E(r_s) = \frac{2.21}{r_s^2} - \frac{0.92}{r_s} - \frac{1.80}{r_s} + \frac{3r_c^2}{r_s^3}. \tag{8}
+$$
+
+Los términos son, en orden:
+
+- **La energía cinética**, $\frac{3}{5}E_F$.
+- **El intercambio.** Los electrones de igual espín se evitan y se repelen
+  menos.
+- **La energía electrostática** de la esfera: la atracción del ion, $-3/r_s$,
+  más la repulsión de la carga uniforme, $+1.2/r_s$.
+- **El núcleo del ion.** Los electrones internos excluyen a los de valencia de
+  una esfera de radio $r_c$, y allí se pierde la atracción.
+
+Sin el último término, el mínimo está en $r_s = 1.6$ para todos los metales. Los
+alcalinos tienen valores entre 3.2 y 5.6. Con $r_c = 1.67$, que corresponde al
+sodio, el mínimo pasa a $r_s = 3.96$, y el valor medido es 3.93. **El tamaño del
+ion fija el tamaño del metal.**
+
+{{< svg src="sodio.typ" alt="Energía por electrón contra r_s. La curva sin el núcleo del ion tiene un mínimo profundo en 1.6. La curva del sodio tiene un mínimo menos profundo en 3.96, junto a una línea vertical que marca el valor medido, 3.93." caption="La energía (8) del sodio y, a trazos, sin el término del ion. La línea vertical marca el $r_s$ medido." >}}
+
+La energía en el mínimo es $-5.6$ eV. La medida es $-(5.14 + 1.11) = -6.25$ eV:
+la ionización más la cohesión. Falta sobre todo la **correlación**, que también
+aleja a los electrones de espín opuesto. La cohesión, 1.11 eV, es una diferencia
+pequeña entre números grandes. Por eso es tan difícil de calcular.
+
+En los metales de transición hay además una banda $d$ llena en parte. Sus
+electrones ocupan primero los estados enlazantes, y la cohesión es mucho mayor:
+8.9 eV por átomo en el tungsteno.
+
+## El enlace de van der Waals
+
+Los átomos de argón tienen capas llenas y son neutros. Aun así se atraen, porque
+sus electrones fluctúan incluso en el estado fundamental.
+
+Representa cada átomo con un oscilador de frecuencia $\omega_0$ y
+polarizabilidad $a$, definida por $p = 4\pi\varepsilon_0\,a\,E$. Los dipolos
+paralelos a la línea que une los átomos se acoplan con energía
+$-2p_1p_2/(4\pi\varepsilon_0R^3)$. Los modos normales son la suma y la
+diferencia de los dos dipolos, con frecuencias
+
+$$
+\omega_\pm = \omega_0\sqrt{1 \mp \frac{2a}{R^3}}.
+$$
+
+La energía de punto cero cambia en
+
+$$
+\Delta U = \frac{\hbar}{2}(\omega_+ + \omega_- - 2\omega_0) \simeq -\frac{\hbar\omega_0\,a^2}{2R^6}. \tag{9}
+$$
+
+Los términos de primer orden se cancelan y queda una atracción que decae como
+$R^{-6}$. Es un efecto cuántico: con $\hbar = 0$ desaparece. En tres dimensiones
+solo cambia el factor numérico.
+
+La repulsión entre capas llenas se suele representar con $R^{-12}$, por
+comodidad. La suma es el **potencial de Lennard-Jones**:
+
+$$
+u(R) = 4\varepsilon\left[\left(\frac{\sigma}{R}\right)^{12} - \left(\frac{\sigma}{R}\right)^6\right]. \tag{10}
+$$
+
+En un cristal centrado en las caras, suma sobre todos los átomos. Con $R$ como
+distancia entre vecinos, la energía por átomo es
+
+$$
+U(R) = 2\varepsilon\left[12.13\left(\frac{\sigma}{R}\right)^{12} - 14.45\left(\frac{\sigma}{R}\right)^6\right].
+$$
+
+Los 12 vecinos más cercanos aportan casi todo el primer término. El mínimo está
+en $R_0 = 1.09\,\sigma$, con $U = -8.6\,\varepsilon$.
+
+**Ejemplo.** Para el argón, medido como gas, $\varepsilon = 0.0104$ eV y
+$\sigma = 3.40\ \text{Å}$. El cristal debería tener $R_0 = 3.71\ \text{Å}$ y una
+cohesión de 0.089 eV. Los valores medidos son 3.76 Å y 0.080 eV. Buena parte de
+la diferencia viene de la energía de punto cero de los átomos, que aquí se
+ignoró.
+
+## El enlace de hidrógeno
+
+Cuando el hidrógeno se une a un átomo muy electronegativo, como el oxígeno, su
+electrón se desplaza hacia él. El protón queda casi descubierto y atrae a un
+segundo átomo negativo. Es tan pequeño que no hay lugar para un tercero, así que
+el enlace une siempre dos átomos. Su energía es del orden de 0.1 eV.
+
+En el hielo, cada oxígeno tiene cuatro oxígenos vecinos en un tetraedro, con un
+protón en cada enlace. El protón está más cerca de uno de los dos extremos. Cada
+oxígeno debe tener dos protones cerca y dos lejos, pero hay muchas maneras de
+cumplirlo.
+
+Cuenta esas maneras para $N$ moléculas. Hay $2N$ enlaces y $2^{2N}$
+configuraciones. De las 16 que rodean a un oxígeno, solo 6 cumplen la regla. Si
+tratas los oxígenos como independientes,
+
+$$
+W \simeq 2^{2N}\left(\frac{6}{16}\right)^N = \left(\frac{3}{2}\right)^N, \qquad S = Nk_B\ln\frac{3}{2}. \tag{11}
+$$
+
+Son 3.37 J/(mol·K). El hielo conserva esa entropía cerca del cero absoluto, y el
+valor medido es 3.4 J/(mol·K).
+
+## En el libro
+
+Este capítulo sigue el capítulo 1 de Ibach y Lüth y la sección 2.5. La
+estimación del módulo de compresión y la entropía del hielo responden a sus
+problemas 1.2 y 1.6. El libro da 3.71 eV para la afinidad del cloro, y aquí se
+usa el valor aceptado, 3.61 eV. La estimación del metal y la del argón no están
+en el libro. Están en los capítulos 19 y 20 de Ashcroft y Mermin.
+
+## Para practicar
+
+Estos problemas de prácticas del curso tienen solución:
+
+- [Problema 2 de la práctica dirigida
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-2" >}}):
+  los cocientes de radios para cuatro, seis y ocho vecinos.
+- [Problema 3 de la práctica dirigida
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-3" >}}):
+  la constante de Madelung de una cadena.
+- [Problema 4 de la práctica dirigida
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-4" >}}):
+  la convergencia de la suma en dos dimensiones.
+- [Problema 5 de la práctica dirigida
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-5" >}}):
+  la energía de tres cristales iónicos, ecuación (6).
+- [Problema 8 de la práctica dirigida
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-8" >}}):
+  el mínimo del potencial (10).

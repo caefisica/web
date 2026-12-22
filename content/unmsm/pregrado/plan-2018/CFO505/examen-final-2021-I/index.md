@@ -16,6 +16,26 @@ Examen del 7 de septiembre de 2021. Duración: 3 horas.
 
 (3 puntos) Describa el espectro de rayos X blandos (generación y aplicaciones).
 
+{{< details "Solución" >}}
+**Espectro.** Los rayos X blandos son los de menor energía, desde unos
+$100\ \text{eV}$ hasta unos pocos keV. Con $\lambda = hc/E$, eso corresponde a
+longitudes de onda de unos $10\ \text{nm}$ a unas décimas de nanómetro. La
+materia los absorbe con facilidad, incluso el aire, así que suelen usarse en
+vacío.
+
+**Generación.** En un tubo con voltaje bajo, el frenado de los electrones en el
+blanco da un espectro continuo. Su longitud de onda mínima es $\lambda_{\min} =
+hc/(eV)$, y con un voltaje menor el espectro se desplaza hacia longitudes de
+onda mayores. Los elementos ligeros también emiten líneas características en
+este rango, como la línea K del carbono, cerca de $280\ \text{eV}$. Otras
+fuentes son la radiación de sincrotrón y los plasmas calientes, como la corona
+solar.
+
+**Aplicaciones.** Microscopía de células, porque entre $284$ y $543\ \text{eV}$
+el carbono absorbe mucho más que el agua. Espectroscopía de fotoelectrones y de
+absorción, para estudiar la composición de superficies. Astronomía de rayos X.
+{{< /details >}}
+
 ## Problema 2
 
 (3 puntos) Describa el espectro de rayos X característicos (generación y

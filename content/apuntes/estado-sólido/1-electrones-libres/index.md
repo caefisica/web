@@ -28,8 +28,6 @@ Drude trató esos electrones como un gas clásico. Su modelo tiene tres reglas:
 3. **Un choque borra la memoria.** El electrón sale en una dirección al azar,
    con la rapidez que corresponde a la temperatura del lugar.
 
-{{< reel slug="electron-gas" alt="Electrones que se mueven en zigzag dentro de un cristal de cobre y, después, la esfera de estados que llenan según Sommerfeld." caption="El gas de electrones, según Drude y según Sommerfeld." >}}
-
 ### Cuántos electrones hay
 
 Si cada átomo aporta $Z$ electrones, la densidad de electrones es
@@ -182,8 +180,6 @@ El modelo funciona bien en los alcalinos y regular en los metales nobles. En el
 berilio, el magnesio y el aluminio falla hasta el signo, como si la corriente la
 llevaran cargas positivas.
 
-{{< reel slug="hall" alt="Electrones que cruzan una placa y se desvían hacia un borde cuando aparece un campo magnético, y una comparación del coeficiente de Hall de varios metales." caption="El efecto Hall y los metales en los que el signo sale al revés." >}}
-
 ## El calor
 
 Un metal conduce bien el calor y la electricidad. En 1853, Wiedemann y Franz
@@ -227,20 +223,73 @@ esta fórmula y las que siguen. En el cobre, los electrones de la superficie
 tienen una energía $E_F = 7.0\ \text{eV}$ y una velocidad $v_F = \hbar k_F/m =
 1.57\times 10^6\ \text{m/s}$, aun a temperatura cero.
 
-{{< reel slug="fermi" alt="Los estados electrónicos se llenan uno a uno hasta formar una esfera. Al subir la temperatura solo cambian los que están cerca de la superficie." caption="La esfera de Fermi. El calor solo mueve los electrones de la superficie." >}}
+Estos son los valores de otros metales (Ibach y Lüth, tabla 6.1). La temperatura
+de Fermi es $T_F = E_F/k_B$:
 
-**El calor específico baja.** Para absorber energía, un electrón necesita un
-estado vacío cercano. Solo lo tienen los que están a unos $k_BT$ de la
-superficie de la esfera. Son una fracción de orden $T/T_F$, y en el cobre $T_F =
-E_F/k_B$ es de unos 80 000 K. El calor específico por volumen es
+| Metal    | $E_F$ (eV) | $T_F$ ($10^4$ K) | $v_F$ ($10^6$ m/s) |
+| -------- | ---------- | ---------------- | ------------------ |
+| Sodio    | 3.14       | 3.64             | 1.05               |
+| Litio    | 4.70       | 5.45             | 1.29               |
+| Plata    | 5.50       | 6.38             | 1.39               |
+| Cobre    | 7.03       | 8.16             | 1.57               |
+| Aluminio | 11.65      | 13.52            | 2.03               |
+
+### El calor específico
+
+A una temperatura $T$, la probabilidad de que un estado de energía $E$ esté
+ocupado es la distribución de Fermi,
 
 $$
-c_v = \frac{\pi^2}{2}\,\frac{T}{T_F}\,nk_B.
+f(E) = \frac{1}{e^{(E - \mu)/k_BT} + 1},
 $$
+
+donde $\mu$ es el potencial químico, casi igual a $E_F$ si $T \ll T_F$. El otro
+dato es la densidad de estados por volumen, con los dos espines:
+
+$$
+g(E) = \frac{1}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{E}, \qquad g(E_F) = \frac{3n}{2E_F}. \tag{6}
+$$
+
+Para absorber energía, un electrón necesita un estado vacío cercano. Solo lo
+tienen los que están a unos $k_BT$ de la superficie de la esfera, unos
+$g(E_F)\,k_BT$ por volumen, y cada uno gana cerca de $k_BT$. La energía crece
+como $g(E_F)(k_BT)^2$. El desarrollo de Sommerfeld da el coeficiente exacto:
+
+$$
+c_v = \frac{\pi^2}{3}\,k_B^2\,T\,g(E_F) = \frac{\pi^2}{2}\,\frac{T}{T_F}\,nk_B. \tag{7}
+$$
+
+El calor específico es lineal en $T$ y se escribe $C = \gamma T$ por mol.
+Compara el $\gamma$ medido con el de los electrones libres (Ibach y Lüth, tabla
+6.2):
+
+| Metal    | $\gamma$ medido ($10^{-3}\ \text{J mol}^{-1}\,\text{K}^{-2}$) | Medido / libre |
+| -------- | ------------------------------------------------------------- | -------------- |
+| Plata    | 0.66                                                          | 1.02           |
+| Potasio  | 2.0                                                           | 1.1            |
+| Cobre    | 0.69                                                          | 1.37           |
+| Sodio    | 1.7                                                           | 1.5            |
+| Aluminio | 1.35                                                          | 1.6            |
+| Hierro   | 4.98                                                          | 10.0           |
+| Níquel   | 7.02                                                          | 15.3           |
+
+En los metales simples, el orden de magnitud es correcto. En el hierro y el
+níquel falla, y la razón está en sus electrones $d$. La verás con las [bandas de
+energía]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}).
+
+### El transporte
 
 **La ley de Ohm no cambia.** El campo empuja todos los electrones por igual y la
-esfera completa se desplaza $-e\tau\mathbf{E}/\hbar$. La velocidad media sigue
-siendo la de la ecuación (2), así que las ecuaciones (3) y (4) se mantienen.
+esfera completa se desplaza $\delta\mathbf{k} = -e\tau\mathbf{E}/\hbar$. La
+velocidad media sigue siendo la de la ecuación (2), así que las ecuaciones (3) y
+(4) se mantienen.
+
+{{< svg src="esfera.typ" alt="Dos círculos del mismo radio en el plano kx, ky. El de trazos está centrado en el origen. El otro, sombreado, está desplazado hacia la derecha una distancia delta k, en sentido contrario al campo eléctrico." caption="La esfera de Fermi sin campo (a trazos) y con campo. El desplazamiento está muy exagerado." >}}
+
+En el cable de cobre de antes, $\delta k = 6.4\ \text{m}^{-1}$ y $k_F =
+1.36\times 10^{10}\ \text{m}^{-1}$. La esfera se desplaza menos de una
+milmillonésima de su radio. Los estados del interior siguen ocupados. Solo
+cambia la ocupación cerca de la superficie, y de ahí sale toda la corriente.
 
 **El número de Lorenz mejora.** Si usas $v_F$ y el nuevo $c_v$, obtienes
 
@@ -273,7 +322,15 @@ están ordenados: forman un
 [cristal]({{< relref "/apuntes/estado-sólido/2-cristales" >}}). Ese orden
 responde las tres primeras preguntas. La última necesita también las
 [vibraciones de la
-red]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
+red]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}) y se
+responde en el capítulo de
+[transporte]({{< relref "/apuntes/estado-sólido/5-transporte" >}}).
+
+## En el libro
+
+La corrección de Sommerfeld sigue las secciones 6.1 a 6.4 de Ibach y Lüth, y el
+efecto Hall, su panel XIV. El libro casi no trata el modelo de Drude; esa parte
+sigue el capítulo 1 de Ashcroft y Mermin.
 
 ## Para practicar
 

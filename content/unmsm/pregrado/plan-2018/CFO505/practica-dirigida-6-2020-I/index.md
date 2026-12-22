@@ -10,7 +10,8 @@ math: true
 ---
 
 Efectos fotoeléctrico, Compton y rayos X. Práctica del 24 de julio de 2020. El
-número entre paréntesis es el que lleva cada problema en el libro de texto.
+número entre paréntesis es el que lleva cada problema en el _Curso de física
+moderna_ de Virgilio Acosta.
 
 En las soluciones se usa $hc=12398$ eV·Å.
 
@@ -145,7 +146,24 @@ Es casi la décima parte de la energía en reposo del electrón.
 **(8-4)** De la figura 8-2(a), determine el potencial acelerador para una curva
 que termina en el punto $c$.
 
-**Nota:** la figura 8-2(a) es del libro y no está en la hoja.
+**Nota:** la figura 8-2(a) es del libro y no está en la hoja. Muestra la
+intensidad de los rayos X de un blanco de plata contra la longitud de onda, para
+varios voltajes. En ella, la curva que termina en el punto $c$ se corta cerca de
+0,60 Å.
+
+{{< details "Solución" >}}
+
+La longitud de onda mínima corresponde a un electrón que entrega toda su energía
+a un solo fotón, $eV=hc/\lambda_\text{mín}$:
+
+$$
+V = \frac{hc}{e\lambda_\text{mín}} = \frac{12398\ \text{V·Å}}{0{,}60\ \text{Å}} \approx 2{,}1\times10^{4}\ \text{V}
+$$
+
+El potencial acelerador es de unos 21 kV. El valor es aproximado porque
+$\lambda_\text{mín}$ se lee en la gráfica.
+
+{{< /details >}}
 
 ## Problema 9
 

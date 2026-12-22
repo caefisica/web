@@ -19,13 +19,12 @@ date: 2022-11-11T16:00:00
 El curso estudia la estructura y las propiedades físicas de los sólidos
 cristalinos. Los [apuntes de estado
 sólido]({{< relref "/apuntes/estado-sólido" >}}) tratan los electrones libres,
-los cristales, las bandas de energía y las vibraciones de la red.
+los cristales, las bandas de energía, las vibraciones de la red, el transporte y
+el enlace químico.
 
 ### Libros
 
-| Nombre                                     | Autor          | Editorial | Año  |
-| ------------------------------------------ | -------------- | --------- | ---- |
-| Introducción a la Física del Estado Sólido | Charles Kittel | Reverté   | 1995 |
+{{< resource-table resource="books.yaml" type="book" >}}
 
 ### Listas de reproducción
 

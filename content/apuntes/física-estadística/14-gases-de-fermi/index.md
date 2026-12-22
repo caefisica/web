@@ -417,8 +417,6 @@ décimas de electronvoltio. Los electrones del interior de la esfera de Fermi
 casi no sienten la temperatura. Para cambiar de estado necesitan uno vacío, y
 los que tienen cerca están ocupados.
 
-{{< reel slug="fermi" alt="Los estados electrónicos se llenan uno a uno hasta formar una esfera. Al subir la temperatura solo cambian los que están cerca de la superficie." caption="La esfera de Fermi se llena y luego se calienta. Esta animación no está en las notas originales." >}}
-
 Para calcular cualquier cantidad, basta con incluir $\bar{n}(\epsilon)$ en la
 integral:
 
