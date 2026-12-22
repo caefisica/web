@@ -1,0 +1,25 @@
+{{- /*
+The past exams of a course, in reading order. Context: the course page.
+Returns a slice of dicts: semester and exams (pages), newest semester first. In a semester the midterm and the final go before the practices, and a number sorts as a number: practice 2 before practice 10.
+*/ -}}
+{{- $ordinals := dict "primera" "1" "segunda" "2" "tercera" "3" "cuarta" "4" -}}
+{{- $semesters := slice -}}
+{{- range (where .Pages "Layout" "exam").GroupByParam "semester" "desc" -}}
+	{{- $entries := slice -}}
+	{{- range .Pages -}}
+		{{- $name := lower .Params.exam -}}
+		{{- range $word, $digit := $ordinals -}}
+			{{- if hasPrefix $name $word }}{{ $name = printf "%s %s" (strings.TrimPrefix (printf "%s " $word) $name) $digit }}{{ end -}}
+		{{- end -}}
+		{{- $rank := 5 -}}
+		{{- range $i, $kind := slice "examen parcial" "examen final" "examen" "práctica calificada" -}}
+			{{- if and (eq $rank 5) (hasPrefix $name $kind) }}{{ $rank = $i }}{{ end -}}
+		{{- end -}}
+		{{- $name = replaceRE `\b(\d)\b` "0$1" $name -}}
+		{{- $entries = $entries | append (dict "key" (printf "%d %s" $rank $name) "page" .) -}}
+	{{- end -}}
+	{{- $exams := slice -}}
+	{{- range sort $entries "key" }}{{ $exams = $exams | append .page }}{{ end -}}
+	{{- $semesters = $semesters | append (dict "semester" .Key "exams" $exams) -}}
+{{- end -}}
+{{- return $semesters -}}

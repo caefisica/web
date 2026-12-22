@@ -255,7 +255,9 @@ esa idea.
 
 ## En el libro
 
-Este capítulo sigue los capítulos 2 y 3 de Ibach y Lüth. El libro escribe
+Este capítulo sigue las secciones 2.1 y 2.5 y el capítulo 3 de Ibach y Lüth. La
+simetría, en las secciones 2.2 a 2.4, tiene su [propio
+capítulo]({{< relref "/apuntes/estado-sólido/7-simetría" >}}). El libro escribe
 $\mathbf{r}_n$ para los vectores de la red y $\mathbf{g}_i$ para los primitivos
 de la red recíproca.
 

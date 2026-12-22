@@ -11,6 +11,7 @@ id: "CFE903A"
 credits: 4
 prerequisites: ["Física Matemática III"]
 semester: 9
+notes: ["/apuntes/relatividad-general"]
 pdf: false
 weight: 903
 ---

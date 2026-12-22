@@ -9,6 +9,7 @@ id: "CFO503"
 credits: 4
 prerequisites: ["Mecánica Clásica I"]
 semester: 5
+notes: ["/apuntes/mecánica-clásica", "/apuntes/mecánica-analítica"]
 contributors: ["alvaro-siesquen", "sergio-cordero"]
 pdf: false
 weight: 503
@@ -41,10 +42,6 @@ clásica, que usarás en mecánica cuántica y física teórica avanzada.
 ## Notas de clase
 
 {{< resource-table resource="books-notes.yaml" type="book" >}}
-
-Las notas de mecánica clásica de Gabriel Teixeira Landi están [en
-español]({{< relref "/apuntes/mecánica-analítica" >}}). Empiezan por el
-principio de mínima acción.
 
 ## Listas de reproducción
 

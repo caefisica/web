@@ -33,6 +33,7 @@ Front matter fields the templates use:
 | `credits`       | Credits, in the information box.                                                                  |
 | `prerequisites` | List of texts; joined with " y " in the information box.                                          |
 | `semester`      | Term number. The side menu groups courses by this value.                                          |
+| `notes`         | Paths under `/apuntes/`: a subject or one chapter. See below.                                     |
 | `contributors`  | Slugs of people. See [people](contenido.md#people).                                               |
 | `working`       | With `true`, shows the notice "Estamos trabajando en este curso".                                 |
 | `organization`  | Id of an organization under `/organizaciones/`; the guide links it and that page lists the guide. |
@@ -46,6 +47,10 @@ appears on the pages of `content/unmsm/` that have an `id`:
 "Profesores" row gathers the `professor` of the guide's syllabi, without
 repeats. The "Sílabos" row links, newest term first, each syllabus that has a
 `silabo*.pdf`. A row without data is not drawn.
+
+`notes` joins the course, its exams and its notes. The guide and each exam link
+those notes in the "Apuntes" row, and the notes link the course's exams. Write
+the path only in the guide. A path that does not exist stops the build.
 
 The body is Markdown. Books and playlists are inserted with the `resource-table`
 shortcode:
@@ -195,7 +200,9 @@ layout: "exam"
 `author` is the slug of the lecturer who set it. Do not use `professor`: that
 field marks a syllabus. `original` links the file it was transcribed from. The
 course guide lists its exams by term, newest first, and `/unmsm/examenes/` lists
-the courses that have any.
+the courses that have any. In a term the midterm and the final go first, then
+the practices by number. The "Anterior" and "Siguiente" links of an exam follow
+that order.
 
 - Publish only the blank paper. An exam solved by a student, or one with a name
   or a grade, is not published.

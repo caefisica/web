@@ -1,5 +1,5 @@
 {{- /*
-The facts of a course: code, credits, prerequisites, who taught it and its syllabi. Context: the course page.
+The facts of a course: code, credits, prerequisites, who taught it, its syllabi and its notes. Context: the course page.
 Professors and syllabi come from the course's offerings, newest semester first.
 */ -}}
 {{- $professors := slice -}}
@@ -49,5 +49,6 @@ Professors and syllabi come from the course's offerings, newest semester first.
 				</dd>
 			</div>
 		{{- end }}
+		{{- partial "docs/notes-row.html" . }}
 	</dl>
 </section>

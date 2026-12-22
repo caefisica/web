@@ -11,4 +11,5 @@
 {{- end }}
 {{- if .IsSection }}{{ partial "docs/exams.html" . }}{{ end }}
 <div class="markdown">{{ .Content }}</div>
+{{- partial "docs/practice.html" . }}
 {{- if .IsSection }}{{ partial "docs/section-index.html" . }}{{ end -}}

@@ -10,6 +10,7 @@ id: "CFO603"
 credits: 5
 prerequisites: ["Física Moderna I", "Álgebra Lineal"]
 semester: 6
+notes: ["/apuntes/cuántica"]
 contributors: ["david-duran", "richard-avalos"]
 pdf: false
 draft: false

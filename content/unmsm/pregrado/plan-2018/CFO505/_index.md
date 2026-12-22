@@ -10,6 +10,7 @@ id: "CFO505"
 credits: 4
 prerequisites: ["Electricidad y Magnetismo"]
 semester: 5
+notes: ["/apuntes/física-moderna", "/apuntes/relatividad-especial"]
 contributors: ["sergio-cordero", "alvaro-siesquen"]
 pdf: false
 draft: false

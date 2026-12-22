@@ -9,6 +9,7 @@ id: "CFO604"
 credits: 4
 prerequisites: ["Cálculo III", "Física Molecular"]
 semester: 6
+notes: ["/apuntes/termodinámica"]
 contributors: ["david-duran"]
 pdf: false
 draft: false
