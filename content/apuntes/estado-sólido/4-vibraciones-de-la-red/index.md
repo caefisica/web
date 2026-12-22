@@ -139,6 +139,90 @@ longitud de onda de 1.8 Å, parecida a la distancia entre átomos. Un fotón de
 rayos X con esa longitud de onda tiene unos 7 keV, y el cambio de energía es
 mucho más difícil de medir.
 
+### La dispersión Raman
+
+La luz visible también puede crear o absorber un fonón. Su vector de onda es
+unas mil veces menor que la zona de Brillouin, así que solo participan fonones
+con $\mathbf{q} \approx 0$. Los ópticos son los que cambian de forma apreciable
+la frecuencia de la luz.
+
+Puedes entenderlo de forma clásica. La luz, de frecuencia $\omega_0$, induce una
+polarización $P = \varepsilon_0\chi E$. Si un fonón de frecuencia $\omega$
+modifica la susceptibilidad, $\chi = \chi_0 + \chi_1\cos\omega t$, y
+
+$$
+P = \varepsilon_0E_0\left\{\chi_0\cos\omega_0t + \frac{\chi_1}{2}\left[\cos(\omega_0 - \omega)t + \cos(\omega_0 + \omega)t\right]\right\}. \tag{7}
+$$
+
+La luz dispersada contiene $\omega_0$ y dos frecuencias más. En la línea
+**Stokes**, $\omega_0 - \omega$, la luz crea un fonón. En la **anti-Stokes**,
+$\omega_0 + \omega$, absorbe uno que ya existía. La primera es proporcional a
+$\bar{n} + 1$ y la segunda a $\bar{n}$, y el cociente es
+$\bar{n}/(\bar{n} + 1) = e^{-\hbar\omega/k_BT}$, salvo un factor cercano a 1.
+Comparar las dos líneas mide la temperatura del cristal.
+
+{{< svg src="raman.typ" alt="Espectro Raman calculado del silicio. A 521 centímetros a la menos uno por debajo de la frecuencia del láser hay una línea alta, Stokes. A la misma distancia por encima hay una línea diez veces más baja, anti-Stokes." caption="Las dos líneas Raman del silicio a 300 K, calculadas para un láser de 532 nm. Están dibujadas más anchas que las reales." >}}
+
+Un modo aparece en el espectro Raman si cambia la susceptibilidad, y absorbe luz
+infrarroja si crea un momento dipolar. En un cristal con centro de inversión,
+ningún modo hace las dos cosas. El modo óptico del silicio se ve en Raman y no
+absorbe infrarrojo. En el NaCl pasa lo contrario.
+
+## Las ondas largas y la elasticidad
+
+Si la longitud de onda es mucho mayor que la distancia entre átomos, el cristal
+se comporta como un medio continuo. Su deformación se describe con las derivadas
+del desplazamiento:
+
+$$
+\varepsilon_{xx} = \frac{\partial u_x}{\partial x}, \qquad \varepsilon_{xy} = \frac{1}{2}\left(\frac{\partial u_x}{\partial y} + \frac{\partial u_y}{\partial x}\right),
+$$
+
+y lo mismo para los otros ejes. La ley de Hooke dice que cada componente de la
+tensión es una combinación lineal de las seis deformaciones. En un cristal
+cúbico, la [simetría]({{< relref "/apuntes/estado-sólido/7-simetría" >}}) deja
+solo tres constantes:
+
+$$
+\begin{aligned}
+\sigma_{xx} &= c_{11}\varepsilon_{xx} + c_{12}(\varepsilon_{yy} + \varepsilon_{zz}), \\
+\sigma_{xy} &= 2c_{44}\varepsilon_{xy}.
+\end{aligned} \tag{8}
+$$
+
+$c_{11}$ mide la resistencia a estirar el cubo y $c_{44}$, a inclinarlo. La
+ecuación de movimiento de un medio de densidad $\rho$ es $\rho\ddot{u}_i =
+\sum_j\partial\sigma_{ij}/\partial x_j$. Para una onda en la dirección $[100]$
+da
+
+$$
+v_L = \sqrt{\frac{c_{11}}{\rho}}, \qquad v_T = \sqrt{\frac{c_{44}}{\rho}}, \tag{9}
+$$
+
+una velocidad para la onda longitudinal y otra para las dos transversales. En la
+dirección $[110]$ son tres distintas:
+
+$$
+v_L = \sqrt{\frac{c_{11} + c_{12} + 2c_{44}}{2\rho}}, \qquad v_{T1} = \sqrt{\frac{c_{44}}{\rho}}, \qquad v_{T2} = \sqrt{\frac{c_{11} - c_{12}}{2\rho}}. \tag{10}
+$$
+
+Las velocidades son iguales en todas las direcciones solo si $2c_{44} = c_{11} -
+c_{12}$. La última columna mide cuánto se aparta cada cristal de esa condición
+(Ibach y Lüth, tabla 4.1):
+
+| Cristal   | $c_{11}$ (GPa) | $c_{44}$ (GPa) | $c_{12}$ (GPa) | $2c_{44}/(c_{11} - c_{12})$ |
+| --------- | -------------- | -------------- | -------------- | --------------------------- |
+| Cobre     | 168            | 75.4           | 121            | 3.2                         |
+| Aluminio  | 112            | 28             | 66             | 1.2                         |
+| Wolframio | 501            | 151            | 205            | 1.0                         |
+| Silicio   | 165.7          | 79.6           | 63.9           | 1.56                        |
+| NaCl      | 48.7           | 12.6           | 12.4           | 0.69                        |
+
+{{< svg src="sonido.typ" alt="Velocidad del sonido en el cobre según la dirección, en una cara del cubo. La curva exterior, casi longitudinal, va de 4.3 a 5.0 kilómetros por segundo. Una circunferencia marca 2.9. La tercera curva coincide con ella en los ejes y baja a 1.6 en las diagonales." caption="Velocidad del sonido en el cobre, en km/s, para cada dirección dentro de una cara del cubo. En la dirección $[110]$, una de las ondas transversales es casi dos veces más lenta que la otra." >}}
+
+Un sólido real suele estar hecho de muchos granos orientados al azar, y por eso
+parece igual en todas las direcciones.
+
 ## El calor específico
 
 En la física clásica, cada átomo oscila en tres direcciones y tiene una energía
@@ -173,13 +257,13 @@ por volumen, uno por celda, el radio de la esfera es $q_D = (6\pi^2n)^{1/3}$. La
 frecuencia máxima define la **temperatura de Debye**:
 
 $$
-k_B\Theta_D = \hbar v_s q_D. \tag{7}
+k_B\Theta_D = \hbar v_s q_D. \tag{11}
 $$
 
 Reemplaza $g(\omega)$ en la energía y deriva respecto a $T$:
 
 $$
-C = 9R\left(\frac{T}{\Theta_D}\right)^3\int_0^{\Theta_D/T}\frac{x^4e^x}{(e^x - 1)^2}\,dx. \tag{8}
+C = 9R\left(\frac{T}{\Theta_D}\right)^3\int_0^{\Theta_D/T}\frac{x^4e^x}{(e^x - 1)^2}\,dx. \tag{12}
 $$
 
 A temperaturas altas, el integrando se acerca a $x^2$ y recuperas $3R$. A
@@ -187,7 +271,7 @@ temperaturas bajas, el límite de la integral tiende a infinito, la integral val
 $4\pi^4/15$ y
 
 $$
-C = \frac{12\pi^4}{5}\,R\left(\frac{T}{\Theta_D}\right)^3. \tag{9}
+C = \frac{12\pi^4}{5}\,R\left(\frac{T}{\Theta_D}\right)^3. \tag{13}
 $$
 
 Es la **ley $T^3$ de Debye**. Puedes entenderla sin la integral. Solo tienen
@@ -222,7 +306,7 @@ $$
 
 La primera es la de los electrones y la segunda, la de la red. En el cobre se
 mide $\gamma = 6.9\times 10^{-4}\ \text{J mol}^{-1}\,\text{K}^{-2}$, y la
-ecuación (9) da $A = 4.8\times 10^{-5}\ \text{J mol}^{-1}\,\text{K}^{-4}$. Las
+ecuación (13) da $A = 4.8\times 10^{-5}\ \text{J mol}^{-1}\,\text{K}^{-4}$. Las
 dos partes son iguales a
 
 $$
@@ -253,7 +337,7 @@ x\rangle = 0$. El término cúbico favorece las separaciones grandes. Si promedi
 con el factor de Boltzmann, a primer orden en $g$,
 
 $$
-\langle x\rangle = \frac{3g}{4c^2}\,k_BT. \tag{10}
+\langle x\rangle = \frac{3g}{4c^2}\,k_BT. \tag{14}
 $$
 
 La separación media crece en proporción a $T$. En la mayoría de los sólidos, el
@@ -266,7 +350,7 @@ En un cristal aislante, los fonones llevan el calor. Trátalos como un gas de
 velocidad $v_s$ y recorrido libre medio $\ell$:
 
 $$
-\kappa = \frac{1}{3}\,c_v\,v_s\,\ell. \tag{11}
+\kappa = \frac{1}{3}\,c_v\,v_s\,\ell. \tag{15}
 $$
 
 En un cristal armónico y perfecto, los fonones no chocan y $\ell$ es infinito.
@@ -307,6 +391,112 @@ idea en una resistividad.
 Este capítulo sigue los capítulos 4 y 5 de Ibach y Lüth. El libro usa $f$ para
 la constante del resorte y $\Lambda$ para el recorrido libre medio de los
 fonones.
+
+## Preguntas
+
+**1.** Une los átomos de una red centrada en las caras con resortes de constante
+$K$ entre vecinos cercanos. Calcula $c_{11}$ y $c_{12}$.
+
+{{< details "Solución" >}}
+
+Cada resorte tiene longitud $a/\sqrt{2}$. Si estiras el cristal
+$\varepsilon_{xx}$, un resorte de dirección $\hat{\mathbf{n}}$ se alarga
+$\frac{a}{\sqrt{2}}\,\varepsilon_{xx}n_x^2$. Hay 24 resortes por cubo, y 16 de
+ellos tienen $n_x^2 = 1/2$. La energía por volumen es
+
+$$
+\frac{16}{a^3}\cdot\frac{K}{2}\left(\frac{a\,\varepsilon_{xx}}{2\sqrt{2}}\right)^2 = \frac{K}{a}\,\varepsilon_{xx}^2.
+$$
+
+Debe ser igual a $\frac{1}{2}c_{11}\varepsilon_{xx}^2$, así que $c_{11} = 2K/a$.
+
+Si estiras también en $y$, los 8 resortes del plano $xy$ se alargan
+$\frac{a}{2\sqrt{2}}(\varepsilon_{xx} + \varepsilon_{yy})$. El término cruzado
+de la energía es $\frac{K}{a}\varepsilon_{xx}\varepsilon_{yy}$, y $c_{12} =
+K/a$. Un cálculo parecido da $c_{44} = K/a$.
+
+{{< /details >}}
+
+**2.** Con fuerzas dirigidas a lo largo de la línea entre átomos, un cristal
+cúbico con un átomo por celda, o con la estructura de la sal, cumple $c_{12} =
+c_{44}$. ¿Qué cristales de la tabla lo cumplen? ¿Qué te dice eso de sus enlaces?
+
+{{< details "Solución" >}}
+
+Solo el NaCl, con 12.4 y 12.6 GPa. La fuerza entre dos iones apunta en la
+dirección que los une.
+
+En los metales, $c_{12}$ es mucho mayor. Los electrones libres se oponen a los
+cambios de volumen, pero no a los de forma. En el silicio, $c_{44}$ es mayor,
+porque los enlaces covalentes también resisten que cambie el ángulo entre ellos.
+
+{{< /details >}}
+
+**3.** La frecuencia máxima del níquel es 8.85 THz. En el modelo de la pregunta
+1, la rama longitudinal en la dirección $[100]$ es $\omega =
+\sqrt{8K/m}\,|\operatorname{sen}(qa/4)|$. Calcula $K$ y las dos velocidades del
+sonido. Usa $a = 3.52$ Å.
+
+{{< details "Solución" >}}
+
+La masa es $58.7\ \text{u} = 9.75\times 10^{-26}$ kg y $\omega = 5.56\times
+10^{13}\ \text{s}^{-1}$. Entonces $K = m\omega^2/8 = 37.7$ N/m.
+
+Con $q$ pequeño, $v_L = a\sqrt{K/2m} = 4900$ m/s. Como $c_{44} = c_{11}/2$,
+$v_T = v_L/\sqrt{2} = 3460$ m/s. Los valores medidos son 5300 y 3800 m/s. Un
+solo resorte acierta con un error menor que 10 %.
+
+{{< /details >}}
+
+**4.** Iluminas silicio con un láser de 532 nm. El fonón óptico tiene 521
+cm$^{-1}$. ¿En qué longitudes de onda están las dos líneas Raman? ¿Qué cociente
+de intensidades esperas a 300 K?
+
+{{< details "Solución" >}}
+
+El láser tiene $10^7/532 = 18797\ \text{cm}^{-1}$. La línea Stokes está en
+$18276\ \text{cm}^{-1}$, que son 547.2 nm. La anti-Stokes está en
+$19318\ \text{cm}^{-1}$, que son 517.7 nm.
+
+La energía del fonón es 64.6 meV, y $e^{-64.6/25.9} = 0.082$. La intensidad
+dispersada también crece como la cuarta potencia de la frecuencia, lo que añade
+un factor $(19318/18276)^4 = 1.25$. El cociente es 0.10.
+
+{{< /details >}}
+
+**5.** En una cadena de masas $m$, una sola se cambia por otra de masa $m' < m$.
+Busca un modo localizado de la forma $u_n = (-1)^n u_0e^{-\kappa|n|}$ y halla su
+frecuencia.
+
+{{< details "Solución" >}}
+
+Sea $z = e^{-\kappa}$. Lejos del defecto y en el defecto,
+
+$$
+m\omega^2 = K\left(2 + z + \frac{1}{z}\right), \qquad m'\omega^2 = 2K(1 + z).
+$$
+
+Divide las dos: $m'/m = 2z/(1 + z)$, de donde $z = m'/(2m - m')$. Es menor que 1
+solo si $m' < m$. La frecuencia es
+
+$$
+\omega^2 = \frac{4K}{m}\cdot\frac{m^2}{m'(2m - m')}.
+$$
+
+Queda por encima de la frecuencia máxima de la cadena, y por eso la onda no
+puede propagarse. Con $m' = m/2$ es 15 % mayor.
+
+{{< /details >}}
+
+**6.** ¿Por debajo de qué temperatura el calor específico del diamante es menor
+que el 1 % de $3R$?
+
+{{< details "Solución" >}}
+
+De la ley $T^3$, $C/3R = \frac{4\pi^4}{5}(T/\Theta_D)^3 = 0.01$. Resulta
+$T/\Theta_D = 0.050$ y $T = 112$ K. En el plomo, la misma cuenta da 5 K.
+
+{{< /details >}}
 
 ## Para practicar
 

@@ -206,6 +206,20 @@ Los vectores que cumplen (6) están en el plano que corta a $\mathbf{G}$ por la
 mitad. Es decir, una onda se difracta cuando su $\mathbf{k}$ está en el borde de
 una zona de Brillouin.
 
+### La esfera de Ewald
+
+Hay una forma gráfica de saber qué picos aparecen. Dibuja la red recíproca y un
+vector $\mathbf{k}$ que termina en el origen. Traza una esfera de radio $k$ con
+centro en el inicio de $\mathbf{k}$. Cada punto $\mathbf{G}$ que cae sobre la
+esfera da un haz difractado, y su $\mathbf{k}'$ va del centro a ese punto.
+
+{{< svg src="ewald.typ" alt="Red recíproca cuadrada y una circunferencia que pasa por el origen y por otro punto de la red. Del centro salen dos flechas de la misma longitud, k hacia el origen y k prima hacia el otro punto. La flecha G une el origen con ese punto." caption="La construcción de Ewald. La circunferencia pasa por $\mathbf{G}$, así que hay un haz en la dirección de $\mathbf{k}'$." >}}
+
+La esfera es una superficie y los puntos están separados. Con un $\mathbf{k}$
+cualquiera, lo normal es que no toque ninguno además del origen: **una onda de
+una sola longitud de onda casi nunca se difracta en un cristal quieto**. Además,
+ningún punto con $G > 2k$ puede tocarla.
+
 ### El factor de estructura
 
 La red dice dónde puede haber picos. La base dice qué tan intensos son. Escribe
@@ -245,6 +259,35 @@ Tres ejemplos, con los índices del cubo:
   se distingue la estructura del diamante de una red centrada en las caras con
   un solo átomo.
 
+## Cómo se mide una estructura
+
+Cada método es una forma de hacer que los puntos de la red recíproca pasen por
+la esfera de Ewald:
+
+| Método           | Onda                      | Cristal                 | Para qué sirve                                 |
+| ---------------- | ------------------------- | ----------------------- | ---------------------------------------------- |
+| Laue             | Muchas longitudes de onda | Uno, quieto             | Ver la simetría y orientar un cristal conocido |
+| Cristal que gira | Una longitud de onda      | Uno, girando            | Hallar una estructura desconocida              |
+| Polvo            | Una longitud de onda      | Muchos, sin orientación | Medir el parámetro de red con mucha precisión  |
+
+En el método del polvo hay cristales en todas las orientaciones. Es como girar
+la red recíproca en todas las direcciones, y aparecen todos los picos permitidos
+con $G < 2k$.
+
+También importa qué onda usas. Para una longitud de onda de 1 Å:
+
+| Onda       | Energía  | Qué la dispersa                       | Cuánto penetra        |
+| ---------- | -------- | ------------------------------------- | --------------------- |
+| Rayos X    | 12.4 keV | Los electrones                        | Hasta unos milímetros |
+| Electrones | 150 eV   | El potencial eléctrico                | De 10 a 50 Å          |
+| Neutrones  | 82 meV   | Los núcleos y los momentos magnéticos | Centímetros           |
+
+- Los **electrones** de baja energía solo ven las primeras capas. Sirven para
+  estudiar superficies.
+- Los **neutrones** ven bien el hidrógeno y distinguen elementos vecinos, como
+  el hierro y el cobalto, que para los rayos X son casi iguales. También ven el
+  orden magnético. Necesitan un reactor o una fuente de espalación.
+
 ## Qué significa para los electrones
 
 Un electrón también es una onda. Según la ecuación (6), la red solo lo difracta
@@ -257,9 +300,108 @@ esa idea.
 
 Este capítulo sigue las secciones 2.1 y 2.5 y el capítulo 3 de Ibach y Lüth. La
 simetría, en las secciones 2.2 a 2.4, tiene su [propio
-capítulo]({{< relref "/apuntes/estado-sólido/7-simetría" >}}). El libro escribe
-$\mathbf{r}_n$ para los vectores de la red y $\mathbf{g}_i$ para los primitivos
-de la red recíproca.
+capítulo]({{< relref "/apuntes/estado-sólido/7-simetría" >}}), y las aleaciones
+y los defectos, en las 2.6 y 2.7,
+[otro]({{< relref "/apuntes/estado-sólido/8-defectos-y-aleaciones" >}}). El
+libro escribe $\mathbf{r}_n$ para los vectores de la red y $\mathbf{g}_i$ para
+los primitivos de la red recíproca.
+
+## Preguntas
+
+**1.** Mides polvo de aluminio, $a = 4.05$ Å, con rayos X de 1.542 Å. ¿Cuántos
+picos distintos puedes ver?
+
+{{< details "Solución" >}}
+
+La condición $G < 2k$ equivale a $\sqrt{h^2 + k^2 + l^2} < 2a/\lambda = 5.25$,
+es decir, $h^2 + k^2 + l^2 < 27.6$.
+
+El aluminio tiene una red centrada en las caras, así que $h$, $k$ y $l$ son
+todos pares o todos impares. Las sumas permitidas son 3, 4, 8, 11, 12, 16, 19,
+20, 24 y 27. Son 10 picos.
+
+{{< /details >}}
+
+**2.** El NaCl y el KCl tienen la misma estructura. En el polvo de KCl casi no
+se ve el pico $(111)$, que en el NaCl sí aparece. ¿Por qué?
+
+{{< details "Solución" >}}
+
+Los dos iones están separados por $\frac{a}{2}(1, 0, 0)$. Con índices impares,
+la fase entre ellos es $e^{-i\pi h} = -1$ y $S = 4(f_+ - f_-)$.
+
+El $\text{K}^+$ y el $\text{Cl}^-$ tienen 18 electrones cada uno, y sus factores
+de forma son casi iguales. El $\text{Na}^+$ tiene 10, y la resta no se anula.
+Para los rayos X, el KCl parece una red cúbica simple de lado $a/2$.
+
+{{< /details >}}
+
+**3.** Lanzas electrones de frente contra la cara $(100)$ de un cristal de
+níquel, $a = 3.52$ Å. Solo ven la primera capa. ¿Desde qué energía aparece el
+primer haz difractado, además del reflejado?
+
+{{< details "Solución" >}}
+
+Los átomos de la cara forman una red cuadrada de lado $d = a/\sqrt{2} = 2.49$ Å.
+En dos dimensiones solo se conserva la componente de $\mathbf{k}$ paralela a la
+superficie, salvo un vector $\mathbf{G}$ de la red cuadrada. El haz sale si $k
+\geq G = 2\pi/d$, es decir, $\lambda \leq d$.
+
+$$
+E = \frac{h^2}{2m\lambda^2} = \frac{150.4\ \text{eV}}{(2.49)^2} = 24\ \text{eV}.
+$$
+
+Por encima de esa energía siempre hay haces, para cualquier ángulo. La red
+recíproca de una capa está hecha de rectas, no de puntos, y la esfera de Ewald
+las corta sin necesidad de ajustar nada.
+
+{{< /details >}}
+
+**4.** El pico de polvo del silicio en $2\theta = 28.5^\circ$ mide $0.5^\circ$
+de ancho, y el instrumento casi no lo ensancha. Estima el tamaño de los
+cristales.
+
+{{< details "Solución" >}}
+
+En un cristal de tamaño $L$, la integral de la condición de Laue no es cero para
+$\Delta K \lesssim 2\pi/L$. Como $K = (4\pi/\lambda)\operatorname{sen}\theta$,
+el ancho en $2\theta$ es
+
+$$
+\Delta(2\theta) \approx \frac{\lambda}{L\cos\theta}.
+$$
+
+Con $0.5^\circ = 0.0087$ rad, $L \approx 1.542/(0.0087\times 0.97) = 180$ Å,
+unos 18 nm. El factor exacto depende de la forma del cristal y suele ser cercano
+a 0.9.
+
+{{< /details >}}
+
+**5.** Al calentar un metal 100 K, su parámetro de red crece 0.17 %. ¿Cuánto se
+mueve un pico en $2\theta = 30^\circ$? ¿Y uno en $150^\circ$?
+
+{{< details "Solución" >}}
+
+Deriva la ley de Bragg con $\lambda$ fija: $\Delta\theta = -\tan\theta\,\Delta
+a/a$. El pico se mueve $\Delta(2\theta) = -2\tan\theta\,(0.0017)$ radianes.
+
+En $30^\circ$ son $-0.05^\circ$ y en $150^\circ$, $-0.73^\circ$. Para medir bien
+el parámetro de red se usan los picos de ángulo grande.
+
+{{< /details >}}
+
+**6.** ¿Por qué la luz visible no se difracta en un cristal de aluminio? ¿Qué
+energía mínima necesita un fotón?
+
+{{< details "Solución" >}}
+
+La ley de Bragg exige $\lambda \leq 2d$. La mayor distancia entre planos del
+aluminio es $d_{111} = 4.05/\sqrt{3} = 2.34$ Å, así que $\lambda$ no puede pasar
+de 4.68 Å. La luz visible tiene miles de ångströms.
+
+La energía mínima es $12.4/4.68 = 2.65$ keV.
+
+{{< /details >}}
 
 ## Para practicar
 
