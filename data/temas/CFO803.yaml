@@ -2,18 +2,25 @@
 topics:
   - id: propiedades
     title: "Propiedades del núcleo y energía de enlace"
+    notes: ["/apuntes/física-nuclear/1-propiedades-del-núcleo"]
   - id: momento-magnetico
     title: "Momento angular y momento magnético"
+    notes: ["/apuntes/física-nuclear/2-momento-magnético"]
   - id: modelos
     title: "Modelos nucleares"
+    notes: ["/apuntes/física-nuclear/3-modelos-nucleares"]
   - id: radiactividad
     title: "Radiactividad"
+    notes: ["/apuntes/física-nuclear/4-radiactividad"]
   - id: reacciones
     title: "Reacciones y cinemática relativista"
+    notes: ["/apuntes/física-nuclear/5-reacciones-nucleares"]
   - id: interaccion
     title: "Dispersión e interacción de la radiación con la materia"
+    notes: ["/apuntes/física-nuclear/6-radiación-y-materia"]
   - id: particulas
     title: "Partículas elementales"
+    notes: ["/apuntes/física-nuclear/7-partículas-elementales"]
 exams:
   examen-final-bravo-2019-II: modelos*2 radiactividad momento-magnetico
   examen-final-flores-2022-II: propiedades radiactividad*3 modelos

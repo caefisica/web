@@ -5,10 +5,11 @@ import { Glob } from "bun";
 
 const PUBLIC = "public";
 const CODE = "code, pre, script, style, textarea, title";
-// The last case is a pair of dollar signs with no space inside, as Markdown
-// writes a formula.
-const SOURCE =
-  /\$\$|\$[^$]*\\[a-zA-Z]+[^$]*\$|\$[^$\s](?:[^$\n]{0,40}[^$\s])?\$/;
+// A line that starts with {} is an attribute block for Goldmark, which drops the
+// rest of the formula and its closing dollar sign, so the second case needs only
+// the first one. The last case is a pair of dollar signs with no space inside,
+// as Markdown writes a formula.
+const SOURCE = /\$\$|\$[^$]*\\[a-zA-Z]+|\$[^$\s](?:[^$\n]{0,40}[^$\s])?\$/;
 // Prettier reads two stars in a line as emphasis and writes x^* as x^_.
 const LOST_STAR = /\^_/;
 
