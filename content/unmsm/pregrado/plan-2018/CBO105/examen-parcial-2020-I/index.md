@@ -41,7 +41,7 @@ Para negarla se usan las leyes de De Morgan, la negación del condicional y la
 negación del cuantificador existencial:
 
 $$
-[(\exists x\, P(x)) \land (\forall x\, {\sim} Q(x))] \lor [(\exists x\, Q(x)) \land (\forall x\, {\sim} P(x))]
+[(\exists x\, P(x)) \land (\forall x\, \sim Q(x))] \lor [(\exists x\, Q(x)) \land (\forall x\, \sim P(x))]
 $$
 
 En lenguaje coloquial: "Existen números reales que son racionales y ningún

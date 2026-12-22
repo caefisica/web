@@ -16,27 +16,26 @@ con puntuación nula.
 ## Problema 1
 
 (3 puntos) Si la siguiente proposición es verdadera, determine el valor de
-verdad de $({\sim} p \,\Delta\, q) \to {\sim} r$.
+verdad de $(\sim p \,\Delta\, q) \to \;\sim r$.
 
 $$
-{\sim}[({\sim} p \lor q) \lor (r \to q)] \land [({\sim} p \lor q) \to (q \land {\sim} p)]
+\sim[(\sim p \lor q) \lor (r \to q)] \land [(\sim p \lor q) \to (q \land \sim p)]
 $$
 
 {{< details "Solución" >}}
 
-Las dos partes de la conjunción son verdaderas. De la primera, $({\sim} p \lor
-q) \lor (r \to q)$ es F, así que sus dos partes son falsas:
+Las dos partes de la conjunción son verdaderas. De la primera, $(\sim p \lor q)
+\lor (r \to q)$ es F, así que sus dos partes son falsas:
 
-- ${\sim} p \lor q$ es F: $p$ es V y $q$ es F.
+- $\sim p \lor q$ es F: $p$ es V y $q$ es F.
 - $r \to q$ es F: $r$ es V y $q$ es F.
 
-La segunda parte es V con esos valores, porque su antecedente ${\sim} p \lor q$
-es F. No hay contradicción.
+La segunda parte es V con esos valores, porque su antecedente $\sim p \lor q$ es
+F. No hay contradicción.
 
-Ahora, ${\sim} p$ es F y $q$ es F. La disyunción exclusiva ${\sim} p \,\Delta\,
-q$ es F, porque los dos valores son iguales. Una implicación con antecedente
-falso es verdadera, así que $({\sim} p \,\Delta\, q) \to {\sim} r$ es
-**verdadera**.
+Ahora, $\sim p$ es F y $q$ es F. La disyunción exclusiva $\sim p \,\Delta\, q$
+es F, porque los dos valores son iguales. Una implicación con antecedente falso
+es verdadera, así que $(\sim p \,\Delta\, q) \to \;\sim r$ es **verdadera**.
 
 {{< /details >}}
 
@@ -58,7 +57,7 @@ Se definen las proposiciones:
 El argumento es
 
 $$
-\{[(p \lor q) \to {\sim} r] \land (q \lor p)\} \to {\sim} r
+\{[(p \lor q) \to \;\sim r] \land (q \lor p)\} \to \;\sim r
 $$
 
 Por la ley conmutativa, $q \lor p \equiv p \lor q$. Las premisas son una
@@ -78,7 +77,7 @@ Luego de simplificar mediante las leyes lógicas, exprese en lenguaje formal la
 siguiente estructura molecular:
 
 $$
-q \land \{[({\sim} p \land {\sim} q) \lor (p \to q)] \land [(p \leftarrow q) \lor ({\sim} p \land {\sim} q) \lor p]\}
+q \land \{[(\sim p \land \sim q) \lor (p \to q)] \land [(p \leftarrow q) \lor (\sim p \land \sim q) \lor p]\}
 $$
 
 {{< details "Solución" >}}
@@ -86,21 +85,21 @@ $$
 En el primer corchete, por la ley del condicional y la de absorción,
 
 $$
-({\sim} p \land {\sim} q) \lor ({\sim} p \lor q) \equiv {\sim} p \lor q
+(\sim p \land \sim q) \lor (\sim p \lor q) \equiv \;\sim p \lor q
 $$
 
-En el segundo, $p \leftarrow q$ equivale a $p \lor {\sim} q$. De nuevo por
+En el segundo, $p \leftarrow q$ equivale a $p \lor \sim q$. De nuevo por
 absorción,
 
 $$
-(p \lor {\sim} q) \lor ({\sim} p \land {\sim} q) \lor p \equiv p \lor {\sim} q
+(p \lor \sim q) \lor (\sim p \land \sim q) \lor p \equiv p \lor \sim q
 $$
 
-Queda $q \land ({\sim} p \lor q) \land (p \lor {\sim} q)$. Por absorción, $q
-\land ({\sim} p \lor q) \equiv q$. Entonces
+Queda $q \land (\sim p \lor q) \land (p \lor \sim q)$. Por absorción, $q \land
+(\sim p \lor q) \equiv q$. Entonces
 
 $$
-q \land (p \lor {\sim} q) \equiv (q \land p) \lor (q \land {\sim} q) \equiv p \land q
+q \land (p \lor \sim q) \equiv (q \land p) \lor (q \land \sim q) \equiv p \land q
 $$
 
 La estructura se reduce a $p \land q$: "Mi Perú será mejor y aprobaré la

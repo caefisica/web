@@ -19,34 +19,34 @@ Duración: 90 minutos. Solo se responden 5 preguntas.
 verdad de
 
 $$
-[(p \Rightarrow q) \land (p \Rightarrow {\sim} q)] \Rightarrow {\sim} p
+[(p \Rightarrow q) \land (p \Rightarrow \;\sim q)] \Rightarrow \;\sim p
 $$
 
-**b)** Se sabe que la proposición $({\sim} p \land q) \Rightarrow r$ es falsa.
+**b)** Se sabe que la proposición $(\sim p \land q) \Rightarrow r$ es falsa.
 Determine el valor de verdad de las siguientes proposiciones:
 
-- I. $(p \land {\sim} q) \Longleftrightarrow (q \lor {\sim} r)$
-- II. ${\sim} s \Longrightarrow (q \lor r)$
+- I. $(p \land \sim q) \Longleftrightarrow (q \lor \sim r)$
+- II. $\sim s \Longrightarrow (q \lor r)$
 
 {{< details "Solución" >}}
 
 **a)** Se llama $C$ a la conjunción $(p \Rightarrow q) \land (p \Rightarrow
-{\sim} q)$.
+\;\sim q)$.
 
-| $p$ | $q$ | $p \Rightarrow q$ | $p \Rightarrow {\sim} q$ | $C$ | ${\sim} p$ | $C \Rightarrow {\sim} p$ |
-| :-: | :-: | :---------------: | :----------------------: | :-: | :--------: | :----------------------: |
-|  V  |  V  |         V         |            F             |  F  |     F      |            V             |
-|  V  |  F  |         F         |            V             |  F  |     F      |            V             |
-|  F  |  V  |         V         |            V             |  V  |     V      |            V             |
-|  F  |  F  |         V         |            V             |  V  |     V      |            V             |
+| $p$ | $q$ | $p \Rightarrow q$ | $p \Rightarrow \;\sim q$ | $C$ | $\sim p$ | $C \Rightarrow \;\sim p$ |
+| :-: | :-: | :---------------: | :----------------------: | :-: | :------: | :----------------------: |
+|  V  |  V  |         V         |            F             |  F  |    F     |            V             |
+|  V  |  F  |         F         |            V             |  F  |    F     |            V             |
+|  F  |  V  |         V         |            V             |  V  |    V     |            V             |
+|  F  |  F  |         V         |            V             |  V  |    V     |            V             |
 
 La última columna solo tiene V, así que la proposición es una tautología.
 
 **b)** Una implicación es falsa solo cuando el antecedente es verdadero y el
-consecuente es falso. Entonces ${\sim} p \land q$ es V y $r$ es F. Por lo tanto,
+consecuente es falso. Entonces $\sim p \land q$ es V y $r$ es F. Por lo tanto,
 $p$ es F, $q$ es V y $r$ es F.
 
-- I. $p \land {\sim} q$ es F y $q \lor {\sim} r$ es V. La bicondicional es
+- I. $p \land \sim q$ es F y $q \lor \sim r$ es V. La bicondicional es
   **falsa**.
 - II. $q \lor r$ es V, porque $q$ es V. La implicación es **verdadera** para
   cualquier valor de $s$.

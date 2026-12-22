@@ -24,23 +24,23 @@ Después de simplificar mediante las leyes lógicas, exprese en lenguaje formal 
 siguiente estructura molecular:
 
 $$
-\{[({\sim} p \land {\sim} q) \lor (p \to q)] \land [(p \leftarrow q) \lor ({\sim} p \land {\sim} q)]\} \land {\sim}(q \lor {\sim} p)
+\{[(\sim p \land \sim q) \lor (p \to q)] \land [(p \leftarrow q) \lor (\sim p \land \sim q)]\} \land \sim(q \lor \sim p)
 $$
 
 {{< details "Solución" >}}
 
 Se simplifica cada parte:
 
-- Primer corchete: $({\sim} p \land {\sim} q) \lor ({\sim} p \lor q) \equiv
-  {\sim} p \lor q$, por absorción.
-- Segundo corchete: $(p \lor {\sim} q) \lor ({\sim} p \land {\sim} q) \equiv p
-  \lor {\sim} q$, por absorción.
-- Última parte: ${\sim}(q \lor {\sim} p)$ es la negación del primer resultado.
+- Primer corchete: $(\sim p \land \sim q) \lor (\sim p \lor q) \equiv \;\sim p
+  \lor q$, por absorción.
+- Segundo corchete: $(p \lor \sim q) \lor (\sim p \land \sim q) \equiv p \lor
+  \sim q$, por absorción.
+- Última parte: $\sim(q \lor \sim p)$ es la negación del primer resultado.
 
 La conjunción contiene una proposición y su negación:
 
 $$
-({\sim} p \lor q) \land (p \lor {\sim} q) \land {\sim}({\sim} p \lor q) \equiv F
+(\sim p \lor q) \land (p \lor \sim q) \land \sim(\sim p \lor q) \equiv F
 $$
 
 La estructura es una **contradicción**: es falsa para cualquier valor de $p$ y
