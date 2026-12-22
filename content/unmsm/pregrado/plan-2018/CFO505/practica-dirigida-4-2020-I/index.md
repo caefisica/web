@@ -10,8 +10,8 @@ math: true
 ---
 
 Aplicaciones de las transformaciones de Lorentz. Práctica del 3 de julio
-de 2020. El número entre paréntesis es el que lleva cada problema en el libro de
-texto.
+de 2020. El número entre paréntesis es el que lleva cada problema en el _Curso
+de física moderna_ de Virgilio Acosta.
 
 ## Problema 1
 

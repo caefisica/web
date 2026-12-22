@@ -10,7 +10,8 @@ math: true
 ---
 
 Relatividad clásica. Práctica del 16 de junio de 2020. El número entre
-paréntesis es el que lleva cada problema en el libro de texto.
+paréntesis es el que lleva cada problema en el _Curso de física moderna_ de
+Virgilio Acosta.
 
 ## Problema 1
 
@@ -85,8 +86,8 @@ velocidad de 10 m/s. Escriba las expresiones para la posición y para las
 componentes rectangulares de la velocidad y de la aceleración de la pelota
 vistas desde los sistemas $S_1$ y $S_2$.
 
-**Nota:** la figura 3-5 es del libro y no está en la hoja. La solución toma el
-ángulo respecto al eje $x_1$ horizontal.
+**Nota:** la figura 3-5 es del libro y no está en la hoja. En ella, el ángulo se
+mide desde el eje $x_1$ horizontal y $S_2$ se mueve en la dirección $+x_1$.
 
 {{< details "Solución" >}}
 
@@ -175,8 +176,8 @@ $$
 t_\perp = \frac{2L}{\sqrt{c^2-v^2}}
 $$
 
-**Nota:** la hoja no incluye la figura. Las distancias SR y ST son iguales a
-$L$.
+**Nota:** la hoja no incluye la figura, que es la 3-6 del libro. En ella, las
+distancias SR y ST son iguales a $L$.
 
 {{< details "Solución" >}}
 

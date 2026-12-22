@@ -10,8 +10,8 @@ math: true
 ---
 
 Ecuación de Schrödinger y el hamiltoniano. Práctica del 18 de septiembre
-de 2020. El número entre paréntesis es el que lleva cada problema en el libro de
-texto.
+de 2020. El número entre paréntesis es el que lleva cada problema en el _Curso
+de física moderna_ de Virgilio Acosta.
 
 ## Problema 1
 
@@ -48,10 +48,15 @@ unidad de longitud?
 {{< details "Solución" >}}
 
 Es el mismo
-[problema 5 de la segunda práctica](../practica-2-2020-i/#problema-5). La hoja
-tampoco incluye la función del problema 14-2. Con el estado fundamental de una
-caja de longitud $L$, la probabilidad es 0,091 y el promedio por unidad de
-longitud, $0{,}363/L$.
+[problema 5 de la segunda práctica](../practica-2-2020-i/#problema-5), donde
+está la función del problema 14-2. La probabilidad es
+
+$$
+P = \frac14-\frac{\operatorname{sen}(n\pi/2)}{2n\pi}
+$$
+
+y el promedio por unidad de longitud es $4P/L$. Para $n=1$ valen 0,091 y
+$0{,}363/L$.
 
 {{< /details >}}
 
@@ -199,6 +204,30 @@ $$
 calcule (a) el valor más pequeño del momento angular y (b) el porcentaje de
 incertidumbre en el momento de un electrón dentro de la caja.
 
+**Nota:** la hoja y el libro dicen «momento angular», pero se trata del momento
+lineal. Un electrón en una caja de una dimensión no tiene momento angular.
+
+{{< details "Solución" >}}
+
+a) En la caja, la magnitud del momento es $p_n=n\pi\hbar/L=nh/2L$. El valor más
+pequeño corresponde a $n=1$:
+
+$$
+p_1 = \frac{h}{2L} = \frac{6{,}626\times10^{-34}}{2\times2{,}0\times10^{-10}} = 1{,}7\times10^{-24}\ \text{kg·m/s}
+$$
+
+b) El electrón puede estar en cualquier punto de la caja, así que $\Delta
+x\approx L$. Con la relación $\Delta x\,\Delta p\ge\hbar$, que es la que usa el
+libro:
+
+$$
+\Delta p \approx \frac{\hbar}{L} = 5{,}3\times10^{-25}\ \text{kg·m/s}, \qquad \frac{\Delta p}{p_1} = \frac{\hbar/L}{\pi\hbar/L} = \frac1\pi \approx 32\,\%
+$$
+
+El porcentaje no depende de la longitud de la caja.
+
+{{< /details >}}
+
 ## Problema 9
 
 **(15-3)** Si la partícula en el pozo es un grano de arena, con una masa de
@@ -258,7 +287,33 @@ $$
 **(15-7)** El valor esperado del momento de una partícula que se halla dentro de
 una caja de longitud $L$, si su función de onda es
 
-**Nota:** el enunciado termina ahí. La hoja no incluye la función de onda.
+$$
+\psi_n(x) = i\sqrt{\frac2L}\,\operatorname{sen}\frac{n\pi x}{L}
+$$
+
+**Nota:** en la hoja el enunciado termina en «es». La función de onda se tomó
+del libro.
+
+{{< details "Solución" >}}
+
+El operador del momento es $-i\hbar\,d/dx$. Como $\psi_n^\ast=-i\sqrt{2/L}
+\operatorname{sen}(n\pi x/L)$, el factor $i$ se cancela, $(-i)(i)=1$:
+
+$$
+\langle p\rangle = \int_0^L\psi_n^\ast\left(-i\hbar\frac{d\psi_n}{dx}\right)dx = -i\hbar\,\frac{2n\pi}{L^2}\int_0^L\operatorname{sen}\frac{n\pi x}{L}\cos\frac{n\pi x}{L}\,dx
+$$
+
+La integral es
+
+$$
+\left[\frac{L}{2n\pi}\operatorname{sen}^2\frac{n\pi x}{L}\right]_0^L = 0
+$$
+
+Por lo tanto, $\langle p\rangle=0$ para todo $n$. La partícula se mueve en los
+dos sentidos con la misma probabilidad, con momentos $+n\pi\hbar/L$ y
+$-n\pi\hbar/L$, y el promedio se anula.
+
+{{< /details >}}
 
 ## Problema 12
 
