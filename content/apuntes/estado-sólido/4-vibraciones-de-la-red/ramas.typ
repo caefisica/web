@@ -19,7 +19,7 @@
   for x in (-ex, ex) { line((x, 0), (x, ey * 1.95), stroke: (paint: tenue, thickness: 0.6pt, dash: "dotted")) }
   line((-ex - 0.4, 0), (ex + 0.6, 0), stroke: 0.8pt + tinta, mark: (end: "stealth", fill: tinta))
   line((0, 0), (0, ey * 2.05), stroke: 0.8pt + tinta, mark: (end: "stealth", fill: tinta))
-  content((ex + 0.7, 0), $k$, anchor: "west")
+  content((ex + 0.7, 0), $q$, anchor: "west")
   content((0.12, ey * 2.05), $omega$, anchor: "west")
   content((ex, -0.15), $pi\/a$, anchor: "north")
   content((-ex, -0.15), $-pi\/a$, anchor: "north")

@@ -899,8 +899,6 @@ por celda y solo muestran ramas acústicas. El silicio y el germanio tienen dos,
 y muestran también las ópticas. En el aluminio, el silicio y el germanio, las
 curvas calculadas coinciden muy bien con los puntos experimentales.
 
-{{< reel slug="phonons" alt="Átomos de argón que vibran en una red triangular y las líneas de sus fonones, que se ensanchan al subir la temperatura." caption="Los fonones de un cristal de argón en dos dimensiones, medidos en una simulación. Esta animación no está en las notas originales." >}}
-
 ## De la cadena a una teoría de campos
 
 Vuelve a la ecuación de movimiento:
