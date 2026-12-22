@@ -10,6 +10,7 @@ id: "CFO504"
 credits: 4
 prerequisites: ["Física Matemática II"]
 semester: 5
+notes: ["/apuntes/física-matemática"]
 contributors: ["alvaro-siesquen", "sergio-cordero", "richard-avalos"]
 pdf: false
 draft: false

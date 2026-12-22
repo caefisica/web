@@ -1,0 +1,15 @@
+{{- /* Where to practise what a page of notes teaches: the past exams of the courses that name it, or name the subject it belongs to. Context: the page. */ -}}
+{{- $byNotes := partialCached "data/notes-courses.html" . -}}
+{{- $courses := index $byNotes .Path | default slice -}}
+{{- with .Parent }}{{ $courses = $courses | append (index $byNotes .Path | default slice) }}{{ end -}}
+{{- with $courses }}
+	<div class="markdown mt-8">
+		<p>
+			Practica con los exámenes pasados de
+			{{ range $i, $course := . -}}
+				{{- if $i }}{{ cond (eq (add $i 1) (len $courses)) " y " ", " }}{{ end -}}
+				<a href="{{ .RelPermalink }}#exams">{{ .Title }}</a>
+			{{- end }}.
+		</p>
+	</div>
+{{- end -}}

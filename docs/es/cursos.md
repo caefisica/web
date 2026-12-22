@@ -33,6 +33,7 @@ Campos del front matter que usan las plantillas:
 | `credits`       | Créditos, en la caja de información.                                                        |
 | `prerequisites` | Lista de textos; se unen con « y » en la caja de información.                               |
 | `semester`      | Número de ciclo. El menú lateral agrupa los cursos por este valor.                          |
+| `notes`         | Rutas de `/apuntes/`: un tema o un capítulo. Ver abajo.                                     |
 | `contributors`  | Slugs de personas. Ver [personas](contenido.md#personas).                                   |
 | `working`       | Con `true`, muestra el aviso «Estamos trabajando en este curso».                            |
 | `organization`  | Id de una organización en `/organizaciones/`; la guía la enlaza y esa página lista la guía. |
@@ -46,6 +47,10 @@ aparece en las páginas de `content/unmsm/` que tienen `id`:
 fila «Profesores» reúne el `professor` de los sílabos de la guía, sin
 repetirlos. La fila «Sílabos» enlaza, del semestre más reciente al más antiguo,
 cada sílabo que tiene un `silabo*.pdf`. Una fila sin datos no se dibuja.
+
+`notes` une el curso, sus exámenes y sus apuntes. La guía y cada examen enlazan
+esos apuntes en la fila «Apuntes», y los apuntes enlazan los exámenes del curso.
+Escribe la ruta solo en la guía. Una ruta que no existe detiene la compilación.
 
 El cuerpo es Markdown. Los libros y las listas de reproducción se insertan con
 el shortcode `resource-table`:
@@ -198,7 +203,9 @@ layout: "exam"
 `author` es el slug del docente que lo tomó. No uses `professor`: ese campo
 marca un sílabo. `original` enlaza el archivo del que se transcribió. La guía
 del curso lista sus exámenes por semestre, del más reciente al más antiguo, y
-`/unmsm/examenes/` lista los cursos que tienen alguno.
+`/unmsm/examenes/` lista los cursos que tienen alguno. En un semestre van
+primero el parcial y el final, y después las prácticas por número. Los enlaces
+«Anterior» y «Siguiente» de un examen siguen ese orden.
 
 - Publica solo el enunciado en blanco. Un examen resuelto por un estudiante, con
   nombre o con nota, no se publica.

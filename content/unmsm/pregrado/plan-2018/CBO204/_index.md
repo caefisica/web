@@ -9,6 +9,7 @@ id: "CBO204"
 credits: 4
 prerequisites: ["Cálculo I"]
 semester: 2
+notes: ["/apuntes/cálculo/1-integral"]
 contributors: ["richard-avalos", "sergio-cordero"]
 pdf: true
 math: true

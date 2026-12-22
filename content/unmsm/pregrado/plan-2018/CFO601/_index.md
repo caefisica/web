@@ -9,6 +9,7 @@ id: "CFO601"
 credits: 5
 prerequisites: ["Electricidad y Magnetismo", "Física Matemática II"]
 semester: 6
+notes: ["/apuntes/electromagnetismo"]
 contributors: ["david-duran"]
 pdf: true
 draft: false
