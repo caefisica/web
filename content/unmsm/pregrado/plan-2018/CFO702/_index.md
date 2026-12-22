@@ -1,11 +1,11 @@
 ---
 title: "Física Electrónica II"
 lead:
-  "En este curso estudias magnetostática, inducción, materiales magnetizados,
-  energía magnética y ecuaciones de Maxwell."
+  "En este curso aprendes a medir con sensores, adquirir datos con una
+  computadora y controlar instrumentos de laboratorio."
 description:
-  "Guía de Física Electrónica II con temas de magnetismo, materiales, Maxwell y
-  ondas."
+  "Guía de Física Electrónica II: sensores, adquisición de datos, control de
+  instrumentos y proyecto de instrumentación."
 id: "CFO702"
 credits: 4
 prerequisites: ["Física Electrónica I"]
@@ -16,22 +16,25 @@ weight: 702
 date: 2022-09-09T16:00:00
 ---
 
-- Magnetostática en el vacío
-- Inducción electromagnética
-- Materiales magnetizados
-- Energía magnética
-- Ecuaciones de Maxwell
-- Aplicaciones de las ecuaciones de Maxwell
+## Temario
+
+Estos son los temas del [sílabo 2023-I](2023-i/):
+
+- Variables físicas y metrología: resolución, sensibilidad y exactitud
+- Sensores de temperatura, posición, campo magnético, vacío y radiación
+- Instrumentos de investigación: nanovoltímetro, fuentes de corriente estable,
+  amplificador lock-in y controladores de temperatura
+- Adquisición de datos con tarjetas DAQ e interfaces GPIB, RS-232 y USB
+- LabVIEW y Arduino
+- Programación de microcontroladores
+- Simulación de circuitos con Proteus y Multisim
+- Equipos de laboratorio: criostatos, hornos, alto vacío y magnetos
+- Proyecto final: un instrumento propio o la automatización de un equipo
 
 ## Libros recomendados
 
-### Teóricos
+El sílabo cita estos dos libros:
 
-Empieza con _Introduction to Electrodynamics_, de David J. Griffiths, porque
-reúne la teoría del electromagnetismo, los materiales y las ondas en una
-progresión adecuada para este curso.
-
-| Nombre                                    | Autor                 | Editorial     | Año  |
-| ----------------------------------------- | --------------------- | ------------- | ---- |
-| Introduction to Electrodynamics           | David J. Griffiths    | Prentice Hall | 1999 |
-| Fundamentos de la teoría electromagnética | Frederick J. Mildford | Prentice Hall | 1999 |
+- Norman A. Anderson, _Instrumentation for Process Measurement and Control_,
+  Foxboro.
+- Benjamin C. Kuo, _Sistemas de control automático_, Prentice Hall.
