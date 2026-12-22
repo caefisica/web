@@ -28,28 +28,30 @@ $0 < \theta_0 < \pi$.
 a) Demuestre que el tiempo para que el carro se deslice de $P_0$ a $P$ está dado
 por la integral (2 puntos)
 
-$$ T(P_0\to P) = \sqrt{\frac ag}\int_{\theta_0}^{\pi}
-\sqrt{\frac{1 - \cos\theta}{\cos\theta_0 - \cos\theta}}\,d\theta.$$
+$$
+T(P_0\to P) = \sqrt{\frac ag}\int_{\theta_0}^{\pi}
+\sqrt{\frac{1 - \cos\theta}{\cos\theta_0 - \cos\theta}}\,d\theta.
+$$
 
 b) Evalúe la integral para un $\theta_0$ arbitrario y demuestre que el tiempo de
 viaje es independiente de $P_0$ y que las oscilaciones creadas alrededor de $P$
 serían isócronas. (1 punto)
 
-c) ¿Cuál es el período de un "péndulo cicloide" alrededor del punto $P$?
-(1 punto)
+c) ¿Cuál es el período de un "péndulo cicloide" alrededor del punto $P$? (1
+punto)
 
 La solución está en el [examen parcial 2021-I](../examen-parcial-2021-i/).
 
 ## Problema 2
 
-Un bloque de masa $m$ desliza sin fricción sobre una rampa de pendiente $\alpha$.
-La rampa tiene masa $M$ y puede deslizar libremente (sin fricción) sobre una
-superficie plana horizontal.
+Un bloque de masa $m$ desliza sin fricción sobre una rampa de pendiente
+$\alpha$. La rampa tiene masa $M$ y puede deslizar libremente (sin fricción)
+sobre una superficie plana horizontal.
 
 {{< img src="rampa.png" alt="Rampa de masa M con la pared vertical a la izquierda. Su superficie baja hacia la derecha y forma un ángulo α con el piso. El bloque de masa m está sobre la superficie inclinada." >}}
 
-a) Determine la lagrangiana del problema en términos de coordenadas generalizadas
-apropiadas. (1 punto)
+a) Determine la lagrangiana del problema en términos de coordenadas
+generalizadas apropiadas. (1 punto)
 
 b) Usando el formalismo lagrangiano, determine la aceleración de la rampa y la
 aceleración del bloque relativa a la rampa. (2 puntos)
@@ -61,8 +63,8 @@ La solución está en el [examen parcial 2021-I](../examen-parcial-2021-i/).
 ## Problema 3
 
 La figura muestra una partícula de masa $m$ y dimensiones despreciables, que se
-mueve por acción de la gravedad a través de un alambre de forma parabólica
-$y = Ax^2$, donde $A$ es una constante positiva. Despréciense los efectos de
+mueve por acción de la gravedad a través de un alambre de forma parabólica $y =
+Ax^2$, donde $A$ es una constante positiva. Despréciense los efectos de
 rozamiento y de fricción del aire. La aceleración de la gravedad apunta hacia
 abajo, como en la figura.
 
@@ -75,25 +77,27 @@ a) Obtenga la lagrangiana del sistema. (1 punto)
 b) Determine las ecuaciones de movimiento y de vínculo del sistema. (1 punto)
 
 c) Calcule las componentes de la fuerza de vínculo que actúa sobre la partícula.
-Escriba su resultado en términos de la variable $x$ y sus derivadas temporales, y
-de $A$, $g$ y $m$. (2 puntos)
+Escriba su resultado en términos de la variable $x$ y sus derivadas temporales,
+y de $A$, $g$ y $m$. (2 puntos)
 
 La solución está en el [examen parcial 2021-I](../examen-parcial-2021-i/).
 
 ## Problema 4
 
-a) Demostrar que cuando la lagrangiana $L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n)$
-es invariante bajo el cambio de variable
-$q_i \to q_i' = q_i + \varepsilon f_i(q_1,\dots,q_n)$, con $i = 1,\dots,n$, hasta
-el primer orden del pequeño parámetro $\varepsilon$, entonces la cantidad
-$Q = \sum_i f_i(q)\,\partial L/\partial\dot q_i$ es una constante de movimiento, o
-sea, una cantidad conservada. (2 puntos)
+a) Demostrar que cuando la lagrangiana $L(q_1,\dots,q_n,\dot q_1,\dots,\dot
+q_n)$ es invariante bajo el cambio de variable $q_i \to q_i' = q_i + \varepsilon
+f_i(q_1,\dots,q_n)$, con $i = 1,\dots,n$, hasta el primer orden del pequeño
+parámetro $\varepsilon$, entonces la cantidad $Q = \sum_i f_i(q)\,\partial
+L/\partial\dot q_i$ es una constante de movimiento, o sea, una cantidad
+conservada. (2 puntos)
 
-b) Si $T$ es la energía cinética de un sistema de partículas, demostrar que
-(2 puntos)
+b) Si $T$ es la energía cinética de un sistema de partículas, demostrar que (2
+puntos)
 
-$$\frac{\partial T}{\partial q_\alpha} = \sum_\nu m_\nu\dot{\vec r}_\nu\cdot
-\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}.$$
+$$
+\frac{\partial T}{\partial q_\alpha} = \sum_\nu m_\nu\dot{\vec r}_\nu\cdot
+\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}.
+$$
 
 {{< details "Solución" >}}
 
@@ -105,10 +109,12 @@ $$\frac{\partial T}{\partial q_\alpha} = \sum_\nu m_\nu\dot{\vec r}_\nu\cdot
 y el tiempo. Al derivar el producto escalar, los dos factores dan el mismo
 término y se cancela el $\tfrac12$:
 
-$$\frac{\partial T}{\partial q_\alpha} = \tfrac12\sum_\nu m_\nu\,
+$$
+\frac{\partial T}{\partial q_\alpha} = \tfrac12\sum_\nu m_\nu\,
 2\,\dot{\vec r}_\nu\cdot\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha} =
 \sum_\nu m_\nu\dot{\vec r}_\nu\cdot
-\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}.$$
+\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}.
+$$
 
 {{< /details >}}
 
@@ -116,9 +122,9 @@ $$\frac{\partial T}{\partial q_\alpha} = \tfrac12\sum_\nu m_\nu\,
 
 Se tiene un péndulo simple plano acoplado a la parte inferior de un resorte de
 longitud natural $y_0$ y constante elástica $K$. El resorte está obligado a
-moverse en una recta vertical, como se muestra en la figura. Si el punto superior
-de soporte del resorte se mueve verticalmente hacia arriba con velocidad
-constante de magnitud $v$:
+moverse en una recta vertical, como se muestra en la figura. Si el punto
+superior de soporte del resorte se mueve verticalmente hacia arriba con
+velocidad constante de magnitud $v$:
 
 {{< img src="pendulo-resorte.png" alt="Resorte de constante k que cuelga del techo. De su extremo inferior cuelga un péndulo de longitud l y masa m, que forma un ángulo θ con la vertical. Sobre la masa actúa el peso mg." >}}
 
@@ -132,4 +138,3 @@ c) Determine las constantes de movimiento y las cantidades físicas conservadas.
 
 La solución está en el problema 3 de la
 [práctica calificada 1, 2021-I](../practica-1-2021-i/).
-$$
