@@ -1,0 +1,30 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: leyes
+    title: "Leyes de la termodinámica"
+    notes:
+      [
+        "/apuntes/termodinámica/3-primera-ley",
+        "/apuntes/termodinámica/4-segunda-ley",
+      ]
+  - id: potenciales
+    title: "Potenciales termodinámicos"
+    notes: ["/apuntes/termodinámica/5-potenciales-termodinámicos"]
+  - id: equilibrio
+    title: "Equilibrio y cambios de fase"
+    notes: ["/apuntes/termodinámica/7-equilibrio-de-fases"]
+  - id: estadistica
+    title: "Física estadística"
+    notes: ["/apuntes/física-estadística/6-formalismo-de-gibbs"]
+  - id: investigacion
+    title: "Trabajos de investigación"
+exams:
+  examen-final-2015-I: equilibrio*2 leyes investigacion*2
+  examen-final-2021-II: investigacion potenciales equilibrio leyes*3
+  examen-final-castillo-2021-II: estadistica*3
+  examen-parcial-2015-I: leyes*4 potenciales*2 leyes investigacion
+  examen-parcial-2021-II: leyes*2 potenciales leyes potenciales*2 investigacion
+  examen-parcial-2022-II: leyes*5 potenciales leyes potenciales
+  examen-parcial-castillo-2021-II: potenciales*2 leyes equilibrio potenciales
+  practica-1-2021-II: leyes*3 potenciales*3 equilibrio
+  practica-3-2021-II: estadistica*6

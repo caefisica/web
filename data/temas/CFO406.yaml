@@ -1,0 +1,44 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: vectorial
+    title: "Análisis vectorial"
+    notes:
+      [
+        "/apuntes/electromagnetismo/1-análisis-vectorial",
+        "/apuntes/cálculo/2-vectorial",
+      ]
+  - id: variable-compleja
+    title: "Funciones de variable compleja"
+  - id: integrales-complejas
+    title: "Integrales complejas y residuos"
+  - id: frobenius
+    title: "Método de Frobenius"
+  - id: fourier
+    title: "Series y transformadas de Fourier"
+  - id: separacion
+    title: "Separación de variables"
+  - id: green
+    title: "Funciones de Green"
+    notes: ["/apuntes/física-matemática/3-funciones-de-green"]
+  - id: variacional
+    title: "Cálculo variacional"
+    notes: ["/apuntes/mecánica-clásica/2-principios-variacionales"]
+exams:
+  examen-final-2018-II: green*4
+  examen-final-2020-II: frobenius separacion*2
+  examen-final-2021-II: frobenius separacion*2
+  examen-final-2022-II: separacion frobenius fourier
+  examen-parcial-2020-II: vectorial*2 variable-compleja integrales-complejas*2
+  examen-parcial-2021-II: vectorial*2 integrales-complejas*2 variable-compleja
+  examen-parcial-2022-I: vectorial*3 variable-compleja*4 integrales-complejas
+  examen-parcial-2022-II: vectorial*6 integrales-complejas
+  examen-sustitutorio-2020-II: vectorial frobenius integrales-complejas
+  examen-sustitutorio-2021-II:
+    integrales-complejas frobenius integrales-complejas
+  examen-sustitutorio-2022-I: vectorial*2 integrales-complejas variacional
+  practica-1-2020-II: vectorial*5
+  practica-1-2021-II: vectorial*5
+  practica-2-2020-II: variable-compleja*2 integrales-complejas*3
+  practica-2-2021-II: frobenius integrales-complejas fourier*2
+  practica-3-2020-II: frobenius fourier
+  practica-4-2020-II: separacion fourier

@@ -1,0 +1,21 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: logica
+    title: "Lógica"
+  - id: conjuntos
+    title: "Conjuntos"
+  - id: numeros
+    title: "Números reales, inducción y binomio"
+  - id: complejos
+    title: "Números complejos"
+  - id: polinomios
+    title: "Polinomios"
+  - id: matrices
+    title: "Matrices, determinantes y sistemas"
+exams:
+  examen-final-rodriguez-2020-II: matrices*3 polinomios matrices polinomios
+  examen-parcial-2020-I: logica numeros numeros+complejos complejos numeros
+  examen-parcial-rodriguez-2020-II: logica conjuntos numeros complejos numeros
+  practica-1-2022-I: logica*2 conjuntos*2 numeros*2
+  practica-1-rodriguez-2020-II: logica*4 conjuntos
+  practica-2-rodriguez-2020-II: polinomios*2 matrices complejos matrices

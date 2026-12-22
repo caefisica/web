@@ -1,0 +1,49 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: termodinamica
+    title: "Termodinámica"
+    notes:
+      [
+        "/apuntes/termodinámica/5-potenciales-termodinámicos",
+        "/apuntes/física-estadística/8-leyes-de-la-termodinámica",
+      ]
+  - id: microestados
+    title: "Probabilidad y conteo de estados"
+    notes: ["/apuntes/física-estadística/1-variables-aleatorias"]
+  - id: maxwell-boltzmann
+    title: "Distribución de Maxwell-Boltzmann"
+  - id: microcanonica
+    title: "Colectividad microcanónica"
+    notes: ["/apuntes/física-estadística/10-ensamble-microcanónico"]
+  - id: canonica
+    title: "Colectividad canónica"
+    notes:
+      [
+        "/apuntes/física-estadística/6-formalismo-de-gibbs",
+        "/apuntes/física-estadística/7-sistemas-cuánticos",
+      ]
+  - id: gases-cuanticos
+    title: "Gases cuánticos y colectividad gran canónica"
+    notes:
+      [
+        "/apuntes/física-estadística/13-ensamble-gran-canónico",
+        "/apuntes/física-estadística/14-gases-de-fermi",
+      ]
+exams:
+  examen-final-2015-II: canonica*4
+  examen-final-2022-I: microcanonica canonica*3
+  examen-final-2023-I: gases-cuanticos*4
+  examen-parcial-2015-II: termodinamica microestados*3
+  examen-parcial-2019-I:
+    termodinamica+microestados termodinamica+microestados termodinamica
+    microestados*2 maxwell-boltzmann
+  examen-parcial-2022-I: termodinamica*2 microcanonica*3
+  examen-parcial-2023-II:
+    termodinamica microestados maxwell-boltzmann microcanonica*4 canonica*2
+  examen-sustitutorio-2015-II:
+    termodinamica microestados*2 microcanonica canonica
+  examen-sustitutorio-2022-I: termodinamica*2 microcanonica canonica
+  practica-1-2015-II: termodinamica*2 microestados*3
+  practica-1-2019-I: termodinamica*4
+  practica-2-2015-II: microestados*4
+  practica-3-2015-II: microcanonica*2 maxwell-boltzmann*2

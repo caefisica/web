@@ -1,0 +1,28 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: momento-angular
+    title: "Momento angular"
+  - id: perturbaciones
+    title: "Teoría de perturbaciones"
+  - id: identicas
+    title: "Partículas idénticas y segunda cuantización"
+  - id: ensembles
+    title: "Ensembles y matriz densidad"
+  - id: tight-binding
+    title: "Método tight binding"
+  - id: dispersion
+    title: "Teoría de la dispersión"
+  - id: radiacion
+    title: "Radiación"
+exams:
+  examen-final-2015-II: identicas*2 radiacion dispersion*3
+  examen-final-2019-I: radiacion tight-binding dispersion ensembles
+  examen-final-2022-I: perturbaciones ensembles tight-binding identicas
+  examen-parcial-2012-I: perturbaciones*3 identicas tight-binding ensembles
+  examen-parcial-2015-II:
+    momento-angular perturbaciones*2 perturbaciones+momento-angular
+  examen-parcial-2019-I: perturbaciones*2 momento-angular perturbaciones
+  examen-parcial-2022-I: momento-angular perturbaciones*3
+  examen-parcial-2023-II: momento-angular*2 perturbaciones momento-angular
+  examen-sustitutorio-2022-I:
+    momento-angular perturbaciones ensembles tight-binding

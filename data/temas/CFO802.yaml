@@ -1,0 +1,34 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: enlace
+    title: "Enlace cristalino"
+    notes: ["/apuntes/estado-sólido/6-enlace-químico"]
+  - id: estructura
+    title: "Estructura cristalina"
+    notes: ["/apuntes/estado-sólido/2-cristales"]
+  - id: red-reciproca
+    title: "Red recíproca y difracción"
+    notes: ["/apuntes/estado-sólido/2-cristales"]
+  - id: electrones-libres
+    title: "Electrones libres"
+    notes: ["/apuntes/estado-sólido/1-electrones-libres"]
+  - id: bandas
+    title: "Bandas de energía"
+    notes: ["/apuntes/estado-sólido/3-bandas-de-energía"]
+  - id: fonones
+    title: "Fonones"
+    notes: ["/apuntes/estado-sólido/4-vibraciones-de-la-red"]
+exams:
+  examen-final-vento-2019-II:
+    bandas electrones-libres bandas*2 electrones-libres*2 bandas fonones*5
+    electrones-libres fonones
+  examen-parcial-vento-2019-II: electrones-libres*3 estructura*2
+  practica-1-vento-2019-II: fonones*5
+  practica-dirigida-1-landauro-2022-II: enlace*11
+  practica-dirigida-2-landauro-2022-II:
+    enlace estructura enlace*3 electrones-libres enlace*4
+  practica-dirigida-3-landauro-2022-II: estructura*18
+  practica-dirigida-4-landauro-2022-II: red-reciproca*18
+  practica-dirigida-5-landauro-2022-II:
+    electrones-libres*2 bandas electrones-libres*3 electrones-libres+bandas
+    bandas*2 electrones-libres+bandas bandas*2

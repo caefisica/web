@@ -1,0 +1,17 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: cuantica
+    title: "Mecánica cuántica"
+  - id: atomo
+    title: "Átomo"
+  - id: moleculas
+    title: "Moléculas"
+  - id: estadistica
+    title: "Física estadística"
+  - id: cristales
+    title: "Cristales"
+exams:
+  examen-final-2022-II: estadistica cristales cuantica*3
+  examen-parcial-2022-II: cuantica*2 atomo moleculas*2
+  practica-1-2022-II: cuantica*3 atomo cuantica
+  practica-2-2022-II: cristales*3 moleculas cristales

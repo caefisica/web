@@ -1,0 +1,17 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: funciones
+    title: "Funciones"
+  - id: limites
+    title: "Límites y continuidad"
+  - id: derivadas
+    title: "Derivadas"
+  - id: aplicaciones
+    title: "Aplicaciones de la derivada"
+exams:
+  examen-final-2020-I:
+    derivadas limites+derivadas aplicaciones derivadas aplicaciones
+  examen-parcial-a-2020-I: funciones limites*4
+  examen-parcial-b-2020-I: funciones limites*2 funciones aplicaciones
+  practica-1-a-2020-I: funciones*4
+  practica-1-b-2020-I: limites+derivadas derivadas aplicaciones derivadas

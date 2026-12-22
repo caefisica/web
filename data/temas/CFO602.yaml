@@ -1,0 +1,20 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: redes
+    title: "Análisis de redes"
+  - id: transitorios
+    title: "Transitorios"
+  - id: alterna
+    title: "Corriente alterna"
+  - id: transferencia
+    title: "Función de transferencia"
+  - id: diodos
+    title: "Diodos"
+  - id: amplificadores
+    title: "Amplificadores"
+exams:
+  examen-final-2021-II: transferencia diodos amplificadores*2
+  examen-final-2022-II: diodos transferencia diodos alterna
+  examen-parcial-2021-II: redes transitorios alterna*2
+  examen-parcial-2022-II: redes transitorios alterna
+  examen-sustitutorio-2022-II: transitorios alterna redes

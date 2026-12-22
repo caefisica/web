@@ -1,0 +1,37 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: relatividad-especial
+    title: "Relatividad especial"
+    notes:
+      [
+        "/apuntes/relatividad-especial/1-fundamentos",
+        "/apuntes/relatividad-general/2-relatividad-especial",
+      ]
+  - id: electromagnetismo
+    title: "Electromagnetismo covariante"
+  - id: tensores
+    title: "Tensores y métrica"
+    notes: ["/apuntes/relatividad-general/1-geometría-diferencial"]
+  - id: geodesicas
+    title: "Derivada covariante y geodésicas"
+    notes: ["/apuntes/relatividad-general/3-geodésicas"]
+  - id: curvatura
+    title: "Curvatura"
+    notes: ["/apuntes/relatividad-general/4-curvatura"]
+  - id: einstein
+    title: "Ecuaciones de Einstein y soluciones"
+    notes:
+      [
+        "/apuntes/relatividad-general/5-ecuación-de-einstein",
+        "/apuntes/relatividad-general/6-agujeros-negros",
+      ]
+exams:
+  examen-final-2023-I:
+    geodesicas*3 curvatura*5 geodesicas einstein*6 tensores geodesicas curvatura
+    geodesicas einstein
+  examen-parcial-2023-I:
+    relatividad-especial*9 tensores*2 geodesicas*3 tensores*8
+  practica-1-2023-I: relatividad-especial*10
+  practica-2-2023-I: tensores*8
+  practica-3-2023-I: electromagnetismo*5 geodesicas*4
+  practica-4-2023-I: einstein geodesicas*5 einstein curvatura*2

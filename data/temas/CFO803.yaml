@@ -1,0 +1,31 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: propiedades
+    title: "Propiedades del núcleo y energía de enlace"
+  - id: momento-magnetico
+    title: "Momento angular y momento magnético"
+  - id: modelos
+    title: "Modelos nucleares"
+  - id: radiactividad
+    title: "Radiactividad"
+  - id: reacciones
+    title: "Reacciones y cinemática relativista"
+  - id: interaccion
+    title: "Dispersión e interacción de la radiación con la materia"
+  - id: particulas
+    title: "Partículas elementales"
+exams:
+  examen-final-bravo-2019-II: modelos*2 radiactividad momento-magnetico
+  examen-final-flores-2022-II: propiedades radiactividad*3 modelos
+  examen-final-soto-2015-II: reacciones radiactividad reacciones particulas*2
+  examen-parcial-bravo-2019-II:
+    particulas+propiedades propiedades particulas reacciones
+  examen-parcial-flores-2022-II: particulas interaccion*4
+  examen-parcial-soto-2015-II: particulas propiedades radiactividad+propiedades
+  practica-1-bravo-2019-II:
+    propiedades particulas momento-magnetico reacciones propiedades
+  practica-2-bravo-2019-II: interaccion*2 propiedades interaccion
+  practica-3-bravo-2017-II:
+    interaccion*2 momento-magnetico interaccion momento-magnetico propiedades
+  practica-calificada-bravo-2018-II: propiedades modelos interaccion*3
+  practica-calificada-flores-2022-II: interaccion*5
