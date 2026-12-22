@@ -1,0 +1,18 @@
+{{- /* One video of an announced talk's speaker at another event: title, event, host and minutes, date on the right. The title opens the talk's page here when the video has one, and YouTube otherwise. Context: one row of a recording's elsewhere. */ -}}
+{{- $page := "" -}}
+{{- with .recording }}
+	{{- $r := index (where hugo.Data.recordings.recordings "id" .) 0 -}}
+	{{- $page = site.GetPage (printf "/grabaciones/%s/%s" $r.series (lower $r.id)) | default (site.GetPage (printf "/grabaciones/%s" (lower $r.id))) -}}
+{{- end -}}
+<li class="group">
+	<div class="row-main">
+		<a class="card-link" href="{{ with $page }}{{ .RelPermalink }}{{ else }}{{ .url }}{{ end }}">{{ .title }}</a>
+		<p>
+			{{- with .event }}{{ . }} · {{ end }}<a href="{{ .url }}">YouTube</a> · {{ .minutes }} min
+			{{- /**/ -}}
+			<span class="md:hidden"> · {{ partial "ui/date.html" (time.AsTime .date) }}</span>
+		</p>
+	</div>
+	<span class="row-meta max-md:hidden">{{ partial "ui/date.html" (time.AsTime .date) }}</span>
+</li>
+{{- /**/ -}}
