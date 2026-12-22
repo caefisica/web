@@ -110,6 +110,54 @@ paralelo a él.
 
 {{< img src="cubo.png" alt="Cubo de 1 pie de lado. Cara superior: 4 lb hacia arriba en la esquina posterior izquierda, 3 lb hacia abajo en la posterior derecha, 8 lb hacia la izquierda en la frontal izquierda y 2 lb hacia la derecha en la frontal derecha. Cara inferior: 8 lb hacia abajo en la esquina frontal izquierda y 7 lb hacia abajo en la frontal derecha." >}}
 
+{{< details "Solución" >}}
+Ponemos el origen en el centro del cubo, con $x$ hacia la derecha, $y$ hacia
+atrás y $z$ hacia arriba. Las fuerzas están en libras y las distancias en pies.
+La fuerza total es
+
+$$\mathbf R = (2-8)\,\hat{\mathbf x} + (4-3-8-7)\,\hat{\mathbf z} = -6\,\hat{\mathbf x} - 14\,\hat{\mathbf z}.$$
+
+Cada fuerza actúa en una esquina de coordenadas $\pm\frac12$. Al sumar los seis
+productos $\mathbf r\times\mathbf F$ queda el torque respecto del centro:
+
+$$\mathbf N = 8\,\hat{\mathbf x} - 3\,\hat{\mathbf z}\ \text{lb pie}.$$
+
+**a)** La fuerza $\mathbf R$ actúa en el centro. El torque no tiene componente
+$y$, así que el par puede actuar en los extremos de una arista paralela a $y$.
+Ponemos $\mathbf F$ en la esquina posterior y $-\mathbf F$ en la frontal. La
+separación es $\hat{\mathbf y}$, de modo que
+
+$$\hat{\mathbf y}\times\mathbf F = F_z\,\hat{\mathbf x} - F_x\,\hat{\mathbf z} = \mathbf N \quad\Rightarrow\quad \mathbf F = 3\,\hat{\mathbf x} + 8\,\hat{\mathbf z}.$$
+
+Sirve cualquiera de las cuatro aristas paralelas a $y$, porque un par produce el
+mismo torque en todo punto.
+
+**b)** Formamos el mismo torque con un par que tenga una de sus fuerzas en el
+centro del cubo y la otra en el centro de la cara posterior. La separación ahora
+es $\frac12\hat{\mathbf y}$, así que las fuerzas del par son el doble,
+$\pm(6\,\hat{\mathbf x}+16\,\hat{\mathbf z})$. La que está en el centro se suma
+con $\mathbf R$. Quedan dos fuerzas:
+
+- En el centro de la cara posterior, $(0, \frac12, 0)$: $\mathbf F_1 =
+  6\,\hat{\mathbf x}+16\,\hat{\mathbf z}$.
+- En el centro del cubo: $\mathbf F_2 = -12\,\hat{\mathbf x}-30\,\hat{\mathbf
+  z}$.
+
+La reducción no es única. Otra separación da otro par de fuerzas.
+
+**c)** El torque paralelo a $\mathbf R$ es la proyección de $\mathbf N$. Con
+$\mathbf R\cdot\mathbf N = -48+42 = -6$ y $R^2 = 232$:
+
+$$\mathbf N_\parallel = \frac{\mathbf R\cdot\mathbf N}{R^2}\,\mathbf R = \frac{9}{58}\,\hat{\mathbf x} + \frac{21}{58}\,\hat{\mathbf z}, \qquad |\mathbf N_\parallel| = \frac{6}{\sqrt{232}} \approx 0{,}39\ \text{lb pie}.$$
+
+La fuerza $\mathbf R$ actúa sobre una recta paralela a ella que pasa por
+
+$$\mathbf r_0 = \frac{\mathbf R\times\mathbf N}{R^2} = -\frac{65}{116}\,\hat{\mathbf y} \approx -0{,}56\,\hat{\mathbf y}.$$
+
+Ese punto está a $0{,}56$ pies del centro hacia el frente, un poco fuera del
+cubo. El torque $\mathbf N_\parallel$ tiene sentido opuesto a $\mathbf R$.
+{{< /details >}}
+
 ## Problema 5
 
 Demuestre que si el Sol estuviera rodeado por una nube esférica de polvo de
