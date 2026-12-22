@@ -10,7 +10,8 @@ math: true
 ---
 
 Duración: 1 hora y 30 minutos. El número entre paréntesis es el que lleva cada
-problema en el libro de texto. Puntos: 5, 5, 7, 5 y 2, en ese orden.
+problema en el _Curso de física moderna_ de Virgilio Acosta. Puntos: 5, 5, 7, 5
+y 2, en ese orden.
 
 ## Problema 1
 
@@ -98,8 +99,8 @@ b) ¿A qué ángulo $\alpha$ electrones de 100 eV incidentes a un ángulo $\thet
 producirán un máximo de difracción?
 
 **Nota:** la figura 10-6 y la sección 10-4 son del libro y no están en la hoja.
-En la solución, $\alpha$ es el ángulo entre el haz difractado y el haz
-incidente. Con esa definición se obtiene la fórmula pedida.
+En la figura, el haz incidente forma un ángulo $\theta$ con la red y el
+difractado, un ángulo $\alpha+\theta$.
 
 {{< details "Solución" >}}
 
@@ -147,7 +148,8 @@ sodio se reduce a la mitad de su valor original?
 La densidad del sodio es $0{,}93\times10^{4}$ kg/m³.
 
 **Nota:** la densidad real del sodio es $0{,}97\times10^{3}$ kg/m³, unas diez
-veces menor que la impresa. La solución da el resultado con las dos.
+veces menor que la impresa en la hoja y en el libro. La solución da el resultado
+con las dos.
 
 {{< details "Solución" >}}
 
@@ -184,25 +186,31 @@ $x=0$ a $x=L/4$.
 
 b) ¿Cuál es el promedio de la probabilidad por unidad de longitud?
 
-**Nota:** la hoja no incluye la función del problema 14-2. La solución toma el
-estado fundamental de una partícula en una caja de longitud $L$,
-$\Psi=\sqrt{2/L}\,\operatorname{sen}(\pi x/L)$.
+**Nota:** la hoja no incluye la función del problema 14-2. En el libro es
+$\Psi(x,t)=A_n\operatorname{sen}(n\pi x/L)\,e^{-iE_0t/\hbar}$, definida en $0\le
+x\le L$.
 
 {{< details "Solución" >}}
+
+La normalización da $A_n=\sqrt{2/L}$. El factor con el tiempo se cancela en
+$\Psi^\ast\Psi$.
 
 a) La probabilidad es
 
 $$
-P = \frac2L\int_0^{L/4}\operatorname{sen}^2\frac{\pi x}{L}\,dx = \frac14-\frac{1}{2\pi} = 0{,}091
+P = \frac2L\int_0^{L/4}\operatorname{sen}^2\frac{n\pi x}{L}\,dx = \frac14-\frac{\operatorname{sen}(n\pi/2)}{2n\pi}
 $$
+
+Si $n$ es par, $P=1/4$. Si $n$ es impar, el seno vale $1$ o $-1$. Para el estado
+fundamental, $n=1$, resulta $P=0{,}091$.
 
 b) El promedio por unidad de longitud en ese tramo es
 
 $$
-\frac{P}{L/4} = \frac{0{,}363}{L}
+\frac{P}{L/4} = \frac{4P}{L}
 $$
 
-Es menor que $1/L$, el promedio en toda la caja, porque la función de onda es
-pequeña cerca de la pared.
+Para $n=1$ vale $0{,}363/L$. Es menor que $1/L$, el promedio en toda la caja,
+porque la función de onda es pequeña cerca de la pared.
 
 {{< /details >}}

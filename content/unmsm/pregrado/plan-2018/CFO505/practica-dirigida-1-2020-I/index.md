@@ -10,7 +10,8 @@ math: true
 ---
 
 Leyes de conservación. Práctica del 12 de junio de 2020. El número entre
-paréntesis es el que lleva cada problema en el libro de texto.
+paréntesis es el que lleva cada problema en el _Curso de física moderna_ de
+Virgilio Acosta.
 
 ## Problema 1
 
@@ -78,8 +79,9 @@ de la dirección inicial. La masa del átomo de carbón es tres veces la de la
 partícula $\alpha$. Encuentre la velocidad del átomo de carbón después de la
 colisión.
 
-**Nota:** los datos no son compatibles con una colisión elástica. La solución
-usa los dos ángulos y la conservación del momento.
+**Nota:** los datos, iguales en la hoja y en el libro, no son compatibles con
+una colisión elástica. La solución usa los dos ángulos y la conservación del
+momento.
 
 {{< details "Solución" >}}
 
@@ -176,8 +178,8 @@ constante de $\vec v=20\hat\imath$ m/s. Si pasa por el punto
 $P(0{,}10\ \text{m})$ en el tiempo $t=0$, encuentre su momento angular con
 respecto al origen cuando $t=1{,}0$ s y cuando $t=3{,}0$ s.
 
-**Nota:** la hoja da una sola coordenada del punto $P$. La solución muestra el
-resultado para los dos ejes.
+**Nota:** la hoja y el libro dan una sola coordenada del punto $P$. La solución
+muestra el resultado para los dos ejes.
 
 {{< details "Solución" >}}
 

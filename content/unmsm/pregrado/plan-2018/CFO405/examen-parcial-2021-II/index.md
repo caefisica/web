@@ -73,9 +73,34 @@ $$T = \frac{\pi}{\omega_a} + \frac{\pi}{\omega_b} = \pi(a+b)\sqrt{\frac{m}{2U_0}
 El período no depende de la energía.
 {{< /details >}}
 
-El inciso b) está copiado como aparece en el examen. Con el signo menos en
-$e^{-x^2/a^2}$ no hay pozo para $x\leq 0$, así que es probable que sea un error
-de impresión.
+**Nota:** el inciso b) está copiado como aparece en el examen. Con el signo
+menos en $e^{-x^2/a^2}$ no hay pozo para $x\leq 0$: la partícula escapa hacia la
+izquierda y no hay período. La solución supone que es un error de impresión y
+usa $e^{x^2/a^2}$.
+
+{{< details "Solución de b)" >}}
+El mínimo del pozo es $U_0$, en $x=0$, así que hay oscilación si $\mathcal E >
+U_0$. Los puntos de retorno cumplen $U(x)=\mathcal E$:
+
+$$x_1 = -a\sqrt{\ln\frac{\mathcal E}{U_0}}, \qquad x_2 = b\sqrt{\ln\frac{\mathcal E}{U_0}}.$$
+
+El período es dos veces el tiempo de $x_1$ a $x_2$:
+
+$$T = \sqrt{2m}\int_{x_1}^{x_2}\frac{dx}{\sqrt{\mathcal E-U(x)}}.$$
+
+Con $x=-as$ en el lado izquierdo y $x=bs$ en el derecho, las dos integrales son
+iguales salvo el factor $a$ o $b$:
+
+$$T = (a+b)\sqrt{\frac{2m}{U_0}}\int_0^{\sqrt{\ln(\mathcal E/U_0)}}\frac{ds}{\sqrt{\mathcal E/U_0-e^{s^2}}}.$$
+
+Esta integral no se expresa con funciones elementales. A diferencia de a), el
+período depende de la energía: disminuye cuando $\mathcal E$ crece.
+
+Para oscilaciones pequeñas, $\mathcal E\to U_0$ y $e^{s^2}\approx 1+s^2$. La
+integral tiende a $\pi/2$ y se recupera el resultado de a):
+
+$$T \to \pi(a+b)\sqrt{\frac{m}{2U_0}}.$$
+{{< /details >}}
 
 ## Problema 4
 

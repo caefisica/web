@@ -10,7 +10,8 @@ math: true
 ---
 
 Mecánica relativista. Práctica del 7 de julio de 2020. El número entre
-paréntesis es el que lleva cada problema en el libro de texto.
+paréntesis es el que lleva cada problema en el _Curso de física moderna_ de
+Virgilio Acosta.
 
 En las soluciones, $E_0$ es la energía en reposo: 938,3 MeV para el protón y
 0,511 MeV para el electrón.
@@ -168,8 +169,8 @@ $$
 reposo hasta 4,000 m/s; (b) desde el reposo hasta $0{,}800c$; y (c) desde
 $0{,}980c$ hasta $0{,}999c$.
 
-**Nota:** en a), la solución lee el punto como separador de miles: cuatro mil
-metros por segundo.
+**Nota:** en a), la velocidad es cuatro mil metros por segundo. La respuesta del
+libro lo confirma.
 
 {{< details "Solución" >}}
 
@@ -239,6 +240,38 @@ cinética no mayor del 1 %?
 (b) ¿Cuáles son los valores del momento y de la energía cinética de un protón
 que se mueve a esta velocidad?
 
+{{< details "Solución" >}}
+
+a) La energía total es $E=\gamma E_0$ y el momento cumple $pc=\gamma\beta E_0$,
+con $\beta=v/c$. Al escribir $E=pc$ se comete un error $E-pc$. Se pide que ese
+error sea el 1 % de la energía cinética, $K=(\gamma-1)E_0$:
+
+$$
+\frac{E-pc}{K} = \frac{\gamma(1-\beta)}{\gamma-1} = 0{,}01
+$$
+
+Esta ecuación se resuelve por tanteo:
+
+$$
+\beta = 0{,}9913, \qquad \gamma = 7{,}60
+$$
+
+La velocidad mínima es $0{,}991c$ y no depende de la masa de la partícula.
+
+b) Para el protón, el momento es
+
+$$
+p = \frac{\gamma\beta E_0}{c} = 7{,}60\times0{,}9913\times0{,}9383\ \text{GeV}/c = 7{,}07\ \text{GeV}/c = 3{,}78\times10^{-18}\ \text{kg·m/s}
+$$
+
+y la energía cinética es
+
+$$
+K = (\gamma-1)E_0 = 6{,}60\times0{,}9383 = 6{,}20\ \text{GeV}
+$$
+
+{{< /details >}}
+
 ## Problema 13
 
 **(6-17)** (a) Calcule la máxima velocidad que debe tener una partícula para que
@@ -272,7 +305,8 @@ $2{,}40\times10^{22}$ kg·m/s. Calcule: (a) el radio del círculo y (b) la energ
 cinética del protón.
 
 **Nota:** al exponente impreso le falta el signo menos. La solución usa
-$2{,}40\times10^{-22}$ kg·m/s.
+$2{,}40\times10^{-22}$ kg·m/s, que da el radio de 1,5 mm de la respuesta del
+libro.
 
 {{< details "Solución" >}}
 
