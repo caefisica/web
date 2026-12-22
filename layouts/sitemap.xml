@@ -1,6 +1,7 @@
 {{- `<?xml version="1.0" encoding="utf-8" standalone="yes" ?>` | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-	{{ range .Data.Pages }}
+	{{- /* A section with `build.render: never` has no page to list. */ -}}
+	{{ range where .Data.Pages "Permalink" "!=" "" }}
 		{{ if ne .Params.sitemap_exclude true }}
 			<url>
 				<loc>{{ .Permalink }}</loc>
