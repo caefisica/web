@@ -115,7 +115,9 @@ $$
 $$
 
 Es la conocida ecuación del péndulo. Resolverla es otro paso, que verás en el
-[capítulo 5]({{< relref "/apuntes/mecánica-analítica/5-movimiento-en-una-dimensión" >}}). Aquí interesa el procedimiento, que es siempre el mismo:
+[capítulo
+5]({{< relref "/apuntes/mecánica-analítica/5-movimiento-en-una-dimensión" >}}).
+Aquí interesa el procedimiento, que es siempre el mismo:
 
 1. Elige las coordenadas generalizadas.
 2. Escribe las coordenadas cartesianas en función de ellas.
