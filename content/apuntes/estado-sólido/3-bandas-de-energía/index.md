@@ -191,7 +191,10 @@ pesada.
 
 El gap tampoco depende de que la red sea periódica. En el silicio, los orbitales
 $sp^3$ de átomos vecinos forman estados enlazantes, llenos, y antienlazantes,
-vacíos. Por eso el silicio amorfo también tiene un gap.
+vacíos. Por eso el silicio amorfo también tiene un gap. El capítulo sobre el
+[enlace
+químico]({{< relref "/apuntes/estado-sólido/6-enlace-químico#cuatro-enlaces-por-átomo" >}})
+explica esos orbitales.
 
 ## Cómo se llenan las bandas
 
