@@ -185,7 +185,7 @@
   .markdown
     :is(p, li, td, dd)
     a:not(.doc-btn, .cite a, .doc-meta a, .stop-head a),
-  .facts dd a,
+  .facts :is(dd, li) a,
   p.text-muted a,
   .opp-calls p a,
   .byline a,

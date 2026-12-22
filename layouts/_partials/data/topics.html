@@ -1,0 +1,49 @@
+{{- /*
+The topics of a course and the exam problems of each, from data/temas/<course code>.yaml. Context: the course page. Call it with partialCached and the page's path.
+An exam's entry is one word per problem: `lagrange`, `lagrange+oscilaciones` for a problem with two topics, or `lagrange*3` for three problems in a row.
+Returns a slice of dicts in the order of the file: id, title, notes and problems, each problem a dict with exam (page) and index. A course without a file gets an empty slice.
+An exam the file leaves out, a wrong number of problems or a topic outside the list stops the build.
+*/ -}}
+{{- $course := . -}}
+{{- $topics := slice -}}
+{{- with index hugo.Data.temas (.Params.id | default "") -}}
+	{{- $source := printf "data/temas/%s.yaml" $course.Params.id -}}
+	{{- $ids := apply .topics "index" "." "id" -}}
+	{{- $byTopic := dict -}}
+	{{- $exams := .exams -}}
+	{{- $names := slice -}}
+	{{- range partial "docs/exam-order.html" $course -}}
+		{{- range $exam := .exams -}}
+			{{- $name := .File.ContentBaseName -}}
+			{{- $names = $names | append $name -}}
+			{{- with index $exams $name -}}
+				{{- $entries := slice -}}
+				{{- range split . " " -}}
+					{{- $parts := split . "*" -}}
+					{{- range seq (int (index $parts 1 | default 1)) }}{{ $entries = $entries | append (index $parts 0) }}{{ end -}}
+				{{- end -}}
+				{{- $count := len (partialCached "docs/exam-problems.html" $exam $exam.Path) -}}
+				{{- if ne (len $entries) $count -}}
+					{{- errorf "%s: %s has %d problems and %d entries" $source $name $count (len $entries) -}}
+				{{- end -}}
+				{{- range $i, $entry := $entries -}}
+					{{- range split $entry "+" -}}
+						{{- if not (in $ids .) }}{{ errorf "%s: %s names the unknown topic %q" $source $name . }}{{ end -}}
+						{{- $byTopic = merge $byTopic (dict . (index $byTopic . | default slice | append (dict "exam" $exam "index" $i))) -}}
+					{{- end -}}
+				{{- end -}}
+			{{- else -}}
+				{{- errorf "%s: the exam %s has no entry" $source $name -}}
+			{{- end -}}
+		{{- end -}}
+	{{- end -}}
+	{{- range $name, $_ := $exams -}}
+		{{- if not (in $names $name) }}{{ errorf "%s: %s is not an exam of the course" $source $name }}{{ end -}}
+	{{- end -}}
+	{{- range .topics -}}
+		{{- $problems := index $byTopic .id -}}
+		{{- if not $problems }}{{ errorf "%s: the topic %q has no problems" $source .id }}{{ end -}}
+		{{- $topics = $topics | append (dict "id" .id "title" .title "notes" .notes "problems" $problems) -}}
+	{{- end -}}
+{{- end -}}
+{{- return $topics -}}

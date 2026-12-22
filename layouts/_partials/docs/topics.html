@@ -1,0 +1,14 @@
+{{- /* The exam topics of a course, each with how many problems it has. Context: the course page. */ -}}
+{{- with partialCached "data/topics.html" . .Path -}}
+	<section class="facts" aria-labelledby="topics">
+		<h2 id="topics">Practica por tema</h2>
+		<ul class="topic-list">
+			{{- range . }}
+				<li>
+					<a href="{{ ($.GetPage (printf "tema-%s" .id)).RelPermalink }}">{{ .title }}</a>
+					<span>{{ partial "docs/problem-count.html" .problems }}</span>
+				</li>
+			{{- end }}
+		</ul>
+	</section>
+{{- end -}}

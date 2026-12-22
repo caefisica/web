@@ -20,7 +20,7 @@ date: 2022-02-01T11:00:00.000+00:00
 
 {{< alert icon="👉" text="REQUISITOS: Debes aprobar Electricidad y Magnetismo y manejar cálculo diferencial e integral, mecánica newtoniana y teoría electromagnética." />}}
 
-### Introducción
+## Introducción
 
 ✨[Video](https://www.youtube.com/watch?v=a7ZHi2kDndo) introductorio de la
 historia de la Óptica

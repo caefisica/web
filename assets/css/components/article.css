@@ -188,6 +188,35 @@
     }
   }
 
+  /* The exam topics of a course: a name and how many problems it has. */
+  .topic-list {
+    display: grid;
+    column-gap: 2rem;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    font-size: var(--text-sm);
+    list-style: none;
+
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    & > li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    & span {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+  }
+
   /* The versions of a chapter, such as its Spanish text and its original. */
   .view-switch {
     display: flex;

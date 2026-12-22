@@ -1,0 +1,15 @@
+{{- /*
+The problems of an exam, in page order. Context: the exam page. Call it with partialCached and the page's path.
+Returns a slice of dicts: anchor, title ("Problema 3") and body, the drawn statement and solution without the heading. The body goes on other pages, so its ids are dropped and its links to an anchor point to the exam.
+*/ -}}
+{{- $page := . -}}
+{{- $problems := slice -}}
+{{- range split (replaceRE `<h[23] id="` "\x00$0" .Content) "\x00" -}}
+	{{- $chunk := . -}}
+	{{- range findRESubmatch `(?s)^<h[23] id="(problemas?-[^"]*)"[^>]*>(.*?)<a [^>]*>#</a></h[23]>(.*)` $chunk 1 -}}
+		{{- $body := replaceRE ` id="[^"]*"` "" (index . 3) -}}
+		{{- $body = replaceRE `href="#` (printf `href="%s#` $page.RelPermalink) $body -}}
+		{{- $problems = $problems | append (dict "anchor" (index . 1) "title" (index . 2) "body" $body) -}}
+	{{- end -}}
+{{- end -}}
+{{- return $problems -}}

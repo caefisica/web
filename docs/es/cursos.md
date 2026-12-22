@@ -215,3 +215,31 @@ primero el parcial y el final, y después las prácticas por número. Los enlace
   estudiante intente el problema antes de verla. Comprueba el resultado por un
   segundo camino. Un problema sin solución se publica sin ella.
 - Guarda cada figura como imagen en la carpeta y descríbela en `alt`.
+
+## Temas
+
+`data/temas/<código>.yaml` reparte los problemas de los exámenes de un curso por
+tema. La guía muestra entonces «Practica por tema» y cada tema tiene una página
+con sus problemas y soluciones, `/unmsm/pregrado/plan-2018/<código>/tema-<id>/`:
+
+```yaml
+topics:
+  - id: lagrange
+    title: "Ecuaciones de Lagrange"
+    notes: ["/apuntes/mecánica-clásica/ecuaciones-de-lagrange"]
+  - id: oscilaciones
+    title: "Oscilaciones pequeñas"
+exams:
+  examen-parcial-2022-II: lagrange*2 oscilaciones
+  examen-final-2022-II: oscilaciones lagrange+oscilaciones
+```
+
+- `topics` va en el orden del curso. `notes` es opcional: esos apuntes enlazan
+  el tema en vez de la lista de exámenes.
+- `exams` tiene una línea por carpeta de examen, con una palabra por problema en
+  el orden de la página. `lagrange*2` son dos problemas seguidos del mismo tema
+  y `lagrange+oscilaciones`, un problema de dos temas.
+- La compilación se detiene si falta un examen, si el número de problemas no
+  coincide, si un tema no está en la lista o si un tema queda sin problemas. Al
+  agregar un examen a un curso con temas, agrega su línea.
+- `_content.gotmpl` crea las páginas. El texto se corrige en el examen.

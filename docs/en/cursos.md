@@ -213,3 +213,31 @@ that order.
   the problem before seeing it. Check the result a second way. A problem without
   a solution is published without one.
 - Keep each figure as an image in the folder and describe it in `alt`.
+
+## Topics
+
+`data/temas/<code>.yaml` sorts the problems of a course's exams by topic. The
+guide then shows "Practica por tema" and each topic has a page with its problems
+and solutions, `/unmsm/pregrado/plan-2018/<code>/tema-<id>/`:
+
+```yaml
+topics:
+  - id: lagrange
+    title: "Ecuaciones de Lagrange"
+    notes: ["/apuntes/mecánica-clásica/ecuaciones-de-lagrange"]
+  - id: oscilaciones
+    title: "Oscilaciones pequeñas"
+exams:
+  examen-parcial-2022-II: lagrange*2 oscilaciones
+  examen-final-2022-II: oscilaciones lagrange+oscilaciones
+```
+
+- `topics` follows the order of the course. `notes` is optional: those notes
+  link the topic instead of the list of exams.
+- `exams` has one line per exam folder, with one word per problem in page order.
+  `lagrange*2` is two problems in a row on the same topic and
+  `lagrange+oscilaciones` one problem on two topics.
+- The build stops if an exam is missing, the number of problems does not match,
+  a topic is not in the list or a topic has no problems. When you add an exam to
+  a course with topics, add its line.
+- `_content.gotmpl` creates the pages. Text is corrected on the exam.

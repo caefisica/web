@@ -27,7 +27,7 @@ date: 2022-02-01T09:00:00
 
 {{< alert icon="👉" text="REQUISITOS: Debes aprobar Cálculo III y Física Molecular para trabajar con integrales de línea y coordenadas cilíndricas y esféricas." />}}
 
-### Temario
+## Temario
 
 - Elementos de la mecánica newtoniana
 - Movimiento unidimensional de una partícula
@@ -37,11 +37,11 @@ date: 2022-02-01T09:00:00
 - Gravitación
 - Sistemas de coordenadas móviles
 
-### Libros
+## Libros
 
 {{< resource-table resource="books.yaml" type="book" >}}
 
-### Listas de reproducción
+## Listas de reproducción
 
 {{< resource-table resource="playlists.yaml" type="playlist" >}}
 

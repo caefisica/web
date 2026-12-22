@@ -1,0 +1,16 @@
+{{- /* The body of a topic page: its notes, then every exam problem about it, newest exam first. Search skips the problems, which it finds on their exam. Context: dict with page and topic, an entry of data/topics.html. */ -}}
+{{- with .page.Params.notes }}
+	<section class="facts" aria-label="Información del tema">
+		<dl>{{ partial "docs/notes-row.html" $.page }}</dl>
+	</section>
+{{- end }}
+<div class="markdown" data-pagefind-ignore="all">
+	{{- range .topic.problems }}
+		{{- $problem := index (partialCached "docs/exam-problems.html" .exam .exam.Path) .index }}
+		<h2><a href="{{ .exam.RelPermalink }}#{{ $problem.anchor }}">{{ .exam.Params.exam }}, {{ .exam.Params.semester }}: {{ lower $problem.title }}</a></h2>
+		{{ $problem.body | safeHTML }}
+	{{- end }}
+</div>
+<p class="mt-8 text-muted">
+	Los enunciados son de los docentes del curso y no están bajo la licencia de este sitio. Las soluciones son nuestras: si encuentras un error, ábrelas en su examen y edita la página.
+</p>

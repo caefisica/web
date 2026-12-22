@@ -1,0 +1,64 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: repaso
+    title: "Repaso: colisiones y movimiento relativo"
+  - id: espacio-y-tiempo
+    title: "Relatividad: espacio, tiempo y velocidades"
+    notes: ["/apuntes/relatividad-especial/1-fundamentos"]
+  - id: energia-relativista
+    title: "Relatividad: masa, momento y energía"
+    notes: ["/apuntes/relatividad-especial/1-fundamentos"]
+  - id: interferencia
+    title: "Interferencia de la luz"
+  - id: radiacion-termica
+    title: "Radiación térmica"
+    notes: ["/apuntes/física-moderna/2-cuerpo-negro"]
+  - id: efecto-fotoelectrico
+    title: "Fotones y efecto fotoeléctrico"
+    notes: ["/apuntes/física-moderna/3-efecto-fotoeléctrico"]
+  - id: rayos-x
+    title: "Rayos X"
+  - id: efecto-compton
+    title: "Efecto Compton"
+    notes: ["/apuntes/física-moderna/4-efecto-compton"]
+  - id: pares
+    title: "Creación y aniquilación de pares"
+  - id: atomo
+    title: "Modelos atómicos de Rutherford y Bohr"
+  - id: ondas-de-materia
+    title: "Ondas de materia"
+  - id: incertidumbre
+    title: "Principio de incertidumbre"
+  - id: schrodinger
+    title: "Función de onda y ecuación de Schrödinger"
+exams:
+  examen-final-2021-I:
+    rayos-x*2 efecto-fotoelectrico efecto-compton efecto-fotoelectrico
+    efecto-compton
+  examen-final-2022-I: efecto-fotoelectrico atomo*2 incertidumbre
+  examen-final-a-2020-I:
+    pares+efecto-compton pares incertidumbre*3 ondas-de-materia atomo*2 pares
+    efecto-fotoelectrico ondas-de-materia*2 incertidumbre*4
+  examen-final-b-2020-I:
+    pares+efecto-compton pares ondas-de-materia incertidumbre*3 pares
+    efecto-fotoelectrico*2 ondas-de-materia*2 incertidumbre*3 schrodinger*2
+  examen-parcial-2021-I:
+    espacio-y-tiempo*2 energia-relativista radiacion-termica*4
+  examen-parcial-2022-I: interferencia*2 espacio-y-tiempo*2 radiacion-termica
+  examen-parcial-a-2020-I:
+    espacio-y-tiempo pares espacio-y-tiempo efecto-fotoelectrico
+    espacio-y-tiempo energia-relativista*3 espacio-y-tiempo energia-relativista
+    efecto-fotoelectrico*2 efecto-compton*4
+  examen-parcial-b-2020-I:
+    espacio-y-tiempo energia-relativista efecto-fotoelectrico*2 rayos-x
+    espacio-y-tiempo*2 energia-relativista*2 efecto-fotoelectrico*2
+    efecto-compton*5
+  practica-2-2020-I:
+    efecto-fotoelectrico pares ondas-de-materia atomo schrodinger
+  practica-dirigida-1-2020-I: repaso*10
+  practica-dirigida-2-2020-I: repaso*10
+  practica-dirigida-3-2020-I: espacio-y-tiempo*10
+  practica-dirigida-4-2020-I: espacio-y-tiempo*10
+  practica-dirigida-5-2020-I: energia-relativista*14
+  practica-dirigida-6-2020-I: efecto-fotoelectrico*5 rayos-x*7 efecto-compton*2
+  practica-dirigida-10-2020-I: schrodinger*5 ondas-de-materia schrodinger*6
