@@ -57,8 +57,8 @@ El archivo `datos.txt` contiene el nombre, $M$, $R$ y $G$ con las unidades del
 recuadro:
 
 ```text
-Tierra  $5{,}9736\times10^{24}$  6371.0  $6{,}674\times10^{-11}$
-Marte   $6{,}4185\times10^{23}$  3390.0  $6{,}674\times10^{-11}$
+Tierra  5.9736e24  6371.0  6.674e-11
+Marte   6.4185e23  3390.0  6.674e-11
 ```
 
 ```fortran

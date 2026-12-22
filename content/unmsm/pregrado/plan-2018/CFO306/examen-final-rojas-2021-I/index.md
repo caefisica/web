@@ -95,7 +95,7 @@ SUBRUTINA guardar(archivo, x, y)
 FIN SUBRUTINA
 ```
 
-**b) Código.** El formato `2f10,3` escribe cada número con tres decimales:
+**b) Código.** El formato `2f10.3` escribe cada número con tres decimales:
 
 ```fortran
 program conductor

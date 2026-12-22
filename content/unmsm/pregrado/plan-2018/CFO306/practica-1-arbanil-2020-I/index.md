@@ -44,8 +44,8 @@ El archivo `datos.txt` lleva una línea por planeta, con el nombre, la masa en
 kilogramos y el radio en kilómetros:
 
 ```text
-Tierra  $5{,}9736\times10^{24}$  6371.0
-Marte   $6{,}4185\times10^{23}$  3390.0
+Tierra  5.9736e24  6371.0
+Marte   6.4185e23  3390.0
 ```
 
 El programa lee cada línea, pasa el radio a metros, calcula $g$ y escribe el
