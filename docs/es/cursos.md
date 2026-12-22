@@ -174,8 +174,10 @@ muestra el semestre, el docente y cada archivo `silabo*.pdf` en un visor. Sin
 PDF muestra «No hay sílabo disponible para este semestre».
 
 La página de la persona lista los cursos de los sílabos que la nombran en
-`professor`, con un enlace por semestre. `/unmsm/docentes/` lista a todos los
-docentes.
+`professor`, con un enlace por semestre, y los exámenes que la nombran en
+`author`. `/unmsm/docentes/` lista a todos los que aparecen en uno de los dos.
+`/para-docentes/` les dice cómo enviar un sílabo, corregir una solución o pedir
+que se retire un examen.
 
 ## Exámenes
 

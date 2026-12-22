@@ -1,0 +1,17 @@
+{{- /*
+The exams a person set, by course title. Context: the person's slug.
+Returns a slice of dicts: course (the course page) and exams (their exam pages, in the order of docs/exam-order.html).
+*/ -}}
+{{- $pages := slice -}}
+{{- range where (partialCached "data/exam-authors.html" "") "Key" . }}{{ $pages = .Pages }}{{ end -}}
+{{- $courses := slice -}}
+{{- range $pages }}{{ $courses = $courses | append .Parent }}{{ end -}}
+{{- $result := slice -}}
+{{- range sort ($courses | uniq) "Title" -}}
+	{{- $exams := slice -}}
+	{{- range partialCached "docs/exam-order.html" . .Path -}}
+		{{- range .exams }}{{ if in $pages . }}{{ $exams = $exams | append . }}{{ end }}{{ end -}}
+	{{- end -}}
+	{{- $result = $result | append (dict "course" . "exams" $exams) -}}
+{{- end -}}
+{{- return $result -}}

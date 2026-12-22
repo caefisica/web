@@ -23,7 +23,7 @@ content/
 ├── tesis/_content.gotmpl              una página por tesis de data/theses.json
 ├── grabaciones/_index.md              lista de data/recordings.json
 ├── equipo/_index.md                   el equipo, de data/team.yaml
-├── contacto/, privacidad/
+├── contacto/, para-docentes/, privacidad/
 ├── redes.md
 └── _index.md                          portada
 ```
@@ -98,7 +98,7 @@ videos sin `person` muestra el texto de `lecturer` sin enlace.
 [`/equipo/`](../../layouts/equipo/list.html) dibuja el organigrama de
 `data/team.yaml`, después a los demás autores con su número de publicaciones, y
 cómo colaborar. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lista a
-cada `professor` de los sílabos con sus cursos.
+cada `professor` de los sílabos y cada `author` de los exámenes con sus cursos.
 [`/personas/`](../../layouts/personas/list.html) lista a todos de la A a la Z.
 
 ## Crear un archivo

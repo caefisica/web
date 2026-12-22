@@ -172,7 +172,9 @@ term, the lecturer and each `silabo*.pdf` file in a viewer. Without a PDF it
 shows "No hay sílabo disponible para este semestre".
 
 The person's page lists the courses of the syllabi that name them in
-`professor`, with one link per term. `/unmsm/docentes/` lists every lecturer.
+`professor`, with one link per term, and the exams that name them in `author`.
+`/unmsm/docentes/` lists everyone named in either. `/para-docentes/` tells them
+how to send a syllabus, correct a solution or ask for an exam to be removed.
 
 ## Exams
 
