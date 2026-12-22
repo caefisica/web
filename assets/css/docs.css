@@ -525,16 +525,20 @@
         position: relative;
       }
 
-      & > li + li {
-        margin-top: 0.5rem;
-      }
-
       & > li::before {
         position: absolute;
         right: calc(100% + 1.5px);
         min-width: 1.5rem;
         content: "•" / "";
         text-align: center;
+      }
+    }
+
+    /* Without the gap, the limits of an integral touch the item below. */
+    &,
+    & details {
+      & > :is(ul, ol):not([class]) > li + li {
+        margin-top: 0.5rem;
       }
     }
 
