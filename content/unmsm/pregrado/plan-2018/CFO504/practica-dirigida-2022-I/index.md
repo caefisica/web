@@ -816,8 +816,8 @@ $$
 v_0 = \sqrt{2gH}
 $$
 
-La segunda derivada $d^2V_{ef}/dr^2 = 3\ell^2/mr^4 + 2mga$ es positiva para todo $r$.
-La órbita está en un mínimo de $V_{ef}$ y es estable.
+La segunda derivada $d^2V_{ef}/dr^2 = 3\ell^2/mr^4 + 2mga$ es positiva para todo
+$r$. La órbita está en un mínimo de $V_{ef}$ y es estable.
 
 {{< /details >}}
 
