@@ -225,7 +225,9 @@ $\Theta_D$, y no 10 veces menor como daría una recta. La ecuación (10) describ
 con un solo parámetro, $\Theta_D$, los datos de muchos metales simples.
 
 Algunos metales, como el plomo, pierden toda la resistencia por debajo de cierta
-temperatura. Son **superconductores**, y este modelo no los explica.
+temperatura. Son
+[superconductores]({{< relref "/apuntes/estado-sólido/12-superconductividad" >}}),
+y este modelo no los explica.
 
 ## El calor y la ley de Wiedemann y Franz
 

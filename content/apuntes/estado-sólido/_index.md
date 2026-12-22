@@ -1,8 +1,8 @@
 ---
 title: "Física del Estado Sólido"
 description:
-  "Por qué los metales conducen, cómo se ordenan los átomos de un cristal y qué
-  hacen sus electrones y sus vibraciones."
+  "Cómo se ordenan los átomos de un cristal y qué hacen sus electrones: metales,
+  semiconductores, imanes y superconductores."
 cascade:
   - params:
       math: true

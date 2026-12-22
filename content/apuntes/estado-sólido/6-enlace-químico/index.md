@@ -13,7 +13,7 @@ types: ["física"]
 ---
 
 Los capítulos anteriores tomaron el cristal como un hecho. Aquí verás por qué se
-forma. El capítulo va al final porque usa el [enlace
+forma. El tema va después de las bandas porque usa el [enlace
 fuerte]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía#enlace-fuerte" >}})
 y la energía de los [electrones
 libres]({{< relref "/apuntes/estado-sólido/1-electrones-libres" >}}).
