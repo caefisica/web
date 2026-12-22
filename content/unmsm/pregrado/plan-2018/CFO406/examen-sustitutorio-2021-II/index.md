@@ -46,7 +46,7 @@ c) El polo es $z=0$: $2\pi i\cosh0 = 2\pi i$.
 d) Solo $z=0$ está dentro:
 
 $$
-2\pi i\,\frac{e^{\sen0}}{0-5i} = -\frac{2\pi}{5}
+2\pi i\,\frac{e^{\operatorname{sen}0}}{0-5i} = -\frac{2\pi}{5}
 $$
 
 e) El denominador es $(2z-1)(z+4)$, y solo $z=\frac12$ está dentro:
@@ -106,7 +106,7 @@ $$
 b) El denominador es $z^2(z+2)(z+3)$. Solo $z=0$, doble, está dentro:
 
 $$
-\Res_{z=0} = \frac{d}{dz}\frac{(z+4)^3}{z^2+5z+6}\bigg|_0 = \frac{48\cdot6-64\cdot5}{36} = -\frac89
+\operatorname*{Res}_{z=0} = \frac{d}{dz}\frac{(z+4)^3}{z^2+5z+6}\bigg|_0 = \frac{48\cdot6-64\cdot5}{36} = -\frac89
 $$
 
 La integral vale $-\dfrac{16\pi i}{9}$.

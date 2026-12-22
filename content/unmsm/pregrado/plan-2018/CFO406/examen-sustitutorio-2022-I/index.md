@@ -107,7 +107,7 @@ círculos aportan cero. Por debajo del corte $z^{\alpha-1}$ lleva el factor
 $e^{2\pi i\alpha}$:
 
 $$
-\left(1-e^{2\pi i\alpha}\right)I = 2\pi i\Res_{z=-1}\frac{z^{\alpha-1}}{1+z} = 2\pi i\,e^{i\pi(\alpha-1)} = -2\pi i\,e^{i\pi\alpha}
+\left(1-e^{2\pi i\alpha}\right)I = 2\pi i\operatorname*{Res}_{z=-1}\frac{z^{\alpha-1}}{1+z} = 2\pi i\,e^{i\pi(\alpha-1)} = -2\pi i\,e^{i\pi\alpha}
 $$
 
 Al dividir entre $e^{i\pi\alpha}$ queda $-2i\operatorname{sen}(\pi\alpha)\,I =
@@ -121,7 +121,7 @@ b) El denominador es $(x^2+1)(x^2+9)$. En el semiplano superior están $z=i$ y
 $z=3i$:
 
 $$
-\Res_{z=i} = \frac{1}{2i\,(8)} = \frac{1}{16i}, \qquad \Res_{z=3i} = \frac{1}{6i\,(-8)} = -\frac{1}{48i}
+\operatorname*{Res}_{z=i} = \frac{1}{2i\,(8)} = \frac{1}{16i}, \qquad \operatorname*{Res}_{z=3i} = \frac{1}{6i\,(-8)} = -\frac{1}{48i}
 $$
 
 El arco grande no aporta:

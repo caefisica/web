@@ -102,7 +102,7 @@ $$
 Al sumar cada par de conjugados:
 
 $$
-Q_p(t) = \frac{3\operatorname{sen} t-\cos t}{10}+\frac12\sen2t
+Q_p(t) = \frac{3\operatorname{sen} t-\cos t}{10}+\frac12\operatorname{sen}2t
 $$
 
 A esta solución periódica se le suma la de la ecuación homogénea, con raíces

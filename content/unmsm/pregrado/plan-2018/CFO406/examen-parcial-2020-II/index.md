@@ -161,7 +161,7 @@ Los polos son $z=-1$ (doble) y $z=\pm2i$ (simples). Todos están dentro del
 círculo.
 
 $$
-\begin{aligned} \Res_{z=-1} &= \frac{d}{dz}\frac{z^2-2z}{z^2+4}\bigg|_{-1} = \frac{(-4)(5)-(3)(-2)}{25} = -\frac{14}{25}\\ \Res_{z=2i} &= \frac{-4-4i}{(1+2i)^2\,4i} = \frac{1+i}{4+3i} = \frac{7+i}{25}\\ \Res_{z=-2i} &= \frac{7-i}{25} \end{aligned}
+\begin{aligned} \operatorname*{Res}_{z=-1} &= \frac{d}{dz}\frac{z^2-2z}{z^2+4}\bigg|_{-1} = \frac{(-4)(5)-(3)(-2)}{25} = -\frac{14}{25}\\ \operatorname*{Res}_{z=2i} &= \frac{-4-4i}{(1+2i)^2\,4i} = \frac{1+i}{4+3i} = \frac{7+i}{25}\\ \operatorname*{Res}_{z=-2i} &= \frac{7-i}{25} \end{aligned}
 $$
 
 La suma es $(-14+7+7)/25 = 0$, y la integral vale 0.

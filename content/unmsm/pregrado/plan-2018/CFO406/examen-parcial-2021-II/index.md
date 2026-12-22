@@ -126,7 +126,7 @@ $$
 Con $z_{1,2} = (\pm1+i)/\sqrt2$ y $b = 1/\sqrt2$, la suma es
 
 $$
-\begin{aligned} \Res_{z_1}+\Res_{z_2} &= -\frac{be^{-b}}{4}\left[(1+i)e^{ib}+(-1+i)e^{-ib}\right]\\ &= -\frac{ibe^{-b}}{2}(\cos b+\operatorname{sen} b) \end{aligned}
+\begin{aligned} \operatorname*{Res}_{z_1}+\operatorname*{Res}_{z_2} &= -\frac{be^{-b}}{4}\left[(1+i)e^{ib}+(-1+i)e^{-ib}\right]\\ &= -\frac{ibe^{-b}}{2}(\cos b+\operatorname{sen} b) \end{aligned}
 $$
 
 Al multiplicar por $2\pi i$ y tomar la mitad:

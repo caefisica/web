@@ -127,7 +127,7 @@ donde $n\in\mathbb N$.
 a) Solo el polo doble $z=i$ está dentro del camino:
 
 $$
-\Res_{z=i} = \frac{d}{dz}\frac{1}{(z+i)^2}\bigg|_{i} = -\frac{2}{(2i)^3} = \frac{1}{4i}
+\operatorname*{Res}_{z=i} = \frac{d}{dz}\frac{1}{(z+i)^2}\bigg|_{i} = -\frac{2}{(2i)^3} = \frac{1}{4i}
 $$
 
 La integral es $2\pi i\cdot\dfrac{1}{4i} = \dfrac\pi2$.
@@ -149,7 +149,7 @@ c) Se usa el camino de a) con $R\to\infty$. El arco aporta cero porque el
 integrando decrece como $1/R^{2n}$. El polo $z=i$ es de orden $n$:
 
 $$
-\Res_{z=i} = \frac{1}{(n-1)!}\frac{d^{n-1}}{dz^{n-1}}\frac{1}{(z+i)^n}\bigg|_{i} = \frac{(-1)^{n-1}(2n-2)!}{[(n-1)!]^2(2i)^{2n-1}}
+\operatorname*{Res}_{z=i} = \frac{1}{(n-1)!}\frac{d^{n-1}}{dz^{n-1}}\frac{1}{(z+i)^n}\bigg|_{i} = \frac{(-1)^{n-1}(2n-2)!}{[(n-1)!]^2(2i)^{2n-1}}
 $$
 
 Al multiplicar por $2\pi i$ los signos se cancelan:

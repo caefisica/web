@@ -1,148 +1,54 @@
 ---
-title: "Física Matemática II: práctica calificada 2, 2020-II"
+title: "Física Matemática II: práctica calificada 2, 2021-II"
 layout: "exam"
 exam: "Práctica calificada 2"
-semester: "2020-II"
+semester: "2021-II"
 author: "jose-domingo-arbanil-vela"
-original: "https://drive.google.com/file/d/1AjSqRJkOAvLLWog5y0qHQOrXHv94FlTO/view"
+original: "https://drive.google.com/file/d/1HCBeWBAOhE1NTizoi0BurJieo1AVScz0/view"
 date: 2026-12-22
 draft: false
 math: true
 ---
 
-Cada problema vale 4 puntos.
+Los puntos de cada problema van entre paréntesis.
 
 ## Problema 1
 
-Siendo $u(x,y) = x^3+6x^2y-3xy^2-2y^3$:
+(3-3-3 puntos) A través del método de Frobenius, resolver las siguientes
+igualdades:
 
-a) Determine $v$ de tal modo que $f(z) = u(x,y)+iv(x,y)$ sea analítica.
+a) $5x^2y''+x(1+x)y'-y = 0$
 
-b) Escriba $f$ como función de $z = x+iy$.
+b) $4xy''+2y'+y = 0$
+
+c) $xy''+y'-y = 0$
 
 {{< details "Solución" >}}
 
-a) Las ecuaciones de Cauchy-Riemann dan
+a) y b) están resueltos en el
+[problema 1 de la práctica 3 de 2020-II](../practica-3-2020-ii/#problema-1).
+
+c) Se propone $y = \sum_{n\ge0}a_nx^{n+r}$. La ecuación indicial es $r^2=0$, una
+raíz doble. La recurrencia con $r=0$ es $n^2a_n = a_{n-1}$:
 
 $$
-\begin{aligned} \frac{\partial v}{\partial y} &= \frac{\partial u}{\partial x} = 3x^2+12xy-3y^2\\ \frac{\partial v}{\partial x} &= -\frac{\partial u}{\partial y} = -6x^2+6xy+6y^2 \end{aligned}
+y_1 = \sum_{n=0}^\infty\frac{x^n}{(n!)^2} = I_0(2\sqrt x)
 $$
 
-Al integrar la primera en $y$, $v = 3x^2y+6xy^2-y^3+g(x)$. La segunda exige
-$g'(x) = -6x^2$. Por lo tanto
+Con raíz doble, la segunda solución sale de derivar respecto de $r$ los
+coeficientes $a_n(r) = 1/[(r+1)(r+2)\cdots(r+n)]^2$ y evaluar en $r=0$:
 
 $$
-v = -2x^3+3x^2y+6xy^2-y^3+C
+y_2 = y_1\ln x-2\sum_{n=1}^\infty\frac{H_n}{(n!)^2}x^n, \qquad H_n = 1+\frac12+\cdots+\frac1n
 $$
 
-b) En el eje real, $y=0$, se tiene $f = x^3-2ix^3+iC$. Al reemplazar $x$ por
-$z$:
-
-$$
-f(z) = (1-2i)z^3+iC
-$$
+La solución general es $y = Ay_1+By_2$.
 
 {{< /details >}}
 
 ## Problema 2
 
-Verifique que las ecuaciones de Cauchy son satisfechas para la función $f(z) =
-z^3+iz$.
-
-{{< details "Solución" >}}
-
-Con $z = x+iy$ se separan las partes real e imaginaria:
-
-$$
-u = x^3-3xy^2-y, \qquad v = 3x^2y-y^3+x
-$$
-
-Sus derivadas son
-
-$$
-\begin{aligned} \frac{\partial u}{\partial x} &= 3x^2-3y^2 = \frac{\partial v}{\partial y}\\ \frac{\partial u}{\partial y} &= -6xy-1 = -\frac{\partial v}{\partial x} \end{aligned}
-$$
-
-Las dos ecuaciones se cumplen en todo el plano, así que $f$ es entera.
-
-{{< /details >}}
-
-## Problema 3
-
-Determine los residuos en los puntos singulares de las siguientes funciones:
-
-a) $f(z) = \dfrac{z}{z^2+1}$
-
-b) $f(z) = \dfrac{z}{(z^2-1)^2}$
-
-c) $f(z) = \dfrac{1}{z^4-1}$
-
-d) $f(z) = \dfrac{1}{\operatorname{sen}(z)}$
-
-{{< details "Solución" >}}
-
-Si $f = p/q$ tiene un polo simple en $z_0$, el residuo es $p(z_0)/q'(z_0)$.
-
-a) Polos simples en $z=\pm i$. El residuo es $z/(2z) = 1/2$ en los dos.
-
-b) Polos dobles en $z=\pm1$:
-
-$$
-\begin{aligned} \Res_{z=1} f &= \frac{d}{dz}\frac{z}{(z+1)^2}\bigg|_{1} = \frac{1-z}{(z+1)^3}\bigg|_{1} = 0\\ \Res_{z=-1} f &= \frac{d}{dz}\frac{z}{(z-1)^2}\bigg|_{-1} = -\frac{z+1}{(z-1)^3}\bigg|_{-1} = 0 \end{aligned}
-$$
-
-c) Polos simples en $z_k = 1, -1, i, -i$. Como $z_k^4 = 1$, el residuo es
-$1/(4z_k^3) = z_k/4$: vale $1/4$, $-1/4$, $i/4$ y $-i/4$.
-
-d) Polos simples en $z = n\pi$, con $n$ entero. El residuo es $1/\cos(n\pi) =
-(-1)^n$.
-
-{{< /details >}}
-
-## Problema 4
-
-Calcule
-
-$$
-\oint_C\frac{z^2}{z^4-1}\,dz
-$$
-
-sabiendo que $C$ es una circunferencia orientada positivamente, descrita por
-cada una de las siguientes ecuaciones:
-
-a) $|z+i| = 1$
-
-b) $|z-i| = 1/2$
-
-c) $\left|z+\frac12+i\right| = 2$
-
-d) $\left|z-\frac12+i\right| = 1$
-
-{{< details "Solución" >}}
-
-Los polos son $1$, $-1$, $i$ y $-i$. En cada uno el residuo es $z^2/(4z^3) =
-1/(4z)$:
-
-| Polo    | $1$   | $-1$   | $i$    | $-i$  |
-| ------- | ----- | ------ | ------ | ----- |
-| Residuo | $1/4$ | $-1/4$ | $-i/4$ | $i/4$ |
-
-a) Solo $-i$ está dentro: $I = 2\pi i\,(i/4) = -\pi/2$.
-
-b) Solo $i$ está dentro: $I = 2\pi i\,(-i/4) = \pi/2$.
-
-c) El centro es $-\frac12-i$. Las distancias a los polos $1$, $-1$, $i$ y $-i$
-son 1,80, 1,12, 2,06 y 0,5. Solo $i$ queda fuera. Los residuos de $1$ y $-1$ se
-cancelan e $I = -\pi/2$.
-
-d) El centro es $\frac12-i$. Las distancias a los mismos polos son 1,12, 1,80,
-2,06 y 0,5. Solo $-i$ está dentro e $I = -\pi/2$.
-
-{{< /details >}}
-
-## Problema 5
-
-Calcule la integral
+(5 puntos) Calcule la integral
 
 $$
 \oint_C\frac{z}{z^\ast}\,dz
@@ -155,24 +61,56 @@ de la figura:
 
 {{< details "Solución" >}}
 
-Con $z = re^{i\theta}$ se tiene $z/z^\ast = e^{2i\theta}$. La función no es
-analítica, así que se integra tramo por tramo.
+Es el mismo
+[problema 5 de la práctica 2 de 2020-II](../practica-2-2020-ii/#problema-5). El
+resultado es $4/3$.
 
-- $C_1$: $z = 2e^{i\theta}$, con $\theta$ de $0$ a $\pi$:
+{{< /details >}}
 
-$$
-\int_0^\pi e^{2i\theta}\,2ie^{i\theta}\,d\theta = \frac23\left(e^{3\pi i}-1\right) = -\frac43
-$$
+## Problema 3
 
-- $C_2$: en el eje real $z/z^\ast = 1$, y la integral es la longitud, 1.
-- $C_3$: es el arco de radio 1 en sentido contrario: $-\frac13(e^{3\pi i}-1) =
-  \frac23$.
-- $C_4$: otra vez 1.
-
-La suma es
+(2 puntos) Calcular la serie de Fourier para:
 
 $$
-\oint_C\frac{z}{z^\ast}\,dz = -\frac43+1+\frac23+1 = \frac43
+f(x) = \begin{cases}L & \text{si } -L\le x\le0\\ 2x & \text{si } 0\le x\le L\end{cases}
 $$
+
+{{< details "Solución" >}}
+
+El periodo es $2L$. El valor medio es
+
+$$
+\frac{a_0}{2} = \frac{1}{2L}\left(L^2+L^2\right) = L
+$$
+
+Los coeficientes del coseno y del seno son
+
+$$
+\begin{aligned} a_n &= \frac1L\left[\int_{-L}^0L\cos\frac{n\pi x}{L}\,dx+\int_0^L2x\cos\frac{n\pi x}{L}\,dx\right] = \frac{2L}{n^2\pi^2}\left[(-1)^n-1\right]\\ b_n &= \frac1L\left[\int_{-L}^0L\operatorname{sen}\frac{n\pi x}{L}\,dx+\int_0^L2x\operatorname{sen}\frac{n\pi x}{L}\,dx\right] = -\frac{L}{n\pi}\left[1+(-1)^n\right] \end{aligned}
+$$
+
+Los cosenos quedan solo con $n$ impar y los senos solo con $n=2m$ par:
+
+$$
+f(x) = L-\frac{4L}{\pi^2}\sum_{k=0}^\infty\frac{1}{(2k+1)^2}\cos\frac{(2k+1)\pi x}{L}-\frac L\pi\sum_{m=1}^\infty\frac1m\operatorname{sen}\frac{2m\pi x}{L}
+$$
+
+En $x=0$ la función salta de $L$ a $0$, y la serie da el promedio:
+$L-\frac{4L}{\pi^2}\cdot\frac{\pi^2}{8} = \frac L2$.
+
+{{< /details >}}
+
+## Problema 4
+
+(2-2 puntos) Calcular la forma compleja de la serie de Fourier de:
+
+a) $f(x) = x^2$ definida en el intervalo $[-1,1]$.
+
+b) $f(x) = \dfrac{a\operatorname{sen} x}{1-2a\cos x+a^2}$, $|a|<1$.
+
+{{< details "Solución" >}}
+
+Es el mismo
+[problema 2 de la práctica 3 de 2020-II](../practica-3-2020-ii/#problema-2).
 
 {{< /details >}}

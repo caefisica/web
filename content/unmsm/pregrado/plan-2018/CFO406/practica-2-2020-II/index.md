@@ -88,7 +88,7 @@ a) Polos simples en $z=\pm i$. El residuo es $z/(2z) = 1/2$ en los dos.
 b) Polos dobles en $z=\pm1$:
 
 $$
-\begin{aligned} \Res_{z=1} f &= \frac{d}{dz}\frac{z}{(z+1)^2}\bigg|_{1} = \frac{1-z}{(z+1)^3}\bigg|_{1} = 0\\ \Res_{z=-1} f &= \frac{d}{dz}\frac{z}{(z-1)^2}\bigg|_{-1} = -\frac{z+1}{(z-1)^3}\bigg|_{-1} = 0 \end{aligned}
+\begin{aligned} \operatorname*{Res}_{z=1} f &= \frac{d}{dz}\frac{z}{(z+1)^2}\bigg|_{1} = \frac{1-z}{(z+1)^3}\bigg|_{1} = 0\\ \operatorname*{Res}_{z=-1} f &= \frac{d}{dz}\frac{z}{(z-1)^2}\bigg|_{-1} = -\frac{z+1}{(z-1)^3}\bigg|_{-1} = 0 \end{aligned}
 $$
 
 c) Polos simples en $z_k = 1, -1, i, -i$. Como $z_k^4 = 1$, el residuo es
