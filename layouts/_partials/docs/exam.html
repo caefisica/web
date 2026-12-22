@@ -45,5 +45,5 @@
 <div class="markdown">{{ .Content }}</div>
 <p class="mt-8 text-muted">
 	Los enunciados son de {{ with $author }}{{ .Title }}{{ else }}los docentes del curso{{ end }} y no están bajo la licencia de este sitio.
-	{{- if .HasShortcode "details" }} Las soluciones son nuestras, no del docente: si encuentras un error, edita la página.{{ end }}
+	{{- if .HasShortcode "details" }} Las soluciones son nuestras, no del docente: si encuentras un error, edita la página.{{ end }} Si enseñas el curso, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregir este examen o pedir que lo retiremos</a>.
 </p>

@@ -23,7 +23,7 @@ content/
 ├── tesis/_content.gotmpl              one page per thesis in data/theses.json
 ├── grabaciones/_index.md              list of data/recordings.json
 ├── equipo/_index.md                   the team, from data/team.yaml
-├── contacto/, privacidad/
+├── contacto/, para-docentes/, privacidad/
 ├── redes.md
 └── _index.md                          home page
 ```
@@ -98,7 +98,7 @@ the `lecturer` text without a link.
 [`/equipo/`](../../layouts/equipo/list.html) draws the org chart from
 `data/team.yaml`, then the other authors with their number of publications, and
 how to collaborate. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lists
-each syllabus `professor` with their courses.
+each syllabus `professor` and each exam `author` with their courses.
 [`/personas/`](../../layouts/personas/list.html) lists everyone from A to Z.
 
 ## Create a file

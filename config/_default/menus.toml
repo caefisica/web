@@ -192,6 +192,11 @@ pageRef = "/contacto"
 weight = 10
 
 [[footer]]
+name = "Para docentes"
+pageRef = "/para-docentes"
+weight = 15
+
+[[footer]]
 name = "YouTube"
 url = "https://www.youtube.com/@caefisica/playlists"
 weight = 20

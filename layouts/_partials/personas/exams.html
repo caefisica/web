@@ -1,0 +1,29 @@
+{{- /* The exams a person set, by course and semester. Context: what data/person-exams.html returns. */ -}}
+{{- with . }}
+	{{- $count := 0 }}{{ range . }}{{ $count = add $count (len .exams) }}{{ end }}
+	<h2 id="examenes">Exámenes <span class="count">{{ $count }}</span></h2>
+	<p class="text-muted">
+		Exámenes y prácticas de sus cursos, transcritos. Si son tuyos, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregirlos o pedir que los retiremos</a>.
+	</p>
+	{{- range . }}
+		<div class="facts">
+			<h3><a href="{{ .course.RelPermalink }}">{{ .course.Title }}</a></h3>
+			<dl>
+				{{- $exams := .exams }}
+				{{- $semesters := slice }}{{ range $exams }}{{ $semesters = $semesters | append .Params.semester }}{{ end }}
+				{{- range $semester := $semesters | uniq }}
+					<div>
+						<dt>{{ $semester }}</dt>
+						<dd>
+							{{- range $i, $exam := where $exams "Params.semester" $semester -}}
+								{{- if $i }} · {{ end -}}
+								{{- /* The name in brackets is the person this page is about. */ -}}
+								<a href="{{ .RelPermalink }}">{{ replaceRE ` \([^)]*\)$` "" .Params.exam }}<span class="sr-only"> {{ $semester }}</span></a>
+							{{- end -}}
+						</dd>
+					</div>
+				{{- end }}
+			</dl>
+		</div>
+	{{- end }}
+{{- end }}

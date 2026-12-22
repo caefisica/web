@@ -12,6 +12,11 @@ channels:
       "Colaboraciones, material para las bibliotecas y cualquier otra consulta."
     handle: "cae@cae.anonaddy.com"
     url: "mailto:cae@cae.anonaddy.com"
+  - name: "Para docentes"
+    note:
+      "Envía un sílabo, corrige una solución o pide que retiremos un examen."
+    handle: "por correo, sin cuenta"
+    url: "/para-docentes/"
   - name: "Un error en una guía"
     note:
       "Abre un issue en GitHub, o corrígelo tú desde «Edita esta página» al pie

@@ -1,0 +1,2 @@
+{{- /* The exam pages grouped by the slug of their author. Call it with partialCached: it reads every page of the site. */ -}}
+{{- return (where site.RegularPages "Layout" "exam").GroupByParam "author" -}}
