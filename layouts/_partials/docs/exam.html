@@ -23,7 +23,7 @@
 			{{- if where .problems "exam" "eq" $ }}{{ $topics = $topics | append . }}{{ end }}
 		{{- end }}
 		{{- with $topics }}
-			<div>
+			<div class="print:hidden">
 				<dt data-pagefind-ignore>Temas</dt>
 				<dd>
 					{{- range $i, $topic := . -}}
@@ -35,15 +35,17 @@
 		{{- end }}
 		{{- partial "docs/notes-row.html" .Parent }}
 		{{- with .Params.original }}
-			<div>
+			<div class="print:hidden">
 				<dt data-pagefind-ignore>Original</dt>
 				<dd><a href="{{ partial "site/drive-url.html" . }}">PDF del examen</a></dd>
 			</div>
 		{{- end }}
 	</dl>
 </section>
-<div class="markdown">{{ .Content }}</div>
+{{ partial "docs/print.html" (dict "page" . "solutions" (.HasShortcode "details")) }}
+<div class="markdown print-exam">{{ .Content }}</div>
 <p class="mt-8 text-muted">
 	Los enunciados son de {{ with $author }}{{ .Title }}{{ else }}los docentes del curso{{ end }} y no están bajo la licencia de este sitio.
-	{{- if .HasShortcode "details" }} Las soluciones son nuestras, no del docente: si encuentras un error, edita la página.{{ end }} Si enseñas el curso, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregir este examen o pedir que lo retiremos</a>.
+	{{- if .HasShortcode "details" }} Las soluciones son nuestras, no del docente: si encuentras un error, edita la página.{{ end }}
+	<span class="print:hidden">Si enseñas el curso, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregir este examen o pedir que lo retiremos</a>.</span>
 </p>

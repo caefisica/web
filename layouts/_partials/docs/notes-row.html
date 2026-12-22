@@ -1,7 +1,7 @@
 {{- /* The row of a facts list that links the notes of a course. Front matter `notes` holds page paths: a whole subject or one chapter. Context: the course page. */ -}}
 {{- $course := . -}}
 {{- with .Params.notes }}
-	<div>
+	<div class="print:hidden">
 		<dt data-pagefind-ignore>Apuntes</dt>
 		<dd>
 			{{- range $i, $path := . -}}

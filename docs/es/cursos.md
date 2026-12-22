@@ -209,6 +209,11 @@ del curso lista sus exámenes por semestre, del más reciente al más antiguo, y
 primero el parcial y el final, y después las prácticas por número. Los enlaces
 «Anterior» y «Siguiente» de un examen siguen ese orden.
 
+Un examen y un tema se imprimen con sus soluciones o sin ellas.
+`assets/js/print.ts` las abre o las cierra mientras imprime, y
+`components/print.css` deja fuera las cerradas y la navegación. Lo que no sirve
+en papel lleva la utilidad `print:hidden`.
+
 - Publica solo el enunciado en blanco. Un examen resuelto por un estudiante, con
   nombre o con nota, no se publica.
 - Copia el enunciado sin cambiarlo. Si tiene un error, dilo en una nota aparte.

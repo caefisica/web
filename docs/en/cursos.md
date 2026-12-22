@@ -206,6 +206,11 @@ the courses that have any. In a term the midterm and the final go first, then
 the practices by number. The "Anterior" and "Siguiente" links of an exam follow
 that order.
 
+An exam and a topic print with their solutions or without them.
+`assets/js/print.ts` opens or closes them while it prints, and
+`components/print.css` leaves out the closed ones and the navigation. What is no
+use on paper takes the `print:hidden` utility.
+
 - Publish only the blank paper. An exam solved by a student, or one with a name
   or a grade, is not published.
 - Copy the statement without changing it. If it has an error, say so in a

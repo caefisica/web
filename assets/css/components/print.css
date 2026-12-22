@@ -1,0 +1,76 @@
+@layer components {
+  .print-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block: 1.5rem;
+  }
+
+  /* On paper a page is its text: no navigation and no controls. An exam prints the solutions that are open. */
+  @media print {
+    @page {
+      margin: 18mm 16mm;
+    }
+
+    :root {
+      font-size: 10.5pt;
+    }
+
+    body > :is(header, footer, dialog, .skip-link, .toast),
+    .docs-sidebar,
+    .toc,
+    .breadcrumbs,
+    .page-footer,
+    .pager,
+    .print-actions,
+    .copy-button,
+    .print-exam details:not([open]) {
+      display: none;
+    }
+
+    main:has(> .docs-layout) {
+      --page-gutter: 0;
+    }
+
+    .docs-layout {
+      display: block;
+    }
+
+    .docs-article {
+      max-width: none;
+      padding-block: 0;
+    }
+
+    .markdown :is(h2, h3, h4, summary) {
+      break-after: avoid;
+    }
+
+    .markdown :is(figure, img, table, math[display="block"]) {
+      break-inside: avoid;
+    }
+
+    .print-exam img {
+      width: auto;
+      max-height: 7cm;
+    }
+
+    /* An open solution reads as text set off by a rule, since a box breaks across pages. */
+    .print-exam details[open] {
+      padding: 0 0 0 1rem;
+      border-width: 0 0 0 1px;
+      border-color: var(--muted);
+      border-radius: 0;
+    }
+
+    .print-exam details[open] > summary {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-weight: 600;
+
+      &::before {
+        display: none;
+      }
+    }
+  }
+}
