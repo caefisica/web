@@ -171,6 +171,11 @@ layout: "offering"
 term, the lecturer and each `silabo*.pdf` file in a viewer. Without a PDF it
 shows "No hay sílabo disponible para este semestre".
 
+When two lecturers taught the course that term, each PDF is named
+`silabo_<surname>.pdf` and the page titles it "Sílabo de Surname". Before
+publishing a syllabus, remove personal emails from the PDF, including those left
+in links and metadata.
+
 The person's page lists the courses of the syllabi that name them in
 `professor`, with one link per term, and the exams that name them in `author`.
 `/unmsm/docentes/` lists everyone named in either. `/para-docentes/` tells them
