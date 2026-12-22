@@ -296,7 +296,10 @@ donde $F(M,t)$ es la potencia específica de la fuente de calor.
 Finalmente, $Q = Q_2 - Q_1$:
 
 $$
-\int_t^{t + \Delta t} dt \int_{\Delta V} C(M) \rho(M) u_t(M,t) \, dV = \int_t^{t + \Delta t} dt \int_{\Delta V} F(M,t) \, dV + \int_t^{t + \Delta t} dt \int_{\Delta V} \operatorname{div}(K(M) \nabla u(M,t)) \, dV
+\begin{aligned}
+\int_t^{t + \Delta t} dt \int_{\Delta V} C(M) \rho(M) u_t(M,t) \, dV &= \int_t^{t + \Delta t} dt \int_{\Delta V} F(M,t) \, dV \\
+&\quad + \int_t^{t + \Delta t} dt \int_{\Delta V} \operatorname{div}(K(M) \nabla u(M,t)) \, dV
+\end{aligned}
 $$
 
 $$
