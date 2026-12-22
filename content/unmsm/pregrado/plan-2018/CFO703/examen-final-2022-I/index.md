@@ -249,13 +249,12 @@ origina los términos de intercambio y correlación.
 
 {{< details "Solución" >}}
 
-**Sobre el enunciado.** En la integral, el original escribe $b_c(\vec{r}_1)$ en
-lugar de $\phi_c(\vec{r}_1)$, y no escribe el potencial $V(\vec{r}_1 -
-\vec{r}*2)$, que debe estar dentro de $H*{abcd}$. Además, con esa definición de
-$H_{abcd}$ los operadores deben ir en el orden $b_a^\dagger b_b^\dagger b_d
-b_c$. Con el orden impreso, $b_c b_d$, la igualdad pedida sale con el signo
-global cambiado, porque $b_c b_d = -b_d b_c$. La demostración usa el orden $b_d
-b_c$.
+**Sobre el enunciado.** En la integral, el original escribe $b_c(\vec r_1)$ en
+lugar de $\phi_c(\vec r_1)$, y no escribe el potencial $V(\vec r_1 - \vec r_2)$,
+que debe estar dentro de $H_{abcd}$. Además, con esa definición de $H_{abcd}$
+los operadores deben ir en el orden $b_a^\dagger b_b^\dagger b_d b_c$. Con el
+orden impreso, $b_c b_d$, la igualdad pedida sale con el signo global cambiado,
+porque $b_c b_d = -b_d b_c$. La demostración usa el orden $b_d b_c$.
 
 **Lado derecho.** Se usa $\{b_i, b_j^\dagger\} = \delta_{ij}$ y $b_i|0\rangle =
 0$. Primero actúa $b_c$:
@@ -292,8 +291,8 @@ $$
 \langle\hat{H}\rangle = \frac{1}{2}\left(H_{kmkm} + H_{mkmk} - H_{mkkm} - H_{kmmk}\right).
 $$
 
-Como $V(\vec{r}_1 - \vec{r}*2)$ no cambia al intercambiar las dos partículas,
-$H*{mkmk} = H_{kmkm}$ y $H_{mkkm} = H_{kmmk}$. Entonces
+Como $V(\vec r_1 - \vec r_2)$ no cambia al intercambiar las dos partículas,
+$H_{mkmk} = H_{kmkm}$ y $H_{mkkm} = H_{kmmk}$. Entonces
 
 $$
 \langle\hat{H}\rangle = H_{kmkm} - H_{kmmk}.
