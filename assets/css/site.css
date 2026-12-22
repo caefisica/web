@@ -212,7 +212,7 @@
   }
 
   @media (width >= 75rem) {
-    padding-inline: 4rem;
+    padding-inline: var(--page-gutter, 4rem);
   }
 }
 
