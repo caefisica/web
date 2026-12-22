@@ -10,4 +10,4 @@
 	{{- end }}
 {{- end }}
 <div class="markdown">{{ .Content }}</div>
-{{- if .IsSection }}{{ partial "docs/section-index.html" . }}{{ end -}}
+{{- if .IsSection }}{{ partial "docs/exams.html" . }}{{ partial "docs/section-index.html" . }}{{ end -}}

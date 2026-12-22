@@ -1,0 +1,19 @@
+{{- /* The past exams of a course, newest semester first. Context: the course page. */ -}}
+{{- with where .Pages "Layout" "exam" -}}
+	<section class="facts" aria-labelledby="exams">
+		<h2 id="exams">Exámenes pasados</h2>
+		<dl>
+			{{- range (sort . "Params.semester" "desc").GroupByParam "semester" }}
+				<div>
+					<dt>{{ .Key }}</dt>
+					<dd>
+						{{- range $i, $exam := sort .Pages "Params.exam" "desc" -}}
+							{{- if $i }}, {{ end -}}
+							<a href="{{ .RelPermalink }}">{{ .Params.exam }}</a>
+						{{- end -}}
+					</dd>
+				</div>
+			{{- end }}
+		</dl>
+	</section>
+{{- end -}}
