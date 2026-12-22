@@ -15,6 +15,7 @@ featured: true
 pdf: true
 draft: false
 weight: 304
+notes: ["/apuntes/álgebra-lineal"]
 date: 2022-02-01T05:00:00
 ---
 
