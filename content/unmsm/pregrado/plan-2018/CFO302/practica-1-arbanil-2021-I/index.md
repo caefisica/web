@@ -15,12 +15,19 @@ math: true
 (16 puntos) Resuelva las siguientes ecuaciones diferenciales:
 
 1. $xy'=y+2xe^{-y/x}$
+
 2. $x^2y'=4x^2+7xy+2y^2$
+
 3. $x^2y'-y^2+xy=x^2$
+
 4. $(2x-4y)dx+(x+y-3)dy=0$
+
 5. $(1-x^2y)\dfrac{dy}{dx}+2xy^2=0$
+
 6. $\dfrac{dy}{dx}=\dfrac{\sqrt{x+y}+\sqrt{x-y}}{\sqrt{x+y}-\sqrt{x-y}}$
+
 7. $(9x^2+y-1)-(4y-1)y'=0$
+
 8. $e^{2x}(dy+2y\,dx)=x^2dx$
 
 **Nota:** la ecuación 7 no es exacta como está impresa. Lo es con $(4y-x)y'$, y

@@ -160,7 +160,7 @@ $$
 corriente en cada uno de los circuitos de la red:
 
 $$
-\begin{cases}L\dfrac{dI_1}{dt}+R_1(I_1-I_2)=E\\[1{,}5ex]-R_1\dfrac{dI_1}{dt}+(R_2+R_1)\dfrac{dI_2}{dt}+\dfrac{I_2}{C}=0\end{cases}
+\begin{cases}L\dfrac{dI_1}{dt}+R_1(I_1-I_2)=E\\[2ex]-R_1\dfrac{dI_1}{dt}+(R_2+R_1)\dfrac{dI_2}{dt}+\dfrac{I_2}{C}=0\end{cases}
 $$
 
 Los datos son $L=2\ \text{H}$, $R_1=50\ \Omega$, $R_2=25\ \Omega$,

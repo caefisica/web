@@ -26,7 +26,7 @@ $$
 Se transforma el sistema:
 
 $$
-\begin{cases}sX+Y=\dfrac1{s+1}\\[1{,}5ex]sY-X=1+\dfrac3{s+1}\end{cases}
+\begin{cases}sX+Y=\dfrac1{s+1}\\[2ex]sY-X=1+\dfrac3{s+1}\end{cases}
 $$
 
 Se multiplica la segunda por $s$ y se suma con la primera:

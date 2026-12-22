@@ -126,7 +126,7 @@ Las funciones son $y_1=e^t\cos2t$, $y_2=-e^t\operatorname{sen}2t$.
 **b)** Con las condiciones iniciales:
 
 $$
-\begin{cases}sX+s^2Y-1=-\dfrac{1}{s^2+1}\\[1{,}5ex]s^2X-sY=\dfrac{s}{s^2+1}\end{cases}
+\begin{cases}sX+s^2Y-1=-\dfrac{1}{s^2+1}\\[2ex]s^2X-sY=\dfrac{s}{s^2+1}\end{cases}
 $$
 
 La primera equivale a $sX+s^2Y=\dfrac{s^2}{s^2+1}$. La segunda, dividida entre
@@ -151,7 +151,7 @@ Las funciones son $x=t\operatorname{sen} t$, $y=t\cos t$.
 (4 puntos) En una red de dos mallas, las corrientes satisfacen:
 
 $$
-\begin{cases}L\dfrac{dI_1}{dt}+R_1(I_1-I_2)=E\\[1{,}5ex]-R_1\dfrac{dI_1}{dt}+(R_2+R_1)\dfrac{dI_2}{dt}+\dfrac{I_2}{C}=0\end{cases}
+\begin{cases}L\dfrac{dI_1}{dt}+R_1(I_1-I_2)=E\\[2ex]-R_1\dfrac{dI_1}{dt}+(R_2+R_1)\dfrac{dI_2}{dt}+\dfrac{I_2}{C}=0\end{cases}
 $$
 
 Encuentre la intensidad de la corriente en cada uno de los circuitos de la red,
@@ -163,7 +163,7 @@ $C=8\times10^{-3}\ \text{F}$ e $I_1(0)=I_2(0)=0$.
 Con los datos, $1/C=125\ \text{F}^{-1}$. Se transforma el sistema:
 
 $$
-\begin{cases}(2s+50)\,\hat I_1-50\,\hat I_2=\dfrac{100}{s}\\[1{,}5ex]-50s\,\hat I_1+(75s+125)\,\hat I_2=0\end{cases}
+\begin{cases}(2s+50)\,\hat I_1-50\,\hat I_2=\dfrac{100}{s}\\[2ex]-50s\,\hat I_1+(75s+125)\,\hat I_2=0\end{cases}
 $$
 
 De la segunda, $\hat I_2=\dfrac{2s}{3s+5}\hat I_1$. Se reemplaza en la primera:
