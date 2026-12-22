@@ -5,9 +5,15 @@ import { Glob } from "bun";
 
 const PUBLIC = "public";
 const CODE = "code, pre, script, style, textarea, title";
-const SOURCE = /\$\$|\$[^$]*\\[a-zA-Z]+[^$]*\$/;
+// The last case is a pair of dollar signs with no space inside, as Markdown
+// writes a formula.
+const SOURCE =
+  /\$\$|\$[^$]*\\[a-zA-Z]+[^$]*\$|\$[^$\s](?:[^$\n]{0,40}[^$\s])?\$/;
+// Prettier reads two stars in a line as emphasis and writes x^* as x^_.
+const LOST_STAR = /\^_/;
 
 const shown = new Map<string, string>();
+const lostStars: string[] = [];
 for await (const file of new Glob("{unmsm,apuntes}/**/*.html").scan(PUBLIC)) {
   let text = "";
   let code = 0;
@@ -18,6 +24,12 @@ for await (const file of new Glob("{unmsm,apuntes}/**/*.html").scan(PUBLIC)) {
         el.onEndTag(() => {
           code--;
         });
+      },
+    })
+    .on("[data-tex]", {
+      element(el) {
+        const tex = el.getAttribute("data-tex") ?? "";
+        if (LOST_STAR.test(tex)) lostStars.push(`${file}: ${tex}`);
       },
     })
     .onDocument({
@@ -42,6 +54,10 @@ for (const [file, source] of shown) {
 }
 if (shown.size) {
   console.error(`${shown.size} pages show a formula as LaTeX.`);
-  process.exit(1);
 }
+if (lostStars.length) {
+  console.error(lostStars.join("\n"));
+  console.error("Write \\ast in these formulas: Prettier changed their star.");
+}
+if (shown.size || lostStars.length) process.exit(1);
 console.log("Every formula of the notes and the exams is drawn.");

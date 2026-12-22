@@ -67,11 +67,11 @@ esta ecuación se demostrará más adelante.
 
 Estudiamos tres procesos:
 
-- Isotérmico ($T=cte$).
-- Isobárico ($p=cte$).
-- Isocórico ($V=cte$).
+- Isotérmico (T constante).
+- Isobárico (p constante).
+- Isocórico (V constante).
 
-## Proceso isotérmico ($T=cte$)
+## Proceso isotérmico (T constante)
 
 {{< svg src="isotermico.typ" alt="Isoterma p igual a nRT sobre V en el plano p V, con el área bajo la curva entre los estados A y B sombreada como el trabajo W de A a B" caption="Proceso isotérmico: el trabajo es el área bajo la isoterma." >}}
 
@@ -94,7 +94,7 @@ $$
 
 donde $c_1=nRT$.
 
-## Proceso isobárico ($p=cte$)
+## Proceso isobárico (p constante)
 
 {{< svg src="isobara.typ" alt="Recta en el plano V T que va del estado T_0, V_0 al estado T_f, V_f y que, prolongada, pasa por el origen" caption="Proceso isobárico: a presión constante, V crece en proporción a T." >}}
 
@@ -114,7 +114,7 @@ $$
 \end{align}
 $$
 
-## Proceso isocórico ($V=cte$)
+## Proceso isocórico (V constante)
 
 {{< svg src="isocora.typ" alt="Recta en el plano p T que va del estado T_0, p_0 al estado T_f, p_f y que, prolongada, pasa por el origen" caption="Proceso isocórico: a volumen constante, p crece en proporción a T." >}}
 

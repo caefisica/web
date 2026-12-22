@@ -316,7 +316,7 @@ La tabla muestra cuánto más largo es el periodo exacto que $2\pi/\omega$.
 | 30°           | 1,74 %     |
 | 45°           | 4,00 %     |
 
-## Potenciales de la forma $|x|^n$
+## Potenciales que son potencias de la distancia
 
 Mira ahora toda una familia de potenciales:
 

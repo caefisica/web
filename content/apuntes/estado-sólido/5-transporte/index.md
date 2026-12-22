@@ -447,7 +447,8 @@ El modelo de electrones libres dejó cuatro preguntas. Estas son las respuestas:
   fonones crece con la temperatura.
 
 Queda una pregunta anterior a todas: qué mantiene unido el cristal. La responde
-el [último capítulo]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}).
+el [capítulo
+siguiente]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}).
 
 ## En el libro
 
@@ -476,8 +477,8 @@ Los choques de ángulo pequeño casi no frenan la corriente.
 {{< /details >}}
 
 **2.** En un campo magnético, los electrones giran con frecuencia $\omega_c =
-eB/m^_$. Un cristal absorbe microondas de 23 GHz cuando $B = 0.16$ T. Halla
-$m^_$ y la movilidad mínima para ver la absorción.
+eB/m^\ast$. Un cristal absorbe microondas de 23 GHz cuando $B = 0.16$ T. Halla
+$m^\ast$ y la movilidad mínima para ver la absorción.
 
 {{< details "Solución" >}}
 

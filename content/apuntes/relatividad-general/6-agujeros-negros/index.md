@@ -235,8 +235,7 @@ $$\mathrm{d}s^2 = -\frac{32(GM)^3}{r}e^{-r/2GM}\, \mathrm{d}U\, \mathrm{d}V + r^
 
 Notamos que:
 
-- La métrica de Schwarzschild exterior está cubierta por la región $U < 0$ y $V
-  > 0$.
+- La métrica de Schwarzschild exterior está cubierta por la región $U < 0 < V$.
 - $U$ y $V$ son coordenadas nulas: los vectores $\partial_U$ y $\partial_V$ son
   nulos.
 - Se puede pasar a un sistema con una coordenada tipo tiempo y otra tipo
