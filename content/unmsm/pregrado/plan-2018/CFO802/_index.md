@@ -18,8 +18,8 @@ date: 2022-11-11T16:00:00
 
 El curso estudia la estructura y las propiedades físicas de los sólidos
 cristalinos. Los [apuntes de estado
-sólido]({{< relref "/apuntes/estado-sólido" >}}) empiezan por los electrones
-libres.
+sólido]({{< relref "/apuntes/estado-sólido" >}}) tratan los electrones libres,
+los cristales, las bandas de energía y las vibraciones de la red.
 
 ### Libros
 
