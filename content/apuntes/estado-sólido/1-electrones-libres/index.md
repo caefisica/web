@@ -1,0 +1,294 @@
+---
+title: "Electrones libres"
+description:
+  "El modelo de Drude explica la ley de Ohm y el efecto Hall con un gas de
+  electrones. Falla en el calor específico, y Sommerfeld lo corrige con la
+  mecánica cuántica."
+lead:
+  "El modelo de Drude explica la ley de Ohm y el efecto Hall con un gas de
+  electrones. Falla en el calor específico, y Sommerfeld lo corrige con la
+  mecánica cuántica."
+date: 2026-12-22T00:00:00-05:00
+draft: false
+weight: 10
+types: ["física"]
+---
+
+## El gas de Drude
+
+En un metal, cada átomo suelta uno o más de sus electrones externos. Quedan
+iones casi quietos y electrones que recorren todo el material. En 1900, Paul
+Drude trató esos electrones como un gas clásico. Su modelo tiene tres reglas:
+
+1. **Entre choques, un electrón es libre.** Solo siente los campos externos. Se
+   ignora la fuerza de los iones y la de los demás electrones.
+2. **Los choques ocurren al azar.** En un intervalo $dt$, un electrón choca con
+   probabilidad $dt/\tau$. El tiempo $\tau$ se llama **tiempo de relajación** y
+   es el tiempo medio entre choques.
+3. **Un choque borra la memoria.** El electrón sale en una dirección al azar,
+   con la rapidez que corresponde a la temperatura del lugar.
+
+{{< reel slug="electron-gas" alt="Electrones que se mueven en zigzag dentro de un cristal de cobre y, después, la esfera de estados que llenan según Sommerfeld." caption="El gas de electrones, según Drude y según Sommerfeld." >}}
+
+### Cuántos electrones hay
+
+Si cada átomo aporta $Z$ electrones, la densidad de electrones es
+
+$$
+n = \frac{Z \rho_m N_A}{M},
+$$
+
+donde $\rho_m$ es la densidad de masa y $M$ la masa molar. El cobre aporta un
+electrón por átomo, y resulta $n = 8.47\times 10^{28}\ \text{m}^{-3}$. Es unas
+tres mil veces la densidad de moléculas de un gas en condiciones normales, y aun
+así Drude lo trató como un gas diluido.
+
+### La ecuación de movimiento
+
+Sea $\mathbf{p}(t)$ el momento medio por electrón y $\mathbf{F}$ la fuerza
+externa. En un intervalo $dt$, una fracción $1 - dt/\tau$ de los electrones no
+choca y gana un momento $\mathbf{F}\,dt$. Los que chocan salen en direcciones al
+azar, así que su momento medio es cero, salvo por un término de orden $dt^2$.
+Entonces
+
+$$
+\mathbf{p}(t + dt) = \left(1 - \frac{dt}{\tau}\right)\left[\mathbf{p}(t) + \mathbf{F}\,dt\right].
+$$
+
+Si conservas solo los términos de primer orden en $dt$, obtienes
+
+$$
+\frac{d\mathbf{p}}{dt} = \mathbf{F} - \frac{\mathbf{p}}{\tau}. \tag{1}
+$$
+
+Los choques actúan como una fricción. Sin fuerza externa, el momento medio decae
+como $e^{-t/\tau}$.
+
+## La ley de Ohm
+
+Aplica un campo eléctrico $\mathbf{E}$ constante. La fuerza sobre cada electrón
+es $-e\mathbf{E}$, con $e > 0$. En el estado estacionario $d\mathbf{p}/dt = 0$,
+y la ecuación (1) da la **velocidad de deriva**:
+
+$$
+\mathbf{v}_d = -\frac{e\tau}{m}\,\mathbf{E}. \tag{2}
+$$
+
+La densidad de corriente es $\mathbf{J} = -ne\,\mathbf{v}_d$. Al reemplazar,
+
+$$
+\mathbf{J} = \sigma\,\mathbf{E}, \qquad \sigma = \frac{ne^2\tau}{m}. \tag{3}
+$$
+
+Es la ley de Ohm. La conductividad $\sigma$ depende del material por medio de
+$n$ y de $\tau$.
+
+{{< svg src="deriva.typ" alt="Dos trayectorias en zigzag que empiezan en el mismo punto y chocan las mismas veces. Con el campo eléctrico hacia la izquierda, una de ellas se aparta poco a poco hacia la derecha." caption="Un electrón choca y cambia de dirección. El campo añade una deriva pequeña en sentido contrario a $\mathbf{E}$." >}}
+
+### Los números del cobre
+
+El modelo no predice $\tau$, pero puedes calcularlo a partir de la resistividad
+medida. Para el cobre a temperatura ambiente, $\rho = 1/\sigma = 1.725\times
+10^{-8}\ \Omega\,\text{m}$, y
+
+$$
+\tau = \frac{m}{ne^2\rho} = 2.4\times 10^{-14}\ \text{s}.
+$$
+
+Compara dos velocidades:
+
+- **La térmica.** En un gas clásico, $\frac{1}{2}mv^2 = \frac{3}{2}k_BT$. A 300
+  K da $v = 1.2\times 10^5\ \text{m/s}$.
+- **La de deriva.** Un cable de 1 mm² que lleva 10 A tiene $J =
+  10^7\ \text{A/m}^2$, y $v_d = J/(ne) = 0.74\ \text{mm/s}$.
+
+La deriva es cien millones de veces más lenta que el movimiento térmico. La luz
+se enciende al instante porque el campo se establece en todo el cable casi a la
+velocidad de la luz, y todos los electrones empiezan a moverse a la vez.
+
+La distancia media entre choques es el **recorrido libre medio**, $\ell =
+v\tau$. Con la velocidad térmica resulta $\ell = 2.8\ \text{nm}$, unos diez
+átomos. A Drude le pareció razonable, porque pensaba que los electrones chocaban
+con los iones. Más adelante verás que ese número está mal.
+
+## El efecto Hall
+
+La conductividad solo te da el producto $n\tau$. Para medir $n$ por separado
+necesitas un campo magnético.
+
+Una corriente $J_x$ recorre una placa y un campo $\mathbf{B}$ apunta en la
+dirección $z$. La fuerza magnética empuja los electrones hacia un borde. Allí se
+acumulan, y en el borde opuesto queda carga positiva. Esa separación crea un
+campo transversal $E_y$, el **campo de Hall**, que crece hasta compensar la
+fuerza magnética.
+
+{{< svg src="hall.typ" alt="Una placa vista desde arriba, con el campo magnético hacia el lector. La corriente va hacia la derecha y los electrones hacia la izquierda. Se acumulan en el borde inferior, y el borde superior queda positivo. El campo de Hall apunta hacia abajo, del borde positivo al negativo." caption="La placa vista desde arriba. Los electrones se acumulan en un borde hasta que el campo de Hall compensa la fuerza magnética." >}}
+
+La fuerza es ahora $\mathbf{F} = -e(\mathbf{E} + \mathbf{v}\times\mathbf{B})$.
+En el estado estacionario, la ecuación (1) da
+
+$$
+\begin{aligned}
+0 &= -e\left(E_x + v_y B\right) - \frac{m v_x}{\tau}, \\
+0 &= -e\left(E_y - v_x B\right) - \frac{m v_y}{\tau}.
+\end{aligned}
+$$
+
+La corriente no puede salir por los bordes, así que $v_y = 0$. De la segunda
+ecuación, $E_y = v_x B$. Como $v_x = -J_x/(ne)$,
+
+$$
+E_y = -\frac{J_x B}{ne}.
+$$
+
+El **coeficiente de Hall** es el cociente
+
+$$
+R_H = \frac{E_y}{J_x B} = -\frac{1}{ne}. \tag{4}
+$$
+
+El tiempo $\tau$ desapareció. Con medir un voltaje, una corriente y un campo
+sabes cuántos portadores hay y qué signo tiene su carga. La primera ecuación
+queda igual que sin campo magnético: en este modelo, $\mathbf{B}$ no cambia la
+resistencia de la placa.
+
+**Ejemplo.** Una lámina de cobre de espesor $d = 0.1\ \text{mm}$ lleva 1 A en un
+campo de 1 T. El voltaje entre sus bordes es
+
+$$
+V_H = \frac{IB}{ned} = \frac{(1\ \text{A})(1\ \text{T})}{(1.36\times 10^{10}\ \text{C/m}^3)(10^{-4}\ \text{m})} = 0.74\ \mu\text{V}.
+$$
+
+Es muy pequeño. En un semiconductor $n$ es mucho menor y $V_H$ mucho mayor. Por
+eso los sensores Hall se fabrican con semiconductores.
+
+### Lo que dice el experimento
+
+Si el modelo es correcto, $-1/(neR_H)$ vale 1. Estos son los valores medidos en
+campos intensos y a temperaturas bajas (Ashcroft y Mermin, tabla 1.4):
+
+| Metal    | Electrones por átomo | $-1/(neR_H)$ |
+| -------- | -------------------- | ------------ |
+| Litio    | 1                    | 0.8          |
+| Sodio    | 1                    | 1.2          |
+| Potasio  | 1                    | 1.1          |
+| Cobre    | 1                    | 1.5          |
+| Plata    | 1                    | 1.3          |
+| Berilio  | 2                    | −0.2         |
+| Magnesio | 2                    | −0.4         |
+| Aluminio | 3                    | −0.3         |
+
+El modelo funciona bien en los alcalinos y regular en los metales nobles. En el
+berilio, el magnesio y el aluminio falla hasta el signo, como si la corriente la
+llevaran cargas positivas.
+
+{{< reel slug="hall" alt="Electrones que cruzan una placa y se desvían hacia un borde cuando aparece un campo magnético, y una comparación del coeficiente de Hall de varios metales." caption="El efecto Hall y los metales en los que el signo sale al revés." >}}
+
+## El calor
+
+Un metal conduce bien el calor y la electricidad. En 1853, Wiedemann y Franz
+encontraron que el cociente de las dos conductividades, $\kappa/\sigma$, es casi
+el mismo en muchos metales a una misma temperatura. Después, Lorenz vio que es
+proporcional a $T$. El modelo de Drude lo explica: los mismos electrones llevan
+la carga y la energía.
+
+En un gas, la conductividad térmica es $\kappa = \frac{1}{3}v^2\tau c_v$, donde
+$c_v$ es el calor específico por volumen. En un gas clásico, $c_v =
+\frac{3}{2}nk_B$ y $\frac{1}{2}mv^2 = \frac{3}{2}k_BT$. Al dividir entre la
+ecuación (3),
+
+$$
+\frac{\kappa}{\sigma T} = \frac{3}{2}\left(\frac{k_B}{e}\right)^2 = 1.11\times 10^{-8}\ \text{W}\,\Omega/\text{K}^2. \tag{5}
+$$
+
+Este cociente se llama **número de Lorenz**. En el cobre a 0 °C se mide
+$2.23\times 10^{-8}$, justo el doble. Para un modelo tan simple parece un éxito.
+
+Pero hay un problema. Si los electrones fueran un gas clásico, sumarían
+$\frac{3}{2}R = 12.5\ \text{J mol}^{-1}\,\text{K}^{-1}$ al calor específico del
+cobre. A temperatura ambiente, su aporte real es de unos $0.21\ \text{J
+mol}^{-1}\,\text{K}^{-1}$, **sesenta veces menor**. Entonces, ¿por qué sale casi
+bien la ecuación (5)?
+
+## La corrección de Sommerfeld
+
+En 1927, Arnold Sommerfeld conservó las reglas de Drude y cambió una sola cosa:
+los electrones son fermiones. Por el principio de exclusión de Pauli, en cada
+estado de momento $\hbar\mathbf{k}$ caben dos, uno por cada espín. A temperatura
+cero llenan los estados de menor energía, que forman una esfera de radio
+
+$$
+k_F = \left(3\pi^2 n\right)^{1/3}.
+$$
+
+El capítulo [Gases de
+Fermi]({{< relref "/apuntes/física-estadística/14-gases-de-fermi" >}}) deduce
+esta fórmula y las que siguen. En el cobre, los electrones de la superficie
+tienen una energía $E_F = 7.0\ \text{eV}$ y una velocidad $v_F = \hbar k_F/m =
+1.57\times 10^6\ \text{m/s}$, aun a temperatura cero.
+
+{{< reel slug="fermi" alt="Los estados electrónicos se llenan uno a uno hasta formar una esfera. Al subir la temperatura solo cambian los que están cerca de la superficie." caption="La esfera de Fermi. El calor solo mueve los electrones de la superficie." >}}
+
+**El calor específico baja.** Para absorber energía, un electrón necesita un
+estado vacío cercano. Solo lo tienen los que están a unos $k_BT$ de la
+superficie de la esfera. Son una fracción de orden $T/T_F$, y en el cobre $T_F =
+E_F/k_B$ es de unos 80 000 K. El calor específico por volumen es
+
+$$
+c_v = \frac{\pi^2}{2}\,\frac{T}{T_F}\,nk_B.
+$$
+
+**La ley de Ohm no cambia.** El campo empuja todos los electrones por igual y la
+esfera completa se desplaza $-e\tau\mathbf{E}/\hbar$. La velocidad media sigue
+siendo la de la ecuación (2), así que las ecuaciones (3) y (4) se mantienen.
+
+**El número de Lorenz mejora.** Si usas $v_F$ y el nuevo $c_v$, obtienes
+
+$$
+\frac{\kappa}{\sigma T} = \frac{\pi^2}{3}\left(\frac{k_B}{e}\right)^2 = 2.44\times 10^{-8}\ \text{W}\,\Omega/\text{K}^2,
+$$
+
+muy cerca del valor medido. Drude había cometido dos errores que casi se
+cancelan. En el cobre a 300 K, su $c_v$ es unas 80 veces mayor que el correcto y
+su $v^2$ es unas 180 veces menor.
+
+**El recorrido libre medio crece.** Quienes conducen se mueven a $v_F$, no a la
+velocidad térmica. Entonces $\ell = v_F\tau = 38\ \text{nm}$, unas 150 veces la
+distancia entre átomos vecinos. El electrón pasa junto a muchísimos iones sin
+chocar con ninguno.
+
+## Lo que falta explicar
+
+El modelo de electrones libres describe bien los metales alcalinos, pero deja
+cuatro preguntas:
+
+- ¿Por qué los iones no frenan a los electrones?
+- ¿Por qué el coeficiente de Hall cambia de signo en algunos metales?
+- ¿Por qué el diamante es aislante y el cobre no, si los dos tienen electrones
+  externos?
+- ¿De qué depende $\tau$, y por qué disminuye cuando el metal se calienta?
+
+El error está en la primera regla de Drude. Los iones sí importan, y además
+están ordenados: forman un cristal. Ese orden responde las tres primeras
+preguntas. La última necesita también las vibraciones de la red.
+
+## Para practicar
+
+Estos problemas de prácticas del curso tienen solución:
+
+- [Problema 4 de la práctica dirigida
+  5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-4" >}}):
+  la probabilidad de que un electrón de Drude supere cierta rapidez.
+- [Problema 5 de la práctica dirigida
+  5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-5" >}}):
+  el tiempo medio entre choques y su dispersión.
+- [Problema 2 de la práctica dirigida
+  5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-2" >}}):
+  la energía y la temperatura de Fermi del aluminio.
+- [Problema 6 de la práctica dirigida
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-6" >}}):
+  la energía media, la presión y el módulo de compresibilidad del gas de
+  electrones.
+- [Problema 6 de la práctica dirigida
+  5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-6" >}}):
+  el gas de electrones en dos dimensiones.

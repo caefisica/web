@@ -20,12 +20,14 @@ imgsrc:
   - https://i.ytimg.com
   - https://lh3.googleusercontent.com
   - https://educast.pucp.edu.pe
+  - https://caefisica.github.io
   - "data:"
   - "blob:"
 
 mediasrc:
   - "'self'"
   - https://educast.pucp.edu.pe
+  - https://caefisica.github.io
 
 manifestsrc:
   - "'self'"

@@ -1,13 +1,13 @@
 ---
 title: "Apuntes"
 description:
-  "Notas de clase de once cursos de física, de cálculo a relatividad general."
+  "Notas de clase de doce cursos de física, de cálculo a relatividad general."
 cascade:
   type: docs
 headline: "Notas de clase, por tema"
 lead:
   "Escritas por estudiantes, junto con las notas de mecánica y de física
-  estadística de Gabriel Landi."
+  estadística de Gabriel Landi. Las de estado sólido las escribió un bot."
 date: 2020-10-06T08:48:23+00:00
 draft: false
 images: []
