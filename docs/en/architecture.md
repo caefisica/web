@@ -70,6 +70,11 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   `docs/layout.html` the body of `docs/offering.html`, which shows the lecturer
   with `docs/offering-info.html` and each `silabo*.pdf` of the bundle as a
   document (`media/document.html`, see the PDF viewer below).
+- The exam `examen-parcial-2022-II/index.md` uses `layout: "exam"`:
+  [`layouts/docs/exam.html`](../../layouts/docs/exam.html) passes the body of
+  `docs/exam.html`, which shows the facts, the statement and the authorship
+  notice. `docs/exams.html` lists the exams on the course guide and
+  `docs/children.html` leaves them out of the other lists.
 
 **The shortcodes.** The body uses `infobox-alert` and `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), see
@@ -258,6 +263,7 @@ plus, through its adapter, one per employer with physics calls (see
 | bundle              | A folder with an `index.md` and its resources (YAML, PDFs, images). A branch bundle uses `_index.md`. |
 | guide               | The `_index.md` of a course: its data, its text and its resources.                                    |
 | syllabus (offering) | One term of a course: a `2022-I/` folder with `layout: "offering"` and its `silabo*.pdf`.             |
+| exam (`exam`)       | A transcribed past exam: an `examen-parcial-2022-II/` folder with `layout: "exam"`.                   |
 | partial             | A reusable template in `layouts/_partials/`, called with `partial`.                                   |
 | shortcode           | A tag in the Markdown body, defined in `layouts/_shortcodes/`.                                        |
 | content adapter     | `_content.gotmpl`: creates pages from a file in `data/` instead of one `.md` per page.                |

@@ -111,6 +111,7 @@ Hugo picks the archetype by the first folder of the target; for others, pass
 | `blog.md`     | Automatic in `content/blog/`.         |
 | `pregrado.md` | `--kind pregrado`, for course guides. |
 | `offering.md` | `--kind offering`, for syllabi.       |
+| `exam.md`     | `--kind exam`, for past exams.        |
 | `default.md`  | Any other folder.                     |
 
 ```bash
@@ -118,8 +119,8 @@ hugo new content --kind pregrado unmsm/pregrado/plan-2018/CFO999/_index.md
 ```
 
 The `blog`, `pregrado` and `default` archetypes create the page with
-`draft: true`; `offering`, with `draft: false`. `bun run dev` shows drafts; the
-site build (`bun run build`) does not publish them.
+`draft: true`; `offering` and `exam`, with `draft: false`. `bun run dev` shows
+drafts; the site build (`bun run build`) does not publish them.
 
 ## Chapters with an original
 

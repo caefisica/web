@@ -14,17 +14,23 @@ Duración: 2 horas.
 
 ## Problema 1
 
-Una partícula de masa $m$ está unida al techo por una varilla sin masa de longitud $l$. La posición de esta masa puntual está determinada por dos ángulos, $\phi$ y $\theta$.
+Una partícula de masa $m$ está unida al techo por una varilla sin masa de
+longitud $l$. La posición de esta masa puntual está determinada por dos ángulos,
+$\phi$ y $\theta$.
 
 {{< img src="pendulo.png" alt="Varilla de longitud l que cuelga del techo con una masa en su extremo. El ángulo theta se mide desde la vertical y el ángulo phi gira alrededor de ella." >}}
 
-a) Escriba las expresiones para las energías cinética y potencial en términos de $m,g,l,\phi,\theta,\dot\phi$ y $\dot\theta$. (1 punto)
+a) Escriba las expresiones para las energías cinética y potencial en términos de
+$m,g,l,\phi,\theta,\dot\phi$ y $\dot\theta$. (1 punto)
 
-b) Usando el método lagrangiano, deduzca las ecuaciones de movimiento para $\phi$ y $\theta$. (2 puntos)
+b) Usando el método lagrangiano, deduzca las ecuaciones de movimiento para
+$\phi$ y $\theta$. (2 puntos)
 
-c) Encuentre una expresión para el momento angular $L_z$ en términos de $m,g,l,\phi,\theta,\dot\phi$ y $\dot\theta$. (1 punto)
+c) Encuentre una expresión para el momento angular $L_z$ en términos de
+$m,g,l,\phi,\theta,\dot\phi$ y $\dot\theta$. (1 punto)
 
-d) Reescriba la ecuación de movimiento para $\theta$ de tal manera que dependa de $L_z$ y no de $\dot\phi$. (1 punto)
+d) Reescriba la ecuación de movimiento para $\theta$ de tal manera que dependa
+de $L_z$ y no de $\dot\phi$. (1 punto)
 
 {{< details "Solución" >}}
 **a)** Medimos $\theta$ desde la vertical y la energía potencial desde el techo:
@@ -59,15 +65,18 @@ b) Halle la ecuación de movimiento. (2 puntos)
 c) Resuelva la ecuación de movimiento. (2 puntos)
 
 {{< details "Solución" >}}
-**a)** De $\dot x = R(1-\cos\varphi)\dot\varphi$ y $\dot y = -R\sin\varphi\,\dot\varphi$ sale $\dot x^2+\dot y^2 = 2R^2(1-\cos\varphi)\dot\varphi^2$. Con el eje $y$ hacia arriba,
+**a)** De $\dot x = R(1-\cos\varphi)\dot\varphi$ y $\dot y =
+-R\sin\varphi\,\dot\varphi$ sale $\dot x^2+\dot y^2 =
+2R^2(1-\cos\varphi)\dot\varphi^2$. Con el eje $y$ hacia arriba,
 
 $$L = mR^2(1-\cos\varphi)\dot\varphi^2 - mgR(1+\cos\varphi).$$
 
-**b)**
+**b)** La ecuación de Lagrange para $\varphi$, dividida entre $2mR^2$, es
 
 $$(1-\cos\varphi)\ddot\varphi + \frac{1}{2}\sin\varphi\,\dot\varphi^2 - \frac{g}{2R}\sin\varphi = 0.$$
 
-**c)** Usamos la variable $u = \cos(\varphi/2)$. Como $1-\cos\varphi = 2\sin^2(\varphi/2)$ y $1+\cos\varphi = 2u^2$,
+**c)** Usamos la variable $u = \cos(\varphi/2)$. Como $1-\cos\varphi =
+2\sin^2(\varphi/2)$ y $1+\cos\varphi = 2u^2$,
 
 $$L = 8mR^2\dot u^2 - 2mgRu^2 \quad\Rightarrow\quad \ddot u + \frac{g}{4R}u = 0.$$
 
@@ -75,31 +84,42 @@ Es un oscilador armónico, con solución
 
 $$\cos\frac{\varphi}{2} = A\cos\left(\sqrt{\frac{g}{4R}}\,t + \delta\right).$$
 
-Las constantes $A$ y $\delta$ salen de las condiciones iniciales. El período $4\pi\sqrt{R/g}$ no depende de la amplitud.
+Las constantes $A$ y $\delta$ salen de las condiciones iniciales. El período
+$4\pi\sqrt{R/g}$ no depende de la amplitud.
 {{< /details >}}
 
 ## Problema 3
 
-Una partícula se mueve a lo largo de una trayectoria parabólica bajo la acción del campo gravitatorio. La partícula parte del reposo del punto $P(y_0/a, y_0)$, como se indica en la figura. Usando el método de multiplicadores de Lagrange determine:
+Una partícula se mueve a lo largo de una trayectoria parabólica bajo la acción
+del campo gravitatorio. La partícula parte del reposo del punto $P(y_0/a, y_0)$,
+como se indica en la figura. Usando el método de multiplicadores de Lagrange
+determine:
 
 {{< img src="parabola.png" alt="Arco de parábola que sale del origen casi vertical y se curva hacia la derecha. El punto P está sobre la curva, en x0, y0." >}}
 
 a) Las ecuaciones de movimiento. (2 puntos)
 
-b) El significado físico del multiplicador de Lagrange y la condición para que la partícula se despegue de la trayectoria parabólica. (1 punto)
+b) El significado físico del multiplicador de Lagrange y la condición para que
+la partícula se despegue de la trayectoria parabólica. (1 punto)
 
-c) La ecuación que permite calcular la altura a la que la partícula se despega de la trayectoria parabólica. (2 puntos)
+c) La ecuación que permite calcular la altura a la que la partícula se despega
+de la trayectoria parabólica. (2 puntos)
 
 ## Problema 4
 
 Si $T$ es la energía cinética de un sistema de partículas, demostrar que:
 
-a) $\displaystyle\frac{\partial T}{\partial q_\alpha} = \sum_\nu m_\nu\dot{\vec r}_\nu\cdot\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}$ (2 puntos)
+a) $\displaystyle\frac{\partial T}{\partial q_\alpha} = \sum_\nu m_\nu\dot{\vec
+r}_\nu\cdot\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}$ (2 puntos)
 
-b) $\displaystyle\frac{\partial T}{\partial\dot q_\alpha} = \sum_\nu m_\nu\dot{\vec r}_\nu\cdot\frac{\partial\vec r_\nu}{\partial q_\alpha}$ (3 puntos)
+b) $\displaystyle\frac{\partial T}{\partial\dot q_\alpha} = \sum_\nu
+m_\nu\dot{\vec r}_\nu\cdot\frac{\partial\vec r_\nu}{\partial q_\alpha}$ (3
+puntos)
 
 {{< details "Solución" >}}
-**a)** Derivamos $T = \frac{1}{2}\sum_\nu m_\nu\,\dot{\vec r}_\nu\cdot\dot{\vec r}_\nu$ respecto de $q_\alpha$. La regla del producto da dos términos iguales, que cancelan el factor $\frac{1}{2}$:
+**a)** Derivamos $T = \frac{1}{2}\sum_\nu m_\nu\,\dot{\vec r}_\nu\cdot\dot{\vec
+r}_\nu$ respecto de $q_\alpha$. La regla del producto da dos términos iguales,
+que cancelan el factor $\frac{1}{2}$:
 
 $$\frac{\partial T}{\partial q_\alpha} = \sum_\nu m_\nu\dot{\vec r}_\nu\cdot\frac{\partial\dot{\vec r}_\nu}{\partial q_\alpha}.$$
 
@@ -111,5 +131,8 @@ Como $\vec r_\nu = \vec r_\nu(q_1,\dots,q_n,t)$, su velocidad es
 
 $$\dot{\vec r}_\nu = \sum_\beta\frac{\partial\vec r_\nu}{\partial q_\beta}\dot q_\beta + \frac{\partial\vec r_\nu}{\partial t}.$$
 
-Las derivadas parciales de $\vec r_\nu$ no dependen de las velocidades $\dot q_\beta$. Por eso $\dfrac{\partial\dot{\vec r}_\nu}{\partial\dot q_\alpha} = \dfrac{\partial\vec r_\nu}{\partial q_\alpha}$, y al reemplazar queda la expresión pedida.
+Las derivadas parciales de $\vec r_\nu$ no dependen de las velocidades $\dot
+q_\beta$. Por eso $\dfrac{\partial\dot{\vec r}_\nu}{\partial\dot q_\alpha} =
+\dfrac{\partial\vec r_\nu}{\partial q_\alpha}$, y al reemplazar queda la
+expresión pedida.
 {{< /details >}}

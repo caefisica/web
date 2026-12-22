@@ -111,6 +111,7 @@ elige el molde por la primera carpeta del destino; para otros, indícalo con
 | `blog.md`     | Automático en `content/blog/`.          |
 | `pregrado.md` | `--kind pregrado`, para guías de curso. |
 | `offering.md` | `--kind offering`, para sílabos.        |
+| `exam.md`     | `--kind exam`, para exámenes pasados.   |
 | `default.md`  | Cualquier otra carpeta.                 |
 
 ```bash
@@ -118,8 +119,8 @@ hugo new content --kind pregrado unmsm/pregrado/plan-2018/CFO999/_index.md
 ```
 
 Los moldes `blog`, `pregrado` y `default` crean la página con `draft: true`;
-`offering`, con `draft: false`. `bun run dev` muestra los borradores; la
-compilación del sitio (`bun run build`) no los publica.
+`offering` y `exam`, con `draft: false`. `bun run dev` muestra los borradores;
+la compilación del sitio (`bun run build`) no los publica.
 
 ## Capítulos con original
 
