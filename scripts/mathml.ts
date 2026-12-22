@@ -89,6 +89,23 @@ function keepSize(node: Node): void {
   }
 }
 
+// Typst gives a \big bracket only a least size, and a browser stretches it to
+// the height of its row. Chrome leaves a bracket that holds a script at the
+// size of a letter unless a row wraps it.
+function fixSizes(node: Node): void {
+  if (typeof node === "string") return;
+  node.children.forEach(fixSizes);
+  for (const mark of node.children) {
+    if (!isElement(mark, "mo")) continue;
+    const size = mark.attributes.match(/ minsize="([^"]+)"/)?.[1];
+    if (size) mark.attributes += ` maxsize="${size}"`;
+  }
+  const base = node.children[0];
+  if (!/^m(sub|sup|subsup)$/.test(node.tag) || !isElement(base, "mo")) return;
+  if (!base.attributes.includes("minsize=")) return;
+  node.children[0] = { tag: "mrow", attributes: "", children: [base] };
+}
+
 // WebKit does not know every accent as one, such as the arrow of \vec, and puts
 // the space of an operator on both sides of it.
 function widenAccents(node: Node): void {
@@ -175,6 +192,7 @@ function breakLines(math: Element): Element[] {
 export function adapt(html: string, type: "block" | "inline"): string {
   const root = parse(html);
   keepSize(root);
+  fixSizes(root);
   widenAccents(root);
   raisePrimes(root);
   tightenScripts(root);
