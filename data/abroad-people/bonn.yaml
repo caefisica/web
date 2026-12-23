@@ -1,0 +1,196 @@
+- list: https://www.physik-astro.uni-bonn.de/en/people/staff
+  people:
+    - name: Philip Bechtle
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/desch
+      works: Experimentos de partículas, detectores y software
+    - name: Florian Bernlochner
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/bernlochner
+      works: Propiedades de los quarks pesados b
+    - name: Frank Bertoldi
+      areas: [astrofisica]
+      url: https://astro.uni-bonn.de/de/forschung/mm-submm-astronomy
+      works: Cúmulos y evolución de galaxias, con radiotelescopios
+    - name: Frank Bigiel
+      areas: [astrofisica]
+      url: https://astro.uni-bonn.de/de/forschung/radioastronomy-ism
+      works: Gas, polvo y formación de estrellas
+    - name: Klaus Desch
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/desch
+      works: Experimentos de partículas, detectores y software
+    - name: Jochen Dingfelder
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/dingfelder/en
+      works: Experimentos ATLAS y Belle II, detectores de píxeles
+    - name: Manuel Drees
+      areas: [particulas]
+      url: http://www.th.physik.uni-bonn.de/Groups/drees/
+    - name: Herbert Dreiner
+      areas: [particulas]
+      url: http://www.th.physik.uni-bonn.de/th/People/dreiner/
+    - name: Claude Duhr
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/duhr
+      works: Teoría de altas energías, amplitudes de dispersión y QCD
+    - name: Stefan Förste
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/foerste
+      works: Teoría de cuerdas y gravedad cuántica
+    - name: Lena Funcke
+      areas: [particulas]
+      url: https://www.uni-bonn.de/de/forschung-lehre/forschungsprofil/transdisziplinaere-forschungsbereiche/tra-2-matter/clausius-professur-2
+      works: Teoría cuántica de campos por computadora
+    - name: Ingrid-Maria Gregor
+      areas: [particulas]
+      url: https://particle-physics.desy.de/e221990/e289072/e283220/e284106/
+      works: Grandes experimentos internacionales de partículas
+    - name: Christoph Hanhart
+      areas: [particulas]
+      url: https://www.fz-juelich.de/profile/hanhart_c
+      works: Teoría de la interacción fuerte
+    - name: Sebastian Hofferberth
+      areas: [cuantica]
+      url: https://www.iap.uni-bonn.de/nqo/en
+      works: Interacciones fuertes entre luz, átomos y sistemas mecánicos
+    - name: Peter Hurck
+      areas: [particulas]
+      url: https://www.aghurck.hiskp.uni-bonn.de/de
+      works: Física experimental de hadrones
+    - name: Thomas Jude
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/jude/en
+      works: Producción de mesones con fotones, experimento BGOOD
+    - name: Juergen Kerp
+      areas: [astrofisica]
+      url: https://astro.uni-bonn.de/de/forschung/radio-and-x-ray-astronomy
+      works: Astronomía en radio y rayos X
+    - name: Bernhard Ketzer
+      areas: [particulas]
+      url: https://www.agketzer.hiskp.uni-bonn.de/de/startseite?set_language=de
+      works: Física experimental de hadrones y detectores
+    - name: Felix Kling
+      areas: [particulas]
+    - name: Albrecht Klemm
+      areas: [particulas]
+    - name: Michael Köhl
+      areas: [cuantica]
+      url: https://www.pi.uni-bonn.de/koehl/en
+      works: Átomos ultrafríos en redes ópticas y resonadores ópticos
+    - name: Corinna Kollath
+      areas: [cuantica, materia]
+      url: https://www.pi.uni-bonn.de/kollath/en
+      works: Teoría de gases atómicos ultrafríos y materia condensada
+    - name: Michael Kramer
+      areas: [astrofisica]
+      url: https://www3.mpifr-bonn.mpg.de/staff/mkramer/About_Me.html
+      works: Física fundamental con radioastronomía
+    - name: Elisabeth Kraus
+      areas: [particulas]
+      url: http://www.th.physik.uni-bonn.de/th/People/kraus/
+    - name: Stefan Krieg-Venghaus
+      areas: [particulas, materia]
+      url: https://www.fz-juelich.de/en/jsc/about-us/structure/simulation-and-data-labs/sdl-numerical-quantum-field-theory
+      works: Simulación de materia que interactúa fuertemente
+    - name: Johann Kroha
+      areas: [materia]
+      url: https://www.pi.uni-bonn.de/kroha/en
+      works: Sistemas cuánticos interactuantes fuera del equilibrio
+    - name: Juergen Kroseberg
+      areas: [particulas]
+      url: https://unibonn.kroseberg.name/
+    - name: Pavel Kroupa
+      areas: [astrofisica]
+      url: https://astro.uni-bonn.de/~pavel/
+    - name: Bastian Kubis
+      areas: [particulas]
+      url: https://www.hiskp.uni-bonn.de/index.php?id=194&L=0
+    - name: Klaus Lehnertz
+      areas: [medica]
+      url: https://www.ukbonn.de/epileptologie/arbeitsgruppen/ag-lehnertz-neurophysik/
+      works: Neurofísica aplicada a la epilepsia
+    - name: Tatjana Lenz
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/lenz/en
+    - name: Stefan Linden
+      areas: [cuantica, materia]
+      url: https://www.pi.uni-bonn.de/linden/en
+      works: Fotónica con nanoestructuras
+    - name: Florian Loebbert
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/loebbert/en
+      works: Integrabilidad y simetría conforme
+    - name: David Luitz
+      areas: [materia]
+      url: https://www.cqmbp.uni-bonn.de/
+      works: Simulación de materia cuántica que interactúa fuertemente
+    - name: Thomas Luu
+      areas: [particulas]
+      url: https://numeriqs.hiskp.uni-bonn.de/author/thomas-luu/
+    - name: Ulf-G. Meißner
+      areas: [particulas]
+      url: https://www.itkp.uni-bonn.de/~meissner/
+    - name: Hartmut Monien
+      areas: [materia]
+    - name: Melanie Müller
+      areas: [cuantica]
+    - name: Sara Murciano
+      areas: [materia, cuantica]
+      url: https://www.pi.uni-bonn.de/murciano
+      works: Física cuántica de muchos cuerpos
+    - name: Sebastian Neubert
+      areas: [particulas]
+      url: https://www.hiskp.uni-bonn.de/?id=663
+    - name: Cristiano Porciani
+      areas: [astrofisica]
+      url: https://astro.uni-bonn.de/de/forschung/the-large-scale-structure-of-the-universe
+      works: Formación de estructuras en el universo
+    - name: Thomas Reiprich
+      areas: [astrofisica]
+      url: https://astro.uni-bonn.de/de/forschung/dark-energy-team
+      works: Cúmulos de galaxias, cosmología y agujeros negros supermasivos
+    - name: Akaki Rusetsky
+      areas: [particulas]
+    - name: Jennifer Schober
+      areas: [astrofisica]
+      url: https://jennifer-schober.com/
+      works: Origen y evolución de los campos magnéticos cósmicos
+    - name: Matthias Schott
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/schott/personal-homepage
+      works: Medidas de precisión de la interacción electrodébil
+    - name: Elisabeth Soergel
+      areas: [cuantica]
+    - name: Simon Stellmer
+      areas: [cuantica]
+      url: https://www.pi.uni-bonn.de/stellmer/en
+      works: Medidas cuánticas de alta sensibilidad
+    - name: Toni Stoecker
+      areas: [medica]
+      url: https://www.dzne.de/forschung/forschungsbereiche/populationsforschung/forschungsgruppen/stoecker/forschungsschwerpunkte/
+      works: Resonancia magnética para estudiar enfermedades neurodegenerativas
+    - name: Ulrike Thoma
+      areas: [particulas]
+      url: https://agthoma.hiskp.uni-bonn.de/
+      works: Estados ligados de la interacción fuerte
+    - name: Carsten Urbach
+      areas: [particulas]
+      url: https://www.itkp.uni-bonn.de/~urbach/
+      works: QCD en la red y física computacional
+    - name: Serena Viti
+      areas: [astrofisica]
+      url: https://www.uni-bonn.de/de/forschung-lehre/forschungsprofil/transdisziplinaere-forschungsbereiche/tra-2-matter/ub-auflistungsseite
+      works: El papel de las moléculas en el universo
+    - name: Daqing Wang
+      areas: [cuantica]
+      url: https://www.nano.uni-bonn.de/
+      works: Interacción entre fotones, átomos y moléculas individuales
+    - name: Martin Weitz
+      areas: [cuantica]
+      url: https://www.qo.uni-bonn.de/de
+      works: Termodinámica de la luz y condensados de fotones
+    - name: Ian Brock
+      areas: [particulas]
+      url: https://www.pi.uni-bonn.de/brock
+      works: El quark top en el experimento ATLAS

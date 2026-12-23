@@ -298,6 +298,15 @@ institutions:
       ensenanza:
         Enseñanza e historia de la física:
           https://www.if.ufrj.br/pesquisa/ensino-e-historia-da-fisica/
+      medica:
+        Física aplicada a la medicina y la biología:
+          https://www.if.ufrj.br/docentes/simone-coutinho-cardoso/
+      biofisica:
+        Pinzas ópticas en biología celular:
+          https://pos.if.ufrj.br/docentes/nathan-bessa-viana/
+      complejos:
+        Física de sistemas complejos:
+          https://www.if.ufrj.br/docentes/edgardo-brigatti/
 
   - id: cbpf
     short: CBPF
@@ -896,6 +905,11 @@ institutions:
         Óptica cuántica no lineal: https://www.nqo.uni-bonn.de/
         Fotónica y materia condensada:
           https://www.physik-astro.uni-bonn.de/en/research/photonics-condensed-matter
+      medica:
+        Neurofísica de la epilepsia:
+          https://www.ukbonn.de/epileptologie/arbeitsgruppen/ag-lehnertz-neurophysik/
+        Física de la resonancia magnética:
+          https://www.dzne.de/forschung/forschungsbereiche/populationsforschung/forschungsgruppen/stoecker/forschungsschwerpunkte/
 
   - id: ift-madrid
     short: IFT Madrid

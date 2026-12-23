@@ -41,6 +41,7 @@ vea en qué trabaja cada uno antes de elegir.
 | Campo   | Contenido                                                                           |
 | ------- | ----------------------------------------------------------------------------------- |
 | `list`  | La página oficial que nombra a esas personas.                                       |
+| `also`  | Las demás páginas de esa lista, si no cabe en una. Opcional.                        |
 | `name`  | El nombre, con palabras que estén en esa página. El orden no importa.               |
 | `areas` | Sus áreas. Cada una necesita un grupo en `data/abroad.yaml`, o el build se detiene. |
 | `url`   | Su página o la de su grupo.                                                         |

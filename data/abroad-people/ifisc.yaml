@@ -1,0 +1,129 @@
+- list: https://ifisc.uib-csic.es/es/people/
+  people:
+    - name: Alessia Annibale
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/alessia-annibale/
+      works: Vidrios de espín y dinámica de sistemas desordenados
+    - name: Apostolos Argyris
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/apostolos-argyris/
+    - name: Pere Colet
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/pere-colet/
+      works: Física estadística y no lineal, movilidad humana
+    - name: Miguel C. Soriano
+      areas: [complejos, cuantica]
+      url: https://ifisc.uib-csic.es/es/people/miguel-c-soriano/
+      works: Procesamiento de información con sistemas dinámicos no lineales
+    - name: Ernesto Estrada
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/ernesto-estrada/
+    - name: Juan Fernández Gracia
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/juan-fernandez-gracia/
+      works: Fenómenos colectivos por interacciones sociales y movilidad
+    - name: Antonio Fernández Peralta
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/antonio-fernandez-peralta/
+      works: Procesos estocásticos, transiciones de fase y redes complejas
+    - name: Ingo Fischer
+      areas: [cuantica, complejos]
+      url: https://ifisc.uib-csic.es/es/people/ingo-fischer/
+      works: Fotónica, dinámica de láseres y su relación con la neurociencia
+    - name: Tobias Galla
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/tobias-galla/
+    - name: Gian Luca Giorgi
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/gian-luca-giorgi/
+      works:
+        Información cuántica, sincronización y aprendizaje automático cuántico
+    - name: Damià Gomila
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/damia-gomila/
+      works: Física no lineal y formación de patrones
+    - name: Emilio Hernández-García
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/emilio-hernandez-garcia/
+      works: Dinámica no lineal, caos y formación de patrones
+    - name: Lucas Lacasa
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/lucas-lacasa/
+      works: Redes, dinámica y métodos para analizar sistemas complejos
+    - name: Rosa Lopez
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/rosa-lopez/
+    - name: Cristóbal López
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/cristobal-lopez/
+      works: Física estadística y fenómenos no lineales
+    - name: Leonardo Lyra Gollo
+      areas: [biofisica, complejos]
+      url: https://ifisc.uib-csic.es/es/people/leonardo-lyra-gollo/
+      works: Neurociencia y sistemas complejos
+    - name: Gonzalo Manzano
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/gonzalo-manzano/
+      works: Sistemas cuánticos abiertos y teoría de la información
+    - name: Manuel Matías
+      areas: [biofisica, complejos]
+      url: https://ifisc.uib-csic.es/es/people/manuel-matias/
+    - name: Sandro Meloni
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/sandro-meloni/
+      works: Redes complejas y epidemiología matemática
+    - name: Claudio Mirasso
+      areas: [biofisica, complejos]
+      url: https://ifisc.uib-csic.es/es/people/claudio-mirasso/
+      works: Sincronización y modelos de sistemas neuronales
+    - name: Jose Javier Ramasco
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/jose-javier-ramasco/
+      works: Movilidad, ciudades, redes y ciencias sociales computacionales
+    - name: Maxi San Miguel
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/maxi-san-miguel/
+      works: Física estadística y procesos estocásticos
+    - name: David Sánchez
+      areas: [cuantica, complejos]
+      url: https://ifisc.uib-csic.es/es/people/david-sanchez/
+      works: Termodinámica cuántica, nanofísica y variación de las lenguas
+    - name: Llorenç Serra
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/llorenc-serra/
+      works: Física de nanosistemas
+    - name: Tomás Sintes
+      areas: [complejos, biofisica]
+      url: https://ifisc.uib-csic.es/es/people/tomas-sintes/
+      works: Física de polímeros y macromoléculas biológicas
+    - name: Raúl Toral
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/raul-toral/
+      works: Física estadística, procesos estocásticos y métodos numéricos
+    - name: Roberta Zambrini
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/roberta-zambrini/
+      works: Sistemas cuánticos complejos, abiertos y en red
+    - name: Massimiliano Zanin
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/massimiliano-zanin/
+      works: Ciencia de datos para el transporte aéreo y la biomedicina
+    - name: Albert Cabot
+      areas: [cuantica]
+      url: https://ifisc.uib-csic.es/es/people/albert-cabot/
+      works:
+        Dinámica de sistemas cuánticos de muchos cuerpos y sensores cuánticos
+    - name: Ruben Herzog
+      areas: [biofisica]
+      url: https://ifisc.uib-csic.es/es/people/ruben-herzog/
+      works: Neurociencia computacional y conciencia
+    - name: Daniel Ruiz-Reynés
+      areas: [biofisica]
+      url: https://ifisc.uib-csic.es/es/people/daniel-ruiz-reynes/
+    - name: Enrico Ser-Giacomi
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/enrico-ser-giacomi/
+      works: Sistemas dinámicos y transporte en el océano
+    - name: Víctor M. Eguíluz
+      areas: [complejos]
+      url: https://ifisc.uib-csic.es/es/people/victor-m-eguiluz/
