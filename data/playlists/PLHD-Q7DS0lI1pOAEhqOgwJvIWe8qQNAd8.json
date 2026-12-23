@@ -1,0 +1,60 @@
+{
+  "fetched": "2026-12-23",
+  "host": "youtube",
+  "title": "Proteus for beginners",
+  "channel": "Nova Technologies",
+  "description": "",
+  "updated": "2017-04-01",
+  "lessons": [
+    {
+      "id": "Oo_2J2traQc",
+      "title": "Proteus For beginners Tutorial#1 - Circuit designing, Simulation, and Voltage measuring",
+      "duration": 650
+    },
+    {
+      "id": "tYDsZu7pW2U",
+      "title": "Proteus for beginners tutorial#2 - Measuring current in an LED circuit",
+      "duration": 641
+    },
+    {
+      "id": "TWcUqqos1Po",
+      "title": "Proteus for beginners tutorial#3 - Creating an AC Circuit",
+      "duration": 255
+    },
+    {
+      "id": "0KsJfP74OKQ",
+      "title": "Proteus for beginners tutorial # 4 - Retrieving components from device library",
+      "duration": 809
+    },
+    {
+      "id": "UKEVytGQl9s",
+      "title": "Proteus for beginners tutorial # 5 - Retrieving components from device library",
+      "duration": 521
+    },
+    {
+      "id": "6mMNqMBqV9s",
+      "title": "Proteus for beginners tutorial # 6 - Retrieving components from device library",
+      "duration": 491
+    },
+    {
+      "id": "4x5QcQ87VJ0",
+      "title": "Proteus for beginners tutorial # 7 - Interpreting Signwave using Oscilloscope",
+      "duration": 291
+    },
+    {
+      "id": "ZaQyNlKepJM",
+      "title": "Proteus for beginners tutorial # 8 - Intepreting a Digital waveform using Oscilloscope",
+      "duration": 489
+    },
+    {
+      "id": "h4u7vMGCP5E",
+      "title": "Binary Representation of Hex-decimal numbers Using LEDs - Proteus for beginners tutorial # 9",
+      "duration": 170
+    },
+    {
+      "id": "We3P0coMxH8",
+      "title": "Binary Representation of Hex-decimal numbers using Logic Probe - Proteus for beginners tutorial # 10",
+      "duration": 195
+    }
+  ]
+}

@@ -1,53 +1,11 @@
 {{ define "main" }}
-{{- /*
-A playlist's page: a player and its lessons. A YouTube list plays in YouTube's player, a Drive folder in the drive index's, one file at a time.
-A Drive folder's subfolders become sections of the lesson list, each numbered from 1 as the lecturer numbered them.
-*/ -}}
-{{- $list := .Params.playlist }}
+{{- /* A playlist's page: its player and lessons, then what it covers and where it comes from. */ -}}
 {{- $drive := eq .Params.host "drive" }}
-{{- $lessons := .Params.lessons }}
-{{- $first := index $lessons 0 }}
-{{- $total := 0 }}{{ range $lessons }}{{ $total = add $total .duration }}{{ end }}
-{{- $sections := slice }}{{ range $lessons }}{{ $sections = $sections | append (.section | default "") }}{{ end }}
 {{- .Store.Set "player" true }}
 <article class="story py-page">
 	{{ partial "article/breadcrumbs.html" . }}
 	<h1>{{ .Title }}</h1>
-	<div class="course">
-		<div class="player" data-host="{{ cond $drive "drive" "youtube" }}" data-playlist="{{ $list }}">
-			<a class="player-start" href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" $first.id "list" $list) }}" data-video="{{ $first.id }}">
-				{{- if $drive }}
-					{{- partial "ui/drive-thumb.html" $first.id }}
-				{{- else }}
-					<img src="https://i.ytimg.com/vi/{{ $first.id }}/hqdefault.jpg" alt="" width="480" height="360"/>
-				{{- end }}
-				<span class="player-label">
-					{{ partial "ui/icon.html" (dict "name" "play" "size" 20) }}
-					<span>Clase 1 · {{ $first.title }}</span>
-				</span>
-			</a>
-		</div>
-		<nav class="lessons" aria-label="Clases">
-			{{- range $s, $section := uniq $sections }}
-				{{- with $section }}<p class="lessons-head" id="seccion-{{ add $s 1 }}">{{ . }}</p>{{ end }}
-				<ol{{ if $section }} aria-labelledby="seccion-{{ add $s 1 }}"{{ end }}>
-					{{- $n := 0 }}
-					{{- range $lessons }}
-						{{- if eq (.section | default "") $section }}
-							{{- $n = add $n 1 }}
-							<li>
-								<a href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" .id "list" $list) }}" data-video="{{ .id }}"{{ if eq .id $first.id }} aria-current="true"{{ end }}>
-									<span class="lesson-n">{{ $n }}</span>
-									<span class="lesson-title">{{ .title }}</span>
-									<span class="lesson-time">{{ partial "ui/duration.html" (dict "seconds" .duration) }}</span>
-								</a>
-							</li>
-						{{- end }}
-					{{- end }}
-				</ol>
-			{{- end }}
-		</nav>
-	</div>
+	{{ partial "videos/watch.html" (dict "list" .) }}
 	<div class="story-body">
 		<div class="story-lead">
 			{{- with .RawContent }}<p class="story-intro">{{ . | markdownify }}</p>{{ end }}
@@ -68,12 +26,12 @@ A Drive folder's subfolders become sections of the lesson list, each numbered fr
 				{{- else }}
 					<div>
 						<dt>Canal</dt>
-						<dd><a href="https://www.youtube.com/playlist?list={{ $list }}">{{ .Params.channel }}</a></dd>
+						<dd><a href="https://www.youtube.com/playlist?list={{ .Params.playlist }}">{{ .Params.channel }}</a></dd>
 					</div>
 				{{- end }}
 				<div>
-					<dt>Clases</dt>
-					<dd>{{ len $lessons }} · {{ partial "ui/duration.html" (dict "seconds" $total "total" true) }}</dd>
+					<dt>Duración</dt>
+					<dd>{{ partial "videos/length.html" . }}</dd>
 				</div>
 				<div>
 					<dt>Sirve para</dt>

@@ -1,0 +1,28 @@
+- title: 2020HS ETH Electronics for Physicists Analogue
+  channel: Lectures Zurich
+  lecturer: "G. Bison, W. Erdman"
+  videos: "14"
+  url: https://www.youtube.com/playlist?list=PLq30g0MkaC27MdhhfbxFiADDzYdsS89m3
+  description: >-
+    Las clases de electrónica analógica para físicos de la ETH de Zúrich,
+    grabadas entre setiembre y diciembre de 2020. El título de cada video
+    termina en su fecha. En inglés.
+- title: Temas de la carrera de Ingeniería Electrónica
+  channel: El Traductor de Ingeniería
+  lecturer: Damián Pedraza
+  videos: "93"
+  url: https://www.youtube.com/playlist?list=PLTIdiuUvwYCHQe19DgjiingeKulmq5drf
+  description: >-
+    Videos que explican la idea detrás de cada tema: circuitos en continua y
+    alterna, diodos, transistores BJT y MOSFET, amplificadores operacionales,
+    series y transformadas de Fourier, Laplace y Z. No siguen el orden de un
+    curso, así que busca el tema que necesites. En español.
+- title: Proteus for beginners
+  channel: ""
+  lecturer: Nova Technologies
+  videos: "10"
+  url: https://www.youtube.com/playlist?list=PLHD-Q7DS0lI1pOAEhqOgwJvIWe8qQNAd8
+  description: >-
+    Los primeros pasos en Proteus: armar un circuito, medir voltaje y corriente,
+    buscar componentes en la biblioteca y ver señales en el osciloscopio. En
+    inglés.

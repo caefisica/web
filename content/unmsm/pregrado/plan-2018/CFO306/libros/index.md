@@ -12,19 +12,19 @@ weight: 2
 Estos libros ofrecen teoría y ejemplos de programas; algunos usan C, Python u
 otros lenguajes porque Fortran es menos común en cursos similares.
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 
 ## Teórico-prácticos
 
-{{< resource-table resource="books-theoretical-practical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical-practical.yaml" >}}
 
 ## Prácticos
 
-{{< resource-table resource="books-practical.yaml" type="book" >}}
+{{< resource-table resource="books-practical.yaml" >}}
 
 ## Solucionarios
 
-{{< resource-table resource="books-solutions.yaml" type="book" >}}
+{{< resource-table resource="books-solutions.yaml" >}}
 
 ## Documentos
 

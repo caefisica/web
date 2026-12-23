@@ -7,7 +7,7 @@ layout: "resources"
 weight: 2
 ---
 
-{{< resource-table resource="books.yaml" type="book" >}}
+{{< resource-table resource="books.yaml" >}}
 
 ## Software
 

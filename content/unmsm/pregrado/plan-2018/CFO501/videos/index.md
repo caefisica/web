@@ -2,7 +2,7 @@
 title: "Videos de Óptica"
 linkTitle: "Videos"
 description: "Clases en video para estudiar Óptica."
-layout: "resources"
+layout: "playlists"
 weight: 3
 ---
 
@@ -11,5 +11,3 @@ Empieza con este
 Si prefieres una explicación conceptual, los episodios 38 a 41 de
 [Crash Course Physics](https://www.youtube.com/playlist?list=PLtmYHzw6fOYQ4vvlP7liJMpsIM-dvs9xG)
 tratan de óptica. Están en inglés y casi todos tienen subtítulos en español.
-
-{{< resource-table resource="playlists.yaml" type="playlist" >}}

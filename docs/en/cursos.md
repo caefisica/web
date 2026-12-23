@@ -60,8 +60,7 @@ The body is a short introduction, and may be missing. Do not put the list of
 topics, the prerequisites or the books there: topics go in
 [`data/temas/`](#topics), which draws the "Temario".
 
-Books and videos go in `libros/index.md` and `videos/index.md`, with the
-`resource-table` shortcode:
+Books go in `libros/index.md`, with the `resource-table` shortcode:
 
 ```markdown
 ---
@@ -71,16 +70,19 @@ layout: "resources"
 weight: 2
 ---
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 ```
 
-`resource` is the name of a YAML file in that folder. `videos/` takes
-`linkTitle: "Videos"`, `weight: 3` and `type="playlist"`. With several lists of
+`resource` is the name of a YAML file in that folder. With several lists of
 books, separate each one with a `##` heading.
+
+Videos go in `videos/index.md`, with `linkTitle: "Videos"`,
+`layout: "playlists"` and `weight: 3`. The page draws the lists of its
+`playlists.yaml`; the body is an introduction, and may be missing.
 
 ## Books
 
-`type="book"`. Each item of the list is a book:
+Each item of the list is a book:
 
 ```yaml
 - author: Mesherski
@@ -109,7 +111,7 @@ If a book has several editions, replace `url`, `edition` and `year` with a
 
 ## Playlists
 
-`type="playlist"`:
+Each item of `videos/playlists.yaml` is a playlist:
 
 ```yaml
 - title: "Physics I: Classical Mechanics (1999)"
@@ -120,6 +122,10 @@ If a book has several editions, replace `url`, `edition` and `year` with a
   description: >-
     Las clases de 8.01 que Walter Lewin dictó en el MIT en 1999…
 ```
+
+The course page shows each list with the picture of its first lesson, its
+`description` and its length. A course with a single list plays it right there.
+Always write `description`: it is what helps the reader choose.
 
 Each entry also appears in `/videos/`, grouped by course. A YouTube playlist (a
 `url` with `list=`) or a shared Google Drive folder (a `url` with

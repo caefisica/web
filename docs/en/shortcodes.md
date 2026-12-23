@@ -7,20 +7,17 @@ them inside the Markdown of `content/`.
 
 ## `resource-table`
 
-A list of books or playlists from a YAML file in the page's folder. Each row
-shows title, author and publisher (or lecturer, channel and number of videos)
-and a button per link: the edition and year of a book, "Ver lista" for a
-playlist. The YAML fields are in [courses](cursos.md#books).
+A list of books from a YAML file in the page's folder. Each row shows title,
+author and publisher, and a button per link with the edition and year. The YAML
+fields are in [courses](cursos.md#books).
 
 ```markdown
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
-{{< resource-table resource="playlists.yaml" type="playlist" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 ```
 
-| Parameter  | Values                                                           |
-| ---------- | ---------------------------------------------------------------- |
-| `resource` | Name of the YAML in the page's folder. Required.                 |
-| `type`     | `book` or `playlist`. Required; any other value stops the build. |
+| Parameter  | Values                                           |
+| ---------- | ------------------------------------------------ |
+| `resource` | Name of the YAML in the page's folder. Required. |
 
 ## `research-groups`
 

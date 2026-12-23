@@ -13,8 +13,8 @@ Empieza con _Electrónica: teoría de circuitos y dispositivos electrónicos_, d
 Robert Boylestad y Louis Nashelsky, porque reúne la teoría de circuitos y sus
 dispositivos en un solo texto.
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 
 ## Prácticos
 
-{{< resource-table resource="books-practical.yaml" type="book" >}}
+{{< resource-table resource="books-practical.yaml" >}}

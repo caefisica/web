@@ -1,0 +1,7 @@
+{{- /* The picture of a playlist: its first lesson. Context: the playlist's page. */ -}}
+{{- $first := index .Params.lessons 0 -}}
+{{- if eq .Params.host "drive" -}}
+	{{- partial "ui/drive-thumb.html" $first.id -}}
+{{- else -}}
+	<img src="https://i.ytimg.com/vi/{{ $first.id }}/hqdefault.jpg" alt="" width="480" height="360"/>
+{{- end -}}

@@ -11,8 +11,8 @@ weight: 2
 
 El libro de John S. Townsend es una referencia para la segunda mitad del curso.
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 
 ## Prácticos
 
-{{< resource-table resource="books-practical.yaml" type="book" >}}
+{{< resource-table resource="books-practical.yaml" >}}

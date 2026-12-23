@@ -8,4 +8,4 @@ weight: 2
 
 ## Teóricos
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}

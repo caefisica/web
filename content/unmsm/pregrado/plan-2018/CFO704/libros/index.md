@@ -9,19 +9,19 @@ weight: 2
 
 ## Teóricos
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 
 ## Teórico-prácticos
 
-{{< resource-table resource="books-theoretical-practical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical-practical.yaml" >}}
 
 ## Prácticos
 
-{{< resource-table resource="books-practical.yaml" type="book" >}}
+{{< resource-table resource="books-practical.yaml" >}}
 
 ## Solucionarios
 
-{{< resource-table resource="books-solutions.yaml" type="book" >}}
+{{< resource-table resource="books-solutions.yaml" >}}
 
 ## Documentos
 

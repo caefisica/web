@@ -9,12 +9,12 @@ weight: 2
 
 ## Introductorios
 
-{{< resource-table resource="books-introductory.yaml" type="book" >}}
+{{< resource-table resource="books-introductory.yaml" >}}
 
 ## Otros
 
-{{< resource-table resource="books-other.yaml" type="book" >}}
+{{< resource-table resource="books-other.yaml" >}}
 
 ## Notas de clase
 
-{{< resource-table resource="books-notes.yaml" type="book" >}}
+{{< resource-table resource="books-notes.yaml" >}}
