@@ -407,7 +407,7 @@ $$
 \omega = \left(\frac{4K}{M}\right)^{1/2}\left|\operatorname{sen}\frac{qa}{2}\right|.
 $$
 
-{{< img src="dispersion.png" alt="Relación de dispersión: omega contra q entre menos pi sobre a y pi sobre a, con máximo en los bordes de la zona" >}}
+{{< svg src="dispersion.typ" alt="Relación de dispersión: omega contra q entre menos pi sobre a y pi sobre a, con máximo en los bordes de la zona" >}}
 
 **Velocidad de grupo.** Para $0 \lt q \le \pi/a$,
 
@@ -417,7 +417,7 @@ $$
 
 y para $q \lt 0$ tiene el signo contrario, porque $\omega$ es una función par.
 
-{{< img src="velocidad.png" alt="Velocidad de grupo contra q: positiva y decreciente para q mayor que cero, negativa para q menor que cero, nula en los bordes" >}}
+{{< svg src="velocidad.typ" alt="Velocidad de grupo contra q: positiva y decreciente para q mayor que cero, negativa para q menor que cero, nula en los bordes" >}}
 
 Cerca de $q = 0$ la velocidad de grupo es la del sonido, $a\sqrt{K/M}$, y
 coincide con la de fase. En el borde de la zona, $q = \pm\pi/a$, es cero: los

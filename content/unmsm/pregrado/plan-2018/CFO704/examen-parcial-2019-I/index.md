@@ -78,7 +78,7 @@ favorable.
    el calor específico es $C_p$. Determine el cambio de entropía y demuestre que
    siempre es positivo.
 
-{{< img src="ciclo-ts.png" alt="Ciclo triangular en el plano temperatura-entropía con vértices en 500 J/K y 300 K, 500 J/K y 400 K, y 1000 J/K y 300 K" >}}
+{{< svg src="ciclo-ts.typ" alt="Ciclo triangular en el plano temperatura-entropía con vértices en 500 J/K y 300 K, 500 J/K y 400 K, y 1000 J/K y 300 K" >}}
 
 {{< details "Solución" >}}
 

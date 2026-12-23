@@ -405,7 +405,7 @@ $$
 Para los siguientes niveles de energía del molibdeno (Mo), determine la mayor
 frecuencia característica de los rayos X.
 
-{{< img src="niveles-mo.png" alt="Tres niveles de energía: n igual a 3 con menos 0,5 keV, n igual a 2 con menos 3,0 keV y n igual a 1 con menos 20,0 keV." >}}
+{{< svg src="niveles-mo.typ" alt="Tres niveles de energía: n igual a 3 con menos 0,5 keV, n igual a 2 con menos 3,0 keV y n igual a 1 con menos 20,0 keV." >}}
 
 {{< details "Solución" >}}
 
@@ -584,12 +584,12 @@ $$
 vectores recíprocos más cortos: $\pm\vec{b}_1$, $\pm(\vec{b}_1+\vec{b}_2)$ y
 $\pm\vec{b}_2$. Es un hexágono irregular.
 
-{{< img src="red-reciproca.png" alt="Red recíproca de puntos con los vectores b1 y b2 y la primera zona de Brillouin, un hexágono irregular alrededor del origen, más alto que ancho." >}}
+{{< svg src="red-reciproca.typ" alt="Red recíproca de puntos con los vectores b1 y b2 y la primera zona de Brillouin, un hexágono irregular alrededor del origen, más alto que ancho." >}}
 
 **(c)** En dos dimensiones los planos son rectas. La familia $(hk)$ corta los
 ejes cristalinos en $\vec{a}_1/h$ y $\vec{a}_2/k$.
 
-{{< img src="planos-2d.png" alt="Tres copias de la red directa con las familias de rectas 11, 10 y 52. Las rectas 10 son paralelas a a2; las 52 están mucho más juntas que las otras." >}}
+{{< svg src="planos-2d.typ" alt="Tres copias de la red directa con las familias de rectas 11, 10 y 52. Las rectas 10 son paralelas a a2; las 52 están mucho más juntas que las otras." >}}
 
 **(d)** Con $\vec{G}_{11} = \vec{b}_1+\vec{b}_2 =
 2\pi(2{,}5\,\vec{e}_x+3{,}75\,\vec{e}_y)$,
@@ -612,7 +612,7 @@ mediatrices de los segmentos que unen el origen con los demás puntos. La zona
 $n$ es el conjunto de puntos a los que se llega desde el origen cruzando $n-1$
 mediatrices.
 
-{{< img src="zonas-triangular.png" alt="Zonas de Brillouin de la red triangular: la primera es un hexágono regular; la segunda, seis triángulos sobre sus lados, que forman una estrella; la tercera, seis triángulos en los huecos de la estrella." >}}
+{{< svg src="zonas-triangular.typ" alt="Zonas de Brillouin de la red triangular: la primera es un hexágono regular; la segunda, seis triángulos sobre sus lados, que forman una estrella; la tercera, seis triángulos en los huecos de la estrella." >}}
 
 - La primera zona es un hexágono regular.
 - La segunda son seis triángulos sobre los lados del hexágono.

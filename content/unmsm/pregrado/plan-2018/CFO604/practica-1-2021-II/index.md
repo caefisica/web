@@ -61,7 +61,7 @@ $$
 Es la ley de Charles. Las isócoras son rectas que pasan por el origen del plano
 $(T, p)$. Su pendiente $\nu R/V$ es menor cuando el volumen es mayor.
 
-{{< img src="gas-ideal.png" alt="Isotermas en el plano V-p, isóbaras en el plano T-V e isócoras en el plano T-p de un gas ideal, con tres curvas en cada gráfica." >}}
+{{< svg src="gas-ideal.typ" alt="Isotermas en el plano V-p, isóbaras en el plano T-V e isócoras en el plano T-p de un gas ideal, con tres curvas en cada gráfica." >}}
 
 En las gráficas $T_1 < T_2 < T_3$, $p_1 > p_2 > p_3$ y $V_1 > V_2 > V_3$. Cerca
 de $T = 0$ las rectas dejan de describir un gas real, porque todo gas se

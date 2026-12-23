@@ -180,7 +180,7 @@ El cristal en dos dimensiones, 2D, mostrado en la figura, tiene tres tipos de
 - (b) calcular los vectores primitivos de la red recíproca y mostrar la zona de
   Brillouin.
 
-{{< img src="cristal.png" alt="Red cuadrada de lado a con tres tipos de átomos: en una fila se alternan B y A, y en la siguiente A y C" >}}
+{{< svg src="cristal.typ" alt="Red cuadrada de lado a con tres tipos de átomos: en una fila se alternan B y A, y en la siguiente A y C" >}}
 
 {{< details "Solución" >}}
 
@@ -203,7 +203,7 @@ $$
 
 La fórmula del cristal es $\text{A}_2\text{BC}$.
 
-{{< img src="celda.png" alt="Celda primitiva cuadrada de lado 2a con los vectores a1 y a2 desde un átomo B" >}}
+{{< svg src="celda.typ" alt="Celda primitiva cuadrada de lado 2a con los vectores a1 y a2 desde un átomo B" >}}
 
 **(b)** Los vectores de la red recíproca cumplen $\vec a_i\cdot\vec b_j =
 2\pi\delta_{ij}$:
@@ -222,7 +222,7 @@ $$
 
 Su área, $\pi^2/a^2$, es igual a $(2\pi)^2/(4a^2)$, como debe ser.
 
-{{< img src="brillouin.png" alt="Red recíproca cuadrada de lado pi/a y primera zona de Brillouin, un cuadrado centrado en el origen" >}}
+{{< svg src="brillouin.typ" alt="Red recíproca cuadrada de lado pi/a y primera zona de Brillouin, un cuadrado centrado en el origen" >}}
 
 {{< /details >}}
 
@@ -232,7 +232,7 @@ El $\text{SrTiO}_3$ cristaliza en la estructura de la perovskita, con el
 estroncio, Sr, en los vértices del cubo de lado $a$, el titanio, Ti, en el
 centro del cubo, y el oxígeno, O, en el centro de las caras del cubo.
 
-{{< img src="perovskita.png" alt="Cubo de la perovskita: estroncio en los vértices, titanio en el centro y oxígeno en el centro de cada cara" >}}
+{{< svg src="perovskita.typ" alt="Cubo de la perovskita: estroncio en los vértices, titanio en el centro y oxígeno en el centro de cada cara" >}}
 
 - (a) Identificar la red de Bravais y la base para este cristal.
 - (b) Escriba un conjunto de vectores primitivos para esta red.

@@ -91,7 +91,7 @@ determine:
 - c) La energía del campo eléctrico total y la energía del campo magnético total
   dentro del cilindro.
 
-{{< img src="cilindro.png" alt="Cáscara cilíndrica de radio a y longitud l que gira con velocidad angular omega alrededor de su eje, el eje z" >}}
+{{< svg src="cilindro.typ" alt="Cáscara cilíndrica de radio a y longitud l que gira con velocidad angular omega alrededor de su eje, el eje z" >}}
 
 **Nota:** «celda» debe leerse «cáscara», y en la parte b se pide el campo
 eléctrico dentro del cilindro.
@@ -143,7 +143,7 @@ intensidad $dI$ de radiación en el ángulo sólido $d\Omega$ respecto al tiempo
 un periodo $T=2\pi/\omega$. Hallar las direcciones para las cuales la radiación
 resultará ser máxima.
 
-{{< img src="dipolos.png" alt="Figura A: cinco dipolos sobre el eje z, dirigidos a lo largo de z. Figura B: cinco dipolos sobre el eje x, también dirigidos a lo largo de z. En ambas el dipolo central está en el origen" >}}
+{{< svg src="dipolos.typ" alt="Figura A: cinco dipolos sobre el eje z, dirigidos a lo largo de z. Figura B: cinco dipolos sobre el eje x, también dirigidos a lo largo de z. En ambas el dipolo central está en el origen" >}}
 
 **Nota:** la longitud de onda es $\lambda=2\pi c/\omega$, no $c/\omega$. La
 solución usa una distancia $b$ cualquiera y luego da el resultado para

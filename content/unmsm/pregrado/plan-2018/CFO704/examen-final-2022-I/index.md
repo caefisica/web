@@ -58,7 +58,7 @@ $c \approx k_B x^2/4$ también tiende a cero, porque los dos niveles ya están
 igual de poblados. En medio hay un máximo, llamado anomalía de Schottky: $c =
 0.439\,k_B$ en $k_BT = 0.417\,\varepsilon$.
 
-{{< img src="calor-dos-niveles.png" alt="Calor específico de un sistema de dos niveles: parte de cero, sube hasta 0.44 k_B cerca de k_B T = 0.42 ε y decae a temperatura alta" >}}
+{{< svg src="calor-dos-niveles.typ" alt="Calor específico de un sistema de dos niveles: parte de cero, sube hasta 0.44 k_B cerca de k_B T = 0.42 ε y decae a temperatura alta" >}}
 
 {{< /details >}}
 
@@ -178,7 +178,7 @@ $$
 Tiende a cero en los dos límites. Su máximo es $0.495\,k_B$ en $k_BT =
 0.579\,\varepsilon$.
 
-{{< img src="tres-niveles.png" alt="Tres gráficas contra k_B T/ε: la energía sube de 0 hacia 4/3, la entropía sube de 0 hacia ln 3 y el calor específico tiene un máximo de 0.495 cerca de 0.58" >}}
+{{< svg src="tres-niveles.typ" alt="Tres gráficas contra k_B T/ε: la energía sube de 0 hacia 4/3, la entropía sube de 0 hacia ln 3 y el calor específico tiene un máximo de 0.495 cerca de 0.58" >}}
 
 {{< /details >}}
 

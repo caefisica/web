@@ -23,7 +23,7 @@ los índices de Miller de dicho plano?
 
 El plano corta a los tres ejes en los puntos dados:
 
-{{< img src="plano.png" alt="Plano que corta al eje X en 2a/3, al eje Y en 2b y al eje Z en c/3" >}}
+{{< svg src="plano.typ" alt="Plano que corta al eje X en 2a/3, al eje Y en 2b y al eje Z en c/3" >}}
 
 Las intersecciones, en unidades de $a$, $b$ y $c$, son $\frac{2}{3}$, $2$ y
 $\frac{1}{3}$. Sus inversos son

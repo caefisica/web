@@ -243,7 +243,7 @@ En un cristal cúbico la dirección $[hkl]$ es normal al plano $(hkl)$. Dos plan
 son perpendiculares si $h_1h_2+k_1k_2+l_1l_2 = 0$. Elegimos $(100)$, $(110)$ y
 $(111)$.
 
-{{< img src="planos-bcc.png" alt="Tres celdas cúbicas centradas en el cuerpo. En cada una se sombrea un plano: la cara de adelante para 100, el plano que corta dos aristas verticales opuestas para 110 y el triángulo que une tres vértices para 111." >}}
+{{< svg src="planos-bcc.typ" alt="Tres celdas cúbicas centradas en el cuerpo. En cada una se sombrea un plano: la cara de adelante para 100, el plano que corta dos aristas verticales opuestas para 110 y el triángulo que une tres vértices para 111." >}}
 
 Los ángulos entre ellos son:
 
@@ -420,7 +420,7 @@ $$
 
 Es el mayor valor posible para discos iguales.
 
-{{< img src="discos.png" alt="A la izquierda, discos en red cuadrada con la celda de Wigner-Seitz cuadrada alrededor de uno de ellos. A la derecha, discos en red triangular con la celda de Wigner-Seitz hexagonal." >}}
+{{< svg src="discos.typ" alt="A la izquierda, discos en red cuadrada con la celda de Wigner-Seitz cuadrada alrededor de uno de ellos. A la derecha, discos en red triangular con la celda de Wigner-Seitz hexagonal." >}}
 
 La celda de Wigner-Seitz se obtiene con las mediatrices de los segmentos que
 unen un punto con sus vecinos. Es un cuadrado de lado $a$ en el primer caso y un
@@ -537,7 +537,7 @@ El plano más denso es el $(111)$ en la red fcc y el $(110)$ en la bcc.
 
 Determine los índices de Miller para los siguientes planos:
 
-{{< img src="planos-miller.png" alt="Cuatro planos en ejes x, y, z. (a) Corta los ejes en 2a, a y 2a. (b) Pasa por (0,0,a), (0,a,0), (a,a,0) y (a,0,a). (c) Corta los ejes en a medios, 3a y 2a. (d) Corta los ejes en a, menos a y a." >}}
+{{< svg src="planos-miller.typ" alt="Cuatro planos en ejes x, y, z. (a) Corta los ejes en 2a, a y 2a. (b) Pasa por (0,0,a), (0,a,0), (a,a,0) y (a,0,a). (c) Corta los ejes en a medios, 3a y 2a. (d) Corta los ejes en a, menos a y a." >}}
 
 {{< details "Solución" >}}
 
@@ -576,7 +576,7 @@ plano con los ejes son los inversos de los índices.
 - $(203)$: corta el eje $x$ en $a/2$ y el eje $z$ en $a/3$, y es paralelo a $y$.
 - $(\bar{1}1\bar{1})$: corta los ejes en $-a$, $a$ y $-a$.
 
-{{< img src="planos-y-direccion.png" alt="Cuatro dibujos en ejes x, y, z: el plano 010 en la cara y igual a a; la dirección 010 como flecha a lo largo de y; el plano 203 que corta x en a medios y z en a tercios; y el plano menos 1, 1, menos 1 que corta los ejes en menos a, a y menos a." >}}
+{{< svg src="planos-y-direccion.typ" alt="Cuatro dibujos en ejes x, y, z: el plano 010 en la cara y igual a a; la dirección 010 como flecha a lo largo de y; el plano 203 que corta x en a medios y z en a tercios; y el plano menos 1, 1, menos 1 que corta los ejes en menos a, a y menos a." >}}
 
 {{< /details >}}
 

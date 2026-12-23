@@ -309,7 +309,7 @@ $T_1\gt T_2$. Tiene cuatro etapas:
 - 3 → 4: compresión isotérmica a $T_2$. El sistema entrega el calor $Q_2$.
 - 4 → 1: compresión adiabática. La temperatura vuelve a $T_1$.
 
-{{< img src="carnot.png" alt="Ciclo de Carnot en el plano P-V. Dos isotermas, a T1 arriba y T2 abajo, unidas por dos adiabáticas. El recorrido es 1, 2, 3, 4 en el sentido de las agujas del reloj." >}}
+{{< svg src="carnot.typ" alt="Ciclo de Carnot en el plano P-V. Dos isotermas, a T1 arriba y T2 abajo, unidas por dos adiabáticas. El recorrido es 1, 2, 3, 4 en el sentido de las agujas del reloj." >}}
 
 **Eficiencia con un gas ideal.** En las isotermas,
 

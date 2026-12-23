@@ -23,9 +23,9 @@ una región en que existe un campo magnético uniforme, que empieza en $x = 0$.
    descargado (figura b), encuentre la velocidad del carrito como función del
    tiempo y la carga del condensador en el tiempo.
 
-{{< img src="carrito-r.png" alt="Figura a: carrito con un circuito de altura a y resistencia R que entra a una región con campo magnético uniforme B0 en la dirección z." >}}
+{{< svg src="carrito-r.typ" alt="Figura a: carrito con un circuito de altura a y resistencia R que entra a una región con campo magnético uniforme B0 en la dirección z." >}}
 
-{{< img src="carrito-rc.png" alt="Figura b: el mismo carrito con una resistencia R en el lado superior y un condensador C en el lado izquierdo." >}}
+{{< svg src="carrito-rc.typ" alt="Figura b: el mismo carrito con una resistencia R en el lado superior y un condensador C en el lado izquierdo." >}}
 
 En ninguno de los dos casos considere el campo magnético producido por la
 corriente en el circuito, por ser mucho menor al campo externo constante.
@@ -94,7 +94,7 @@ cuando el condensador cargado equilibra la fem y ya no hay corriente.
 En la figura se muestra un alambre muy largo y una espira conductora con forma
 de triángulo equilátero.
 
-{{< img src="triangulo.png" alt="Alambre recto vertical y un triángulo equilátero de lado b. El vértice más cercano al alambre está a una distancia d y el lado opuesto es paralelo al alambre." >}}
+{{< svg src="triangulo.typ" alt="Alambre recto vertical y un triángulo equilátero de lado b. El vértice más cercano al alambre está a una distancia d y el lado opuesto es paralelo al alambre." >}}
 
 1. Por el alambre circula una corriente en función del tiempo dada por $I(t) =
    I_0 + t$ y la espira triangular se mueve alejándose perpendicularmente del
@@ -140,7 +140,7 @@ Considere dos espiras de radios $a$ y $b$ ($a \gg b$) dispuestas de forma que
 sus centros se ubican en el eje $z$, separados por una distancia $d$, como se
 muestra en la figura. Encuentre el coeficiente de inducción mutua del sistema.
 
-{{< img src="espiras.png" alt="Dos espiras circulares horizontales con centro en el eje z: la grande de radio a abajo y la pequeña de radio b arriba, a una distancia d." >}}
+{{< svg src="espiras.typ" alt="Dos espiras circulares horizontales con centro en el eje z: la grande de radio a abajo y la pequeña de radio b arriba, a una distancia d." >}}
 
 {{< details "Solución" >}}
 
@@ -171,7 +171,7 @@ Por el cilindro interno circula una corriente total $I$ distribuida
 uniformemente por todo el volumen, en tanto que por la cubierta externa circula
 una corriente $-I$. El dieléctrico entre los metales es ideal.
 
-{{< img src="coaxial.png" alt="Cable coaxial de longitud h: el núcleo lleva una densidad de corriente J y la cubierta una corriente superficial K en sentido opuesto." >}}
+{{< svg src="coaxial.typ" alt="Cable coaxial de longitud h: el núcleo lleva una densidad de corriente J y la cubierta una corriente superficial K en sentido opuesto." >}}
 
 1. Determine la energía magnética almacenada por unidad de longitud.
 2. Determine el coeficiente de autoinducción por unidad de longitud del cable

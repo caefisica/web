@@ -19,7 +19,7 @@ Un solenoide cilíndrico de radio $R$, centrado en el eje $z$, está localizado 
 la región $z_1 < z < z_2$ y transporta una corriente superficial azimutal
 $\vec{K} = K\,\hat{\varphi}$, como se muestra en la figura.
 
-{{< img src="solenoide.png" alt="Cilindro de radio R con eje en z, entre las alturas z1 y z2, con una corriente superficial azimutal K." >}}
+{{< svg src="solenoide.typ" alt="Cilindro de radio R con eje en z, entre las alturas z1 y z2, con una corriente superficial azimutal K." >}}
 
 1. Usando la ley de Biot-Savart, calcule el valor del campo magnético a lo largo
    del eje $z$.
@@ -272,7 +272,7 @@ $$
 donde $J_0$ es una constante y $r$ es la distancia al eje del cilindro.
 Determine:
 
-{{< img src="tuberia.png" alt="Tubería cilíndrica de radio a con densidad de corriente J paralela a su eje." >}}
+{{< svg src="../examen-parcial-2022-I/tuberia.typ" alt="Tubería cilíndrica de radio a con densidad de corriente J paralela a su eje." >}}
 
 1. El vector densidad de corriente y la intensidad de corriente eléctrica dentro
    de la tubería.

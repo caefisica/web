@@ -186,7 +186,7 @@ $$
 donde $\beta_{P_1}$ y $\beta_{P_2}$ son coeficientes de dilatación térmica de la
 fase 1 y 2 respectivamente.
 
-{{< img src="calor-latente.png" alt="Figura 01. Diagrama P-V con dos isotermas próximas. La inferior tiene el tramo horizontal AD, de volumen V1 a V2, con calor latente L. La superior tiene el tramo BC, con calor latente L más dL. Los tramos AB y CD van por el borde de la zona de líquido y gas." >}}
+{{< svg src="calor-latente.typ" alt="Figura 01. Diagrama P-V con dos isotermas próximas. La inferior tiene el tramo horizontal AD, de volumen V1 a V2, con calor latente L. La superior tiene el tramo BC, con calor latente L más dL. Los tramos AB y CD van por el borde de la zona de líquido y gas." >}}
 
 - $L$: calor latente.
 - $C_{P_1}$: capacidad calorífica del líquido en equilibrio con el vapor.

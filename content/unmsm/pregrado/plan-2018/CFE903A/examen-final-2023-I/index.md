@@ -91,7 +91,7 @@ el centro. Cualquier otra curva no lo es. Cuatro ejemplos son un paralelo
 distinto del ecuador, una circunferencia pequeña inclinada, una espiral que va
 de un polo al otro (loxodroma) y una curva ondulada alrededor del ecuador.
 
-{{< img src="no-geodesicas.png" alt="Cuatro esferas con una curva no geodésica cada una: un paralelo, una circunferencia pequeña inclinada, una loxodroma y una curva ondulada alrededor del ecuador" >}}
+{{< svg src="no-geodesicas.typ" alt="Cuatro esferas con una curva no geodésica cada una: un paralelo, una circunferencia pequeña inclinada, una loxodroma y una curva ondulada alrededor del ecuador" >}}
 
 {{< /details >}}
 
@@ -221,7 +221,7 @@ esa dirección. Dos partículas que caen lado a lado hacia la Tierra se acercan,
 porque ambas se dirigen al centro. Si caen una encima de la otra se alejan,
 porque la de abajo siente una gravedad mayor.
 
-{{< img src="desvio-geodesico.png" alt="Dos geodésicas que empiezan paralelas: en un espacio plano mantienen su separación, con curvatura positiva se acercan y con curvatura negativa se alejan" >}}
+{{< svg src="desvio-geodesico.typ" alt="Dos geodésicas que empiezan paralelas: en un espacio plano mantienen su separación, con curvatura positiva se acercan y con curvatura negativa se alejan" >}}
 
 {{< /details >}}
 

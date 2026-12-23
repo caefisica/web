@@ -470,7 +470,7 @@ $\text{H}_2$, tiene orden 1.
 |     5      |    $0{,}354$    |     $0{,}167$      |
 |     6      |       $0$       |        $0$         |
 
-{{< img src="orden-de-enlace.png" alt="Orden de enlace contra número de electrones, de cero a seis. La cadena sube a 0,707 con dos electrones, se mantiene hasta cuatro y baja a cero; el triángulo sube a 0,667 con dos y baja en línea recta hasta cero." >}}
+{{< svg src="orden-de-enlace.typ" alt="Orden de enlace contra número de electrones, de cero a seis. La cadena sube a 0,707 con dos electrones, se mantiene hasta cuatro y baja a cero; el triángulo sube a 0,667 con dos y baja en línea recta hasta cero." >}}
 
 **Razón.** La energía electrónica es la suma de la energía de los enlaces, y
 cada enlace aporta $2(-|\beta|)\Theta$. La cadena tiene dos enlaces y el

@@ -171,7 +171,7 @@ $$
 \Delta E = g\mu_NB = (5{,}586)(3{,}152\times10^{-8}\ \text{eV/T})(10\ \text{T}) = 1{,}76\times10^{-6}\ \text{eV} = 2{,}82\times10^{-25}\ \text{J}.
 $$
 
-{{< img src="zeeman.png" alt="Energía del protón en función del campo magnético. Sin campo hay un solo nivel. Con campo se separa en dos rectas: sube la de m igual a menos un medio y baja la de m igual a más un medio. A 10 teslas la separación es de 1,76 microelectronvoltios." >}}
+{{< svg src="zeeman.typ" alt="Energía del protón en función del campo magnético. Sin campo hay un solo nivel. Con campo se separa en dos rectas: sube la de m igual a menos un medio y baja la de m igual a más un medio. A 10 teslas la separación es de 1,76 microelectronvoltios." >}}
 
 El estado de menor energía es $m = +1/2$, con el momento magnético paralelo al
 campo. Un fotón de frecuencia $\nu = \Delta E/h = 426\ \text{MHz}$ provoca la

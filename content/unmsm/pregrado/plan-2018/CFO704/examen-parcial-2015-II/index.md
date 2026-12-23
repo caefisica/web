@@ -147,7 +147,7 @@ Para $a=1$ y $N=6$ se tiene $p=1/6$:
 | 5   | 0,0006   | 0,0031  |
 | 6   | 0,0000   | 0,0005  |
 
-{{< img src="poisson.png" alt="Distribución binomial con N igual a 6 y distribución de Poisson, ambas con media 1" >}}
+{{< svg src="poisson.typ" alt="Distribución binomial con N igual a 6 y distribución de Poisson, ambas con media 1" >}}
 
 La forma ya es parecida, aunque $N=6$ es pequeño y $p=1/6$ no es mucho menor
 que 1.

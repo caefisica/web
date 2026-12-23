@@ -144,7 +144,7 @@ de $x_0$, de modo que $\Psi(x, 0)$ esté normalizada.
 La función es par, vale $C$ en el origen y decae a los dos lados. En $x = 0$
 tiene un pico, porque su derivada salta de $C/x_0$ a $-C/x_0$.
 
-{{< img src="funcion-de-onda.png" alt="Gráfica de la función: un pico de altura C en x igual a cero que cae a C/e en x0 y en menos x0" >}}
+{{< svg src="funcion-de-onda.typ" alt="Gráfica de la función: un pico de altura C en x igual a cero que cae a C/e en x0 y en menos x0" >}}
 
 La normalización pide
 
