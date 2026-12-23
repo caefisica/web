@@ -1,0 +1,38 @@
+/* Professors and what each one researches: a reader scans the second column for a topic. */
+@layer components {
+  .roster {
+    display: grid;
+    gap: 0.375rem;
+    margin: 0.625rem 0 0;
+    padding: 0;
+    font-size: var(--text-sm);
+    line-height: 1.45;
+    list-style: none;
+
+    & > li {
+      display: grid;
+      margin: 0;
+      padding: 0;
+
+      @media (width >= 48rem) {
+        grid-template-columns: 11rem 1fr;
+        column-gap: 1rem;
+      }
+    }
+
+    & a {
+      justify-self: start;
+      color: var(--fg);
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.175em;
+      }
+    }
+
+    & span {
+      color: var(--muted);
+    }
+  }
+}

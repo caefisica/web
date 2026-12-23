@@ -1,0 +1,16 @@
+{{- /*
+Whether every one of `texts` was on the page `url` in the last 28 days, by
+data/abroad-seen.json. The limit is maxDaysUnseen in scripts/requirements.ts.
+*/ -}}
+{{- $days := index hugo.Data "abroad-seen" .url | default dict -}}
+{{- $oldest := now.AddDate 0 0 -28 -}}
+{{- $seen := true -}}
+{{- range .texts -}}
+	{{- $day := index $days . -}}
+	{{- if not $day -}}
+		{{- $seen = false -}}
+	{{- else if (time.AsTime $day).Before $oldest -}}
+		{{- $seen = false -}}
+	{{- end -}}
+{{- end -}}
+{{- return $seen -}}

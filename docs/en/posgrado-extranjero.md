@@ -32,6 +32,23 @@ admission to a postgraduate degree in physics. Those where physicists from Peru
 already studied come first. A note says only what the page it links states. News
 and events stay out.
 
+## Professors
+
+`data/abroad-people/ID.yaml` names, for the institution `ID`, the people who can
+supervise a student. The page lists them under each area, so a reader sees what
+each one works on before choosing.
+
+| Field   | Content                                                                            |
+| ------- | ---------------------------------------------------------------------------------- |
+| `list`  | The official page that names these people.                                         |
+| `name`  | The name, in words that are on that page. Their order does not matter.             |
+| `areas` | Their areas. Each one needs a group in `data/abroad.yaml`, or the build stops.     |
+| `url`   | Their own page or their group's.                                                   |
+| `works` | What they research, by their page or the institution's. Left out without a source. |
+
+Emeriti, adjuncts from another institution and people who say they no longer
+take students are left out. No email addresses or phone numbers are stored.
+
 ## Requirements that change
 
 A requirement comes down on its own when its official page stops saying it.
@@ -53,6 +70,9 @@ page.
 `requirements.yml` runs it every Monday, publishes the result and fails when a
 note came down or nobody has reread an institute in a year, so GitHub sends a
 mail. The log names the institute, the page and the phrase.
+
+A professor follows the same rule: they leave the page when `list` stops naming
+them.
 
 To fix it, read the page, correct `note`, `proof` and `until`, change `checked`
 if you reread the whole institute, run `bun run requirements` and commit
