@@ -1,6 +1,8 @@
 // Recalculates worked numbers of the notes and fails when the text disagrees.
 // An entry quotes the text with the number in double brackets. The calculation
 // must round to the digits that the text shows.
+import { nuclear } from "./numbers/nuclear";
+import { optics } from "./numbers/optics";
 import { solidState } from "./numbers/solid-state";
 
 export interface Entry {
@@ -14,11 +16,11 @@ export type Chapters = Record<string, Entry[]>;
 const MARK = /\[\[(.+?)\]\]/;
 const collapse = (text: string) => text.replace(/\s+/g, " ");
 
-// Reads 1.5, -7.78, 2.4\times 10^{-14} and 10^{28}.
+// Reads 1.5, -7.78, 26 000, 2.4\times 10^{-14}, 3.8\times10^{-5} and 10^{28}.
 function parse(shown: string): { value: number; margin: number } {
-  const match = collapse(shown).match(
-    /^(-?[\d.]+)??(?:(?:\\times )?10\^\{?(-?\d+)\}?)?$/,
-  );
+  const match = collapse(shown)
+    .replace(/(\d) (?=\d{3})/g, "$1")
+    .match(/^(-?[\d.]+)??(?:(?:\\times ?)?10\^\{?(-?\d+)\}?)?$/);
   if (!match || (!match[1] && !match[2]))
     throw new Error(`Cannot read the number "${shown}".`);
   const digits = match[1] ?? "1";
@@ -34,6 +36,8 @@ const problems: string[] = [];
 let count = 0;
 for (const [folder, chapters] of Object.entries({
   "content/apuntes/estado-sólido": solidState,
+  "content/apuntes/física-nuclear": nuclear,
+  "content/apuntes/óptica": optics,
 })) {
   for (const [chapter, entries] of Object.entries(chapters)) {
     const page = collapse(

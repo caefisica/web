@@ -1,27 +1,24 @@
 // The calculations behind the worked numbers of the solid-state notes, with the
 // inputs that each chapter states.
 import type { Chapters, Entry } from "../numbers";
+import {
+  NA,
+  c,
+  deg,
+  e,
+  eps0,
+  h,
+  hbar,
+  kB,
+  m,
+  mu0,
+  n,
+  rad,
+  t,
+  u,
+} from "./common";
 
 const { PI, sqrt, exp, log, cos, sin, tan, acos, asin, atan, cbrt } = Math;
-// Bun returns accented letters of a raw string as \uXXXX.
-const t = (parts: TemplateStringsArray) =>
-  String.raw(parts).replace(/\\u([0-9A-F]{4})/g, (_, code: string) =>
-    String.fromCharCode(parseInt(code, 16)),
-  );
-const n = (text: string, value: number, about?: number): Entry =>
-  about === undefined ? { text, value } : { text, value, about };
-
-// SI units.
-const e = 1.602176634e-19;
-const h = 6.62607015e-34;
-const hbar = h / (2 * PI);
-const kB = 1.380649e-23;
-const NA = 6.02214076e23;
-const c = 299792458;
-const m = 9.1093837e-31;
-const u = 1.66053907e-27;
-const eps0 = 8.8541878e-12;
-const mu0 = 1.25663706e-6;
 const R = NA * kB;
 const a0 = 5.29177211e-11;
 const muB = (e * hbar) / (2 * m);
@@ -32,8 +29,6 @@ const Ry = 13.605693; // eV
 const hc = (h * c) / e / A; // eV·Å
 const coulomb = e / (4 * PI * eps0) / A; // e²/4πε₀ in eV·Å
 const kT = (T: number) => (kB * T) / e; // eV
-const rad = (degrees: number) => (degrees * PI) / 180;
-const deg = (radians: number) => (radians * 180) / PI;
 
 const fermiK = (density: number) => cbrt(3 * PI ** 2 * density);
 const fermiE = (density: number) => (hbar * fermiK(density)) ** 2 / (2 * m) / e;
