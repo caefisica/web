@@ -1,0 +1,172 @@
+- list: https://phys.washington.edu/people/faculty
+  people:
+    - name: Anton Andreev
+      areas: [materia]
+      url: https://phys.washington.edu/people/anton-andreev
+    - name: Arthur Barnard
+      areas: [materia, cuantica]
+      url: https://phys.washington.edu/people/arthur-barnard
+    - name: Masha Baryakhtar
+      areas: [particulas, astrofisica]
+      url: https://phys.washington.edu/people/masha-baryakhtar
+      works: Teorías más allá del modelo estándar y formas de ponerlas a prueba
+    - name: Silas Beane
+      areas: [nuclear, cuantica]
+      url: https://phys.washington.edu/people/silas-beane
+      works: Teoría nuclear y simulación cuántica
+    - name: Boris Blinov
+      areas: [cuantica]
+      url: https://phys.washington.edu/people/boris-blinov
+      works: Iones atrapados para computación cuántica
+    - name: Suzanne White Brahmia
+      areas: [ensenanza]
+      url: https://phys.washington.edu/people/suzanne-white-brahmia
+      works: Cómo aprenden los estudiantes a razonar con matemáticas en física
+    - name: Quentin Buat
+      areas: [particulas]
+      url: https://phys.washington.edu/people/quentin-buat
+      works: Interacción electrodébil con leptones tau en ATLAS
+    - name: Aurel Bulgac
+      areas: [nuclear]
+      url: https://phys.washington.edu/people/aurel-bulgac
+      works: Sistemas de muchos fermiones, como núcleos y átomos fríos
+    - name: Alvaro Chavarria
+      areas: [particulas, astrofisica]
+      url: https://phys.washington.edu/people/alvaro-chavarria
+      works: Búsqueda experimental de materia oscura
+    - name: Jiun-Haw Chu
+      areas: [materia]
+      url: https://phys.washington.edu/people/jiun-haw-chu
+      works: Crecimiento y medición de materiales cuánticos
+    - name: Vincenzo Cirigliano
+      areas: [nuclear]
+      url: https://phys.washington.edu/people/vincenzo-cirigliano
+    - name: David Cobden
+      areas: [materia]
+      url: https://phys.washington.edu/people/david-cobden
+    - name: Marcel den Nijs
+      areas: [materia, biofisica]
+      url: https://phys.washington.edu/people/marcel-den-nijs
+    - name: Jason Detwiler
+      areas: [nuclear, particulas]
+      url: https://phys.washington.edu/people/jason-detwiler
+    - name: Sanshiro Enomoto
+      areas: [nuclear, particulas]
+      url: https://phys.washington.edu/people/sanshiro-enomoto
+      works: Masa del neutrino, en el experimento KATRIN
+    - name: Lukasz Fidkowski
+      areas: [materia, cuantica]
+      url: https://phys.washington.edu/people/lukasz-fidkowski
+      works: Clasificación de fases exóticas de la materia
+    - name: Kai-Mei Fu
+      areas: [cuantica, materia]
+      url: https://phys.washington.edu/people/kai-mei-fu
+    - name: Alejandro Garcia
+      areas: [nuclear, particulas]
+      url: https://phys.washington.edu/people/alejandro-garcia
+      works: Experimentos nucleares de precisión y reacciones en las estrellas
+    - name: Isabel Garcia Garcia
+      areas: [particulas, astrofisica]
+      url: https://phys.washington.edu/people/isabel-garcia-garcia
+    - name: Anna Goussiou
+      areas: [particulas]
+      url: https://phys.washington.edu/people/anna-goussiou
+    - name: Dorota Grabowska
+      areas: [nuclear, particulas, cuantica]
+      url: https://phys.washington.edu/people/dorota-grabowska
+    - name: Jens Gundlach
+      areas: [astrofisica, biofisica]
+      url: https://phys.washington.edu/people/jens-gundlach
+    - name: Subhadeep Gupta
+      areas: [cuantica]
+      url: https://phys.washington.edu/people/subhadeep-gupta
+    - name: Paula R. L. Heron
+      areas: [ensenanza]
+      url: https://phys.washington.edu/people/paula-r-l-heron
+    - name: David Hertzog
+      areas: [nuclear, particulas]
+      url: https://phys.washington.edu/people/david-hertzog
+      works: Medidas de precisión del muon, como Muon g-2
+    - name: Shih-Chieh Hsu
+      areas: [particulas]
+      url: https://phys.washington.edu/people/shih-chieh-hsu
+      works: Experimento ATLAS
+    - name: David Kaplan
+      areas: [nuclear, particulas]
+      url: https://phys.washington.edu/people/david-kaplan
+      works: Teoría cuántica de campos, en la red y efectiva
+    - name: Andrew H Laszlo
+      areas: [biofisica]
+      url: https://phys.washington.edu/people/andrew-h-laszlo
+      works: Lectura del ADN con nanoporos
+    - name: Mo Li
+      areas: [materia, cuantica]
+      url: https://phys.washington.edu/people/mo-li
+    - name: Marilena Loverde
+      areas: [astrofisica, particulas]
+      url: https://phys.washington.edu/people/marilena-loverde
+      works: Origen y evolución de las estructuras del universo
+    - name: Arka Majumdar
+      areas: [materia, cuantica]
+      url: https://phys.washington.edu/people/arka-majumdar
+      works: Metasuperficies ópticas y nanoláseres
+    - name: Miguel Morales
+      areas: [astrofisica]
+      url: https://phys.washington.edu/people/miguel-morales
+      works: Cosmología con radiotelescopios, época de la reionización
+    - name: Elise Novitski
+      areas: [particulas, nuclear]
+      url: https://phys.washington.edu/people/elise-novitski
+      works: Propiedades de las partículas con experimentos de baja energía
+    - name: Marjorie Olmstead
+      areas: [materia]
+      url: https://phys.washington.edu/people/marjorie-olmstead
+    - name: Natalie Paquette
+      areas: [particulas]
+      url: https://phys.washington.edu/people/natalie-paquette
+      works: Teoría de cuerdas y teoría cuántica de campos
+    - name: Sanjay Reddy
+      areas: [nuclear, astrofisica]
+      url: https://phys.washington.edu/people/sanjay-reddy
+      works: Procesos nucleares en estrellas de neutrones y supernovas
+    - name: Mark Rudner
+      areas: [materia, cuantica]
+      url: https://phys.washington.edu/people/mark-rudner
+    - name: Gray Rybka
+      areas: [astrofisica]
+      url: https://phys.washington.edu/people/gray-rybka
+      works: Búsqueda de axiones y masa del neutrino
+    - name: Martin Savage
+      areas: [nuclear, cuantica]
+      url: https://phys.washington.edu/people/martin-savage
+      works: Computación cuántica para problemas de física nuclear
+    - name: Gerald Seidler
+      areas: [materia]
+      url: https://phys.washington.edu/people/gerald-seidler
+    - name: Boris Spivak
+      areas: [materia]
+      url: https://phys.washington.edu/people/boris-spivak
+    - name: Samu Taulu
+      areas: [biofisica]
+      url: https://phys.washington.edu/people/samu-taulu
+    - name: Gustavo Joaquin Turiaci
+      areas: [particulas, astrofisica, cuantica]
+      url: https://phys.washington.edu/people/gustavo-joaquin-turiaci
+      works: Gravedad cuántica y agujeros negros
+    - name: Gordon Watts
+      areas: [particulas]
+      url: https://phys.washington.edu/people/gordon-watts
+      works:
+        Materia oscura y física más allá del modelo estándar en colisionadores
+    - name: Paul Wiggins
+      areas: [biofisica]
+      url: https://phys.washington.edu/people/paul-wiggins
+    - name: Di Xiao
+      areas: [materia]
+      url: https://phys.washington.edu/people/di-xiao
+    - name: Laurence Yaffe
+      areas: [particulas]
+      url: https://phys.washington.edu/people/laurence-yaffe
+    - name: Matthew Yankowitz
+      areas: [materia]
+      url: https://phys.washington.edu/people/matthew-yankowitz

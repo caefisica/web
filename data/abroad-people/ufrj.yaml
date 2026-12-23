@@ -1,0 +1,218 @@
+- list: https://pos.if.ufrj.br/pt/docentes/
+  people:
+    - name: Angelo Márcio de Souza Gomes
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/angelo-marcio-de-souza-gomes/
+      works: Magnetismo, superconductividad y nanomateriales
+    - name: Antônio Carlos Fontes dos Santos
+      areas: [cuantica, ensenanza]
+      url: https://pos.if.ufrj.br/docentes/antonio-carlos-fontes-dos-santos/
+      works: Colisiones entre iones y átomos
+    - name: Benjamin Rache Salles
+      areas: [materia]
+      url: https://pos.if.ufrj.br/docentes/benjamin-rache-salles/
+      works: Nanomagnetismo y espintrónica
+    - name: Caio Henrique Lewenkopf
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/caio-henrique-lewenkopf-2/
+      works: Materiales bidimensionales, sistemas topológicos y transporte
+    - name: Carlos Alfonso Martin Ballon Bayona
+      areas: [particulas]
+      url: https://pos.if.ufrj.br//docentes/alfonso-ballon-bayona/
+      works: Correspondencia AdS/CFT
+    - name: Carlos Augusto Domingues Zarro
+      areas: [particulas, astrofisica]
+      url: https://pos.if.ufrj.br/carlos-augusto-domingues-zarro/
+      works: Teoría cuántica de campos y gravitación
+    - name: Carlos Farina de Souza
+      areas: [particulas, cuantica]
+      url: https://pos.if.ufrj.br/docentes/carlos-farina-de-souza/
+      works: Fuerzas dispersivas y efecto Casimir
+    - name: Claudio Lenz Cesar
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/claudio-lenz-cesar/
+      works: Física atómica y molecular, átomos especiales
+    - name: Daniel de Miranda Silveira
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/daniel-de-miranda-silveira/
+      works: Física atómica, plasmas y metrología
+    - name: Edgardo Brigatti
+      areas: [complejos]
+      url: https://www.if.ufrj.br/docentes/edgardo-brigatti/
+      works: Sistemas complejos en biología, sociedad y economía
+    - name: Eduardo Chaves Montenegro
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/eduardo-chaves-montenegro/
+      works: Colisiones de átomos y moléculas
+    - name: Eduardo Souza Fraga
+      areas: [particulas, nuclear]
+      url: https://pos.if.ufrj.br/docentes/eduardo-souza-fraga/
+      works: QCD a temperatura y densidad finitas
+    - name: Erica Ribeiro Polycarpo Macedo
+      areas: [particulas]
+      url: https://pos.if.ufrj.br/docentes/erica-ribeiro-polycarpo-macedo/
+      works: Física experimental de altas energías
+    - name: Fabricio Toscano
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/fabricio-toscano/
+      works: Caos cuántico y sistemas cuánticos abiertos
+    - name: Felipe Arruda de Araújo Pinheiro
+      areas: [cuantica, materia]
+      url: https://pos.if.ufrj.br/docentes/felipe-arruda-de-araujo-pinheiro/
+      works: Luz en medios desordenados y metamateriales
+    - name: Felipe Siqueira de Souza da Rosa
+      areas: [cuantica, particulas]
+      url: https://pos.if.ufrj.br/docentes/felipe-siqueira-de-souza-da-rosa/
+      works: Fuerzas dispersivas y transferencia de calor a escala nanométrica
+    - name: Fernando Antonio Nazareth Nicacio
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/fernando-nicacio/
+      works: Termodinámica cuántica y sistemas cuánticos abiertos
+    - name: Francisco Ferreira de Souza Maia
+      areas: [astrofisica]
+      url: https://www.if.ufrj.br/docentes/francisco-maia/
+      works: Cúmulos estelares y Nubes de Magallanes
+    - name: François Michel Claude Impens
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/francois-impens/
+      works: Óptica atómica y cuántica, relojes y gravímetros atómicos
+    - name: Gabriel Horacio Aguilar
+      areas: [cuantica]
+      url: https://www.if.ufrj.br/docentes/gabriel-aguilla/
+      works: Fotones entrelazados e información cuántica
+    - name: Gabriela Barreto Lemos
+      areas: [cuantica]
+      url: https://www.if.ufrj.br/docentes/gabriela-lemos/
+      works: Óptica e información cuánticas
+    - name: Henrique Boschi Filho
+      areas: [particulas]
+      url: https://pos.if.ufrj.br/docentes/henrique-boschi-filho/
+      works: Teoría de cuerdas y partículas
+    - name: Irina Naskova Nasteva
+      areas: [particulas]
+      url: https://www.if.ufrj.br/docentes/irina-nasteva/
+      works: Violación de CP y mesones B, en el experimento LHCb
+    - name: João Ramos Torres de Mello Neto
+      areas: [astrofisica]
+      url: https://pos.if.ufrj.br/docentes/joao-ramos-torres-de-mello-neto/
+      works: Rayos cósmicos de altas energías
+    - name: Leandro Salazar de Paula
+      areas: [particulas]
+      url: https://pos.if.ufrj.br/docentes/leandro-salazar-de-paula/
+      works: Física experimental de altas energías
+    - name: Luca Roberto Augusto Moriconi
+      areas: [materia, complejos]
+      url: https://pos.if.ufrj.br/docentes/luca-roberto-augusto-moriconi/
+      works: Teoría de campos, física estadística y turbulencia
+    - name: Luis Ghivelder
+      areas: [materia]
+      url: https://pos.if.ufrj.br/docentes/luis-ghivelder/
+      works: Experimentos de magnetismo y superconductividad
+    - name: Marcello Barbosa da Silva Neto
+      areas: [materia]
+      url: https://pos.if.ufrj.br/docentes/marcello-barbosa-da-silva-neto/
+      works: Superconductores de alta temperatura y magnetismo cuántico
+    - name: Marcelo Martins Sant’Anna
+      areas: [materia, cuantica]
+      url: https://pos.if.ufrj.br/docentes/marcelo-martins-santanna/
+      works: Materiales modificados con haces de iones
+    - name: Marcelo Paleólogo E. de França Santos
+      areas: [cuantica]
+      url: https://pos.if.ufrj.br/docentes/marcelo-paleologo-franca-santos/
+      works: Óptica cuántica, sistemas abiertos e información cuántica
+    - name: Marcos Gonçalves de Menezes
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/marcos-g-menezes/
+      works: Simulación de nanomateriales
+    - name: Maurício Ortiz Calvão
+      areas: [astrofisica]
+      url: https://www.if.ufrj.br/docentes/mauricio-ortiz-calvao/
+      works: Supernovas, energía oscura y estructura a gran escala
+    - name: Mauricio Pamplona Pires
+      areas: [materia]
+      url: https://pos.if.ufrj.br/docentes/maurocio-pamplona-pires/
+      works: Dispositivos optoelectrónicos
+    - name: Mauro Melchiades Doria
+      areas: [materia]
+      url: https://pos.if.ufrj.br/docentes/mauro-melchiades-doria/
+      works: Superconductividad, magnetismo y fluidos
+    - name: Miguel Boavista Quartin
+      areas: [astrofisica]
+      url: https://pos.if.ufrj.br/docentes/miguel-boavista-quartin/
+      works: Cosmología y energía oscura
+    - name: Miriam Mendes Gandelman
+      areas: [particulas]
+      url: https://pos.if.ufrj.br/docentes/miriam-mendes-gandelman/
+      works: Violación de CP y nueva física, en el experimento LHCb
+    - name: Murilo Santana Rangel
+      areas: [particulas]
+      url: https://pos.if.ufrj.br/docentes/murilo-santana-rangel/
+      works: Partículas elementales y campos
+    - name: Natanael de Carvalho Costa
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/natanael-costa/
+      works: Sistemas fuertemente correlacionados, con Monte Carlo cuántico
+    - name: Nathan Bessa Viana
+      areas: [cuantica, biofisica]
+      url: https://pos.if.ufrj.br/docentes/nathan-bessa-viana/
+      works: Pinzas ópticas y su uso en biología celular
+    - name: Nelson Ricardo de Freitas Braga
+      areas: [particulas]
+      url: https://www.if.ufrj.br/docentes/nelson-ricardo-de-freitas-braga/
+      works: Teoría de cuerdas y su dualidad con teorías de campos
+    - name: Patrícia Lustoza de Souza
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/patricia-lustoza-de-souza/
+      works: Materiales y dispositivos semiconductores
+    - name: Paulo Américo Maia Neto
+      areas: [cuantica]
+      url: https://www.if.ufrj.br/docentes/paulo-americo-maia-neto/
+      works: Óptica cuántica
+    - name: Raimundo Rocha dos Santos
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/raimundo-rocha-dos-santos/
+      works: Magnetismo y superconductividad en sistemas correlacionados
+    - name: Ribamar Rondon de Rezende dos Reis
+      areas: [astrofisica]
+      url: https://www.if.ufrj.br/docentes/ribamar-rondon-de-rezende-dos-reis/
+      works: Cosmología y gravitación
+    - name: Rodrigo Barbosa Capaz
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/rodrigo-barbosa-capaz/
+      works: Nanotubos de carbono, semiconductores y superficies
+    - name: Rodrigo Lage Sacramento
+      areas: [cuantica]
+      url: https://www.if.ufrj.br/docentes/rodrigo-lage-sacramento/
+      works: Espectroscopía de hidrógeno y antihidrógeno
+    - name: Rogerio Menezes de Almeida
+      areas: [astrofisica]
+      url: https://www.if.ufrj.br/docentes/rogerio-menezes-almeida/
+      works: Rayos cósmicos de ultra alta energía
+    - name: Ruynet Lima de Matos Filho
+      areas: [cuantica]
+      url: https://www.if.ufrj.br/docentes/ruynet-lima-de-matos-filho/
+      works: Información cuántica, iones atrapados y luz en cavidades
+    - name: Sandra Filippa Amato
+      areas: [particulas]
+      url: https://www.if.ufrj.br/docentes/sandra-filippa-amato/
+      works: Física experimental de altas energías
+    - name: Sergio Eduardo de Carvalho Eyer Jorás
+      areas: [astrofisica]
+      url: https://www.if.ufrj.br/docentes/sergio-eduardo-de-carvalho-eyer-joras/
+      works: Cosmología y teoría de campos
+    - name: Simone Coutinho Cardoso
+      areas: [medica, biofisica]
+      url: https://www.if.ufrj.br/docentes/simone-coutinho-cardoso/
+      works: Física aplicada a la medicina y la biología
+    - name: Thereza Cristina de Lacerda Paiva
+      areas: [materia]
+      url: https://www.if.ufrj.br/docentes/thereza-cristina-de-lacerda-paiva/
+      works: Sistemas correlacionados, magnetismo y superconductividad
+    - name: Tomoi Koide
+      areas: [nuclear, complejos]
+      url: https://www.if.ufrj.br/docentes/tomoi-koide/
+      works: Física estadística fuera del equilibrio e hidrodinámica
+    - name: Wania Wolff
+      areas: [cuantica]
+      url: https://www.if.ufrj.br/docentes/wania-wolff/
+      works: Ionización y fragmentación de moléculas

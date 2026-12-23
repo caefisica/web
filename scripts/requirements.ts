@@ -26,9 +26,11 @@ interface Institution {
   funding?: Item;
 }
 
-// An official list and the people on it who can supervise a student.
+// An official list and the people on it who can supervise a student. `also`
+// holds the other pages of a list that does not fit in one.
 interface Roster {
   list: string;
+  also?: string[];
   people: { name: string }[];
 }
 
@@ -121,6 +123,8 @@ const hasName: Test = (page, name) => {
 interface Claim {
   id: string;
   url: string;
+  // Other pages where a text counts as found, all under the key of `url`.
+  also?: string[];
   texts: string[];
   test: Test;
 }
@@ -135,16 +139,19 @@ const claims: Claim[] = [
     texts: proof,
     test: hasPhrase,
   })),
-  ...rosters.map(({ id, list, people }) => ({
+  ...rosters.map(({ id, list, also, people }) => ({
     id,
     url: list,
+    also,
     texts: people.map(({ name }) => name),
     test: hasName,
   })),
 ];
 
 const urls = new Set(
-  claims.filter(({ texts }) => texts.length).map(({ url }) => url),
+  claims
+    .filter(({ texts }) => texts.length)
+    .flatMap(({ url, also = [] }) => [url, ...also]),
 );
 const pages = new Map(
   await Promise.all(
@@ -154,17 +161,14 @@ const pages = new Map(
 
 const seen: Seen = {};
 const problems: string[] = [];
-for (const { id, url, texts, test } of claims) {
-  const page = pages.get(url) ?? null;
+for (const { id, url, also = [], texts, test } of claims) {
+  const answers = [url, ...also].map((address) => pages.get(address) ?? null);
+  const unread = answers.includes(null);
   for (const text of texts) {
-    const day =
-      page === null
-        ? before[url]?.[text]
-        : test(page, text)
-          ? today
-          : undefined;
+    const found = answers.some((page) => page !== null && test(page, text));
+    const day = found ? today : unread ? before[url]?.[text] : undefined;
     if (!day) {
-      const reason = page === null ? "no respondió" : "ya no dice";
+      const reason = unread ? "no respondió" : "ya no dice";
       problems.push(`${id}: ${url} ${reason} «${text}»`);
       continue;
     }

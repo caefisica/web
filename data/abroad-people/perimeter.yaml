@@ -1,0 +1,108 @@
+- list: https://perimeterinstitute.ca/people?view_by=field_research_position
+  also:
+    - https://perimeterinstitute.ca/people?view_by=field_research_position&page=1
+  people:
+    - name: Marcela Carena
+      areas: [particulas]
+      url: https://perimeterinstitute.ca/people/marcela-carena
+      works: Física de partículas
+    - name: Luis Lehner
+      areas: [astrofisica]
+      url: https://perimeterinstitute.ca/people/luis-lehner
+      works: Gravedad fuerte
+    - name: Jaume Gomis
+      areas: [matematica, particulas]
+      url: https://perimeterinstitute.ca/people/jaume-gomis
+      works: Campos cuánticos, cuerdas y física matemática
+    - name: Lucien Hardy
+      areas: [cuantica]
+      url: https://perimeterinstitute.ca/people/lucien-hardy
+      works: Fundamentos cuánticos
+    - name: Asimina Arvanitaki
+      areas: [particulas]
+      url: https://perimeterinstitute.ca/people/asimina-arvanitaki
+      works: Física de partículas
+    - name: Michael Borinsky
+      areas: [matematica]
+      url: https://perimeterinstitute.ca/people/michael-borinsky
+      works: Física matemática
+    - name: Freddy Cachazo
+      areas: [matematica, particulas]
+      url: https://perimeterinstitute.ca/people/freddy-cachazo
+      works: Campos cuánticos, cuerdas y física matemática
+    - name: Kevin Costello
+      areas: [matematica]
+      url: https://perimeterinstitute.ca/people/kevin-costello
+      works: Física matemática
+    - name: Neal Dalal
+      areas: [astrofisica]
+      url: https://perimeterinstitute.ca/people/neal-dalal
+      works: Cosmología
+    - name: Bianca Dittrich
+      areas: [astrofisica]
+      url: https://perimeterinstitute.ca/people/bianca-dittrich
+      works: Gravedad cuántica
+    - name: William East
+      areas: [astrofisica]
+      url: https://perimeterinstitute.ca/people/william-east
+      works: Cosmología y gravedad fuerte
+    - name: Dominic Else
+      areas: [materia]
+      url: https://perimeterinstitute.ca/people/dominic-else
+      works: Materia cuántica
+    - name: Laurent Freidel
+      areas: [matematica, astrofisica]
+      url: https://perimeterinstitute.ca/people/laurent-freidel
+      works: Gravedad cuántica y física matemática
+    - name: Davide Gaiotto
+      areas: [matematica, particulas]
+      url: https://perimeterinstitute.ca/people/davide-gaiotto
+      works: Campos cuánticos, cuerdas y física matemática
+    - name: Yin-Chen He
+      areas: [materia]
+      url: https://perimeterinstitute.ca/people/yin-chen-he
+      works: Materia cuántica
+    - name: Timothy Hsieh
+      areas: [cuantica, materia]
+      url: https://perimeterinstitute.ca/people/timothy-hsieh
+      works: Información y materia cuánticas
+    - name: Junwu Huang
+      areas: [astrofisica, particulas]
+      url: https://perimeterinstitute.ca/people/junwu-huang
+      works: Cosmología y física de partículas
+    - name: Alex May
+      areas: [cuantica]
+      url: https://perimeterinstitute.ca/people/alex-may
+      works: Información cuántica
+    - name: Sabrina Pasterski
+      areas: [particulas]
+      url: https://perimeterinstitute.ca/people/sabrina-pasterski
+      works: Campos cuánticos y cuerdas
+    - name: Kendrick Smith
+      areas: [astrofisica]
+      url: https://perimeterinstitute.ca/people/kendrick-smith
+      works: Cosmología
+    - name: Robert Spekkens
+      areas: [cuantica]
+      url: https://perimeterinstitute.ca/people/robert-spekkens
+      works: Fundamentos cuánticos
+    - name: Pedro Vieira
+      areas: [matematica, particulas]
+      url: https://perimeterinstitute.ca/people/pedro-vieira
+      works: Campos cuánticos, cuerdas y física matemática
+    - name: Chong Wang
+      areas: [materia]
+      url: https://perimeterinstitute.ca/people/chong-wang
+      works: Materia cuántica
+    - name: Mayuko Yamashita
+      areas: [matematica]
+      url: https://perimeterinstitute.ca/people/mayuko-yamashita
+      works: Física matemática
+    - name: Beni Yoshida
+      areas: [cuantica, materia]
+      url: https://perimeterinstitute.ca/people/beni-yoshida
+      works: Información y materia cuánticas
+    - name: Sisi Zhou
+      areas: [cuantica]
+      url: https://perimeterinstitute.ca/people/sisi-zhou
+      works: Información cuántica

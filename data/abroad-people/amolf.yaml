@@ -1,0 +1,80 @@
+- list: https://www.amolf.nl/research/research-groups/
+  people:
+    - name: Esther Alarcón Lladó
+      areas: [materia]
+      url: https://www.amolf.nl/research-groups/sustainable-energy-materials/3d-photovoltaics/
+      works:
+        Materiales y superficies para celdas solares y para producir
+        combustibles con electricidad
+    - name: Pieter Rein ten Wolde
+      areas: [biofisica, complejos]
+      url: https://www.amolf.nl/research-groups/information-in-matter/biochemical-networks/
+      works:
+        Teoría de cómo las células procesan información con recursos limitados
+    - name: Sander Tans
+      areas: [biofisica]
+      url: https://www.amolf.nl/research-groups/autonomous-matter/biophysics/
+      works: Dinámica de proteínas y células, medida molécula por molécula
+    - name: Wiebke Albrecht
+      areas: [materia, cuantica]
+      url: https://www.amolf.nl/research-groups/sustainable-energy-materials/hybrid-nanosystems/
+      works: Nanomateriales que se estudian y modifican con luz
+    - name: Bruno Ehrler
+      areas: [materia]
+      url: https://www.amolf.nl/research-groups/sustainable-energy-materials/hybrid-solar-cells/
+      works: Celdas solares de perovskita y su estabilidad
+    - name: Marc Serra Garcia
+      areas: [materia, complejos]
+      url: https://www.amolf.nl/research-groups/information-in-matter/hypersmart-matter/
+      works: Materiales que procesan información con fenómenos físicos
+    - name: Said Rodriguez
+      areas: [cuantica]
+      url: https://www.amolf.nl/research-groups/information-in-matter/interacting-photons/
+      works: Ruido e interacción entre luz y materia a escala nanométrica
+    - name: Nachi Stern
+      areas: [complejos]
+      url: https://www.amolf.nl/research-groups/autonomous-matter/learning-machines/
+      works: Materiales y sistemas físicos que aprenden, en teoría y experimento
+    - name: Martin van Hecke
+      areas: [materia]
+      url: https://www.amolf.nl/research-groups/information-in-matter/mechanical-metamaterials/
+      works: Metamateriales mecánicos que procesan información
+    - name: Erik Garnett
+      areas: [materia]
+      url: https://www.amolf.nl/research-groups/sustainable-energy-materials/nanoscale-solar-cells/
+      works: Nanoestructuras de metales y semiconductores para absorber luz
+    - name: Ewold Verhagen
+      areas: [cuantica]
+      url: https://www.amolf.nl/research-groups/information-in-matter/photonic-forces/
+      works: Nanofotónica y nanomecánica
+    - name: Albert Polman
+      areas: [cuantica, materia]
+      url: https://www.amolf.nl/research-groups/sustainable-energy-materials/photonic-materials/
+      works: Metamateriales ópticos y luz a escala nanométrica
+    - name: Tom Shimizu
+      areas: [biofisica]
+      url: https://www.amolf.nl/research-groups/information-in-matter/physics-of-behavior/
+      works: Física del comportamiento de los seres vivos
+    - name: Kristina Ganzinger
+      areas: [biofisica]
+      url: https://www.amolf.nl/research-groups/autonomous-matter/physics-of-cellular-interactions/
+      works: Señales entre células y activación del sistema inmunitario
+    - name: Jeroen van Zon
+      areas: [biofisica]
+      url: https://www.amolf.nl/research-groups/autonomous-matter/quantitative-developmental-biology/
+      works:
+        Cómo se desarrollan los organismos, con el gusano C. elegans y
+        organoides
+    - name: Femius Koenderink
+      areas: [cuantica]
+      url: https://www.amolf.nl/research-groups/information-in-matter/resonant-nanophotonics/
+      works: Estructuras diminutas que controlan la luz
+    - name: Wim Noorduin
+      areas: [materia]
+      url: https://www.amolf.nl/research-groups/autonomous-matter/self-organizing-matter/
+      works: Reacciones químicas y cristales que se organizan solos
+    - name: Huib Bakker
+      areas: [materia]
+      url: https://www.amolf.nl/research-groups/autonomous-matter/ultrafast-spectroscopy/
+      works:
+        El agua a escala nanométrica, junto a iones, moléculas y superficies

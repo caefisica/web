@@ -1,0 +1,112 @@
+- list: https://www.ictp.it/hecap/people
+  also:
+    - https://www.ictp.it/cmsp/people
+    - https://www.ictp.it/qls/people
+    - https://www.ictp.it/esp/people
+  people:
+    - name: Bobby Acharya
+      areas: [particulas]
+      url: https://www.ictp.it/member/bobby-acharya
+    - name: Agnese Bissi
+      areas: [particulas]
+      url: https://www.ictp.it/member/agnese-bissi
+      works: Teorías de campos conformes y correspondencia AdS/CFT
+    - name: Paolo Creminelli
+      areas: [astrofisica]
+      url: https://www.ictp.it/member/paolo-creminelli
+      works: Inflación cósmica, energía oscura y gravitación
+    - name: Atish Dabholkar
+      areas: [particulas, astrofisica]
+      url: https://www.ictp.it/member/atish-dabholkar
+      works: Teoría de cuerdas y agujeros negros cuánticos
+    - name: Joan Elias Miro
+      areas: [particulas]
+      url: https://www.ictp.it/member/joan-elias-miro
+    - name: Mehrdad Mirbabayi
+      areas: [astrofisica]
+      url: https://www.ictp.it/member/mehrdad-mirbabayi
+      works: Aspectos clásicos y cuánticos de la cosmología y la gravitación
+    - name: Pavel Putrov
+      areas: [particulas]
+      url: https://www.ictp.it/member/pavel-putrov
+    - name: Giovanni Villadoro
+      areas: [particulas]
+      url: https://www.ictp.it/member/giovanni-villadoro
+      works: Teoría y fenomenología de las interacciones fundamentales
+    - name: Ralph Gebauer
+      areas: [materia]
+      url: https://www.ictp.it/member/ralph-gebauer
+    - name: Rosario Fazio
+      areas: [materia]
+      url: https://www.ictp.it/member/rosario-fazio
+      works:
+        Transporte cuántico, superconductividad en nanodispositivos y
+        simuladores cuánticos
+    - name: Ali Hassanali
+      areas: [materia, biofisica]
+      url: https://www.ictp.it/member/ali-hassanali
+      works: Fisicoquímica entre la física, la química y la biología
+    - name: Asja Jelic
+      areas: [complejos]
+      url: https://www.ictp.it/member/asja-jelic
+    - name: Mikhail Kiselev
+      areas: [materia]
+      url: https://www.ictp.it/member/mikhail-kiselev
+    - name: Sandro Scandolo
+      areas: [materia]
+      url: https://www.ictp.it/member/sandro-scandolo
+      works: Simulación de materiales a presiones y temperaturas extremas
+    - name: Antonello Scardicchio
+      areas: [complejos, materia]
+      url: https://www.ictp.it/member/antonello-scardicchio
+    - name: Nicola Seriani
+      areas: [materia]
+      url: https://www.ictp.it/member/nicola-seriani
+      works: Simulación de materiales para energía sostenible
+    - name: Natasa Stojic
+      areas: [materia]
+      url: https://www.ictp.it/member/natasa-stojic
+    - name: Jacopo Grilli
+      areas: [biofisica, complejos]
+      url: https://www.ictp.it/member/jacopo-grilli
+      works: Fenómenos complejos que surgen de reglas simples
+    - name: Jean Barbier
+      areas: [complejos]
+      url: https://www.ictp.it/member/jean-barbier
+      works: Teoría de las redes neuronales e inferencia con muchos datos
+    - name: Antonio Celani
+      areas: [biofisica, complejos]
+      url: https://www.ictp.it/member/antonio-celani
+      works: Aprendizaje por refuerzo y física del comportamiento
+    - name: Matteo Marsili
+      areas: [complejos]
+      url: https://www.ictp.it/member/matteo-marsili
+      works: Física estadística, aprendizaje, biología de sistemas y finanzas
+    - name: Edgar Roldan
+      areas: [biofisica, complejos]
+      url: https://www.ictp.it/member/edgar-roldan
+    - name: Erika Coppola
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/erika-coppola
+      works: Modelos regionales del clima
+    - name: Cyril Caminade
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/cyril-caminade
+      works: Efectos del cambio climático en la salud
+    - name: Riccardo Farneti
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/riccardo-farneti
+      works: El papel del océano en la variabilidad y el cambio del clima
+    - name: Graziano Giuliani
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/graziano-giuliani
+    - name: Fred Kucharski
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/fred-kucharski
+    - name: Francesca Raffaele
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/francesca-raffaele
+    - name: Adrian Mark Tompkins
+      areas: [atmosfera]
+      url: https://www.ictp.it/member/adrian-mark-tompkins
+      works: Nubes y convección en modelos del tiempo y del clima

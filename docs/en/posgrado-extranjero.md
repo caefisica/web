@@ -41,6 +41,7 @@ each one works on before choosing.
 | Field   | Content                                                                            |
 | ------- | ---------------------------------------------------------------------------------- |
 | `list`  | The official page that names these people.                                         |
+| `also`  | The other pages of that list, if it takes more than one. Optional.                 |
 | `name`  | The name, in words that are on that page. Their order does not matter.             |
 | `areas` | Their areas. Each one needs a group in `data/abroad.yaml`, or the build stops.     |
 | `url`   | Their own page or their group's.                                                   |
