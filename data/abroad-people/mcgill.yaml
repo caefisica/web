@@ -1,0 +1,208 @@
+- list: https://www.mcgill.ca/medphys/research-0
+  people:
+    - name: Shirin Enger
+      areas: [medica]
+      url: https://engerlab.com/
+      works:
+        Radioterapia a la medida de cada paciente, dosimetría e inteligencia
+        artificial para predecir la respuesta al tratamiento
+    - name: John Kildea
+      areas: [medica]
+      url: https://kildealab.com/
+      works: Cáncer causado por neutrones, software y datos para radioterapia
+    - name: Ives Levesque
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0/mr-methods-research-group
+      works:
+        Resonancia magnética cuantitativa para el diagnóstico y la radioterapia
+    - name: Norma Ybarra
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0/radiobiology-group
+      works:
+        Radiobiología, efectos secundarios de los tratamientos contra el cáncer
+    - name: Tanner Connell
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0/laser-based-sources
+      works: Fuentes láser que entregan dosis de radiación muy rápido
+    - name: Daniel Markel
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0
+      works:
+        Escaneo, modelado e impresión 3D para dosimetría y control de calidad
+    - name: Emily Porter
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0/electromagnetic-medical-technologies
+      works: Sensores e imágenes con radiofrecuencia, sin radiación ionizante
+    - name: David Rudko
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0/quantitative-microstructure-imaging
+      works: Imágenes y microscopía, modelos biomédicos
+    - name: Louis Collins
+      areas: [medica]
+      url: https://nist.mni.mcgill.ca/
+      works: Procesamiento de imágenes del cerebro para cirugía
+    - name: Piotr Pater
+      areas: [medica]
+      url: https://www.mcgill.ca/medphys/research-0
+      works: Radioablación cardiaca, control de calidad de aceleradores lineales
+    - name: James Tsui
+      areas: [medica]
+      url: https://www.jtsuilab.ca/
+      works: Aprendizaje automático en oncología
+    - name: Martin Vallières
+      areas: [medica]
+      url: https://www.medomicslab.com/
+      works: Análisis de imágenes médicas con aprendizaje automático
+- list: https://www.physics.mcgill.ca/people/faculty-f.html
+  people:
+    - name: Cynthia Chiang
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~chiang/
+      works:
+        Cosmología observacional, instrumentos de radio para el universo
+        temprano
+    - name: Nicolas Cowan
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/research/astro.html
+      works: Exoplanetas
+    - name: Andrew Cumming
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~cumming/
+      works: Teoría de estrellas de neutrones y exoplanetas
+    - name: Matt Dobbs
+      areas: [astrofisica]
+      url: http://www.mcgillcosmology.com/
+      works:
+        Evolución de las galaxias, instrumentos para radiotelescopios y el fondo
+        de microondas
+    - name: Daryl Haggard
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~dhaggard/
+      works: Agujeros negros y el centro de la galaxia
+    - name: Jason Hessels
+      areas: [astrofisica]
+      url: https://astroflash-frb.github.io/
+      works: Ráfagas rápidas de radio
+    - name: Victoria Kaspi
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~vkaspi/
+      works:
+        Púlsares y ráfagas rápidas de radio, con telescopios de radio y rayos X
+    - name: Adrian Liu
+      areas: [astrofisica]
+      url: https://sites.google.com/view/acliu/home
+      works: Primeras estrellas y galaxias, mapas del universo en hidrógeno
+    - name: Robert Rutledge
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~rutledge/
+      works: Estrellas de neutrones
+    - name: Jonathan Sievers
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~sievers/
+      works: Cosmología de 21 cm, fondo de microondas y cúmulos de galaxias
+    - name: Tracy Webb
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~webb/
+      works: Evolución de las galaxias
+    - name: Kenneth Ragan
+      areas: [astrofisica]
+      url: https://www.physics.mcgill.ca/~ragan/
+      works: Astronomía de rayos gamma
+    - name: Katelin Schutz
+      areas: [astrofisica, particulas]
+      url: https://katelinschutz.com/
+      works: Física más allá del modelo estándar a partir de datos astrofísicos
+    - name: Robert Brandenberger
+      areas: [astrofisica, particulas]
+      url: https://www.physics.mcgill.ca/~rhb/
+      works: Cosmología teórica, universo temprano
+    - name: Jim Cline
+      areas: [particulas, astrofisica]
+      url: https://www.physics.mcgill.ca/~jcline/
+      works: La frontera entre física de partículas y cosmología
+    - name: Simon Caron-Huot
+      areas: [particulas]
+      url: https://www.physics.mcgill.ca/~schuot/
+      works: Teoría de altas energías, procesos de dispersión
+    - name: Keshav Dasgupta
+      areas: [particulas]
+      url: https://www.physics.mcgill.ca/~keshav/
+      works: Teoría de cuerdas y teoría cuántica de campos
+    - name: Brigitte Vachon
+      areas: [particulas]
+      url: https://www.physics.mcgill.ca/research/xhep.html
+      works: Física experimental de colisionadores, búsqueda de fenómenos nuevos
+    - name: Andreas Warburton
+      areas: [particulas]
+      url: https://www.physics.mcgill.ca/~awarburt/
+      works: Física experimental de altas energías
+    - name: Thomas Brunner
+      areas: [particulas, nuclear]
+      url: https://www.physics.mcgill.ca/~brunner/
+      works: Naturaleza de los neutrinos a partir de desintegraciones nucleares
+    - name: Charles Gale
+      areas: [nuclear]
+      url: https://www.physics.mcgill.ca/~gale/
+      works: Teoría de la materia nuclear en condiciones extremas
+    - name: Sangyong Jeon
+      areas: [nuclear]
+      url: https://www.physics.mcgill.ca/~jeon/
+      works: Teoría del plasma de quarks y gluones
+    - name: Lily Childress
+      areas: [materia, cuantica]
+      url: https://qs.lab.mcgill.ca/
+      works: Defectos en diamante para tecnologías cuánticas
+    - name: Jack Sankey
+      areas: [materia, cuantica]
+      url: https://qs.lab.mcgill.ca/
+      works: Optomecánica y nanomagnetismo
+    - name: David Cooke
+      areas: [materia, cuantica]
+      url: https://thz.lab.mcgill.ca/
+      works: Espectroscopía ultrarrápida de materiales con luz de terahercios
+    - name: Kai Wang
+      areas: [cuantica]
+      url: https://kw.physics.mcgill.ca/
+      works: Óptica experimental, luz con estructura
+    - name: Guillaume Gervais
+      areas: [materia]
+      url: http://gervaislab.mcgill.ca/
+    - name: Peter Grütter
+      areas: [materia]
+      url: https://www.physics.mcgill.ca/~peter/
+      works: Microscopía de fuerza atómica, instrumentos a escala nanométrica
+    - name: Michael Hilke
+      areas: [materia]
+      url: https://www.physics.mcgill.ca/~hilke/
+      works: Nanoelectrónica cuántica y grafeno
+    - name: Bradley Siwick
+      areas: [materia]
+      url: https://www.physics.mcgill.ca/siwicklab/
+      works: Dinámica de los materiales en femtosegundos, con pulsos láser
+    - name: Bill Coish
+      areas: [materia, cuantica]
+      url: https://www.physics.mcgill.ca/~coish/
+      works: Teoría de sistemas nanoscópicos para información cuántica
+    - name: Hong Guo
+      areas: [materia]
+      url: https://www.physics.mcgill.ca/~guo/
+      works: Teoría del transporte cuántico en nanoelectrónica
+    - name: Tami Pereg-Barnea
+      areas: [materia]
+      url: https://www.physics.mcgill.ca/~tamipb/
+    - name: Nikolas Provatas
+      areas: [materia]
+      url: https://www.physics.mcgill.ca/~provatas/.index.html
+      works: Simulación de solidificación y microestructura de materiales
+    - name: Walter Reisner
+      areas: [biofisica]
+      url: https://www.reisnerlab.physics.mcgill.ca/
+      works: Nanofluídica para estudiar sistemas biológicos
+    - name: Paul Wiseman
+      areas: [biofisica]
+      url: http://www.wiseman-group.mcgill.ca/
+      works: Biofísica celular y microscopía
+    - name: Shaun Lovejoy
+      areas: [atmosfera, complejos]
+      url: https://www.physics.mcgill.ca/~shaun/
+      works: Turbulencia, multifractales y clima

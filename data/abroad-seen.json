@@ -75,6 +75,10 @@
     "Proof of English Proficiency": "2026-12-23",
     "admitted if a faculty member agrees explicitly to supervise and to fund them": "2026-12-23"
   },
+  "https://www.physics.mcgill.ca/research/medphys.html": {
+    "Applicants for the M.Sc. program should directly apply to the MPU": "2026-12-23",
+    "applicants for the Ph.D. program should apply through the Department of Physics": "2026-12-23"
+  },
   "https://www.physics.mcgill.ca/grads/finance.html": {
     "the stipend is $27,061": "2026-12-23",
     "tuition fee subsidies": "2026-12-23"
@@ -141,5 +145,58 @@
   },
   "https://www.nikhef.nl/en/work-and-study/phd-programme/": {
     "Do you have a master’s degree in physics": "2026-12-23"
+  },
+  "https://www.mcgill.ca/medphys/research-0": {
+    "Shirin Enger": "2026-12-23",
+    "John Kildea": "2026-12-23",
+    "Ives Levesque": "2026-12-23",
+    "Norma Ybarra": "2026-12-23",
+    "Tanner Connell": "2026-12-23",
+    "Daniel Markel": "2026-12-23",
+    "Emily Porter": "2026-12-23",
+    "David Rudko": "2026-12-23",
+    "Louis Collins": "2026-12-23",
+    "Piotr Pater": "2026-12-23",
+    "James Tsui": "2026-12-23",
+    "Martin Vallières": "2026-12-23"
+  },
+  "https://www.physics.mcgill.ca/people/faculty-f.html": {
+    "Cynthia Chiang": "2026-12-23",
+    "Nicolas Cowan": "2026-12-23",
+    "Andrew Cumming": "2026-12-23",
+    "Matt Dobbs": "2026-12-23",
+    "Daryl Haggard": "2026-12-23",
+    "Jason Hessels": "2026-12-23",
+    "Victoria Kaspi": "2026-12-23",
+    "Adrian Liu": "2026-12-23",
+    "Robert Rutledge": "2026-12-23",
+    "Jonathan Sievers": "2026-12-23",
+    "Tracy Webb": "2026-12-23",
+    "Kenneth Ragan": "2026-12-23",
+    "Katelin Schutz": "2026-12-23",
+    "Robert Brandenberger": "2026-12-23",
+    "Jim Cline": "2026-12-23",
+    "Simon Caron-Huot": "2026-12-23",
+    "Keshav Dasgupta": "2026-12-23",
+    "Brigitte Vachon": "2026-12-23",
+    "Andreas Warburton": "2026-12-23",
+    "Thomas Brunner": "2026-12-23",
+    "Charles Gale": "2026-12-23",
+    "Sangyong Jeon": "2026-12-23",
+    "Lily Childress": "2026-12-23",
+    "Jack Sankey": "2026-12-23",
+    "David Cooke": "2026-12-23",
+    "Kai Wang": "2026-12-23",
+    "Guillaume Gervais": "2026-12-23",
+    "Peter Grütter": "2026-12-23",
+    "Michael Hilke": "2026-12-23",
+    "Bradley Siwick": "2026-12-23",
+    "Bill Coish": "2026-12-23",
+    "Hong Guo": "2026-12-23",
+    "Tami Pereg-Barnea": "2026-12-23",
+    "Nikolas Provatas": "2026-12-23",
+    "Walter Reisner": "2026-12-23",
+    "Paul Wiseman": "2026-12-23",
+    "Shaun Lovejoy": "2026-12-23"
   }
 }

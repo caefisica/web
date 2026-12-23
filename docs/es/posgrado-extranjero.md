@@ -32,6 +32,23 @@ admisión a un posgrado en física. Primero van aquellos donde ya estudiaron
 físicos del Perú. Una nota dice solo lo que afirma la página que enlaza. Las
 noticias y los eventos no entran.
 
+## Profesores
+
+`data/abroad-people/ID.yaml` nombra, para el instituto `ID`, a quienes pueden
+asesorar a un estudiante. La ficha los lista debajo de cada área, para que se
+vea en qué trabaja cada uno antes de elegir.
+
+| Campo   | Contenido                                                                           |
+| ------- | ----------------------------------------------------------------------------------- |
+| `list`  | La página oficial que nombra a esas personas.                                       |
+| `name`  | El nombre, con palabras que estén en esa página. El orden no importa.               |
+| `areas` | Sus áreas. Cada una necesita un grupo en `data/abroad.yaml`, o el build se detiene. |
+| `url`   | Su página o la de su grupo.                                                         |
+| `works` | Lo que investiga, según su página o la del instituto. Sin fuente, se omite.         |
+
+No entran eméritos, profesores adjuntos de otra institución ni quien dice que ya
+no recibe estudiantes. No se guardan correos ni teléfonos.
+
 ## Requisitos que cambian
 
 Un requisito se quita solo cuando su página oficial deja de decirlo.
@@ -52,6 +69,9 @@ días y `until` no ha pasado. Si no, manda al lector a la página oficial.
 `requirements.yml` la ejecuta cada lunes, publica el resultado y falla si se
 quitó una nota o si nadie relee un instituto hace un año, para que GitHub mande
 un correo. El registro nombra el instituto, la página y la frase.
+
+Un profesor sigue la misma regla: sale de la ficha cuando `list` deja de
+nombrarlo.
 
 Para arreglarlo, lee la página, corrige `note`, `proof` y `until`, cambia
 `checked` si releíste todo el instituto, ejecuta `bun run requirements` y sube

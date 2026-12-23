@@ -79,6 +79,11 @@
     /* Each topic shows all its notes: a clamped line would hide a link. */
     &.temario p {
       display: block;
+
+      /* The whole line is links, so an underline on each one adds nothing. */
+      & a:not(:hover) {
+        text-decoration: none;
+      }
     }
 
     /* Columns keep alphabetical order reading down. */

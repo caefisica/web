@@ -1,6 +1,14 @@
 {{ define "main" }}
 {{- $data := hugo.Data.abroad -}}
 {{- $i := index (where $data.institutions "id" .Params.abroad) 0 -}}
+{{- $lists := index hugo.Data "abroad-people" $i.id -}}
+{{- range $lists }}
+	{{ range .people }}{{ $name := .name }}
+		{{ range .areas }}
+			{{- if not (index $i.groups .) }}{{ errorf "data/abroad-people/%s.yaml: %s is in %q, an area without groups in data/abroad.yaml" $i.id $name . }}{{ end -}}
+		{{- end }}
+	{{ end }}
+{{ end -}}
 <article class="story py-page">
 	{{ partial "article/breadcrumbs.html" . }}
 	<h1>{{ .Title }}</h1>
@@ -55,13 +63,14 @@
 						<div class="row-main">
 							<span>{{ $area.name }}</span>
 							<p>{{ delimit $links " · " | safeHTML }}</p>
+							{{ partial "posgrado-extranjero/roster.html" (dict "lists" $lists "area" $area.id) }}
 						</div>
 					</li>
 				{{- end }}
 			{{- end }}
 		</ul>
 		<p class="person-note text-muted">
-			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Cada semana revisamos que sigan diciendo lo mismo y quitamos lo que ya no coincide, pero confirma ahí las fechas y los requisitos antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa. Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Cada semana revisamos que sigan diciendo lo mismo y quitamos lo que ya no coincide, pero confirma ahí las fechas y los requisitos antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa.{{ with $lists }} Los profesores vienen de {{ range $n, $list := . }}{{ if $n }} y de {{ end }}<a href="{{ .list }}">{{ cond (eq $n 0) "la lista oficial" "otra lista oficial" }}</a>{{ end }}. Pregúntales si reciben estudiantes el próximo año.{{ end }} Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 		{{ partial "article/page-footer.html" . }}
 	</div>

@@ -667,6 +667,15 @@ institutions:
           - Proof of English Proficiency
           - admitted if a faculty member agrees explicitly to supervise and to
             fund them
+      - name: Maestría en Física Médica
+        url: https://www.physics.mcgill.ca/research/medphys.html
+        note:
+          A la maestría se postula directamente en la Unidad de Física Médica.
+          Al doctorado, por el Departamento de Física.
+        proof:
+          - Applicants for the M.Sc. program should directly apply to the MPU
+          - applicants for the Ph.D. program should apply through the Department
+            of Physics
     funding:
       url: https://www.physics.mcgill.ca/grads/finance.html
       note:
@@ -689,6 +698,9 @@ institutions:
         Física nuclear: https://www.physics.mcgill.ca/research/nuc.html
       materia:
         Materia condensada: https://www.physics.mcgill.ca/research/cmp.html
+      cuantica:
+        Óptica y sistemas cuánticos:
+          https://www.physics.mcgill.ca/research/cmp.html
       complejos:
         Física no lineal: https://www.physics.mcgill.ca/research/nonlinear.html
       biofisica:

@@ -8,6 +8,7 @@ on:
     paths:
       - .github/workflows/requirements.yml
       - data/abroad.yaml
+      - data/abroad-people/**
       - data/abroad-seen.json
       - scripts/requirements.ts
   # Los lunes, dos horas antes de la publicación diaria de ci.yml.
