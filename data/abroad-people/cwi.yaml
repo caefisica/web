@@ -1,0 +1,32 @@
+- list: https://www.cwi.nl/en/research/algorithms-and-complexity/
+  people:
+    - name: Jop Briët
+      areas: [cuantica]
+      url: https://www.cwi.nl/en/people/jop-briet/
+      works: Algoritmos cuánticos y complejidad
+    - name: Stacey Jeffery
+      areas: [cuantica]
+      url: https://www.cwi.nl/en/people/stacey-jeffery/
+      works: Algoritmos cuánticos
+    - name: Ronald de Wolf
+      areas: [cuantica]
+      url: https://www.cwi.nl/en/people/ronald-de-wolf/
+      works: Computación cuántica y complejidad de la comunicación
+    - name: Jonas Helsen
+      areas: [cuantica]
+      url: https://www.cwi.nl/en/people/jonas-helsen/
+      works: Computación cuántica
+- list: https://www.cwi.nl/en/research/computational-imaging/
+  people:
+    - name: Tristan van Leeuwen
+      areas: [matematica]
+      url: https://www.cwi.nl/en/people/tristan-van-leeuwen/
+      works: Problemas inversos e imagen computacional
+    - name: Joost Batenburg
+      areas: [matematica]
+      url: https://www.cwi.nl/en/people/joost-batenburg/
+      works: Tomografía e imagen 3D
+    - name: Felix Lucka
+      areas: [matematica]
+      url: https://www.cwi.nl/en/people/felix-lucka/
+      works: Reconstrucción de imágenes biomédicas

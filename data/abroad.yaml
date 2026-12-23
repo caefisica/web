@@ -580,6 +580,159 @@ institutions:
       biofisica:
         Materia blanda y biofísica: https://www.ifimac.uam.es/members/
 
+  - id: astron
+    short: ASTRON
+    name: Instituto Neerlandés de Radioastronomía (ASTRON)
+    city: Dwingeloo
+    country: NL
+    research: https://www.astron.nl/astronomy/
+    checked: 2026-12-23
+    study:
+      - name: Doctorado
+        url: https://www.astron.nl/education/phd-opportunities/
+        note:
+          El doctorado se hace en una universidad neerlandesa, como Ámsterdam o
+          Leiden, con supervisión de personal de ASTRON.
+        proof:
+          - officially located at one of the Dutch Universities
+    groups:
+      astrofisica:
+        Transitorios de radio: https://www.astron.nl/astronomy/radio-transients/
+        Objetos compactos: https://www.astron.nl/astronomy/compact-objects/
+        Cosmología: https://www.astron.nl/astronomy/cosmology/
+        Galaxias cercanas: https://www.astron.nl/astronomy/nearby-galaxies/
+        Núcleos activos de galaxias:
+          https://www.astron.nl/astronomy/active-galactic-nuclei/
+      atmosfera:
+        Clima espacial: https://www.astron.nl/astronomy/space-weather/
+
+  - id: arcnl
+    short: ARCNL
+    name: Centro de Investigación en Nanolitografía (ARCNL)
+    city: Ámsterdam
+    country: NL
+    research: https://www.arcnl.nl/research-groups/
+    checked: 2026-12-23
+    study:
+      - name: Doctorado
+        url: https://www.arcnl.nl/careers/
+        note:
+          Las plazas de doctorado se publican como vacantes y se postula a cada
+          una.
+        proof:
+          - We often have new vacancies for PhD candidates
+    groups:
+      cuantica:
+        Imagen, metrología y fuentes de luz:
+          https://www.arcnl.nl/research-groups/?dept=metrology
+      materia:
+        Materiales: https://www.arcnl.nl/research-groups/?dept=materials
+      plasmas:
+        Fuentes de luz de plasma:
+          https://www.arcnl.nl/research-groups/?dept=source
+
+  - id: cwi
+    short: CWI
+    name: Centro de Matemática e Informática (CWI)
+    city: Ámsterdam
+    country: NL
+    research: https://www.cwi.nl/en/research/
+    checked: 2026-12-23
+    study:
+      - name: Vacantes de doctorado
+        url: https://www.cwi.nl/en/jobs/vacancies/
+    funding:
+      url: https://www.cwi.nl/en/jobs/constance-van-eeden-phd-fellowship/
+      note:
+        La beca Constance van Eeden ofrece una plaza de doctorado al año a una
+        joven estudiante de matemática, computación o un área afín.
+      proof:
+        - offers one PhD position to a talented young female student
+    groups:
+      cuantica:
+        Algoritmos y computación cuántica:
+          https://www.cwi.nl/en/research/algorithms-and-complexity/
+      matematica:
+        Imagen computacional:
+          https://www.cwi.nl/en/research/computational-imaging/
+
+  - id: jena
+    short: Jena
+    name: Universidad Friedrich Schiller de Jena
+    city: Jena
+    country: DE
+    research: https://www.physik.uni-jena.de/en/20/research
+    checked: 2026-12-23
+    study:
+      - name: Programas de física y fotónica
+        url: https://www.physik.uni-jena.de/en/272/study-programmes
+      - name: Doctorado
+        url: https://www.physik.uni-jena.de/en/804/doctoral-studies
+    groups:
+      particulas:
+        Física teórica:
+          https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+      astrofisica:
+        Gravitación y astrofísica relativista:
+          https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+        Astrofísica y observatorio: https://www.physik.uni-jena.de/en/19613/aiu
+      cuantica:
+        Óptica y electrónica cuántica:
+          https://www.physik.uni-jena.de/en/60/institute-for-optics-and-quantum-electronics
+        Teoría de la materia condensada y óptica:
+          https://www.physik.uni-jena.de/en/19855/institute-of-condensed-matter-theory-and-optics
+        Física aplicada:
+          https://www.physik.uni-jena.de/en/iap/16984/institute-of-applied-physics
+      materia:
+        Física del estado sólido:
+          https://www.physik.uni-jena.de/en/16819/institute-of-solid-state-physics
+        Ciencia de materiales: https://www.osim.uni-jena.de/en
+      biofisica:
+        Óptica aplicada y biofísica:
+          https://www.physik.uni-jena.de/en/52/institute-for-applied-optics-and-biophysics
+      plasmas:
+        Láseres relativistas y plasmas:
+          https://www.physik.uni-jena.de/en/60/institute-for-optics-and-quantum-electronics
+      ensenanza:
+        Didáctica de la física: https://www.physik.uni-jena.de/en/16/institutes
+
+  - id: uis
+    short: UIS
+    name: Universidad Industrial de Santander
+    city: Bucaramanga
+    country: CO
+    research: https://fis.uis.edu.co/eisi/Grupos/General/ListaGrupos.jsp?IdMenu=S72
+    checked: 2026-12-23
+    study:
+      - name: Maestría en Física
+        url: https://posgrados.uis.edu.co/maestrias/maestria-en-fisica/index.html
+      - name: Doctorado en Física
+        url: https://posgrados.uis.edu.co/doctorados/doctorado-en-fisica/index.html
+    groups:
+      astrofisica:
+        Relatividad y gravitación: https://fis.uis.edu.co/girg
+      particulas:
+        Relatividad y gravitación: https://fis.uis.edu.co/girg
+      matematica:
+        Relatividad y gravitación: https://fis.uis.edu.co/girg
+      atmosfera:
+        Sismología, en Relatividad y gravitación: https://fis.uis.edu.co/girg
+      cuantica:
+        Óptica y tratamiento de señales: https://fis.uis.edu.co/gots
+        Materiales fotónicos: https://fis.uis.edu.co/gimf
+      materia:
+        Física computacional en materia condensada:
+          https://fis.uis.edu.co/eisi/Grupos/General/ListaGrupos.jsp?IdMenu=S72
+        Materiales biológicos y semiconductores:
+          https://fis.uis.edu.co/eisi/Grupos/General/ListaGrupos.jsp?IdMenu=S72
+      biofisica:
+        Materiales biológicos y semiconductores:
+          https://fis.uis.edu.co/eisi/Grupos/General/ListaGrupos.jsp?IdMenu=S72
+      plasmas:
+        Física y tecnología del plasma: https://fis.uis.edu.co/fitek
+      ensenanza:
+        Comunicación educativa: https://fis.uis.edu.co/gema
+
   - id: ufsc
     short: UFSC
     name: Programa de Posgrado en Física de la UFSC

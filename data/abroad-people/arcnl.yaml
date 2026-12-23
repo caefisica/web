@@ -1,0 +1,46 @@
+- list: https://www.arcnl.nl/research-groups/
+  people:
+    - name: Arie den Boef
+      areas: [cuantica]
+      url: https://www.arcnl.nl/research-groups/metrology/computational-imaging/
+      works: Imagen computacional
+    - name: Bart Weber
+      areas: [materia]
+      url: https://www.arcnl.nl/research-groups/materials/contact-dynamics/
+      works: Dinámica de contacto entre superficies
+    - name: Oscar Versolato
+      areas: [plasmas]
+      url: https://www.arcnl.nl/research-groups/source/euv-plasma-processes/
+      works: Procesos en plasmas que emiten ultravioleta extremo
+    - name: Peter Kraus
+      areas: [cuantica]
+      url: https://www.arcnl.nl/research-groups/metrology/high-harmonic-generation-and-euv-science/
+      works: Generación de altos armónicos y ultravioleta extremo
+    - name: Ronnie Hoekstra
+      areas: [plasmas]
+      url: https://www.arcnl.nl/research-groups/source/ion-interactions/
+      works: Interacciones de iones
+    - name: Paul Planken
+      areas: [cuantica]
+      url: https://www.arcnl.nl/research-groups/metrology/light-matter-interaction/
+      works: Interacción entre luz y materia
+    - name: Roland Bliem
+      areas: [materia]
+      url: https://www.arcnl.nl/research-groups/materials/materials-and-surface-science-for-euv-lithography/
+      works: Materiales y superficies para litografía
+    - name: Emilia Olsson
+      areas: [materia]
+      url: https://www.arcnl.nl/research-groups/materials/materials-theory-and-modeling/
+      works: Teoría y modelado de materiales
+    - name: Lyuba Amitonova
+      areas: [cuantica]
+      url: https://www.arcnl.nl/research-groups/metrology/nanoscale-imaging-and-metrology/
+      works: Imagen y metrología a nanoescala
+    - name: John Sheil
+      areas: [plasmas]
+      url: https://www.arcnl.nl/research-groups/source/plasma-theory-and-modeling/
+      works: Teoría y modelado de plasmas
+    - name: Angana Mondal
+      areas: [cuantica]
+      url: https://www.arcnl.nl/research-groups/metrology/short-wavelength-light-sources-for-euv-metrology/
+      works: Fuentes de luz de longitud de onda corta

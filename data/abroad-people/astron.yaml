@@ -1,0 +1,86 @@
+- list: https://science.astron.nl/people/
+  people:
+    - name: Betsey Adams
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-e-a-k-betsey-adams/
+      works: Galaxias enanas, hidrógeno neutro y evolución de galaxias
+    - name: Aida Ahmadi
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-aida-ahmadi/
+      works: Formación de estrellas masivas y discos protoestelares
+    - name: Pikky Atri
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-p-pikky-atri/
+      works: Binarias de rayos X con agujeros negros y transitorios de radio
+    - name: Cees Bassa
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-c-g-cees-bassa/
+      works: Púlsares, estrellas de neutrones y observación en baja frecuencia
+    - name: Erwin de Blok
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/prof-dr-w-j-g-erwin-de-blok/
+      works: Hidrógeno neutro y dinámica de galaxias
+    - name: Michiel Brentjens
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-m-a-michiel-brentjens/
+      works: Instrumentación de radio, calibración y magnetismo cósmico
+    - name: Joe Callingham
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-j-r-joe-callingham/
+      works: Estrellas y exoplanetas en radio, núcleos activos de galaxias
+    - name: Brian Hare
+      areas: [atmosfera]
+      url: https://science.astron.nl/people/dr-b-brian-hare/
+      works: Rayos y electricidad atmosférica
+    - name: Jason Hessels
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/prof-dr-j-w-t-jason-hessels/
+      works: Ráfagas rápidas de radio y púlsares
+    - name: Violette Impellizzeri
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-v-violette-impellizzeri-head-of-astronomy-operations/
+      works: Núcleos activos de galaxias y gas molecular
+    - name: Gemma Janssen
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-g-h-gemma-janssen/
+      works: Púlsares y ondas gravitacionales
+    - name: Vlad Kondratiev
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-v-vlad-kondratiev/
+      works: Púlsares y observaciones con LOFAR
+    - name: Joeri van Leeuwen
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-a-g-j-joeri-van-leeuwen/
+      works: Transitorios de radio y detección con inteligencia artificial
+    - name: Maaijke Mevius
+      areas: [astrofisica, atmosfera]
+      url: https://science.astron.nl/people/dr-m-maaijke-mevius/
+      works: Calibración de LOFAR, ionósfera y época de reionización
+    - name: Andre Offringa
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/ddr-a-r-andre-offringa/
+      works: Cosmología con la línea de 21 cm
+    - name: Aditya Parthasarathy
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/aditya-parthasarathy/
+      works: Púlsares y ondas gravitacionales de baja frecuencia
+    - name: Antonia Rowlinson
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-b-a-antonia-rowlinson/
+      works: Astrofísica
+    - name: Aleksandar Shulevski
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-a-aleksandar-shulevski/
+      works: Reducción de datos interferométricos y núcleos activos de galaxias
+    - name: Harish Vedantham
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/harish-vedantham/
+      works: Emisión de radio de estrellas y exoplanetas
+    - name: Emma van der Wateren
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/e-emma-van-der-wateren/
+      works: Operaciones científicas y cronometraje de púlsares
+    - name: Pietro Zucca
+      areas: [astrofisica, atmosfera]
+      url: https://science.astron.nl/people/dr-p-pietro-zucca/
+      works: Física solar y clima espacial
