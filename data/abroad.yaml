@@ -442,8 +442,6 @@ institutions:
           - usa a nota do EUF
       - name: Convocatoria de maestría y doctorado
         url: https://portal.if.uff.br/posgrad/pos-graduacao/processo-seletivo/
-      - name: Profesores permanentes del programa
-        url: https://portal.if.uff.br/posgrad/corpo-docente/
     groups:
       particulas:
         Interacciones fundamentales y sus aplicaciones:
@@ -464,6 +462,8 @@ institutions:
           https://portal.if.uff.br/pesquisa/
       ensenanza:
         Enseñanza y divulgación de la física: https://portal.if.uff.br/pesquisa/
+      atmosfera:
+        Radiocarbono y radioecología: https://portal.if.uff.br/pesquisa/
 
   - id: ufsc
     short: UFSC
