@@ -1,0 +1,38 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: ondas-elasticas
+    title: "Esfuerzo, deformación y ondas elásticas"
+    notes: ["/apuntes/sismología/1-ondas-elásticas"]
+  - id: interfaces
+    title: "Ondas en una interfaz"
+    notes: ["/apuntes/sismología/2-ondas-en-una-interfaz"]
+  - id: ondas-superficiales
+    title: "Ondas superficiales y dispersión"
+    notes: ["/apuntes/sismología/3-ondas-superficiales"]
+  - id: modos-normales
+    title: "Modos normales de la Tierra"
+    notes: ["/apuntes/sismología/4-modos-normales"]
+  - id: exploracion
+    title: "Refracción y reflexión sísmica"
+    notes: ["/apuntes/sismología/5-refracción-y-reflexión"]
+  - id: interior
+    title: "El interior de la Tierra"
+    notes: ["/apuntes/sismología/6-el-interior-de-la-tierra"]
+  - id: composicion
+    title: "Composición del interior"
+    notes: ["/apuntes/sismología/7-composición-del-interior"]
+  - id: atenuacion
+    title: "Anisotropía y atenuación"
+    notes: ["/apuntes/sismología/8-anisotropía-y-atenuación"]
+  - id: mecanismos
+    title: "Mecanismos focales y tensor de momento"
+    notes: ["/apuntes/sismología/9-mecanismos-focales"]
+  - id: geodesia
+    title: "Geodesia de terremotos"
+    notes: ["/apuntes/sismología/10-geodesia-de-terremotos"]
+  - id: magnitud
+    title: "Fuente, magnitud y estadística"
+    notes: ["/apuntes/sismología/11-magnitud-y-estadística"]
+  - id: tectonica
+    title: "Sismos y tectónica de placas"
+    notes: ["/apuntes/sismología/12-sismos-y-placas"]

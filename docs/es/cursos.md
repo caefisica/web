@@ -128,14 +128,15 @@ La página del curso muestra cada lista con la imagen de su primera clase, su
 mismo. Escribe siempre `description`: es lo que ayuda a elegir.
 
 Cada entrada aparece también en `/videos/`, agrupada por curso. Una lista de
-YouTube (una `url` con `list=`) o una carpeta compartida de Google Drive (una
-`url` con `/drive/folders/`) tiene allí su propia página: un reproductor, sus
-clases con su duración y `description`, que se escribe en Markdown y dice qué
-cubre la lista, a qué nivel y en qué idioma. `person`, el slug de quien dicta
-(ver [personas](contenido.md#personas)), reemplaza a `lecturer`: la página
-enlaza a la persona y la página de la persona lista la clase. Las subcarpetas de
-una carpeta de Drive son secciones de la lista, en el orden de los números con
-que empiezan sus nombres. Si las carpetas de primer nivel no llevan número,
+YouTube (una `url` con `list=`), una carpeta compartida de Google Drive (una
+`url` con `/drive/folders/`) o un curso de NPTEL (`https://nptel.ac.in/courses/`
+y su número) tiene allí su propia página: un reproductor, sus clases con su
+duración y `description`, que se escribe en Markdown y dice qué cubre la lista,
+a qué nivel y en qué idioma. `person`, el slug de quien dicta (ver
+[personas](contenido.md#personas)), reemplaza a `lecturer`: la página enlaza a
+la persona y la página de la persona lista la clase. Las subcarpetas de una
+carpeta de Drive son secciones de la lista, en el orden de los números con que
+empiezan sus nombres. Si las carpetas de primer nivel no llevan número,
 `sections` las lista en el orden de la clase:
 
 ```yaml
@@ -152,17 +153,17 @@ primer curso. Cualquier otro enlace (un canal, una página con enlaces) se lista
 y abre donde está.
 
 Las clases salen de `data/playlists/<id>.json`, que escribe `bun run playlists`
-con [yt-dlp](https://github.com/yt-dlp/yt-dlp); el `<id>` es el de la lista o el
-de la carpeta. `bun run playlists <id>…` actualiza solo esas listas. En Drive,
-solo consulta los archivos que el JSON aún no tiene: la duración de un archivo
-no cambia, y Drive corta una ráfaga de consultas con un error 429. Ante ese
-error el script no escribe la lista. El script omite los videos privados o
-eliminados, y en Drive los archivos que no son video. También omite los que
-`skip` nombra por su id: videos que el autor subió a la lista y no son del
-curso, porque la lista se descarga entera cada vez. Una lista sin JSON se lista
-como enlace externo. Una lista que YouTube o Drive ya no sirve se borra del
-`playlists.yaml`. `videos` solo se muestra para los enlaces sin página; para las
-demás cuenta el JSON.
+con [yt-dlp](https://github.com/yt-dlp/yt-dlp); el `<id>` es el de la lista, el
+de la carpeta o `nptel-` y el número del curso. `bun run playlists <id>…`
+actualiza solo esas listas. En Drive y NPTEL, solo consulta la duración de los
+videos que el JSON aún no tiene: no cambia, y Drive y YouTube cortan una ráfaga
+de consultas con un error 429. Ante ese error el script no escribe la lista. El
+script omite los videos privados o eliminados, y en Drive los archivos que no
+son video. También omite los que `skip` nombra por su id: videos que el autor
+subió a la lista y no son del curso, porque la lista se descarga entera cada
+vez. Una lista sin JSON se lista como enlace externo. Una lista que YouTube o
+Drive ya no sirve se borra del `playlists.yaml`. `videos` solo se muestra para
+los enlaces sin página; para las demás cuenta el JSON.
 
 ## Sílabos
 

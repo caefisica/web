@@ -1,5 +1,7 @@
-{{- /* Where a lesson plays without the page's script. Context: dict with drive (bool), id (the video's) and list (the YouTube list's). */ -}}
+{{- /* Where a lesson plays without the page's script. Context: dict with drive (bool), id (the video's) and list (the YouTube list's; empty when no list holds the video). */ -}}
 {{- if .drive -}}
 	{{- return printf "%s/id/%s" site.Params.driveIndex .id -}}
 {{- end -}}
-{{- return printf "https://www.youtube.com/watch?v=%s&list=%s" .id .list -}}
+{{- $url := printf "https://www.youtube.com/watch?v=%s" .id -}}
+{{- with .list }}{{ $url = printf "%s&list=%s" $url . }}{{ end -}}
+{{- return $url -}}

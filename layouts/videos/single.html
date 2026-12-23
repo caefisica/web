@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{- /* A playlist's page: its player and lessons, then what it covers and where it comes from. */ -}}
 {{- $drive := eq .Params.host "drive" }}
+{{- $nptel := eq .Params.host "nptel" }}
 {{- .Store.Set "player" true }}
 <article class="story py-page">
 	{{ partial "article/breadcrumbs.html" . }}
@@ -22,6 +23,11 @@
 					<div>
 						<dt>Carpeta</dt>
 						<dd><a href="{{ .Params.url }}">Google Drive</a></dd>
+					</div>
+				{{- else if $nptel }}
+					<div>
+						<dt>Curso</dt>
+						<dd><a href="{{ .Params.url }}">{{ .Params.channel }}</a></dd>
 					</div>
 				{{- else }}
 					<div>
@@ -53,7 +59,7 @@
 			{{- if $drive -}}
 				Datos de Google Drive al {{ partial "ui/date.html" (time.AsTime .Params.fetched) }}. Los archivos que Drive no puede reproducir no se listan.
 			{{- else -}}
-				Datos de YouTube al {{ partial "ui/date.html" (time.AsTime .Params.fetched) }}. Los videos privados o eliminados no se listan.
+				Datos de {{ if $nptel }}NPTEL y {{ end }}YouTube al {{ partial "ui/date.html" (time.AsTime .Params.fetched) }}. Los videos privados o eliminados no se listan.
 			{{- end -}}
 		</p>
 		{{ partial "article/page-footer.html" . }}

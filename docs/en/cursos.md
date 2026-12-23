@@ -128,14 +128,15 @@ The course page shows each list with the picture of its first lesson, its
 Always write `description`: it is what helps the reader choose.
 
 Each entry also appears in `/videos/`, grouped by course. A YouTube playlist (a
-`url` with `list=`) or a shared Google Drive folder (a `url` with
-`/drive/folders/`) has its own page there: a player, its lessons with their
-duration and `description`, which is written in Markdown and says what the list
-covers, at what level and in what language. `person`, the slug of who teaches it
-(see [people](contenido.md#people)), replaces `lecturer`: the page links the
-person and the person's page lists the lesson. The subfolders of a Drive folder
-are sections of the list, in the order of the numbers their names start with. If
-the top-level folders carry no number, `sections` lists them in lesson order:
+`url` with `list=`), a shared Google Drive folder (a `url` with
+`/drive/folders/`) or an NPTEL course (`https://nptel.ac.in/courses/` and its
+number) has its own page there: a player, its lessons with their duration and
+`description`, which is written in Markdown and says what the list covers, at
+what level and in what language. `person`, the slug of who teaches it (see
+[people](contenido.md#people)), replaces `lecturer`: the page links the person
+and the person's page lists the lesson. The subfolders of a Drive folder are
+sections of the list, in the order of the numbers their names start with. If the
+top-level folders carry no number, `sections` lists them in lesson order:
 
 ```yaml
 - title: Mecánica
@@ -152,9 +153,10 @@ is.
 
 The lessons come from `data/playlists/<id>.json`, which `bun run playlists`
 writes with [yt-dlp](https://github.com/yt-dlp/yt-dlp); the `<id>` is the
-playlist's or the folder's. `bun run playlists <id>…` updates only those lists.
-On Drive it queries only the files the JSON does not have yet: a file's duration
-does not change, and Drive cuts a burst of queries with a 429 error. On that
+playlist's, the folder's, or `nptel-` and the course's number.
+`bun run playlists <id>…` updates only those lists. On Drive and NPTEL it
+queries only the duration of the videos the JSON does not have yet: it does not
+change, and Drive and YouTube cut a burst of queries with a 429 error. On that
 error the script does not write the list. The script skips private or deleted
 videos, and on Drive the files that are not video. It also skips those that
 `skip` names by id: videos the author uploaded to the list that do not belong to
