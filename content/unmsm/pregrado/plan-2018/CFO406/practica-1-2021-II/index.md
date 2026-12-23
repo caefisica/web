@@ -108,7 +108,7 @@ $$
 
 donde $C$ es dada por la curva
 
-{{< img src="triangulo.png" alt="Triángulo recorrido en sentido antihorario, de (−3, 0) a (0, 0), de ahí a (0, 3) y de vuelta a (−3, 0)" >}}
+{{< svg src="triangulo.typ" alt="Triángulo recorrido en sentido antihorario, de (−3, 0) a (0, 0), de ahí a (0, 3) y de vuelta a (−3, 0)" >}}
 
 a) por integración directa y b) usando el teorema de Green.
 

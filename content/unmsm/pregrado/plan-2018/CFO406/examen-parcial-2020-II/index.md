@@ -41,7 +41,7 @@ $$
 
 b) El módulo de la velocidad es $|\vec v| = \sqrt{1+80t^2}$:
 
-{{< img src="graficas.png" alt="Dos gráficas de 0 a 10 s. En la primera, la componente x de la velocidad es constante y vale 1, y las componentes y y z crecen en línea recta hasta 40 y 80 cm/s. En la segunda, las componentes de la aceleración son constantes: 0, 4 y 8 cm/s²" >}}
+{{< svg src="graficas.typ" alt="Dos gráficas de 0 a 10 s. En la primera, la componente x de la velocidad es constante y vale 1, y las componentes y y z crecen en línea recta hasta 40 y 80 cm/s. En la segunda, las componentes de la aceleración son constantes: 0, 4 y 8 cm/s²" >}}
 
 c) La aceleración es constante, así que sus gráficas son rectas horizontales y
 las de la velocidad son rectas cuya pendiente es la componente de $\vec a$. En

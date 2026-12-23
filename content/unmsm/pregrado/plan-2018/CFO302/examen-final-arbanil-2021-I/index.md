@@ -111,7 +111,7 @@ $$
 
 Encuentre la transformada de Laplace de la función del gráfico.
 
-{{< img src="escalones.png" alt="Función escalonada: vale 2 entre 0 y 1, 1 entre 1 y 3, 0 entre 3 y 4, 2 entre 4 y 5, 1 entre 5 y 7, y 0 entre 7 y 8." >}}
+{{< svg src="escalones.typ" alt="Función escalonada: vale 2 entre 0 y 1, 1 entre 1 y 3, 0 entre 3 y 4, 2 entre 4 y 5, 1 entre 5 y 7, y 0 entre 7 y 8." >}}
 
 {{< details "Solución" >}}
 

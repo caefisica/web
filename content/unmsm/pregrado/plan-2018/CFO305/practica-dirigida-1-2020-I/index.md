@@ -473,7 +473,7 @@ dirección $(1,1,-2)$.
 **f)** De $3-2t+z=6$ sale $\vec r(t)=(1,\,t,\,3+2t)$. Es una recta que pasa por
 $(1,0,3)$ con dirección $(0,1,2)$.
 
-{{< img src="curvas.png" alt="Seis gráficos en tres dimensiones: una parábola, las dos ramas de una hipérbola, una curva cerrada con dos máximos sobre un cilindro, una circunferencia horizontal y dos rectas" >}}
+{{< svg src="curvas.typ" alt="Seis gráficos en tres dimensiones: una parábola, las dos ramas de una hipérbola, una curva cerrada con dos máximos sobre un cilindro, una circunferencia horizontal y dos rectas" >}}
 
 {{< /details >}}
 

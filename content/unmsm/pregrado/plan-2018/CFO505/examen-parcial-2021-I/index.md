@@ -31,7 +31,7 @@ $\Delta t$.
 a) En el sistema de la barra 1, esa barra está quieta y mide $L$. La barra 2 se
 mueve hacia ella con velocidad $v$ y mide $L\sqrt{1-v^2/c^2}$.
 
-{{< img src="barras.png" alt="Arriba, el instante inicial: los extremos derechos de las dos barras coinciden, y la barra 2, más corta, se mueve hacia la izquierda con velocidad v. Abajo, un tiempo Δt después, coinciden los extremos izquierdos." >}}
+{{< svg src="barras.typ" alt="Arriba, el instante inicial: los extremos derechos de las dos barras coinciden, y la barra 2, más corta, se mueve hacia la izquierda con velocidad v. Abajo, un tiempo Δt después, coinciden los extremos izquierdos." >}}
 
 b) Primero coinciden los extremos derechos y después los izquierdos. Entre los
 dos instantes, la barra 2 avanza la diferencia de longitudes:
@@ -87,7 +87,7 @@ La masa relativista es $m=m_0/\sqrt{1-v^2/c^2}$. La gráfica empieza en $m_0$ co
 pendiente cero, casi no cambia a velocidades bajas y crece sin límite cuando
 $v\to c$.
 
-{{< img src="masa.png" alt="Masa relativista entre masa en reposo contra v/c. La curva sale de 1, pasa por 1,67 en v = 0,8c y crece sin límite al acercarse a v = c." >}}
+{{< svg src="masa.typ" alt="Masa relativista entre masa en reposo contra v/c. La curva sale de 1, pasa por 1,67 en v = 0,8c y crece sin límite al acercarse a v = c." >}}
 
 A $v=0{,}8c$ la masa es $m_0/0{,}6=1{,}67\,m_0$. El aumento es
 
@@ -106,7 +106,7 @@ $$
 Todo cuerpo caliente emite radiación con un espectro continuo. En un cuerpo
 negro, la forma del espectro depende solo de la temperatura.
 
-{{< img src="cuerpo-negro.png" alt="Radiancia espectral de un cuerpo negro contra la longitud de onda para 4000, 5000 y 6000 K. Al subir la temperatura, la curva crece y su máximo se corre hacia longitudes de onda menores." >}}
+{{< svg src="cuerpo-negro.typ" alt="Radiancia espectral de un cuerpo negro contra la longitud de onda para 4000, 5000 y 6000 K. Al subir la temperatura, la curva crece y su máximo se corre hacia longitudes de onda menores." >}}
 
 - La curva cae a cero en longitudes de onda muy cortas y muy largas, y tiene un
   solo máximo.

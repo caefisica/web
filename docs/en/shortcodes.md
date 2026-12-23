@@ -157,6 +157,10 @@ share: arrows, angles, axes, springs, blocks, pulleys. Use them before you draw
 your own. When two pages need the same figure, keep one file and name it from
 the other page: `src="../examen-final-2021-I/helice.typ"`.
 
+[`graficas.typ`](../../assets/typst/graficas.typ) plots functions: `plano` sets
+the scale, `marco` draws the axes and `traza` draws a curve.
+[`flujo.typ`](../../assets/typst/flujo.typ) draws flowcharts.
+
 `mise exec -- typst compile --root . --format png FILE out.png` draws a preview.
 
 | Parameter | Values                                             |

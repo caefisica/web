@@ -79,7 +79,7 @@ $$
 (4 puntos) Calcule la transformada de Laplace de la función $y$ que se muestra
 en la figura.
 
-{{< img src="funcion.png" alt="Gráfica de y contra t: vale 1 entre t = 0 y t = 1, baja en línea recta hasta 0 en t = 2, sube en línea recta hasta 1 en t = 3 y se mantiene en 1 después." >}}
+{{< svg src="funcion.typ" alt="Gráfica de y contra t: vale 1 entre t = 0 y t = 1, baja en línea recta hasta 0 en t = 2, sube en línea recta hasta 1 en t = 3 y se mantiene en 1 después." >}}
 
 {{< details "Solución" >}}
 

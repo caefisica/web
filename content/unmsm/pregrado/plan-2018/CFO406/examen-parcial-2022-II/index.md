@@ -58,7 +58,7 @@ mismo sentido, así que $\theta=0$.
 
 Si un campo vectorial $\vec A$ está representado gráficamente por:
 
-{{< img src="campo.png" alt="Campo de flechas paralelas, del mismo sentido, de igual longitud y separadas por igual" >}}
+{{< svg src="campo.typ" alt="Campo de flechas paralelas, del mismo sentido, de igual longitud y separadas por igual" >}}
 
 hallar $\nabla\times\vec A$.
 
@@ -96,7 +96,7 @@ crece a razón de $|\nabla f| = 2\sqrt3$.
 Si el flujo de cierto campo vectorial $\vec A$ que pasa a través de un
 paraboloide de revolución está representado gráficamente por:
 
-{{< img src="paraboloide.png" alt="Paraboloide de revolución atravesado de lado a lado por flechas horizontales paralelas e iguales" >}}
+{{< svg src="paraboloide.typ" alt="Paraboloide de revolución atravesado de lado a lado por flechas horizontales paralelas e iguales" >}}
 
 hallar $\nabla\cdot\vec A$.
 
@@ -165,7 +165,7 @@ $$
 
 donde la curva $C$ está dada por
 
-{{< img src="contorno.png" alt="Contorno poligonal antihorario en el plano complejo, con vértices en −2, −2−2i, −2i, 3, 1 e i" >}}
+{{< svg src="contorno.typ" alt="Contorno poligonal antihorario en el plano complejo, con vértices en −2, −2−2i, −2i, 3, 1 e i" >}}
 
 es $2\pi$.
 

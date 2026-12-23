@@ -54,6 +54,22 @@
   cetz.draw.line(ps.at(i), ps.last(), stroke: color + grosor, mark: punta(color, escala: escala))
 }
 
+/// A path through `ps` with an arrow head halfway, for the sense of travel.
+#let recorrido(ps, color: acento, grosor: 1.4pt, mitad: 0.5) = {
+  cetz.draw.line(..ps, stroke: color + grosor)
+  let largos = ps.zip(ps.slice(1)).map(((a, b)) => distancia(a, b))
+  let (resto, i) = (largos.sum() * mitad, 0)
+  while resto > largos.at(i) and i < largos.len() - 1 { resto -= largos.at(i); i += 1 }
+  let r = rumbo(ps.at(i), ps.at(i + 1))
+  let q = polar(resto, r, desde: ps.at(i))
+  cetz.draw.line(polar(0.1, r + 180deg, desde: q), polar(0.13, r, desde: q), stroke: none, mark: punta(color))
+}
+/// A wave of `ciclos` periods along the way from `a` to `b`, as a list of points.
+#let onda(a, b, ciclos: 6, amplitud: 0.18) = {
+  let r = rumbo(a, b)
+  puntos(t => polar(amplitud * calc.sin(ciclos * 360deg * t), r + 90deg, desde: entre(a, b, t)), 0, 1, n: 24 * ciclos)
+}
+
 /// A label. `ancla` is the side of the label that touches `p`.
 #let rotulo(p, cuerpo, ancla: "center", sep: 0.12) = {
   cetz.draw.content(p, cuerpo, anchor: ancla, padding: sep)

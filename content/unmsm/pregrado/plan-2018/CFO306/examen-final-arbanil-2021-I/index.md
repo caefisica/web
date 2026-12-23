@@ -140,7 +140,7 @@ Runge-Kutta con los tres pasos:
 | 0,9 | 2,0677    | 2,0676     | 2,0676      | 2,0676    |
 | 1,0 | 1,8899    | 1,8898     | 1,8898      | 1,8898    |
 
-{{< img src="euler.png" alt="Solución analítica entre t igual a 0 y 1, que baja de 10 a 1,89, con los puntos de Euler por debajo de la curva y los de Runge-Kutta sobre ella" >}}
+{{< svg src="euler.typ" alt="Solución analítica entre t igual a 0 y 1, que baja de 10 a 1,89, con los puntos de Euler por debajo de la curva y los de Runge-Kutta sobre ella" >}}
 
 Euler queda por debajo de la solución, y su error se reduce más o menos a la
 mitad con el paso. Runge-Kutta con $h=0{,}1$ ya es más exacto que Euler con
@@ -156,7 +156,7 @@ profundidad del tanque a intervalos de 150 mm. El tanque mantiene esta sección
 transversal en toda su longitud de 3 metros. Calcule su volumen en litros, use
 la regla de 1/3 de Simpson y la regla del trapecio y compare sus respuestas.
 
-{{< img src="tanque.png" alt="Sección del ala con once profundidades cada 150 mm: 270, 318, 360, 390, 405, 414, 420, 423, 420, 405 y 375 mm" >}}
+{{< svg src="tanque.typ" alt="Sección del ala con once profundidades cada 150 mm: 270, 318, 360, 390, 405, 414, 420, 423, 420, 405 y 375 mm" >}}
 
 {{< details "Solución" >}}
 

@@ -15,7 +15,7 @@ math: true
 Sea un móvil que inicia su movimiento desde el reposo y cuya posición en función
 del tiempo es descrita por el gráfico de la figura adjunta.
 
-{{< img src="posicion.png" alt="Posición en función del tiempo: sube de 2 a 10 m entre 0 y 2 s, baja a 4 m en 4 s, sube a 8 m en 6 s, baja a 6 m en 8 s y después se mantiene en 6 m" >}}
+{{< svg src="posicion.typ" alt="Posición en función del tiempo: sube de 2 a 10 m entre 0 y 2 s, baja a 4 m en 4 s, sube a 8 m en 6 s, baja a 6 m en 8 s y después se mantiene en 6 m" >}}
 
 Se pide implementar una función para determinar la posición del móvil para
 cualquier tiempo $t$.

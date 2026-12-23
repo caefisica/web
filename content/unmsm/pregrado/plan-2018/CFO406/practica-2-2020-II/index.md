@@ -151,7 +151,7 @@ $$
 donde $z^\ast$ es el conjugado complejo de $z$ y $C$ es la frontera de la región
 de la figura:
 
-{{< img src="semianillo.png" alt="Medio anillo en el semiplano superior, de radio interior 1 y exterior 2. C1 es el arco exterior antihorario, C2 va de −2 a −1 por el eje x, C3 es el arco interior horario y C4 va de 1 a 2" >}}
+{{< svg src="semianillo.typ" alt="Medio anillo en el semiplano superior, de radio interior 1 y exterior 2. C1 es el arco exterior antihorario, C2 va de −2 a −1 por el eje x, C3 es el arco interior horario y C4 va de 1 a 2" >}}
 
 {{< details "Solución" >}}
 

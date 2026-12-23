@@ -114,6 +114,6 @@ Marte         372.75    3.9332
 Los paralelogramos son entradas y salidas, los rectángulos son cálculos y el
 rombo es la condición del lazo.
 
-{{< img src="flujo.png" alt="Diagrama de flujo: inicio, abrir los archivos, i igual a 1, condición i menor o igual que 2, leer los datos, pasar a CGS, calcular g y la densidad, imprimir, aumentar i y volver a la condición; si no se cumple, cerrar los archivos y terminar" >}}
+{{< svg src="flujo.typ" alt="Diagrama de flujo: inicio, abrir los archivos, i igual a 1, condición i menor o igual que 2, leer los datos, pasar a CGS, calcular g y la densidad, imprimir, aumentar i y volver a la condición; si no se cumple, cerrar los archivos y terminar" >}}
 
 {{< /details >}}

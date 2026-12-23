@@ -162,7 +162,7 @@ dispersión del fotón incidente.
 
 a) El fotón llega por el eje $x$ y el electrón está en reposo.
 
-{{< img src="compton.png" alt="El fotón incidente, de longitud de onda λ, choca con un electrón en reposo. El fotón dispersado, de longitud de onda λ', sale hacia arriba con un ángulo θ, y el electrón sale hacia abajo con un ángulo φ." >}}
+{{< svg src="compton.typ" alt="El fotón incidente, de longitud de onda λ, choca con un electrón en reposo. El fotón dispersado, de longitud de onda λ', sale hacia arriba con un ángulo θ, y el electrón sale hacia abajo con un ángulo φ." >}}
 
 b) La cantidad de movimiento se conserva en los dos ejes:
 

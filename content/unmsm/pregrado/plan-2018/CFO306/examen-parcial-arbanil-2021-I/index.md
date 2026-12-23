@@ -59,7 +59,7 @@ $$
 P(x)=0{,}5602x^3+0{,}7069x^2-6{,}6241x+5{,}4981
 $$
 
-{{< img src="polinomio.png" alt="Polinomio cúbico entre x igual a 1 y 2,2 que pasa por los cinco puntos, con un mínimo cerca de x igual a 1,6" >}}
+{{< svg src="polinomio.typ" alt="Polinomio cúbico entre x igual a 1 y 2,2 que pasa por los cinco puntos, con un mínimo cerca de x igual a 1,6" >}}
 
 Los datos conocidos coinciden con $y=\operatorname{sen}(3x)$ redondeado a cuatro
 decimales. Esa función da $-0{,}5507$ en $x=1{,}9$, así que la interpolación con

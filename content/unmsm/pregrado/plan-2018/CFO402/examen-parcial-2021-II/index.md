@@ -107,7 +107,7 @@ terrestre tiene una constante dieléctrica $\kappa$ igual a 2,8
 ($\kappa=\varepsilon/\varepsilon_0$). Determinar el campo eléctrico en V/m en un
 punto P sobre la superficie terrestre, justamente por encima de $q$ ($r=0$).
 
-{{< img src="carga-enterrada.png" alt="Carga q enterrada a una profundidad d en un medio de permitividad ε. En la superficie terrestre, el punto P está a una distancia horizontal r de la vertical de la carga. Sobre la superficie se dibuja la densidad de carga σ, máxima encima de q." >}}
+{{< svg src="carga-enterrada.typ" alt="Carga q enterrada a una profundidad d en un medio de permitividad ε. En la superficie terrestre, el punto P está a una distancia horizontal r de la vertical de la carga. Sobre la superficie se dibuja la densidad de carga σ, máxima encima de q." >}}
 
 {{< details "Solución" >}}
 

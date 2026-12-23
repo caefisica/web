@@ -117,7 +117,7 @@ despejar $x$ con funciones elementales.
 La velocidad crece desde cero, con tangente vertical en $x_0$, y tiende a
 $v_\infty=k\sqrt{2/x_0}$.
 
-{{< img src="velocidad.png" alt="Gráfica de v contra x: parte de 0 en x0 con tangente vertical, crece y se acerca a la recta horizontal v infinito." >}}
+{{< svg src="velocidad.typ" alt="Gráfica de v contra x: parte de 0 en x0 con tangente vertical, crece y se acerca a la recta horizontal v infinito." >}}
 
 {{< /details >}}
 

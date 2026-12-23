@@ -158,6 +158,10 @@ dibujar las tuyas. Si dos páginas necesitan la misma figura, guarda un solo
 archivo y nómbralo desde la otra página:
 `src="../examen-final-2021-I/helice.typ"`.
 
+[`graficas.typ`](../../assets/typst/graficas.typ) dibuja gráficas de funciones:
+`plano` fija la escala, `marco` dibuja los ejes y `traza` dibuja una curva.
+[`flujo.typ`](../../assets/typst/flujo.typ) dibuja diagramas de flujo.
+
 `mise exec -- typst compile --root . --format png ARCHIVO salida.png` dibuja una
 vista previa.
 
