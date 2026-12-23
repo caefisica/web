@@ -350,6 +350,11 @@ t &= \gamma \left( t' + \frac{V x'}{c^2} \right).
 \end{aligned}} \tag{30}
 $$
 
+Es la única transformación lineal que conserva el intervalo (25) sin invertir
+los ejes. Lo prueba esta
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/AnalyticalMechanics/LorentzTransformation.lean),
+revisada por computadora.
+
 Comprueba que respeta la ley de la que partimos. Si en $K'$ una señal cumple
 $x' = ct'$, entonces $x = \gamma (c + V) t'$ y $t = \gamma (1 + V/c) t'$, y
 
@@ -428,7 +433,9 @@ $$
 $$
 
 Para $v_z$ vale lo mismo. Prueba (37) con $v_x' = c$: el resultado es $v_x = c$,
-sin importar $V$. Y si $v_x' = V = c/2$, la suma no es $c$, sino $4c/5$.
+sin importar $V$. Y si $v_x' = V = c/2$, la suma no es $c$, sino $4c/5$. Dos
+velocidades menores que $c$ siempre suman menos que $c$, y eso también está en
+la demostración en Lean.
 
 La rapidez hace todo esto más sencillo. La ecuación (37) es la fórmula de la
 tangente hiperbólica de una suma. Las velocidades no se suman, pero **las
