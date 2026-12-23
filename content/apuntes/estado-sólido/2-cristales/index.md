@@ -124,7 +124,7 @@ $$
 $$
 
 Puedes leer la
-[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/EstadoSolido/Cristales.lean),
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/SolidState/ReciprocalLattice.lean),
 revisada por computadora.
 
 La recíproca de una red cúbica simple de lado $a$ es otra cúbica simple, de lado
@@ -265,7 +265,8 @@ $$
 
 Los vectores que cumplen (6) están en el plano que corta a $\mathbf{G}$ por la
 mitad. Es decir, una onda se difracta cuando su $\mathbf{k}$ está en el borde de
-una zona de Brillouin.
+una zona de Brillouin. La ecuación (6) tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/SolidState/Diffraction.lean).
 
 ### La esfera de Ewald
 

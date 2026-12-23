@@ -50,7 +50,9 @@ $$
 La función $u_{n\mathbf{k}}(\mathbf{r}) = \sum_{\mathbf{G}}C_{\mathbf{k} -
 \mathbf{G}}\,e^{-i\mathbf{G}\cdot\mathbf{r}}$ se repite con la red. Este es el
 **teorema de Bloch**: los estados son ondas planas moduladas con el periodo del
-cristal. La probabilidad $|\psi|^2 = |u|^2$ es la misma en todas las celdas.
+cristal. La probabilidad $|\psi|^2 = |u|^2$ es la misma en todas las celdas. El
+teorema en una dimensión tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/SolidState/BlochTheorem.lean).
 
 El número $n$ distingue las soluciones con un mismo $\mathbf{k}$. Para cada $n$,
 la energía $E_n(\mathbf{k})$ es una función continua que se llama **banda**. Los
@@ -185,7 +187,7 @@ salen tres resultados:
   \hbar^2/(2Ba^2)$.
 
 La versión en una dimensión de la ecuación (7) tiene una
-[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/EstadoSolido/Bandas.lean),
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/SolidState/TightBindingChain.lean),
 revisada por computadora: las ondas de Bloch son estados propios y la banda mide
 $4B$.
 

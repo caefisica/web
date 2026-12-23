@@ -444,7 +444,7 @@ compara con la suma completa: $R_0 = 1.09\,\sigma$ y $-8.61\,\varepsilon$.
 Cada átomo tiene la mitad de 12 enlaces, así que $U = 6\,u(R)$. El mínimo es el
 de un solo par, $R_0 = 2^{1/6}\sigma = 1.12\,\sigma$, con $U = -6\,\varepsilon$.
 Ese mínimo es el único, y tiene una
-[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/EstadoSolido/Enlace.lean),
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/SolidState/LennardJones.lean),
 revisada por computadora.
 
 Los átomos lejanos se atraen. Aportan el 30 % de la energía y acercan los
