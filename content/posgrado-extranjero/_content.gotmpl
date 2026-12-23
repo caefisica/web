@@ -1,0 +1,19 @@
+{{- /*
+One page per institution in data/abroad.yaml: its groups by area, how to apply and its funding. docs/en/posgrado-extranjero.md says when an institution enters. An area id that `areas` does not name fails the build, since no view would list it.
+*/ -}}
+{{- $data := hugo.Data.abroad -}}
+{{- range $i := $data.institutions -}}
+	{{- range $area, $_ := $i.groups -}}
+		{{- if not (where $data.areas "id" $area) }}{{ errorf "data/abroad.yaml: %s has the unknown area %q" $i.id $area }}{{ end -}}
+	{{- end -}}
+	{{- $params := dict "abroad" $i.id -}}
+	{{- with $i.place }}{{ $params = merge $params (dict "organization" .) }}{{ end -}}
+	{{- $.AddPage (dict
+		"path" $i.id
+		"title" $i.name
+		"description" (printf "Qué investiga y cómo postular a un posgrado: %s, en %s." $i.name $i.city)
+		"params" $params
+		"dates" (dict "lastmod" (time.AsTime $i.checked))
+		"content" (dict "mediaType" "text/markdown" "value" "")
+	) -}}
+{{- end -}}

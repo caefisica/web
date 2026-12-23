@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - "content/**"
+      - data/abroad.yaml
       - lychee.toml
   schedule:
     - cron: "0 0 * * 1"

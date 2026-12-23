@@ -1,0 +1,921 @@
+# Research groups abroad and how to do a postgraduate degree in each place, for
+# content/posgrado-extranjero. Every fact comes from the page it links; the
+# rules for adding a place are in docs/en/posgrado-extranjero.md.
+#
+# `groups` maps an area id to its groups, each with its own page. `place` is the
+# id of the institution in physicists.json, when it has one.
+areas:
+  - id: particulas
+    name: Partículas y campos
+  - id: astrofisica
+    name: Astrofísica, cosmología y gravitación
+  - id: nuclear
+    name: Física nuclear
+  - id: materia
+    name: Materia condensada y materiales
+  - id: cuantica
+    name: Óptica, átomos e información cuántica
+  - id: complejos
+    name: Física estadística y sistemas complejos
+  - id: biofisica
+    name: Biofísica
+  - id: medica
+    name: Física médica
+  - id: plasmas
+    name: Plasmas y fusión
+  - id: atmosfera
+    name: Atmósfera y Tierra
+  - id: matematica
+    name: Física matemática
+  - id: ensenanza
+    name: Enseñanza de la física
+
+institutions:
+  - id: if-usp
+    short: IF-USP
+    name: Instituto de Física de la USP
+    place: usp
+    city: São Paulo
+    country: BR
+    research: https://portal.if.usp.br/pesquisa/node/1951
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://portal.if.usp.br/pg/?q=node/1303
+        note:
+          Hay admisión cada semestre. El puntaje combina el EUF, el examen de
+          posgrado en física de Brasil, con tus notas y tu currículum. Pide
+          dedicación completa.
+    funding:
+      url: https://portal.if.usp.br/pg/?q=node/141
+      note:
+        La mayoría de los estudiantes tiene beca de FAPESP, CNPq, CAPES o CNEN.
+        Se reparten por concurso cada semestre.
+    groups:
+      particulas:
+        Partículas elementales: https://portal.if.usp.br/pg/node/342
+        Hadrones y física teórica (GRHAFITE): https://portal.if.usp.br/grhafite/
+      astrofisica:
+        Cosmología y gravitación: https://portal.if.usp.br/pg/node/325
+        Campos, gravitación y cosmología:
+          https://portal.if.usp.br/fge/pt-br/grupo-de-campos-gravita%C3%A7%C3%A3o-e-cosmologia
+      nuclear:
+        Física nuclear: https://portal.if.usp.br/pg/node/331
+        Reacciones nucleares y aplicaciones (GRENAC):
+          https://portal.if.usp.br/grenac/pt-br
+      materia:
+        Física de materiales: https://portal.if.usp.br/pg/node/330
+        Análisis de materiales con haces de iones (LAMFI):
+          https://portal.if.usp.br/lamfi/
+        Fluidos complejos (GFCx): https://portal.if.usp.br/gfcx/
+      cuantica:
+        Física atómica y molecular: https://portal.if.usp.br/pg/node/329
+        Óptica y computación cuánticas: https://portal.if.usp.br/pg/node/339
+        Física molecular y modelado: https://portal.if.usp.br/gfmm/
+        Manipulación coherente de átomos y luz (LMCAL):
+          https://portal.if.usp.br/lmcal/
+        Óptica y sistemas amorfos: https://portal.if.usp.br/optica/
+      complejos:
+        Física estadística: https://portal.if.usp.br/fge/pt-br/node/1632
+      biofisica:
+        Biofísica: https://portal.if.usp.br/fge/pt-br/grupo-de-biof%C3%ADsica
+      medica:
+        Biofísica y física médica: https://portal.if.usp.br/pg/node/323
+        Dosimetría de radiaciones: https://sites.usp.br/dosimetry/
+      plasmas:
+        Plasmas y fusión: https://portal.if.usp.br/pg/node/333
+      atmosfera:
+        Física de la atmósfera: https://portal.if.usp.br/pg/node/328
+      matematica:
+        Física matemática: https://portal.if.usp.br/pg/node/332
+
+  - id: ifsc-usp
+    short: IFSC-USP
+    name: Instituto de Física de São Carlos de la USP
+    place: ifsc-usp
+    city: São Carlos
+    country: BR
+    research: https://www2.ifsc.usp.br/portal-ifsc/grupos-de-pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado
+        url: https://www2.ifsc.usp.br/pos/processo-seletivo-2/
+        note: El proceso de selección se publica en esta página.
+    funding:
+      url: https://www2.ifsc.usp.br/pos/bolsas-e-auxilios-financeiros/
+      note:
+        La mayoría de los estudiantes tiene beca y se puede concursar por una
+        cada semestre.
+    groups:
+      astrofisica:
+        Astrofísica de partículas (APOEMA):
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-astrofisica-de-particulas/?rowid_grupo=1549
+      materia:
+        Espectroscopía de sólidos:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-espectroscopia-de-solidos/?rowid_grupo=29
+        Películas delgadas:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-filmes-finos/?rowid_grupo=1043
+        Nanomateriales y cerámicas avanzadas:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-crescimento-de-cristais-e-materiais-ceramicos/?rowid_grupo=23
+        Polímeros: https://www2.ifsc.usp.br/portal-ifsc/grupo-de-polimeros-prof-bernhard-gross/?rowid_grupo=20
+        Semiconductores: https://www2.ifsc.usp.br/portal-ifsc/grupo-de-semicondutores/?rowid_grupo=19
+        Resonancia magnética y magnetismo:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-ressonancia-magnetica-espectroscopia-e-magnetismo/?rowid_grupo=26
+        Física teórica (FCM):
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-fisica-teorica-fcm/?rowid_grupo=22
+      cuantica:
+        Información cuántica:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-informacao-quantica/?rowid_grupo=1548
+        Fotónica: https://www2.ifsc.usp.br/portal-ifsc/grupo-de-fotonica/?rowid_grupo=1435
+        Óptica: https://www2.ifsc.usp.br/portal-ifsc/grupo-de-optica/?rowid_grupo=21
+      complejos:
+        Inteligencia artificial y sistemas complejos:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-inteligencia-artificial-sistemas-complexos/?rowid_grupo=613
+      biofisica:
+        Biofísica y biología estructural:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-biofisica-biologia-estrutural-sergio-mascarenhas/?rowid_grupo=31
+        Biotecnología molecular:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-biotecnologia-molecular/?rowid_grupo=1543
+        Cristalografía: https://www2.ifsc.usp.br/portal-ifsc/grupo-de-cristalografia/?rowid_grupo=30
+        Nanomedicina: https://www2.ifsc.usp.br/portal-ifsc/grupo-de-nanomedicina-e-nanotoxicologia/?rowid_grupo=1546
+      matematica:
+        Métodos matemáticos:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-metodos-matematicos-gmm/?rowid_grupo=1545
+      ensenanza:
+        Enseñanza, historia y divulgación de las ciencias:
+          https://www2.ifsc.usp.br/portal-ifsc/grupo-de-ensino-historia-e-divulgacao-das-ciencias/?rowid_grupo=1577
+
+  - id: ifgw-unicamp
+    short: Unicamp
+    name: Instituto de Física Gleb Wataghin de la Unicamp
+    place: unicamp
+    city: Campinas
+    country: BR
+    research: https://portal.ifi.unicamp.br/pesquisa
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://portal.ifi.unicamp.br/pos-graduacao/admissao-e-matriculas
+        note:
+          Hay admisión cada semestre y se usa el EUF, el examen de posgrado en
+          física de Brasil.
+    funding:
+      url: https://portal.ifi.unicamp.br/pos-graduacao/oportunidades-de-bolsas-no-ifgw-pos
+      note:
+        Quien ingresa puede recibir una beca, que en el doctorado dura 48 meses.
+    groups:
+      particulas:
+        Física hadrónica:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-fisica-hadronica-gfh
+        Leptones: https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-leptons-gl
+      astrofisica:
+        Física y astrofísica de neutrinos:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-estudo-de-fisica-e-astrofisica-de-neutrinos-gefan
+        Gravitación y cosmología:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-gravitacao-e-cosmologia-ggc
+        Rayos cósmicos:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-raios-cosmicos-grc
+      materia:
+        Física de superficies:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/laboratorio-de-fisica-de-superficies-gfs
+        Investigación fotovoltaica:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/laboratorio-de-pesquisas-fotovoltaicas-lpf
+        Materiales y bajas temperaturas:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfmc-departamento-de-fisica-da-materia-condensada/laboratorio-de-materiais-e-baixas-temperaturas-lmbt
+        Metales y aleaciones:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-metais-e-ligas-gml
+        Nanoestructuras e interfaces:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/laboratorio-de-nanoestruturas-e-interfaces-lni
+        Propiedades ópticas y magnéticas de los sólidos:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-propriedades-opticas-e-magneticas-dos-solidos-gpoms
+        Sistemas de muchos cuerpos:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfmc-departamento-de-fisica-da-materia-condensada/grupo-de-fisica-dos-sistemas-de-muitos-corpos-gfsmc
+      cuantica:
+        Fenómenos ultrarrápidos y comunicaciones ópticas:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-fenomenos-ultrarrapidos-e-comunicacoes-opticas-gfurco
+        Física atómica y molecular:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-fisica-atomica-e-molecular-gfam
+        Láseres y aplicaciones:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-lasers-e-aplicacoes-gla
+        Óptica cuántica:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-optica-quantica-goq
+      complejos:
+        Física estadística de fluidos complejos:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/grupo-de-fisica-estatistica-de-fluidos-complexos-gfefc
+        Sistemas dinámicos:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfmc-departamento-de-fisica-da-materia-condensada/grupo-de-sistemas-dinamicos-gsd
+      biofisica:
+        Biofotónica: https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-biofotonica-gb
+        Nano y biosistemas:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/laboratorio-de-nano-e-biossistemas-lnb
+      medica:
+        Física radiológica médica:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/grupo-de-fisica-radiologica-medica-gfrmd
+        Neurofísica: https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-neurofisica-gnf
+      plasmas:
+        Plasmas y fusión termonuclear:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/deq-departamento-de-eletronica-quantica/grupo-de-fisica-de-plasmas-e-fusao-termonuclear-controlada-gfpftc
+      atmosfera:
+        Cronología: https://portal.ifi.unicamp.br/a-instituicao/departamentos/drcc-departamento-de-raios-cosmicos-e-cronologia/grupo-de-cronologia-gc
+      ensenanza:
+        Enseñanza y evaluación:
+          https://portal.ifi.unicamp.br/a-instituicao/departamentos/dfa-departamento-de-fisica-aplicada/grupo-de-ensino-e-avaliacao-gea
+
+  - id: ufrj
+    short: UFRJ
+    name: Instituto de Física de la UFRJ
+    place: ufrj
+    city: Río de Janeiro
+    country: BR
+    research: https://www.if.ufrj.br/pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://pos.if.ufrj.br/pt/
+        note:
+          Se ingresa por convocatoria. El edital de cada semestre se publica en
+          esta página, en portugués y en inglés.
+    groups:
+      particulas:
+        Física nuclear, partículas y campos:
+          https://www.if.ufrj.br/pesquisa/nuclear-particulas-e-campos/
+      astrofisica:
+        Astrofísica, astropartículas, cosmología y gravitación:
+          https://www.if.ufrj.br/pesquisa/astrofisica-astroparticulas-cosmologia-e-gravitacao/
+      nuclear:
+        Física nuclear, partículas y campos:
+          https://www.if.ufrj.br/pesquisa/nuclear-particulas-e-campos/
+      materia:
+        Materia condensada: https://www.if.ufrj.br/pesquisa/materia-condensada/
+      cuantica:
+        Átomos, moléculas, óptica e información cuántica:
+          https://www.if.ufrj.br/pesquisa/atomos-moleculas-otica-e-informacao-quantica/
+      ensenanza:
+        Enseñanza e historia de la física:
+          https://www.if.ufrj.br/pesquisa/ensino-e-historia-da-fisica/
+
+  - id: ufsc
+    short: UFSC
+    name: Programa de Posgrado en Física de la UFSC
+    place: ufsc
+    city: Florianópolis
+    country: BR
+    research: https://ppgfsc.posgrad.ufsc.br/pt/pesquisa/grupos-de-pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://ppgfsc.posgrad.ufsc.br/pt/
+        note:
+          Se ingresa por convocatoria cada semestre, con el EUF, el examen de
+          posgrado en física de Brasil. Puedes postular al doctorado sin tener
+          maestría. El programa debe reconocer los títulos extranjeros.
+    groups:
+      particulas:
+        Física matemática y teoría de campos:
+          http://pgfsc.paginas.ufsc.br/areas-de-concentracao/fisica-matematica-e-teoria-de-campos/
+      astrofisica:
+        Astrofísica: http://pgfsc.paginas.ufsc.br/areas-de-concentracao/astrofisica/
+      nuclear:
+        Física nuclear y de hadrones:
+          http://pgfsc.paginas.ufsc.br/areas-de-concentracao/fisica-nuclear-e-de-hadrons/
+      materia:
+        Materia condensada:
+          http://pgfsc.paginas.ufsc.br/areas-de-concentracao/fisica-da-materia-condensada/
+      cuantica:
+        Física atómica y molecular:
+          http://pgfsc.paginas.ufsc.br/areas-de-concentracao/fisica-atomica-e-molecular/
+      matematica:
+        Física matemática y teoría de campos:
+          http://pgfsc.paginas.ufsc.br/areas-de-concentracao/fisica-matematica-e-teoria-de-campos/
+
+  - id: ift-unesp
+    short: IFT-UNESP
+    name: Instituto de Física Teórica de la UNESP
+    place: unesp
+    city: São Paulo
+    country: BR
+    research: https://www.ictp-saifr.org/ift-unesp-research-groups/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://www.ift.unesp.br/#!/pesquisa/ingresso/
+        note:
+          Las postulaciones para el primer semestre de 2027 se recibieron del 14
+          de setiembre al 23 de noviembre de 2026. Para el doctorado necesitas
+          un asesor antes de postular; para la maestría se recomienda.
+    groups:
+      particulas:
+        ? "Campos y cuerdas, fenomenología de partículas y altas energías
+          experimental"
+        : https://www.ictp-saifr.org/ift-unesp-research-groups/
+      astrofisica:
+        Gravitación y cosmología:
+          https://www.ictp-saifr.org/ift-unesp-research-groups/
+      nuclear:
+        Física nuclear, hadrónica y de pocos cuerpos:
+          https://www.ictp-saifr.org/ift-unesp-research-groups/
+      materia:
+        Materia condensada:
+          https://www.ictp-saifr.org/ift-unesp-research-groups/
+      cuantica:
+        Física atómica, molecular y óptica:
+          https://www.ictp-saifr.org/ift-unesp-research-groups/
+      complejos:
+        Física no lineal y estadística:
+          https://www.ictp-saifr.org/ift-unesp-research-groups/
+
+  - id: balseiro
+    short: Balseiro
+    name: Instituto Balseiro
+    place: balseiro
+    city: Bariloche
+    country: AR
+    research: https://www.ib.edu.ar/investigacion/fisica/
+    checked: 2026-12-23
+    study:
+      - name: Maestrías
+        url: https://www.ib.edu.ar/academicas/maestrias/ingreso-maestrias/
+        note: Se postula con un formulario y un texto de una página.
+      - name: Doctorado en Física
+        url: https://www.ib.edu.ar/academicas/doctorados/fisica/
+        note:
+          Dura de 2 a 6 años. Primero busca un director, con quien acuerdas el
+          plan y el financiamiento.
+    funding:
+      url: https://www.ib.edu.ar/academicas/doctorados/fisica/
+      note: Los doctorandos suelen tener beca.
+    groups:
+      particulas:
+        Partículas y campos:
+          https://www.ib.edu.ar/investigacion/particulas-y-campos/
+      materia:
+        Magnetismo y materiales magnéticos:
+          https://www.ib.edu.ar/investigacion/fisica/magnetismo-y-materiales-magneticos/
+        Sólidos cuánticos y sistemas desordenados:
+          https://www.ib.edu.ar/investigacion/teoria-de-solidos-cuanticos-y-sistemas-desordenados/
+      complejos:
+        Física estadística e interdisciplinaria:
+          https://www.ib.edu.ar/investigacion/fisica/fisica-estadistica-e-interdisciplinaria/
+      medica:
+        Física y biología aplicadas a la salud:
+          https://www.ib.edu.ar/investigacion/fisica-y-biologia-aplicada-a-la-salud/
+
+  - id: puc-chile
+    short: UC de Chile
+    name: Instituto de Física de la UC
+    place: puc-chile
+    city: Santiago
+    country: CL
+    research: https://fisica.uc.cl/investigacion/areas-de-investigacion/
+    checked: 2026-12-23
+    study:
+      - name: Doctorado en Física
+        url: https://fisica.uc.cl/carreras-y-programas/programas-de-postgrado/doctorado-en-fisica/
+        note:
+          Pide una carta de motivación. El GRE de Física es opcional, pero muy
+          recomendado, y te devuelven su costo si te aceptan.
+    funding:
+      url: https://admision.uc.cl/postgrado/financiamiento-postgrado/
+      note:
+        Hay becas internas y externas. El programa anima a postular también a la
+        beca de doctorado nacional de ANID.
+    groups:
+      particulas:
+        Altas energías:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-de-altas-energias/
+      astrofisica:
+        Instituto de Astrofísica: https://astro.uc.cl/
+      materia:
+        Materia condensada experimental:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-de-materia-condensada-experimental/
+        Materia condensada teórica:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-de-materia-condensada-teorica/
+      cuantica:
+        Óptica cuántica:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/optica-cuantica/
+      medica:
+        Física médica:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-medica/
+      plasmas:
+        Física de plasmas:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-de-plasmas/
+      matematica:
+        Física matemática:
+          https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-matematica/
+
+  - id: if-unam
+    short: UNAM
+    name: Instituto de Física de la UNAM
+    place: unam
+    city: Ciudad de México
+    country: MX
+    research: https://www.fisica.unam.mx/investigacion/departamentos.php?lang=es
+    checked: 2026-12-23
+    study:
+      - name: Maestría en Ciencias (Física)
+        url: https://www.posgrado.fisica.unam.mx/maestria_en_fisica.php
+        note:
+          Hay una convocatoria por semestre, para entrar en agosto o en enero.
+          Pide leer en inglés y rendir un examen; los exámenes de años
+          anteriores están publicados.
+    funding:
+      url: https://www.posgrado.unam.mx/becas-y-apoyos/becas-secihti//
+      note: La UNAM explica aquí las becas de la SECIHTI.
+    groups:
+      particulas:
+        Física teórica:
+          https://www.fisica.unam.mx/investigacion/departamentos/fisica_teorica/?lang=es
+      nuclear:
+        Física nuclear y aplicaciones de la radiación:
+          https://www.fisica.unam.mx/investigacion/departamentos/fisica_nuclear/?lang=es
+      materia:
+        Estado sólido:
+          https://www.fisica.unam.mx/investigacion/departamentos/estado_solido/?lang=es
+        Física química:
+          https://www.fisica.unam.mx/investigacion/departamentos/fisica_quimica/?lang=es
+        Materia condensada:
+          https://www.fisica.unam.mx/investigacion/departamentos/materia_condensada/?lang=es
+      cuantica:
+        Física cuántica y fotónica:
+          https://www.fisica.unam.mx/investigacion/departamentos/fisica_cuantica_y_fotonica?lang=es
+      complejos:
+        Sistemas complejos:
+          https://www.fisica.unam.mx/investigacion/departamentos/sistemas_complejos/?lang=es
+
+  - id: cinvestav
+    short: Cinvestav
+    name: Departamento de Física del Cinvestav
+    place: cinvestav
+    city: Ciudad de México
+    country: MX
+    research: https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion
+    checked: 2026-12-23
+    study:
+      - name: Maestría en Física
+        url: https://www.cinvestav.mx/zacatenco/fisica/academia/posgrados/maestria-fisica
+        note:
+          Se entra por los cursos propedéuticos de primavera y verano, tras un
+          examen de selección. Tienes dos intentos como máximo.
+      - name: Doctorado en Física
+        url: https://www.cinvestav.mx/zacatenco/fisica/academia/posgrados/doctorado-tradicional-fisica
+        note: Se entra con un examen de admisión.
+    groups:
+      particulas:
+        Altas energías:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/altas-energ237as
+      astrofisica:
+        Geometría y gravitación:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/geometr237a-y-gravitaci243n
+        Gravitación y física matemática:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/gravitaci243n-y-f237sica-matem225tica
+      materia:
+        Estado sólido:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/f237sica-del-estado-s243lido
+        Nanoestructuras semiconductoras:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/nanoestructuras-semiconductoras
+      complejos:
+        Física estadística y materia condensada suave:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/f237sica-estad237stica-y-materia-condensada-suave
+      matematica:
+        Gravitación y física matemática:
+          https://www.cinvestav.mx/zacatenco/fisica/investigacion/lineas-de-investigacion/gravitaci243n-y-f237sica-matem225tica
+
+  - id: uprm
+    short: Mayagüez
+    name: Departamento de Física del Recinto de Mayagüez
+    place: uprm
+    city: Mayagüez
+    country: PR
+    research: https://www.uprm.edu/physics/research/
+    checked: 2026-12-23
+    study:
+      - name: Maestría en Física
+        url: https://www.uprm.edu/physics/graduate/
+        note:
+          Es el único posgrado del departamento. Termina con una tesis y un
+          examen oral.
+    groups:
+      particulas:
+        Partículas elementales: https://www.uprm.edu/physics/research/
+      astrofisica:
+        Astronomía: https://www.uprm.edu/physics/research/
+      materia:
+        Materia condensada y materiales: https://www.uprm.edu/physics/research/
+      cuantica:
+        Óptica: https://www.uprm.edu/physics/research/
+      atmosfera:
+        Física de la atmósfera: https://www.uprm.edu/physics/research/
+      ensenanza:
+        Enseñanza de la física: https://www.uprm.edu/physics/research/
+
+  - id: mcgill
+    short: McGill
+    name: Departamento de Física de McGill
+    place: mcgill
+    city: Montreal
+    country: CA
+    research: https://www.physics.mcgill.ca/research/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://www.physics.mcgill.ca/grads/application.html
+        note:
+          Se postula hasta el 15 de diciembre, con prueba de inglés. Solo te
+          admiten si un profesor acepta asesorarte y financiarte.
+    funding:
+      url: https://www.physics.mcgill.ca/grads/finance.html
+      note:
+        En 2026-27 el estipendio sin beca externa es de 27 061 dólares
+        canadienses al año. Hay ayuda para la matrícula de los extranjeros.
+    groups:
+      particulas:
+        Altas energías experimental:
+          https://www.physics.mcgill.ca/research/xhep.html
+        Altas energías teórica: https://www.physics.mcgill.ca/research/thep.html
+      astrofisica:
+        Astrofísica: https://www.physics.mcgill.ca/research/astro.html
+        Astrofísica de partículas:
+          https://www.physics.mcgill.ca/research/pastro.html
+      nuclear:
+        Física nuclear: https://www.physics.mcgill.ca/research/nuc.html
+      materia:
+        Materia condensada: https://www.physics.mcgill.ca/research/cmp.html
+      complejos:
+        Física no lineal: https://www.physics.mcgill.ca/research/nonlinear.html
+      biofisica:
+        Biofísica: https://www.physics.mcgill.ca/research/bio.html
+      medica:
+        Física médica: https://www.physics.mcgill.ca/research/medphys.html
+      atmosfera:
+        Física no lineal y de la atmósfera:
+          https://www.physics.mcgill.ca/research/nonlinear.html
+
+  - id: toronto
+    short: Toronto
+    name: Departamento de Física de la Universidad de Toronto
+    city: Toronto
+    country: CA
+    research: https://www.physics.utoronto.ca/research/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://www.physics.utoronto.ca/graduate/prospective-students/graduate-admissions-department-physics/
+        note:
+          La postulación abre el 16 de setiembre y cierra el 11 de diciembre.
+    funding:
+      url: https://www.physics.utoronto.ca/graduate/current-students/financial-support-and-scholarships/
+      note:
+        Todos los estudiantes que avanzan bien reciben un estipendio,
+        garantizado por cinco años. También pueden trabajar como asistentes de
+        enseñanza.
+    groups:
+      particulas:
+        Altas energías teórica:
+          https://www.physics.utoronto.ca/research/theoretical-high-energy-physics/
+        Partículas experimental:
+          https://www.physics.utoronto.ca/research/experimental-particle-physics/
+      materia:
+        Materia condensada cuántica:
+          https://www.physics.utoronto.ca/research/quantum-condensed-matter-physics/
+      cuantica:
+        Óptica cuántica:
+          https://www.physics.utoronto.ca/research/quantum-optics/
+      biofisica:
+        Biofísica: https://www.physics.utoronto.ca/research/biological-physics/
+      atmosfera:
+        "Tierra, atmósfera y planetas":
+          https://www.physics.utoronto.ca/research/eapp/
+      ensenanza:
+        Enseñanza de la física:
+          https://www.physics.utoronto.ca/research/physics-education/
+
+  - id: perimeter
+    short: Perimeter
+    name: Perimeter Institute
+    place: perimeter
+    city: Waterloo
+    country: CA
+    research: https://perimeterinstitute.ca/research/research-areas/
+    checked: 2026-12-23
+    study:
+      - name: Perimeter Scholars International (PSI)
+        url: https://perimeterinstitute.ca/training/masters-program/psi-how-apply
+        note:
+          Es una maestría de un año en física teórica. El título lo da la
+          Universidad de Waterloo.
+    funding:
+      url: https://perimeterinstitute.ca/training/masters-program/psi-financial-support
+      note:
+        La beca completa cubre la matrícula y los gastos de vida. Se evalúa
+        junto con la admisión.
+    groups:
+      particulas:
+        Campos cuánticos y cuerdas:
+          https://perimeterinstitute.ca/research/research-areas/quantum-fields-and-strings
+        Física de partículas:
+          https://perimeterinstitute.ca/research/research-areas/particle-physics
+      astrofisica:
+        Cosmología: https://perimeterinstitute.ca/research/research-areas/cosmology
+        Gravedad cuántica:
+          https://perimeterinstitute.ca/research/research-areas/quantum-gravity
+        Gravedad fuerte:
+          https://perimeterinstitute.ca/research/research-areas/strong-gravity
+      materia:
+        Materia cuántica:
+          https://perimeterinstitute.ca/research/research-areas/quantum-matter
+      cuantica:
+        Fundamentos cuánticos:
+          https://perimeterinstitute.ca/research/research-areas/quantum-foundations
+        Información cuántica:
+          https://perimeterinstitute.ca/research/research-areas/quantum-information
+      matematica:
+        Física matemática:
+          https://perimeterinstitute.ca/research/research-areas/mathematical-physics
+
+  - id: uw
+    short: Washington
+    name: Departamento de Física de la Universidad de Washington
+    place: uw
+    city: Seattle
+    country: US
+    research: https://phys.washington.edu/research
+    checked: 2026-12-23
+    study:
+      - name: Doctorado en Física
+        url: https://phys.washington.edu/phd-program
+        note:
+          Se postula una vez al año, hasta mediados de diciembre, para empezar
+          en otoño. El GRE de Física es opcional, se pide prueba de inglés y el
+          departamento no exonera el pago de la postulación.
+    groups:
+      particulas:
+        Partículas y física nuclear experimental:
+          https://phys.washington.edu/fields/nuclear-particle-experiment
+        Teoría de partículas: https://phys.washington.edu/fields/particle-theory
+      astrofisica:
+        Astrofísica, cosmología y gravitación:
+          https://phys.washington.edu/fields/astrophysics-cosmology-gravitation
+      nuclear:
+        Partículas y física nuclear experimental:
+          https://phys.washington.edu/fields/nuclear-particle-experiment
+        Teoría nuclear: https://phys.washington.edu/fields/nuclear-theory
+      materia:
+        Materia condensada: https://phys.washington.edu/fields/condensed-matter
+      cuantica:
+        Física atómica: https://phys.washington.edu/fields/atomic-physics
+        Información cuántica:
+          https://phys.washington.edu/fields/quantum-information
+      biofisica:
+        Biofísica: https://phys.washington.edu/fields/biological-physics
+      ensenanza:
+        Enseñanza de la física:
+          https://phys.washington.edu/fields/physics-education
+
+  - id: bonn
+    short: Bonn
+    name: Física y Astronomía en la Universidad de Bonn
+    place: bonn
+    city: Bonn
+    country: DE
+    research: https://www.physik-astro.uni-bonn.de/en/research/
+    checked: 2026-12-23
+    study:
+      - name: Escuela de posgrado de física y astronomía (BCGS)
+        url: https://www.gradschool.physics.uni-bonn.de/applying
+        note: Pide inglés B2. Según tu país, también el certificado APS.
+    funding:
+      url: https://www.gradschool.physics.uni-bonn.de/applying/applying-for-a-scholarship
+      note:
+        Hay unas 20 becas completas de maestría, que cubren los gastos de vida y
+        también se dan a estudiantes de fuera de la Unión Europea. Se postula
+        hasta el 1 de diciembre.
+    groups:
+      particulas:
+        Física de hadrones y partículas:
+          https://www.physik-astro.uni-bonn.de/en/research/hadron-and-particle-physics
+        Belle II: https://www.pi.uni-bonn.de/bernlochner/en
+        Experimentos del LHC y el ILC: https://www.pi.uni-bonn.de/desch
+        QCD en la red: https://lqcd.hiskp.uni-bonn.de/
+      astrofisica:
+        Astronomía y astrofísica:
+          https://www.physik-astro.uni-bonn.de/en/research/astronomy-astrophysics
+      materia:
+        Fotónica y materia condensada:
+          https://www.physik-astro.uni-bonn.de/en/research/photonics-condensed-matter
+      cuantica:
+        Física cuántica experimental: https://www.pi.uni-bonn.de/koehl/en
+        Óptica cuántica: https://www.qo.uni-bonn.de/de
+        Óptica cuántica no lineal: https://www.nqo.uni-bonn.de/
+
+  - id: ift-madrid
+    short: IFT Madrid
+    name: Instituto de Física Teórica UAM-CSIC
+    place: uam
+    city: Madrid
+    country: ES
+    research: https://www.ift.uam-csic.es/es/ift/lineas-de-investigacion/
+    checked: 2026-12-23
+    study:
+      - name: Máster en Física Teórica
+        url: https://projects.ift.uam-csic.es/master/
+        note: Dura un año, tiene dos especialidades y 35 plazas.
+      - name: Doctorado en Física Teórica
+        url: https://projects.ift.uam-csic.es/doctorado/
+        note: El instituto publica aparte sus plazas de doctorado con contrato.
+    funding:
+      url: https://www.ift.uam-csic.es/es/actividades/empleo/predoctorales/
+      note: Las plazas predoctorales abiertas se publican aquí.
+    groups:
+      particulas:
+        Modelo estándar, astropartículas y gravitación:
+          https://projects.ift.uam-csic.es/doctorado/standard-model-phenomenology-and-beyond-astroparticle-physics-and-gravitation/
+        Teoría de cuerdas y supergravedad:
+          https://projects.ift.uam-csic.es/doctorado/string-theory-and-supergravity/
+        Altas energías experimental:
+          https://projects.ift.uam-csic.es/doctorado/experimental-high-energy-physics/
+      astrofisica:
+        Modelo estándar, astropartículas y gravitación:
+          https://projects.ift.uam-csic.es/doctorado/standard-model-phenomenology-and-beyond-astroparticle-physics-and-gravitation/
+      nuclear:
+        Estructura nuclear, campos en la red y materia condensada:
+          https://projects.ift.uam-csic.es/doctorado/nuclear-structure-lattice-field-theories-and-condensed-matter/
+      materia:
+        Estructura nuclear, campos en la red y materia condensada:
+          https://projects.ift.uam-csic.es/doctorado/nuclear-structure-lattice-field-theories-and-condensed-matter/
+
+  - id: granada
+    short: Granada
+    name: Física en la Universidad de Granada
+    place: ugr
+    city: Granada
+    country: ES
+    research: https://famn.ugr.es/investigacion/grupos
+    checked: 2026-12-23
+    study:
+      - name: Máster en Física y Matemáticas (FisyMat)
+        url: https://masteres.ugr.es/fisymat/estudiantes/acceso-admision
+        note:
+          La preinscripción se hace en el sistema común de las universidades de
+          Andalucía.
+    funding:
+      url: https://masteres.ugr.es/fisymat/estudiantes/preinscripcion-matriculacion#title3
+      note: El máster reúne aquí la información sobre becas.
+    groups:
+      particulas:
+        Altas energías teórica: https://ftae.ugr.es
+      nuclear:
+        Física nuclear y hadrónica:
+          https://famn.ugr.es/investigacion/grupos/fisica-nuclear-hadronica
+        Física nuclear a energías intermedias:
+          https://investigacion.ugr.es/ugrinvestiga/static/Buscador/*/grupos/ficha/FQM225
+        Estructura atómica y nuclear:
+          https://investigacion.ugr.es/ugrinvestiga/static/Buscador/*/grupos/ficha/FQM220
+      materia:
+        Nanoestructuras y propiedades cuánticas:
+          https://investigacion.ugr.es/ugrinvestiga/static/Buscador/*/grupos/ficha/FQM381
+      cuantica:
+        Física atómica y molecular:
+          https://investigacion.ugr.es/ugrinvestiga/static/Buscador/*/grupos/ficha/FQM207
+      medica:
+        Física médica: https://famn.ugr.es/investigacion/grupos/fisica-medica
+
+  - id: ifisc
+    short: IFISC Mallorca
+    name: Instituto de Física Interdisciplinar y Sistemas Complejos
+    place: uib
+    city: Palma de Mallorca
+    country: ES
+    research: https://ifisc.uib-csic.es/es/research/
+    checked: 2026-12-23
+    study:
+      - name: Máster en Física de Sistemas Complejos
+        url: https://ifisc.uib-csic.es/en/master/
+        note: Dura un año y se dicta en inglés.
+    funding:
+      url: https://ifisc.uib-csic.es/es/master/fellowships-for-the-masters-degree/
+      note:
+        Hay pocas becas. Cubren la matrícula y dan 7000 euros a quien no reside
+        en Mallorca.
+    groups:
+      cuantica:
+        Fotónica y sistemas cuánticos:
+          https://ifisc.uib-csic.es/en/research/photonics-and-quantum-systems/
+      complejos:
+        Dinámica y fenómenos colectivos en sistemas sociales:
+          https://ifisc.uib-csic.es/es/research/dynamics-and-collective-phenomena-social-systems/
+        Sistemas complejos:
+          https://ifisc.uib-csic.es/es/research/complex-systems/
+      biofisica:
+        Vida y medio ambiente:
+          https://ifisc.uib-csic.es/en/research/life-and-environment/
+
+  - id: ictp
+    short: ICTP
+    name: Centro Internacional de Física Teórica Abdus Salam (ICTP)
+    place: ictp
+    city: Trieste
+    country: IT
+    research: https://www.ictp.it/
+    checked: 2026-12-23
+    study:
+      - name: Diploma de posgrado
+        url: https://www.ictp.it/opportunity/ictp-postgraduate-diploma-programme
+        note:
+          Dura un año, se dicta en inglés y prepara para un doctorado. No es una
+          maestría.
+    funding:
+      url: https://www.ictp.it/opportunity/ictp-postgraduate-diploma-programme
+      note:
+        No cobra matrícula. Da unas 10 becas por especialidad, con pasajes, a
+        postulantes de países en desarrollo.
+    groups:
+      particulas:
+        "Altas energías, cosmología y astropartículas":
+          https://www.ictp.it/hecap
+      astrofisica:
+        "Altas energías, cosmología y astropartículas":
+          https://www.ictp.it/hecap
+      materia:
+        Materia condensada y física estadística: https://www.ictp.it/cmsp
+      complejos:
+        Materia condensada y física estadística: https://www.ictp.it/cmsp
+      biofisica:
+        Ciencias cuantitativas de la vida: https://www.ictp.it/qls
+      atmosfera:
+        Física del sistema terrestre: https://www.ictp.it/esp
+
+  - id: amolf
+    short: AMOLF
+    name: AMOLF
+    city: Ámsterdam
+    country: NL
+    research: https://www.amolf.nl/research/research-groups/
+    checked: 2026-12-23
+    study:
+      - name: Doctorado
+        url: https://www.amolf.nl/careers/
+        note:
+          Las plazas de doctorado se publican como ofertas de trabajo y se
+          postula a cada una.
+    groups:
+      materia:
+        Celdas solares a nanoescala:
+          https://www.amolf.nl/research-groups/sustainable-energy-materials/nanoscale-solar-cells/
+        Celdas solares híbridas:
+          https://www.amolf.nl/research-groups/sustainable-energy-materials/hybrid-solar-cells/
+        Fotovoltaica 3D:
+          https://www.amolf.nl/research-groups/sustainable-energy-materials/3d-photovoltaics/
+        Metamateriales mecánicos:
+          https://www.amolf.nl/research-groups/information-in-matter/mechanical-metamaterials/
+        Materia que se autoorganiza:
+          https://www.amolf.nl/research-groups/autonomous-matter/self-organizing-matter/
+      cuantica:
+        Espectroscopía ultrarrápida:
+          https://www.amolf.nl/research-groups/autonomous-matter/ultrafast-spectroscopy/
+        Fotones que interactúan:
+          https://www.amolf.nl/research-groups/information-in-matter/interacting-photons/
+        Fuerzas fotónicas:
+          https://www.amolf.nl/research-groups/information-in-matter/photonic-forces/
+        Nanofotónica resonante:
+          https://www.amolf.nl/research-groups/information-in-matter/resonant-nanophotonics/
+      complejos:
+        Máquinas que aprenden:
+          https://www.amolf.nl/research-groups/autonomous-matter/learning-machines/
+      biofisica:
+        Biofísica: https://www.amolf.nl/research-groups/autonomous-matter/biophysics/
+        Redes bioquímicas:
+          https://www.amolf.nl/research-groups/information-in-matter/biochemical-networks/
+
+  - id: nikhef
+    short: Nikhef
+    name: Nikhef
+    city: Ámsterdam
+    country: NL
+    research: https://www.nikhef.nl/en/research/research-themes-nikhef/
+    checked: 2026-12-23
+    study:
+      - name: Doctorado
+        url: https://www.nikhef.nl/en/work-and-study/phd-programme/
+        note:
+          Pide una maestría en física. Las plazas abiertas están en su página de
+          empleos, jobs.nikhef.nl.
+    groups:
+      particulas:
+        Asimetría del electrón (eEDM):
+          https://www.nikhef.nl/en/research/research-themes/eedm-asymmetry-in-the-electron/
+        ATLAS: https://www.nikhef.nl/en/research/research-themes/atlas-known-and-unknown-particles/
+        Detectores: https://www.nikhef.nl/en/research/research-themes/detector-rd-faster-and-more-accurate-detectors/
+        LHCb: https://www.nikhef.nl/en/research/research-themes/lhcb-matter-and-antimatter/
+        Teoría: https://www.nikhef.nl/en/research/research-themes/theory-a-better-standard-model/
+      astrofisica:
+        Materia oscura (XENON):
+          https://www.nikhef.nl/en/research/research-themes/dark-matter-the-invisible-universe/
+        Neutrinos (KM3NeT):
+          https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/
+        Ondas gravitacionales:
+          https://www.nikhef.nl/en/research/research-themes/learning-from-gravitational-waves/
+        Rayos cósmicos (Auger):
+          https://www.nikhef.nl/en/research/research-themes/auger-cosmic-particle-accelerators/
+      nuclear:
+        Plasma de quarks y gluones (ALICE):
+          https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/

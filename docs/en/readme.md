@@ -17,6 +17,8 @@
   its physicists and their physics publications.
 - [Research groups](grupos.md): the UNMSM and PUCP groups, their members,
   projects and publications.
+- [Postgraduate study abroad](posgrado-extranjero.md): the groups of
+  universities outside Peru, their admission and their funding.
 - [Journal](revista.md): the articles of the Revista de Investigación de Física
   since 1998, from Crossref and the sisbib archive.
 - [Theses](tesis.md): the Cybertesis copy, its views and how a name links to a
