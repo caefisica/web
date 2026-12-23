@@ -19,8 +19,9 @@ weight: 97
 
 Un bot escribió estas notas a partir de los temas que se repiten en los exámenes
 de [Física Nuclear I]({{< relref "/unmsm/pregrado/plan-2018/CFO803" >}}). Cada
-capítulo enlaza los problemas de examen de su tema, con solución. Para
-profundizar, usa los libros de la guía del curso.
+capítulo enlaza los problemas de examen de su tema, con solución, salvo el de
+estadística nuclear, que todavía no tiene. Para profundizar, usa los libros de
+la guía del curso.
 
 Las energías están en MeV y las distancias en femtómetros: $1\ \text{fm} =
 10^{-15}$ m. Dos productos ahorran muchas cuentas:
