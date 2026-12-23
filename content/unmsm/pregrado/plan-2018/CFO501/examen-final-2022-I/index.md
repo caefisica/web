@@ -97,7 +97,7 @@ dirección del eje del filtro.
 
 **Un tipo de luz.** El siguiente dibujo ¿qué tipo de luz representa? Explique.
 
-{{< img src="circulo.png" alt="Círculo centrado en el origen de dos ejes perpendiculares" >}}
+{{< svg src="circulo.typ" alt="Círculo centrado en el origen de dos ejes perpendiculares" >}}
 
 {{< details "Solución" >}}
 
@@ -113,7 +113,7 @@ tiene una flecha de giro, así que no se sabe si es derecha o izquierda.
 **Un patrón de franjas.** En la figura, tenemos un patrón de interferencia o
 difracción. Discuta y explique.
 
-{{< img src="franjas.png" alt="Franjas verticales claras y oscuras, de igual ancho y brillo" >}}
+{{< svg src="franjas.typ" alt="Franjas verticales claras y oscuras, de igual ancho y brillo" >}}
 
 {{< details "Solución" >}}
 
@@ -137,7 +137,7 @@ de difracción de dos fuentes puntuales (curvas sólidas) y los patrones
 resultantes (curvas punteadas) para varias separaciones angulares en cada caso.
 ¿Qué puede decir de las fuentes y de los patrones resultantes en cada caso?
 
-{{< img src="resolucion.png" alt="Tres casos: en a los dos picos están separados, en b se tocan y la suma tiene un pequeño valle, en c casi coinciden y la suma tiene un solo pico" >}}
+{{< svg src="resolucion.typ" alt="Tres casos: en a los dos picos están separados, en b se tocan y la suma tiene un pequeño valle, en c casi coinciden y la suma tiene un solo pico" >}}
 
 {{< details "Solución" >}}
 
@@ -158,7 +158,7 @@ abertura circular de diámetro $D$ es $\theta_{\min} = 1{,}22\,\lambda/D$.
 
 **Otro patrón.** Explique a qué corresponde la siguiente figura:
 
-{{< img src="bandas.png" alt="Banda central brillante y ancha, con bandas más angostas y tenues a ambos lados" >}}
+{{< svg src="bandas.typ" alt="Banda central brillante y ancha, con bandas más angostas y tenues a ambos lados" >}}
 
 {{< details "Solución" >}}
 
@@ -184,7 +184,7 @@ corresponde a una franja brillante del patrón. ¿Cuál debe ser la relación en
 las distancias de las fuentes a un punto $P$ sobre una de las líneas y la
 longitud de onda de la luz? Explique.
 
-{{< img src="hiperbolas.png" alt="Dos fuentes S1 y S2 en el eje vertical y una familia de curvas con los órdenes m de menos 3 a 3. P está sobre la curva de m igual a 2" >}}
+{{< svg src="hiperbolas.typ" alt="Dos fuentes S1 y S2 en el eje vertical y una familia de curvas con los órdenes m de menos 3 a 3. P está sobre la curva de m igual a 2" >}}
 
 {{< details "Solución" >}}
 

@@ -32,7 +32,7 @@ Pregunta opcional:
 - F. (5 puntos) Resuelva el problema exactamente y compare con los resultados de
   los incisos (C) y (E).
 
-{{< img src="potenciales.png" alt="Figura A: pozo infinito entre a y b. Figura B, tres casos: (1) V baja en línea recta de V₀ en a hasta 0 en R y sube en línea recta hasta V₀ en b; (2) parábola con V₀ en a y en b y 0 en R; (3) V baja en línea recta de V₀ en a hasta 0 en R y vale 0 entre R y b." >}}
+{{< svg src="potenciales.typ" alt="Figura A: pozo infinito entre a y b. Figura B, tres casos: (1) V baja en línea recta de V₀ en a hasta 0 en R y sube en línea recta hasta V₀ en b; (2) parábola con V₀ en a y en b y 0 en R; (3) V baja en línea recta de V₀ en a hasta 0 en R y vale 0 entre R y b." >}}
 
 **Nota:** a la frase «Si $R$ del segmento entre $a$ y $b$» le faltan palabras.
 En los dibujos $R$ está en el centro, y la solución lo toma como el punto medio.

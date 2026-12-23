@@ -132,7 +132,7 @@ $$
 L\frac{dI}{dt}+RI = E, \qquad I(0)=0
 $$
 
-{{< img src="circuito.png" alt="Circuito en serie con una fuente E, un interruptor SW, una inductancia L y una resistencia R" >}}
+{{< svg src="circuito.typ" alt="Circuito en serie con una fuente E, un interruptor SW, una inductancia L y una resistencia R" >}}
 
 Determine $I$ en $t = 1, 2, 3, 4$ y 5 segundos por el método de Euler hacia
 adelante con $h = 0{,}01$. Evalúe el error comparando con la solución exacta
@@ -229,7 +229,7 @@ print("caída", (len(tray) - 1) * h, tray[-1])
 np.savetxt("trayectoria.txt", tray)
 ```
 
-{{< img src="trayectoria.png" alt="Trayectoria del proyectil. Sube hasta 192 m y cae a 392 m, con una bajada más empinada que la subida" >}}
+{{< svg src="trayectoria.typ" alt="Trayectoria del proyectil. Sube hasta 192 m y cae a 392 m, con una bajada más empinada que la subida" >}}
 
 - Altura máxima: 191,6 m, en $t=4{,}70$ s y $x=262{,}4$ m.
 - Caída: $t=12{,}23$ s y $x=392{,}4$ m, con velocidad (8,3; −40,1) m/seg.

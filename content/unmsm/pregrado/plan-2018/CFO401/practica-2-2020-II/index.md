@@ -18,7 +18,7 @@ de radio $R$ y un plano conductor de longitud $L$ y espesor $d$. La esfera está
 cargada positivamente con una carga $Q$, y el plano tiene una carga $-Q$. Trazar
 como mínimo 6 superficies equipotenciales de este sistema de conductores.
 
-{{< img src="esfera-y-plano.png" alt="Esfera conductora de radio R con carga +Q a la izquierda y placa conductora vertical de longitud L y espesor d con carga -Q a la derecha" >}}
+{{< svg src="esfera-y-plano.typ" alt="Esfera conductora de radio R con carga +Q a la izquierda y placa conductora vertical de longitud L y espesor d con carga -Q a la derecha" >}}
 
 {{< details "Solución" >}}
 
@@ -37,7 +37,7 @@ Laplace con la esfera y una placa circular, vistas en un corte por el eje. Las
 curvas alrededor de la esfera tienen potencial positivo y las de la placa,
 negativo. La curva abierta del centro es la de potencial cero.
 
-{{< img src="equipotenciales.png" alt="Equipotenciales cerradas alrededor de la esfera y alrededor de la placa, con una curva abierta entre ambas" >}}
+{{< svg src="equipotenciales.typ" alt="Equipotenciales cerradas alrededor de la esfera y alrededor de la placa, con una curva abierta entre ambas" >}}
 
 {{< /details >}}
 
@@ -51,7 +51,7 @@ espaciadas uniformemente.
   manteniendo fijas las demás cargas, ¿es más estable la distribución anterior o
   esta nueva distribución?
 
-{{< img src="cuatro-cargas.png" alt="Cuatro cargas en línea, separadas una distancia d: q, -q, q y -q, numeradas del 1 al 4" >}}
+{{< svg src="cuatro-cargas.typ" alt="Cuatro cargas en línea, separadas una distancia d: q, -q, q y -q, numeradas del 1 al 4" >}}
 
 {{< details "Solución" >}}
 
@@ -83,7 +83,7 @@ uniforme $Ar^2$, donde $A$ es una constante y $r$ se mide desde el centro del
 disco hasta un punto en la superficie del disco. Encuentre (por integración
 directa) el potencial eléctrico en $P$.
 
-{{< img src="disco.png" alt="Disco de radio R con un anillo de radio r y ancho dr. El punto P está en el eje, a distancia x del centro" >}}
+{{< svg src="disco.typ" alt="Disco de radio R con un anillo de radio r y ancho dr. El punto P está en el eje, a distancia x del centro" >}}
 
 {{< details "Solución" >}}
 
@@ -118,7 +118,7 @@ C_3 = C_4 = 4$ µF. Calcular:
 - a) la carga neta almacenada sobre los condensadores.
 - b) la carga del capacitor 4.
 
-{{< img src="condensadores.png" alt="Batería V en serie con C1, con el grupo en paralelo C2, C3 y C4, y con el grupo en paralelo C5 y C6" >}}
+{{< svg src="condensadores.typ" alt="Batería V en serie con C1, con el grupo en paralelo C2, C3 y C4, y con el grupo en paralelo C5 y C6" >}}
 
 {{< details "Solución" >}}
 
@@ -155,14 +155,14 @@ para $\vec E$ en coordenadas cartesianas en los puntos:
 - b) $b$
 - c) $c$
 
-{{< img src="mapa.png" alt="Equipotenciales de 102 a 112 voltios sobre una cuadrícula de 1 mm. El potencial crece hacia arriba. El punto a está sobre la curva de 104 V, b sobre la de 106 V y c entre las de 106 y 108 V" >}}
+{{< svg src="../examen-final-2020-II/mapa.typ" alt="Equipotenciales de 102 a 112 voltios sobre una cuadrícula de 1 mm. El potencial crece hacia arriba. El punto a está sobre la curva de 104 V, b sobre la de 106 V y c entre las de 106 y 108 V" >}}
 
 {{< details "Solución" >}}
 
 **Líneas de campo.** Cortan a las equipotenciales en ángulo recto y van del
 potencial mayor al menor. Aquí bajan desde la curva de 112 V hacia la de 102 V.
 
-{{< img src="mapa-campo.png" alt="El mismo mapa con ocho líneas de campo que bajan y cortan las equipotenciales en ángulo recto" >}}
+{{< svg src="../examen-final-2020-II/mapa-campo.typ" alt="El mismo mapa con ocho líneas de campo que bajan y cortan las equipotenciales en ángulo recto" >}}
 
 **Valores.** En cada punto se usa $\vec E = -\vec\nabla V$. La magnitud es el
 cambio de potencial dividido entre la distancia medida en la perpendicular a las
@@ -198,7 +198,7 @@ del 10 %.
   como se muestra en la figura.
 - (b) Resolver el mismo problema para un cilindro sólido.
 
-{{< img src="cilindro.png" alt="Cilindro de radio R y longitud L. El punto está sobre el eje, a distancia x del extremo derecho" >}}
+{{< svg src="cilindro.typ" alt="Cilindro de radio R y longitud L. El punto está sobre el eje, a distancia x del extremo derecho" >}}
 
 {{< details "Solución" >}}
 

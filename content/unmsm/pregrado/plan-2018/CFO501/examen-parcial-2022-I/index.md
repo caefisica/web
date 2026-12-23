@@ -15,7 +15,7 @@ math: true
 **Láser de helio-neón** (4 puntos). Explique el proceso láser asociado al
 gráfico del anexo 1.
 
-{{< img src="laser-he-ne.png" alt="Niveles de energía del helio y del neón. Muestra el bombeo del helio, la transferencia por colisión al neón, la línea láser de 0,6328 micrómetros y el decaimiento espontáneo" >}}
+{{< svg src="laser-he-ne.typ" alt="Niveles de energía del helio y del neón. Muestra el bombeo del helio, la transferencia por colisión al neón, la línea láser de 0,6328 micrómetros y el decaimiento espontáneo" >}}
 
 {{< details "Solución" >}}
 

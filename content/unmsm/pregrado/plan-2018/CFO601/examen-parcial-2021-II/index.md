@@ -19,7 +19,7 @@ encuentran distribuidas cargas con densidades superficiales uniformes $+\sigma$
 (hemisferio superior) y $-\sigma$ (hemisferio inferior), como se muestra en la
 figura.
 
-{{< img src="hemisferios.png" alt="Esfera de radio a centrada en el origen, con densidad de carga +σ en el hemisferio superior y −σ en el inferior" >}}
+{{< svg src="hemisferios.typ" alt="Esfera de radio a centrada en el origen, con densidad de carga +σ en el hemisferio superior y −σ en el inferior" >}}
 
 1. Determinar el campo eléctrico sobre el eje de simetría (eje $z$).
 2. Determinar el potencial eléctrico sobre el eje de simetría (eje $z$).
@@ -166,7 +166,7 @@ cuartos de cilindro que se fijan a potenciales $V$, $0$, $-V$, $0$
 respectivamente, como se muestra en la figura. Calcular la distribución de
 potencial
 
-{{< img src="cilindro.png" alt="Sección del cilindro: potencial V en el primer cuadrante, 0 en el segundo, −V en el tercero y 0 en el cuarto; el ángulo θ se mide desde el eje x" >}}
+{{< svg src="cilindro.typ" alt="Sección del cilindro: potencial V en el primer cuadrante, 0 en el segundo, −V en el tercero y 0 en el cuarto; el ángulo θ se mide desde el eje x" >}}
 
 1. dentro del cilindro.
 2. fuera del cilindro.
@@ -274,7 +274,7 @@ Considere una carga puntual $q$, la cual es colocada en la bisectriz de dos
 conductores ideales planos que forman un ángulo de $45^\circ$ (ver figura). Si
 la carga está a una distancia $d$ de los conductores, encuentre:
 
-{{< img src="cuna.png" alt="Dos planos conductores conectados a tierra que forman un ángulo de 45 grados, con una carga en la bisectriz a la distancia d de cada plano" >}}
+{{< svg src="cuna.typ" alt="Dos planos conductores conectados a tierra que forman un ángulo de 45 grados, con una carga en la bisectriz a la distancia d de cada plano" >}}
 
 1. El potencial electrostático en el espacio entre los conductores.
 2. La fuerza sobre la carga puntual.

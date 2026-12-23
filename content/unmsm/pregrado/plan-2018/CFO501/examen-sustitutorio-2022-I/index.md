@@ -107,6 +107,6 @@ $$
 
 La resultante es $E = 7{,}99\operatorname{sen}(\omega t+4{,}44)$.
 
-{{< img src="fasores.png" alt="Los fasores E1, E2 y E3 puestos uno tras otro y la resultante E, que apunta hacia abajo y a la izquierda" >}}
+{{< svg src="fasores.typ" alt="Los fasores E1, E2 y E3 puestos uno tras otro y la resultante E, que apunta hacia abajo y a la izquierda" >}}
 
 {{< /details >}}

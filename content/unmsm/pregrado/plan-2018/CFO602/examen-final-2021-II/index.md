@@ -21,7 +21,7 @@ En el circuito RL siguiente, determine:
 3. ¿Qué conclusión se puede inferir a partir de $H(s)$ respecto del
    comportamiento del circuito en función de $s$ (frecuencia compleja)?
 
-{{< img src="circuito-lc.png" alt="La entrada pasa por una bobina de 470 µH y la salida se toma en un condensador de 1 µF conectado a tierra" >}}
+{{< svg src="circuito-lc.typ" alt="La entrada pasa por una bobina de 470 µH y la salida se toma en un condensador de 1 µF conectado a tierra" >}}
 
 El enunciado dice "circuito RL", pero la figura del examen muestra una bobina y
 un condensador.
@@ -72,7 +72,7 @@ En los circuitos (a) y (b) que se muestran, $V_s = 10$ V y $V_z = 5.1$ V.
 Calcule la corriente $i$ y el voltaje $V$ en ambos circuitos. Todos los diodos
 son de silicio con $V_u = 0.8$ V.
 
-{{< img src="diodos.png" alt="Circuito (a): fuente Vs, resistencia de 1 kΩ en paralelo con un diodo, otra resistencia de 1 kΩ con voltaje V y un diodo Zener. Circuito (b): fuente Vs, resistencia superior de 5 kΩ con voltaje V, dos diodos, y resistencias de 10 kΩ, 5 kΩ y 10 kΩ, por la última pasa i" >}}
+{{< svg src="diodos.typ" alt="Circuito (a): fuente Vs, resistencia de 1 kΩ en paralelo con un diodo, otra resistencia de 1 kΩ con voltaje V y un diodo Zener. Circuito (b): fuente Vs, resistencia superior de 5 kΩ con voltaje V, dos diodos, y resistencias de 10 kΩ, 5 kΩ y 10 kΩ, por la última pasa i" >}}
 
 {{< details "Solución" >}}
 
@@ -117,7 +117,7 @@ En el circuito que se muestra, determine el valor del voltaje $V_o$ en función
 de $V_1$ y $V_2$. Considere que todos los amplificadores operacionales son
 ideales.
 
-{{< img src="opamps.png" alt="Tres amplificadores operacionales. V2 entra por un divisor de 10 kΩ y 10 kΩ al primero. V1 y la salida del primero llegan por resistencias de 2.2 kΩ a la entrada inversora del segundo, con realimentación de 5.1 kΩ. El tercero es no inversor, con 4.7 kΩ y 10 kΩ" >}}
+{{< svg src="opamps.typ" alt="Tres amplificadores operacionales. V2 entra por un divisor de 10 kΩ y 10 kΩ al primero. V1 y la salida del primero llegan por resistencias de 2.2 kΩ a la entrada inversora del segundo, con realimentación de 5.1 kΩ. El tercero es no inversor, con 4.7 kΩ y 10 kΩ" >}}
 
 {{< details "Solución" >}}
 
@@ -165,7 +165,7 @@ nominal $G$ igual a 10.
 2. ¿Qué condición o condiciones deberían cumplirse para que la ganancia total
    sea máxima y cuánto valdría dicha ganancia?
 
-{{< img src="cascada.png" alt="Tres amplificadores iguales en cascada. Cada uno tiene una impedancia de entrada Zi a tierra, una ganancia G y una impedancia de salida Zo en serie" >}}
+{{< svg src="cascada.typ" alt="Tres amplificadores iguales en cascada. Cada uno tiene una impedancia de entrada Zi a tierra, una ganancia G y una impedancia de salida Zo en serie" >}}
 
 {{< details "Solución" >}}
 

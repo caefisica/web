@@ -270,7 +270,7 @@ relación con la ruta original a medida que sale del vidrio ($n_{\text{vidrio}} 
 1{,}4$). Encuentre la distancia $x$. El ángulo incidente es de $50^\circ$ y el
 vidrio tiene 10 cm de espesor.
 
-{{< img src="vidrio.png" alt="Rayo que entra a 50 grados en un vidrio de 10 cm de espesor. La distancia x se mide sobre la cara inferior, entre el punto de salida y la prolongación del rayo original" >}}
+{{< svg src="vidrio.typ" alt="Rayo que entra a 50 grados en un vidrio de 10 cm de espesor. La distancia x se mide sobre la cara inferior, entre el punto de salida y la prolongación del rayo original" >}}
 
 {{< details "Solución" >}}
 
@@ -297,7 +297,7 @@ destructiva en un punto de 3 m directamente en frente de uno de los altavoces?
 ¿Cuál es la longitud de onda que produce una diferencia de fase de $60^\circ$
 entre las ondas en el mismo punto?
 
-{{< img src="altavoces.png" alt="Dos altavoces conectados a una misma fuente sinusoidal, cada uno con su onda" >}}
+{{< svg src="altavoces.typ" alt="Dos altavoces conectados a una misma fuente sinusoidal, cada uno con su onda" >}}
 
 {{< details "Solución" >}}
 

@@ -159,7 +159,10 @@ the other page: `src="../examen-final-2021-I/helice.typ"`.
 
 [`graficas.typ`](../../assets/typst/graficas.typ) plots functions: `plano` sets
 the scale, `marco` draws the axes and `traza` draws a curve.
-[`flujo.typ`](../../assets/typst/flujo.typ) draws flowcharts.
+[`flujo.typ`](../../assets/typst/flujo.typ) draws flowcharts and
+[`circuitos.typ`](../../assets/typst/circuitos.typ) draws electric circuits:
+each part goes from one point to another with its wires. A figure imports these
+two files after `figura.typ`.
 
 `mise exec -- typst compile --root . --format png FILE out.png` draws a preview.
 

@@ -41,7 +41,7 @@ $$
 En $t = 0$, $\psi(x,0) = 5e^{-25x^2}$, un pulso gaussiano de altura 5 centrado
 en el origen. Cae a $5/e$ en $x = \pm0{,}2$ m.
 
-{{< img src="pulso.png" alt="Pulso gaussiano de altura 5 centrado en x igual a cero" >}}
+{{< svg src="pulso.typ" alt="Pulso gaussiano de altura 5 centrado en x igual a cero" >}}
 
 {{< /details >}}
 
@@ -132,7 +132,7 @@ distancia $L$ por encima de la base y sale del material formando un ángulo
 $\theta$. Determine una expresión para $\theta$ en función solo de $n$, $R$ y
 $L$.
 
-{{< img src="cuarto-de-circulo.png" alt="Rayo horizontal a la altura L que entra por la cara curva de un cuarto de círculo de radio R y sale por la cara vertical con un ángulo theta" >}}
+{{< svg src="cuarto-de-circulo.typ" alt="Rayo horizontal a la altura L que entra por la cara curva de un cuarto de círculo de radio R y sale por la cara vertical con un ángulo theta" >}}
 
 {{< details "Solución" >}}
 

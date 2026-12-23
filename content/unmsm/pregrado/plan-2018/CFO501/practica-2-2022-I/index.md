@@ -24,7 +24,7 @@ a) $\theta_1 = 20^\circ$, $\theta_2 = 40^\circ$, $\theta_3 = 60^\circ$
 
 b) $\theta_1 = 0^\circ$, $\theta_2 = 30^\circ$, $\theta_3 = 60^\circ$
 
-{{< img src="polarizadores.png" alt="Tres discos polarizadores en un eje común. El eje de transmisión de cada uno forma los ángulos theta 1, theta 2 y theta 3 con la vertical" >}}
+{{< svg src="polarizadores.typ" alt="Tres discos polarizadores en un eje común. El eje de transmisión de cada uno forma los ángulos theta 1, theta 2 y theta 3 con la vertical" >}}
 
 {{< details "Solución" >}}
 
@@ -101,7 +101,7 @@ b) Exprese esta diferencia de camino en términos de $\lambda$.
 
 c) ¿$P$ corresponde a un máximo, mínimo o posición intermedia?
 
-{{< img src="doble-rendija.png" alt="Dos rendijas separadas una distancia d y una pantalla a la distancia L. El punto P está a la altura y sobre el centro O" >}}
+{{< svg src="doble-rendija.typ" alt="Dos rendijas separadas una distancia d y una pantalla a la distancia L. El punto P está a la altura y sobre el centro O" >}}
 
 {{< details "Solución" >}}
 

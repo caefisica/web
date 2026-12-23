@@ -21,7 +21,7 @@ lugar, pero la esfera $q_1$ tiene la libertad de moverse sobre la superficie sin
 fricción. ¿Qué trayectoria tomará la esfera $q_1$ cuando se la libera y por qué
 sucede esto?
 
-{{< img src="esferas.png" alt="Triángulo isósceles con la carga positiva q1 arriba, la positiva q2 abajo a la izquierda y la negativa q3 abajo a la derecha. De q1 salen cinco trayectorias posibles, A, B, C, D y E" >}}
+{{< svg src="esferas.typ" alt="Triángulo isósceles con la carga positiva q1 arriba, la positiva q2 abajo a la izquierda y la negativa q3 abajo a la derecha. De q1 salen cinco trayectorias posibles, A, B, C, D y E" >}}
 
 {{< details "Solución" >}}
 
@@ -47,7 +47,7 @@ puntuales separadas por una pequeña distancia.
 - (a) Determine la razón $q_1/q_2$.
 - (b) ¿Cuáles son los signos de $q_1$ y $q_2$?
 
-{{< img src="lineas-de-campo.png" alt="Dieciocho líneas de campo salen de la carga q2, arriba. Seis de ellas terminan en la carga q1, abajo, y las otras doce se alejan" >}}
+{{< svg src="lineas-de-campo.typ" alt="Dieciocho líneas de campo salen de la carga q2, arriba. Seis de ellas terminan en la carga q1, abajo, y las otras doce se alejan" >}}
 
 {{< details "Solución" >}}
 
@@ -102,7 +102,7 @@ como se muestra en la figura. La carga por unidad de longitud a lo largo del
 semicírculo se describe por medio de $\lambda = \lambda_0\cos\theta+4$. Calcular
 la fuerza eléctrica ejercida sobre una carga $Q$ ubicada en el centro $O$.
 
-{{< img src="semicirculo.png" alt="Semicírculo de radio R sobre el eje x, con centro O, donde está la carga Q. El ángulo theta se mide desde el eje x positivo" >}}
+{{< svg src="semicirculo.typ" alt="Semicírculo de radio R sobre el eje x, con centro O, donde está la carga Q. El ángulo theta se mide desde el eje x positivo" >}}
 
 {{< details "Solución" >}}
 
@@ -143,7 +143,7 @@ casquete, este es descargado completamente y luego cargado con una densidad de
 carga $-4\sigma$. Aplicando el principio de superposición calcular el campo
 eléctrico en el centro de la esfera $O$.
 
-{{< img src="casquete.png" alt="Esfera de radio R con centro O. El casquete superior, alrededor del eje Z, se ve desde el centro con un ángulo de 60 grados" >}}
+{{< svg src="casquete.typ" alt="Esfera de radio R con centro O. El casquete superior, alrededor del eje Z, se ve desde el centro con un ángulo de 60 grados" >}}
 
 **Nota:** el enunciado no dice qué pasa después con el casquete. Aquí se supone
 que vuelve a su lugar con la nueva carga. Al final está también el campo sin el
@@ -187,7 +187,7 @@ $v_0 = 5{,}83\times10^{6}$ m/s y a un ángulo $\theta = 39°$, $E = 1870$ N/C
 a cualquiera de las placas? Si golpea a una placa, ¿a cuál de ellas golpeará y a
 qué distancia del extremo izquierdo?
 
-{{< img src="placas.png" alt="Dos placas horizontales de longitud L separadas una distancia d, con el campo E hacia arriba. El electrón sale del extremo izquierdo de la placa inferior con velocidad v0 y ángulo theta" >}}
+{{< svg src="placas.typ" alt="Dos placas horizontales de longitud L separadas una distancia d, con el campo E hacia arriba. El electrón sale del extremo izquierdo de la placa inferior con velocidad v0 y ángulo theta" >}}
 
 {{< details "Solución" >}}
 
@@ -241,7 +241,7 @@ figura, existen cuatro partículas con carga.
   la carga $q$.
 - (b) ¿Cuál es la fuerza eléctrica total ejercida sobre $q$?
 
-{{< img src="cuadrado.png" alt="Cuadrado de lado a con las cargas 2q arriba a la izquierda, q arriba a la derecha, 3q abajo a la izquierda y 4q abajo a la derecha" >}}
+{{< svg src="cuadrado.typ" alt="Cuadrado de lado a con las cargas 2q arriba a la izquierda, q arriba a la derecha, 3q abajo a la izquierda y 4q abajo a la derecha" >}}
 
 {{< details "Solución" >}}
 

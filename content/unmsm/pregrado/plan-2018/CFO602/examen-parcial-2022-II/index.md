@@ -17,7 +17,7 @@ Examen del 12 de noviembre de 2022. Duración: 1 hora y 30 minutos.
 En el circuito que se muestra en la figura, calcule el valor de la corriente
 $i$.
 
-{{< img src="circuito.png" alt="Circuito con una fuente de 10 V a la izquierda, una rama central con 1 kΩ, una fuente de 5 V y 2 kΩ, una rama derecha con 2 kΩ y 1 kΩ, y una resistencia de 3 kΩ entre ambas ramas por donde pasa i hacia la derecha" >}}
+{{< svg src="circuito.typ" alt="Circuito con una fuente de 10 V a la izquierda, una rama central con 1 kΩ, una fuente de 5 V y 2 kΩ, una rama derecha con 2 kΩ y 1 kΩ, y una resistencia de 3 kΩ entre ambas ramas por donde pasa i hacia la derecha" >}}
 
 {{< details "Solución" >}}
 
@@ -56,9 +56,9 @@ condensador:
 1. Las ecuaciones de la corriente $i(t)$.
 2. Los voltajes en la resistencia, $V_{R1}(t)$.
 
-{{< img src="circuito-cr.png" alt="Circuito CR: la entrada Vi pasa por un condensador C1 de 1 µF y la salida Vo se toma en una resistencia R1 de 2 kΩ conectada a tierra" >}}
+{{< svg src="../examen-parcial-2021-II/circuito-cr.typ" alt="Circuito CR: la entrada Vi pasa por un condensador C1 de 1 µF y la salida Vo se toma en una resistencia R1 de 2 kΩ conectada a tierra" >}}
 
-{{< img src="onda.png" alt="Onda rectangular de entrada entre +5 V y −5 V, con periodo de 40 µs" >}}
+{{< svg src="../examen-parcial-2021-II/onda.typ" alt="Onda rectangular de entrada entre +5 V y −5 V, con periodo de 40 µs" >}}
 
 {{< details "Solución" >}}
 
@@ -124,7 +124,7 @@ componentes y dibuje el diagrama fasorial. $V_s$ es una señal sinusoidal de $10
 kHz y $10$ V de amplitud. Además, $L = 1$ mH, $C = 0.47\ \mu\text{F}$ y $R = 47\
 \Omega$.
 
-{{< img src="rlc-serie.png" alt="Fuente Vs en serie con una resistencia R, una bobina L y un condensador C" >}}
+{{< svg src="rlc-serie.typ" alt="Fuente Vs en serie con una resistencia R, una bobina L y un condensador C" >}}
 
 {{< details "Solución" >}}
 
@@ -160,7 +160,7 @@ $$
 Para el diagrama tomamos la corriente como eje horizontal. $V_R$ está en fase
 con la corriente, $V_L$ se adelanta $90^\circ$ y $V_C$ se atrasa $90^\circ$.
 
-{{< img src="fasores.png" alt="Diagrama fasorial: VR de 8.51 V sobre el eje horizontal, VL de 11.38 V hacia arriba, VC de 6.13 V hacia abajo y Vs de 10 V a 31.6 grados" >}}
+{{< svg src="fasores.typ" alt="Diagrama fasorial: VR de 8.51 V sobre el eje horizontal, VL de 11.38 V hacia arriba, VC de 6.13 V hacia abajo y Vs de 10 V a 31.6 grados" >}}
 
 La suma de los fasores recupera la fuente:
 

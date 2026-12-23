@@ -20,7 +20,7 @@ potencial electrostático $V_0$, b) inicialmente está descargada y conectada a
 tierra, luego se acerca una carga puntual $q$ a una distancia $d > R$,
 posteriormente se desconecta de tierra y se retira la carga puntual $q$.
 
-{{< img src="esferas.png" alt="Dos esferas conductoras de radio R: la del caso a está al potencial V0 y la del caso b está conectada a tierra" >}}
+{{< svg src="esferas.typ" alt="Dos esferas conductoras de radio R: la del caso a está al potencial V0 y la del caso b está conectada a tierra" >}}
 
 {{< details "Solución" >}}
 
@@ -74,7 +74,7 @@ solución de las vibraciones en dicha membrana circular en los siguientes casos
 circular centrado en la membrana de radio igual a $b$, fijando este borde
 interior al igual que su borde exterior, poniéndola a vibrar nuevamente.
 
-{{< img src="membranas.png" alt="Caso a: membrana circular de radio a y, a su lado, el modo m=2, n=1 con dos diámetros nodales rojos perpendiculares. Caso b: membrana de radio exterior a con un agujero central de radio b" >}}
+{{< svg src="membranas.typ" alt="Caso a: membrana circular de radio a y, a su lado, el modo m=2, n=1 con dos diámetros nodales rojos perpendiculares. Caso b: membrana de radio exterior a con un agujero central de radio b" >}}
 
 {{< details "Solución" >}}
 

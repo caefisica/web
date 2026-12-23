@@ -18,7 +18,7 @@ entrada de la fibra para el cual el haz de luz será guiado dentro de la fibra
 por reflexiones totales sucesivas, en función del índice de refracción de la
 fibra $n$.
 
-{{< img src="fibra.png" alt="Cilindro de vidrio de índice n. Un rayo entra por la cara izquierda con un ángulo theta respecto al eje y se refleja en las paredes" >}}
+{{< svg src="fibra.typ" alt="Cilindro de vidrio de índice n. Un rayo entra por la cara izquierda con un ángulo theta respecto al eje y se refleja en las paredes" >}}
 
 {{< details "Solución" >}}
 

@@ -113,7 +113,7 @@ with open("trayectoria.txt", "w") as archivo:
 print(t, r, v)
 ```
 
-{{< img src="trayectoria.png" alt="Trayectoria del proyectil. Avanza unos 3 m, el viento lo hace retroceder mientras sube hasta 10,7 m y cae en x = −43,3 m" >}}
+{{< svg src="trayectoria.typ" alt="Trayectoria del proyectil. Avanza unos 3 m, el viento lo hace retroceder mientras sube hasta 10,7 m y cae en x = −43,3 m" >}}
 
 - Altura máxima: 10,7 m, en $t=0{,}87$ s y $x=-5{,}7$ m.
 - Caída: $t=2{,}94$ s y $x=-43{,}3$ m, con velocidad (−19,6; −6,9) m/s.
@@ -171,7 +171,7 @@ propósitos prácticos, espesor infinito en la dirección $y$. La pregunta es: �
 porcentaje de los neutrones se puede esperar que emerjan del otro lado de la
 pared de plomo?
 
-{{< img src="neutrones.png" alt="Pared de plomo vista de lado. Un neutrón entra por la izquierda y recorre tramos de longitud 1, con un cambio de dirección en cada choque, hacia el lado de la salida" >}}
+{{< svg src="neutrones.typ" alt="Pared de plomo vista de lado. Un neutrón entra por la izquierda y recorre tramos de longitud 1, con un cambio de dirección en cada choque, hacia el lado de la salida" >}}
 
 **Nota:** la parte inferior de la figura está cortada en la copia. Aquí se
 completó el tramo que falta.

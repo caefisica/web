@@ -19,7 +19,7 @@ proporcionada en la siguiente figura, si se sabe que al inicio ambas corrientes
 son iguales a 0, $L_1 = 5$ henrios, $L_2 = 10$ henrios, $R_1 = 30$ ohmios,
 $R_2 = 100$ ohmios y $E(t) = 2H(t-4)$ voltios.
 
-{{< img src="circuito.png" alt="Red de dos mallas: a la izquierda la fuente E y la bobina L1, en la rama central la resistencia R1 con la corriente I hacia abajo, y a la derecha la resistencia R2 y la bobina L2; las corrientes de malla I1 e I2 giran en sentido horario" >}}
+{{< svg src="circuito.typ" alt="Red de dos mallas: a la izquierda la fuente E y la bobina L1, en la rama central la resistencia R1 con la corriente I hacia abajo, y a la derecha la resistencia R2 y la bobina L2; las corrientes de malla I1 e I2 giran en sentido horario" >}}
 
 {{< details "Solución" >}}
 
@@ -69,7 +69,7 @@ y $x = L$, como se muestra en la figura. En el punto $x = L/3$ actúa,
 verticalmente hacia abajo, una carga concentrada $P_0$. Encuentre la deflexión
 resultante.
 
-{{< img src="viga-empotrada.png" alt="Viga horizontal de longitud L empotrada en dos paredes, con una carga P0 hacia abajo a una distancia L/3 del extremo izquierdo; el eje y apunta hacia abajo" >}}
+{{< svg src="viga-empotrada.typ" alt="Viga horizontal de longitud L empotrada en dos paredes, con una carga P0 hacia abajo a una distancia L/3 del extremo izquierdo; el eje y apunta hacia abajo" >}}
 
 {{< details "Solución" >}}
 
@@ -112,13 +112,13 @@ $$
 viga de longitud $L$ reposando sobre una base elástica como se muestra en la
 figura.
 
-{{< img src="viga-elastica.png" alt="Viga recta apoyada en toda su longitud sobre una base elástica, con una carga P hacia abajo en el centro, a L/2 de cada extremo" >}}
+{{< svg src="viga-elastica.typ" alt="Viga recta apoyada en toda su longitud sobre una base elástica, con una carga P hacia abajo en el centro, a L/2 de cada extremo" >}}
 
 Eso significa que la base es capaz de realizar una fuerza de reacción (por
 unidad de longitud) que es proporcional al desplazamiento $y(x)$, como se
 muestra en la figura a continuación.
 
-{{< img src="viga-deflexion.png" alt="La misma viga deformada bajo la carga P: se hunde una distancia y(x) en la base elástica, más en el centro que en los extremos" >}}
+{{< svg src="viga-deflexion.typ" alt="La misma viga deformada bajo la carga P: se hunde una distancia y(x) en la base elástica, más en el centro que en los extremos" >}}
 
 La ecuación diferencial que satisface la función es
 

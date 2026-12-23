@@ -679,7 +679,7 @@ implícitamente en la elección de las coordenadas generalizadas $x, \theta$. La
 ecuación de ligadura de la rodadura es $r\,d\theta = dx$. Encuentre las
 ecuaciones de movimiento.
 
-{{< img src="aro.png" alt="Aro apoyado sobre un plano inclinado que baja hacia la derecha. Un radio horizontal une el centro del aro con su borde izquierdo." >}}
+{{< svg src="aro.typ" alt="Aro apoyado sobre un plano inclinado que baja hacia la derecha. Un radio horizontal une el centro del aro con su borde izquierdo." >}}
 
 {{< details "Solución" >}}
 

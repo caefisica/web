@@ -18,7 +18,7 @@ Práctica de setiembre de 2021.
 problema de dos péndulos acoplados que se muestra en la figura, el cual está
 perturbado por un resorte adicional débil ($k' \ll k$, y $k' \ll mg/L$).
 
-{{< img src="pendulos.png" alt="Dos péndulos iguales de longitud L y masa m, con ángulos θ1 y θ2, unidos por un resorte fuerte k; la segunda masa está unida a la pared derecha por un resorte débil k'" >}}
+{{< svg src="pendulos.typ" alt="Dos péndulos iguales de longitud L y masa m, con ángulos θ1 y θ2, unidos por un resorte fuerte k; la segunda masa está unida a la pared derecha por un resorte débil k'" >}}
 
 {{< details "Solución" >}}
 
@@ -136,7 +136,7 @@ punto P dentro del cubo, que se muestra en la figura adjunta, en un sólido.
 Encuentre el valor de $a$ de forma que exista un plano sobre el que no actúe
 ninguna tensión.
 
-{{< img src="cubo.png" alt="Cubo con ejes x a la derecha, y hacia arriba y z hacia el frente. En la cara derecha actúan a según x, 2 según y y 3 según z; en la cara superior, 2 según x y 1 según y; en la cara frontal, 3 según x y 3 según z" >}}
+{{< svg src="cubo.typ" alt="Cubo con ejes x a la derecha, y hacia arriba y z hacia el frente. En la cara derecha actúan a según x, 2 según y y 3 según z; en la cara superior, 2 según x y 1 según y; en la cara frontal, 3 según x y 3 según z" >}}
 
 {{< details "Solución" >}}
 
@@ -171,7 +171,7 @@ asociada al tensor de tensiones para un sistema ortogonal UVW, tal que los ejes
 U y V formen $30^\circ$ con los ejes X e Y, respectivamente; y el eje W sea
 coincidente con el eje Z, como se muestra en la figura.
 
-{{< img src="ejes.png" alt="Ejes X, Y y Z con origen en P; los ejes U y V están girados 30° en sentido antihorario respecto de X e Y, y W coincide con Z" >}}
+{{< svg src="ejes.typ" alt="Ejes X, Y y Z con origen en P; los ejes U y V están girados 30° en sentido antihorario respecto de X e Y, y W coincide con Z" >}}
 
 {{< details "Solución" >}}
 

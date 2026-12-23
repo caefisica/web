@@ -91,7 +91,7 @@ for Fw in (0.0, 0.1 * m * g):
 c) La velocidad terminal cumple $kv_f=mg$. Para $v_f=7$ m/s hace falta $k =
 2(9{,}8)/7 = 2{,}8$ kg/s.
 
-{{< img src="caida.png" alt="Tres gráficas de la caída sin viento. La altura baja de 100 m a 0 en 15 s, la velocidad se estabiliza en −7 m/s y la energía cinética en 49 J" >}}
+{{< svg src="caida.typ" alt="Tres gráficas de la caída sin viento. La altura baja de 100 m a 0 en 15 s, la velocidad se estabiliza en −7 m/s y la energía cinética en 49 J" >}}
 
 - **Tiempo de caída.** El último punto es $z=0{,}35$ m en $t=14{,}95$ s. A 7 m/s
   faltan 0,05 s, así que el cuerpo demora 15,00 s. La caída libre demora 4,52 s,
@@ -115,6 +115,6 @@ Al llegar al suelo el desplazamiento es $x=10{,}0$ m, el 10 % de la altura. La
 trayectoria es una recta, porque la fuerza constante total tiene esa inclinación
 y el cuerpo parte del reposo:
 
-{{< img src="trayectoria.png" alt="Trayectoria con viento: una recta desde x = 0, z = 100 m hasta x = 10 m, z = 0" >}}
+{{< svg src="trayectoria.typ" alt="Trayectoria con viento: una recta desde x = 0, z = 100 m hasta x = 10 m, z = 0" >}}
 
 {{< /details >}}

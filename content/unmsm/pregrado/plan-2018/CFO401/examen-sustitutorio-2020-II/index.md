@@ -37,7 +37,7 @@ c) Una bombilla brilla porque tiene resistencia; su brillo aumenta con la
 potencia eléctrica que disipa. ¿En la figura en cuál de los casos brillará más
 la bombilla? A es un amperímetro ideal y V es un voltímetro ideal.
 
-{{< img src="bombillas.png" alt="Cuatro circuitos en serie con una batería, una bombilla y un medidor: en (a) y (d) el medidor es un voltímetro, y en (b) y (c) un amperímetro" >}}
+{{< svg src="bombillas.typ" alt="Cuatro circuitos en serie con una batería, una bombilla y un medidor: en (a) y (d) el medidor es un voltímetro, y en (b) y (c) un amperímetro" >}}
 
 {{< details "Solución" >}}
 
@@ -66,7 +66,7 @@ Los puntos $a$ y $b$ se encuentran conectados a una batería de 12 V. Si todas
 las capacidades están expresadas en µF, encontrar la capacitancia equivalente
 del circuito entre $a$ y $b$ y la carga en el capacitor de 5 µF.
 
-{{< img src="red.png" alt="Red de condensadores entre a y b con capacidades de 2, 6, 1, 4, 1, 2, 6, 2 y 5 microfaradios" >}}
+{{< svg src="red.typ" alt="Red de condensadores entre a y b con capacidades de 2, 6, 1, 4, 1, 2, 6, 2 y 5 microfaradios" >}}
 
 {{< details "Solución" >}}
 
@@ -113,7 +113,7 @@ $$
 V = \frac{kQ}{\ell}\ln\left(\frac{\ell+a}{a}\right)
 $$
 
-{{< img src="filamento.png" alt="Filamento sobre el eje x, de longitud l, que empieza a una distancia a del origen P" >}}
+{{< svg src="filamento.typ" alt="Filamento sobre el eje x, de longitud l, que empieza a una distancia a del origen P" >}}
 
 {{< details "Solución" >}}
 
@@ -164,7 +164,7 @@ longitud $h$. Determine el potencial eléctrico en cualquier punto del espacio a
 una distancia $r$ del extremo derecho del cilindro, como se muestra en la
 figura.
 
-{{< img src="cilindro.png" alt="Cilindro de radio R y longitud h. El punto está fuera del eje, a distancia r del centro de la cara derecha" >}}
+{{< svg src="cilindro.typ" alt="Cilindro de radio R y longitud h. El punto está fuera del eje, a distancia r del centro de la cara derecha" >}}
 
 {{< details "Solución" >}}
 
@@ -210,7 +210,7 @@ distancia $x$ del centro del cuadripolo en una línea paralela a los dos lados
 del cuadrado, como se muestra en la figura. Para $x\gg a$, calcular el campo
 eléctrico en el punto $P$.
 
-{{< img src="cuadripolo.png" alt="Cuadrado de lado 2a con cargas -q arriba a la izquierda, +q arriba a la derecha, +q abajo a la izquierda y -q abajo a la derecha. El punto P está a la derecha, a distancia x del centro" >}}
+{{< svg src="cuadripolo.typ" alt="Cuadrado de lado 2a con cargas -q arriba a la izquierda, +q arriba a la derecha, +q abajo a la izquierda y -q abajo a la derecha. El punto P está a la derecha, a distancia x del centro" >}}
 
 **Nota:** el texto dice que el lado mide $a$, pero la figura marca $2a$. Aquí se
 usa la figura y al final se da el resultado para lado $a$.

@@ -24,7 +24,7 @@ $$
 
 Encuentre la deflexión de la viga.
 
-{{< img src="viga-voladiza.png" alt="Viga de longitud l empotrada en la pared izquierda y libre a la derecha, con carga uniforme W0 en su primera mitad; el eje y apunta hacia abajo" >}}
+{{< svg src="viga-voladiza.typ" alt="Viga de longitud l empotrada en la pared izquierda y libre a la derecha, con carga uniforme W0 en su primera mitad; el eje y apunta hacia abajo" >}}
 
 {{< details "Solución" >}}
 
@@ -106,7 +106,7 @@ círculo de contacto. Los hemisferios son mantenidos a los potenciales
 electrostáticos $+V$ y $-V$, respectivamente. Encuentre el potencial $\varphi$
 fuera de la esfera.
 
-{{< img src="hemisferios.png" alt="Esfera de radio a formada por un hemisferio superior a potencial +V y uno inferior a −V; el ángulo θ se mide desde el eje z" >}}
+{{< svg src="hemisferios.typ" alt="Esfera de radio a formada por un hemisferio superior a potencial +V y uno inferior a −V; el ángulo θ se mide desde el eje z" >}}
 
 {{< details "Solución" >}}
 

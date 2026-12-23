@@ -140,7 +140,7 @@ $$
 
 Determine $A_{nl}$.
 
-{{< img src="caja.png" alt="Caja de lados a, b y c en los ejes x, y, z. El plano z' la divide en la región R₁, abajo, y la región R₂, arriba." >}}
+{{< svg src="caja.typ" alt="Caja de lados a, b y c en los ejes x, y, z. El plano z' la divide en la región R₁, abajo, y la región R₂, arriba." >}}
 
 {{< details "Solución" >}}
 
