@@ -22808,7 +22808,12 @@
           "level": "Doctorado",
           "field": null,
           "start": 2003,
-          "end": 2007
+          "end": 2007,
+          "thesis": {
+            "title": "Anisotropia Magnética e Acoplamento de Troca em Multicamadas de Metais de Transição",
+            "advisor": "Elisa Baggio-Saitovitch",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbac07"
+          }
         }
       ],
       "works": [
@@ -27698,14 +27703,24 @@
           "level": "Maestría",
           "field": null,
           "start": 2008,
-          "end": 2010
+          "end": 2010,
+          "thesis": {
+            "title": "O Limite de Bekenstein em Uma Teoria Quântica de Campo Assintóticamente Livre",
+            "advisor": "Nami Fux Svaiter",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbbcd5"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": 2010,
-          "end": 2014
+          "end": 2014,
+          "thesis": {
+            "title": "Aspectos de Teoria Quântica de Campos com flutuações estocásticas",
+            "advisor": "Nami Fux Svaiter",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbd7f4"
+          }
         }
       ],
       "works": [
@@ -39398,14 +39413,24 @@
           "level": "Maestría",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2004,
+          "thesis": {
+            "title": "Estudo da Polarização do Barion Λc Produzido em Interações Fóton-Núcleon",
+            "advisor": "João dos Anjos",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbcdee"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2008,
+          "thesis": {
+            "title": "Estudo de Correlações na Fotoprodução de Pares de Partículas com Charme no Experimento E831/FOCUS",
+            "advisor": "João dos Anjos",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbacea"
+          }
         }
       ],
       "works": [
@@ -49107,14 +49132,24 @@
           "level": "Maestría",
           "field": null,
           "start": 2005,
-          "end": 2007
+          "end": 2007,
+          "thesis": {
+            "title": "Diagrama de Hubble dos Surtos de Raios Gama e Cosmologia com Dimensões Espaciais Extras: Confrontando o Modelo Cardassiano",
+            "advisor": "Herman J. Mosquera Cuesta",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbabd8"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": 2007,
-          "end": 2011
+          "end": 2011,
+          "thesis": {
+            "title": "Modelagens Semianalíticas para Arcos Gravitacionais: Seção de Choque e Método Perturbativo em Lentes Pseudoelípticas",
+            "advisor": "Martín Makler",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbbb0c"
+          }
         }
       ],
       "works": [
@@ -67130,14 +67165,24 @@
           "level": "Maestría",
           "field": null,
           "start": 2008,
-          "end": 2010
+          "end": 2010,
+          "thesis": {
+            "title": "Produção e caracterização de recobrimentos nanoestruturados biocompatíveis hidroxiapatita e hidroxiapatita tratada com flúor usando a técnica de RF Magnetrón Sputtering de alvos opostos",
+            "advisor": "Alexandre Rossi",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbd82e"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": 2010,
-          "end": 2014
+          "end": 2014,
+          "thesis": {
+            "title": "Influência dos Parâmetros do Plasma de um magnetron Sputtering de Alvos Opostos (RAMS) no Controle do Crescimento de Filmes Finos de Hidroxiapatita, com substituíções iónicas para Aplicações Biomédicas",
+            "advisor": "Alexandre Rossi",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbcbb3"
+          }
         }
       ],
       "works": [
@@ -82423,10 +82468,27 @@
       "studied": [
         {
           "place": "cbpf",
+          "level": "Maestría",
+          "field": null,
+          "start": null,
+          "end": 2008,
+          "thesis": {
+            "title": "Testes de Hardware e Software para a Reconstrução de Trajetórias no Experimento MINERvA",
+            "advisor": "Hélio da Motta",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbac89"
+          }
+        },
+        {
+          "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": 2008,
-          "end": 2012
+          "end": 2012,
+          "thesis": {
+            "title": "First Measurement of Anti-muon-neutrino Induced PI0 Production Cross Sections at E(anti-muon-neutrino) 2-10 GeV",
+            "advisor": "Hélio da Motta",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbbd91"
+          }
         }
       ],
       "works": [
@@ -82455,7 +82517,7 @@
       "path": [
         {
           "place": "cbpf",
-          "did": ["Doctorado"]
+          "did": ["Maestría", "Doctorado"]
         },
         {
           "place": "stonybrook",
@@ -85261,7 +85323,12 @@
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 1999,
+          "thesis": {
+            "title": "Caracterização por Espectroscopia Mössbauer e Ressonância de Spin Eletrônico de um Vidro Natural: A Obsidiana. Aplicação ao Estudo de Proveniência dos Objetos Arqueológicos",
+            "advisor": "Rosa Bernstein Scorzelli",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbc13a"
+          }
         }
       ],
       "works": [],
@@ -89386,7 +89453,12 @@
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2014,
+          "thesis": {
+            "title": "Transporte eletrônico e propriedades magnéticas de multicamadas Co/Au na região de transição de reorientação de spin",
+            "advisor": "Elisa Baggio-Saitovitch",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbc8ef"
+          }
         }
       ],
       "works": [
@@ -89419,15 +89491,11 @@
       "path": [
         {
           "place": "unmsm",
-          "did": ["Bachillerato", "Licenciatura", "Maestría"]
+          "did": ["Bachillerato", "Licenciatura", "Maestría", "Docente"]
         },
         {
           "place": "cbpf",
           "did": ["Doctorado"]
-        },
-        {
-          "place": "unmsm",
-          "did": ["Docente"]
         },
         {
           "place": "citbm",
@@ -91497,14 +91565,24 @@
           "level": "Maestría",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2005,
+          "thesis": {
+            "title": "Diagrama de Fases do Modelo Colar de Kondo a Baixas Temperaturas",
+            "advisor": "Mucio Amado Continentino",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbcdf9"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2008,
+          "thesis": {
+            "title": "Transições de Fase Quânticas em Sistemas Correlacionados",
+            "advisor": "Mucio Amado Continentino",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbacda"
+          }
         }
       ],
       "works": [
@@ -91579,15 +91657,11 @@
       "path": [
         {
           "place": "unmsm",
-          "did": ["Bachillerato", "Licenciatura"]
+          "did": ["Bachillerato", "Licenciatura", "Prácticas pre profesionales"]
         },
         {
           "place": "cbpf",
           "did": ["Maestría", "Doctorado"]
-        },
-        {
-          "place": "unmsm",
-          "did": ["Prácticas pre profesionales"]
         },
         {
           "place": "cifmc",
@@ -91791,7 +91865,12 @@
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2006,
+          "thesis": {
+            "title": "Abordagem de Sistemas Compostos na Mecânica Estatística Não-Extensiva, com uma Aplicação para o Caso dos Óxidos de Manganês",
+            "advisor": "Ivan S. Oliveira",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adba934"
+          }
         }
       ],
       "works": [
@@ -92309,7 +92388,12 @@
           "level": "Maestría",
           "field": null,
           "start": 2009,
-          "end": 2011
+          "end": 2011,
+          "thesis": {
+            "title": "Influência da Adsorção de Proteínas no Potencial Zeta de Hidroxiapatita Dopadas com Zinco e Carbonato",
+            "advisor": "Alexandre Rossi",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbd822"
+          }
         },
         {
           "place": "ufmg",
@@ -94173,14 +94257,24 @@
           "level": "Maestría",
           "field": null,
           "start": null,
-          "end": 2005
+          "end": 2005,
+          "thesis": {
+            "title": "Estudo Teórico Computacional da Interação de Átomos com Fulerenos",
+            "advisor": "Carlton Anthony Taft",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbac0b"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": 2009
+          "end": 2009,
+          "thesis": {
+            "title": "Contribuições Analíticas e Computacionais para Modelos Magnéticos Desordenados",
+            "advisor": "Fernando Dantas Nobre",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbad88"
+          }
         }
       ],
       "works": [
@@ -94324,14 +94418,24 @@
           "level": "Maestría",
           "field": null,
           "start": 1990,
-          "end": 1992
+          "end": 1992,
+          "thesis": {
+            "title": "Estudo de Ligas Amorfas do Sistema Fe28 Cr72 Produzidas Pela Técnica de Moagem (Mechanical Alloying)",
+            "advisor": "Elisa Baggio-Saitovitch",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbbdbb"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": 1992,
-          "end": 1995
+          "end": 1995,
+          "thesis": {
+            "title": "Sínteses de Soluções Sólidas Metálicas Por Processamento Mecânico e Por Congelamento de Vapor",
+            "advisor": "Elisa Baggio-Saitovitch",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbbddc"
+          }
         }
       ],
       "works": [
@@ -94597,7 +94701,12 @@
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2014,
+          "thesis": {
+            "title": "Propriedades estruturais e magnéticas de nano-clusters de Fe em filmes de Yb",
+            "advisor": "Elisa Baggio-Saitovitch",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbcb42"
+          }
         }
       ],
       "works": [
@@ -94626,15 +94735,17 @@
       "path": [
         {
           "place": "unmsm",
-          "did": ["Bachillerato", "Licenciatura", "Maestría"]
+          "did": [
+            "Bachillerato",
+            "Licenciatura",
+            "Maestría",
+            "Docente",
+            "Docente investigador"
+          ]
         },
         {
           "place": "cbpf",
           "did": ["Doctorado"]
-        },
-        {
-          "place": "unmsm",
-          "did": ["Docente", "Docente investigador"]
         }
       ]
     },
@@ -101090,7 +101201,12 @@
           "level": "Maestría",
           "field": null,
           "start": 2005,
-          "end": 2007
+          "end": 2008,
+          "thesis": {
+            "title": "Estrutura Eletrônica do ZrO2 dopado com Ca e Sc e adsorção de Pt sobre superfícies de ZrO2",
+            "advisor": "Carlton Anthony Taft",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbd83d"
+          }
         },
         {
           "place": "unr-ar",
@@ -102701,14 +102817,24 @@
           "level": "Maestría",
           "field": null,
           "start": 2003,
-          "end": 2006
+          "end": 2006,
+          "thesis": {
+            "title": "Escadas e Tubos de Spin Multiparamétricos",
+            "advisor": "Itzhak Roditi",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adba983"
+          }
         },
         {
           "place": "cbpf",
           "level": "Doctorado",
           "field": null,
           "start": 2006,
-          "end": 2009
+          "end": 2009,
+          "thesis": {
+            "title": "Modelos Integráveis para Condensados de Bose-Einstein Homo-Triatômicos e Hetero-Triatômicos Moleculares",
+            "advisor": "Itzhak Roditi",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbb025"
+          }
         }
       ],
       "works": [],
@@ -106540,7 +106666,7 @@
           "level": "Maestría",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2007
         },
         {
           "place": "cbpf",
@@ -106648,19 +106774,15 @@
         },
         {
           "place": "cbpf",
-          "did": ["Investigador asociado posdoctoral"]
+          "did": ["Maestría", "Doctorado", "Investigador asociado posdoctoral"]
         },
         {
           "place": "unmsm",
-          "did": ["Licenciatura"]
-        },
-        {
-          "place": "cbpf",
-          "did": ["Maestría", "Doctorado"]
-        },
-        {
-          "place": "unmsm",
-          "did": ["Profesor asociado", "Investigador postdoctoral"]
+          "did": [
+            "Licenciatura",
+            "Profesor asociado",
+            "Investigador postdoctoral"
+          ]
         },
         {
           "place": "utp",
@@ -116248,7 +116370,12 @@
           "level": "Doctorado",
           "field": null,
           "start": null,
-          "end": null
+          "end": 2016,
+          "thesis": {
+            "title": "Testando Universos Inomogêneos com as supernovas tipo IA e as oscilações acústicas de Bárions",
+            "advisor": "Felipe Tovar Falciano",
+            "url": "https://index.cbpf.br/publicacoes/00000000-6ad2-a767-639f-62b11adbd7de"
+          }
         }
       ],
       "works": [

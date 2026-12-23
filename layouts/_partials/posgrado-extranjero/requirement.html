@@ -1,0 +1,30 @@
+{{- /*
+What an official page asks for, from a `study` or `funding` item of
+data/abroad.yaml. The note shows only while scripts/requirements.ts keeps
+finding its proof on that page and `until` has not passed; otherwise the reader
+is sent to the page. The 28 days are maxDaysUnseen in that script.
+*/ -}}
+{{- $current := false -}}
+{{- with .note -}}
+	{{- if not $.proof -}}
+		{{- errorf "data/abroad.yaml: the note on %s has no proof" $.url -}}
+	{{- end -}}
+	{{- $seen := index hugo.Data (print "abroad-seen") -}}
+	{{- $days := index $seen $.url | default dict -}}
+	{{- $oldest := now.AddDate 0 0 -28 -}}
+	{{- $current = true -}}
+	{{- range $.proof -}}
+		{{- $day := index $days . -}}
+		{{- if not $day -}}
+			{{- $current = false -}}
+		{{- else if (time.AsTime $day).Before $oldest -}}
+			{{- $current = false -}}
+		{{- end -}}
+	{{- end -}}
+	{{- with $.until -}}
+		{{- if now.After ((time.AsTime .).AddDate 0 0 1) -}}
+			{{- $current = false -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+<p>{{ if $current }}{{ .note }}{{ else }}Lee la información vigente en la página oficial.{{ end }}</p>
