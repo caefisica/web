@@ -283,7 +283,9 @@ $$
 
 donde se usó $\varepsilon_{ijk} = \varepsilon_{jki}$ y la contracción $\sum_i
 \varepsilon_{sni}\varepsilon_{jki} = \delta_{sj}\delta_{nk} -
-\delta_{sk}\delta_{nj}$.
+\delta_{sk}\delta_{nj}$. La contracción y esta identidad tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Electromagnetism/LeviCivita.lean),
+revisada por computadora.
 
 ## Derivada direccional
 

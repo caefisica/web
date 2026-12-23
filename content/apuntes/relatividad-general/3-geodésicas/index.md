@@ -239,8 +239,17 @@ $\mathrm{d}V/\mathrm{d}r = 0$.
   - Para $L_z > \sqrt{12}\, GM$: órbitas estables en $r_c^+$ e inestables en
     $r_c^-$.
   - Para $L_z = \sqrt{12}\, GM$: las dos soluciones se reducen a una, $r_c =
-    6GM$ (la órbita circular más interna).
+    6GM$.
   - Para $L_z < \sqrt{12}\, GM$: no hay órbitas circulares.
+
+  Cuando hay dos órbitas, $3GM < r_c^- < 6GM < r_c^+$. Las estables quedan más
+  allá de $6GM$, el radio que se conoce como la **órbita circular estable más
+  interna**. Más cerca todavía hay órbitas circulares, pero son inestables.
+
+Los radios y la estabilidad de estas órbitas, para la luz y para las partículas
+con masa, tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/GeneralRelativity/CircularOrbits.lean),
+revisada por computadora.
 
 {{< svg src="orbitas-circulares.typ" alt="Radios de las órbitas circulares r_{c,+} (estable) y r_{c,-} (inestable) en función del momento angular L, que existen solo para L mayor que √12 GM." caption="Radios de las órbitas circulares de una partícula con masa en función de L." >}}
 
