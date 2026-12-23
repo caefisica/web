@@ -18,3 +18,7 @@ weight: 2
 3. [Serway, R. A., & Jewett, J. W.](https://drive.google.com/file/d/1lRRFSxqqrHj7zg5d01GorqiyjVW0l_TL/view?usp=drive_link)
    (2015). Física para ciencias e ingeniería, Volumen 2 (9th ed., pp.
    1191–1484). Cengage Learning Editores.
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

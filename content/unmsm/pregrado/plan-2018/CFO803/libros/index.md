@@ -9,3 +9,7 @@ weight: 2
 ## Teóricos
 
 {{< resource-table resource="books-theoretical.yaml" >}}
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

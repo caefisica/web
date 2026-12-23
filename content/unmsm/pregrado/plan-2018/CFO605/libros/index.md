@@ -17,6 +17,10 @@ weight: 2
 | Robert Eisberg, Robert Resnick            | Física Cuántica: _Átomos, Moléculas, Sólidos, Núcleos y Partículas_ | Limusa                     | 1989, Trad. 1ra ed.                                                                                          |
 | Stephen Thornton, Andrew Rex y Carol Hood | Modern Physics for Scientists and Engineers                         | Cengage Learning           | [2012, 4a ed.](https://drive.google.com/file/d/15giTxHvSBPOyNvHiEgpigvuJxmbwQCcZ/view?usp=share_link)        |
 
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}
+
 ## Páginas web
 
 La Universidad de Cambridge tiene una página interactiva con artículos de

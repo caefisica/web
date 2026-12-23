@@ -13,3 +13,7 @@ Empieza con
 de Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup y William
 T. FitzGerald, porque guía la búsqueda de fuentes, la construcción de argumentos
 y la comunicación de resultados.
+
+Para escribir cada parte de un artículo, revisa las guías de
+[CommKit](https://mitcommlab.mit.edu/broad/commkit/journal-article-methods/) del
+MIT. Sus ejemplos son de biología, pero la estructura es la misma.
