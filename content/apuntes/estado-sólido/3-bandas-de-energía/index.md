@@ -222,6 +222,64 @@ Un número par no asegura que sea aislante. En el magnesio, con dos electrones
 por átomo, la segunda banda empieza por debajo del máximo de la primera. Las dos
 quedan llenas en parte y el magnesio es un metal.
 
+### Más allá de la primera zona
+
+La esfera de Fermi puede salir de la primera zona. Para ver qué bandas ocupa,
+divide el espacio $k$ con todos los planos que cortan por la mitad a un vector
+$\mathbf{G}$. La **zona $n$** reúne los puntos a los que llegas desde el origen
+cruzando $n - 1$ de esos planos. Todas las zonas tienen el mismo volumen, y las
+piezas de cada una llenan la primera si las trasladas por vectores $\mathbf{G}$.
+Los estados de la zona $n$ forman la banda $n$.
+
+{{< svg src="zonas.typ" alt="A la izquierda, las tres primeras zonas de una red cuadrada: un cuadrado, cuatro triángulos sobre sus lados y ocho triángulos más afuera. Una circunferencia rebasa los lados del cuadrado, pero no llega a sus esquinas. A la derecha, dos cuadrados: en el primero están llenos todos los estados salvo las esquinas, y en el segundo solo cuatro segmentos junto a los lados." caption="Las tres primeras zonas de la red cuadrada y la circunferencia de Fermi para dos electrones por celda. A la derecha, los estados ocupados de cada banda, llevados a la primera zona." >}}
+
+La figura muestra una red cuadrada de lado $a$ con dos electrones por celda. El
+radio de la circunferencia es $k_F = \sqrt{4\pi}/a = 3.54/a$. El centro de un
+lado está a $\pi/a$ y una esquina, a $\sqrt{2}\,\pi/a = 4.44/a$. La
+circunferencia rebasa los lados sin llegar a las esquinas. El 9 % de los
+electrones pasa a la segunda banda y deja vacíos los estados de las esquinas de
+la primera. El cristal es un metal, aunque tenga un número par de electrones.
+
+Un potencial débil abre un gap en los bordes y redondea la superficie de Fermi
+donde los toca. Si el gap es bastante grande, todos los electrones caben en la
+primera banda y el cristal pasa a ser aislante.
+
+### Una cadena que deja de ser metal
+
+Una cadena con un electrón por átomo llena media banda, así que debería
+conducir. Pero puede ganar energía si sus átomos se acercan de dos en dos. La
+celda pasa a medir $2a$, y la zona termina en $\pm\pi/2a$, justo en los puntos
+de Fermi.
+
+Usa el enlace fuerte con integrales $B(1 + \delta)$ y $B(1 - \delta)$, que se
+alternan. Las dos bandas son
+
+$$
+E_\pm(k) = \pm 2B\sqrt{\cos^2 ka + \delta^2\operatorname{sen}^2ka},
+$$
+
+con un gap de $4B\delta$ en el borde. La de abajo se llena y la de arriba queda
+vacía.
+
+{{< svg src="peierls.typ" alt="A la izquierda, dos bandas simétricas entre menos pi sobre 2a y pi sobre 2a, con un gap en los bordes. A trazos, la banda sin distorsión, que cruza el cero en esos bordes. A la derecha, una cadena de átomos a distancias iguales y otra con los átomos acercados de dos en dos." caption="Las bandas de la cadena con $\delta = 0.2$ y, a trazos, sin distorsión. La línea gruesa es la banda llena." >}}
+
+Los electrones cercanos al borde bajan de energía. Al sumar toda la banda, el
+cambio por átomo para $\delta \ll 1$ es
+
+$$
+\Delta E \simeq -\frac{2B}{\pi}\,\delta^2\left(\ln\frac{4}{\delta} - \frac{1}{2}\right).
+$$
+
+Deformar la cadena cuesta una energía elástica proporcional a $\delta^2$. El
+logaritmo crece sin límite cuando $\delta \to 0$, así que a temperatura cero la
+ganancia siempre supera al costo para alguna distorsión pequeña. **En una
+dimensión, un metal con la banda a medio llenar es inestable**. Es la
+**distorsión de Peierls**. Al calentar, los electrones que saltan a la banda de
+arriba reducen la ganancia, y sobre cierta temperatura la distorsión desaparece.
+
+El poliacetileno es un ejemplo. Sus enlaces entre carbonos se alternan entre
+1.36 y 1.45 Å, y tiene un gap de unos 1.5 eV.
+
 ## Dos bandas calculadas
 
 Las figuras que siguen resuelven la ecuación (1) con 113 ondas planas y un
@@ -441,7 +499,9 @@ vibre]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
 
 Este capítulo sigue el capítulo 7 de Ibach y Lüth, su panel V y las secciones
 9.1, 9.2 y 12.1. El libro escribe $D(E)$ para la densidad de estados y
-$\mathbf{r}_n$ para los vectores de la red.
+$\mathbf{r}_n$ para los vectores de la red. Las zonas superiores y la distorsión
+de Peierls no están en esas secciones. Las añadimos porque aparecen en las
+prácticas del curso.
 
 ## Preguntas
 
@@ -580,6 +640,37 @@ definas.
 
 {{< /details >}}
 
+**9.** En una red cuadrada de lado $a$, ¿desde cuántos electrones libres por
+celda se ocupa la segunda banda? ¿Desde cuántos se llena la primera?
+
+{{< details "Solución" >}}
+
+Con $z$ electrones por celda, $\pi k_F^2 = \frac{z}{2}(2\pi/a)^2$, es decir,
+$k_Fa = \sqrt{2\pi z}$.
+
+La circunferencia toca los lados cuando $k_Fa = \pi$, con $z = \pi/2 = 1.57$.
+Llega a las esquinas cuando $k_Fa = \sqrt{2}\,\pi$, con $z = \pi = 3.14$. Entre
+esos valores las dos bandas están llenas en parte.
+
+{{< /details >}}
+
+**10.** El gap del poliacetileno mide 1.5 eV y la banda completa, unos 10 eV.
+Estima $\delta$ y la energía que ganan los electrones por átomo.
+
+{{< details "Solución" >}}
+
+El ancho total es $4B$, así que $B = 2.5$ eV. Del gap, $4B\delta = 1.5$ eV, sale
+$\delta = 0.15$. La ganancia es
+
+$$
+\frac{2(2.5)}{\pi}\,(0.15)^2\left(\ln\frac{4}{0.15} - 0.5\right) = 0.10\ \text{eV}.
+$$
+
+Este modelo ignora la repulsión entre los electrones, que también contribuye al
+gap del material real.
+
+{{< /details >}}
+
 ## Para practicar
 
 Estos problemas de prácticas del curso tienen solución:
@@ -590,6 +681,9 @@ Estos problemas de prácticas del curso tienen solución:
 - [Problema 7 de la práctica dirigida
   5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-7" >}}):
   la superficie de Fermi de un metal bivalente en dos dimensiones.
+- [Problema 8 de la práctica dirigida
+  5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-8" >}}):
+  las bandas de la cadena de Peierls.
 - [Problema 9 de la práctica dirigida
   5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-9" >}}):
   la densidad de estados de la banda (7) en una dimensión.

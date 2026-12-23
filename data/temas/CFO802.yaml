@@ -6,6 +6,9 @@ topics:
   - id: estructura
     title: "Estructura cristalina"
     notes: ["/apuntes/estado-sólido/2-cristales"]
+  - id: simetria
+    title: "Simetría y grupos"
+    notes: ["/apuntes/estado-sólido/7-simetría"]
   - id: red-reciproca
     title: "Red recíproca y difracción"
     notes: ["/apuntes/estado-sólido/2-cristales"]
@@ -23,11 +26,15 @@ exams:
     bandas electrones-libres bandas*2 electrones-libres*2 bandas fonones*5
     electrones-libres fonones
   examen-parcial-vento-2019-II: electrones-libres*3 estructura*2
+  lista-de-problemas-1-vento-2019-II: electrones-libres*2
+  lista-de-problemas-2-vento-2019-II: electrones-libres*3
+  lista-de-problemas-4-vento-2019-II: estructura*2
+  lista-de-problemas-5-vento-2019-II: red-reciproca*4 electrones-libres
   practica-1-vento-2019-II: fonones*5
   practica-dirigida-1-landauro-2022-II: enlace*11
   practica-dirigida-2-landauro-2022-II:
     enlace estructura enlace*3 electrones-libres enlace*4
-  practica-dirigida-3-landauro-2022-II: estructura*18
+  practica-dirigida-3-landauro-2022-II: simetria*5 estructura*13
   practica-dirigida-4-landauro-2022-II: red-reciproca*18
   practica-dirigida-5-landauro-2022-II:
     electrones-libres*2 bandas electrones-libres*3 electrones-libres+bandas
