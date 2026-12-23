@@ -21,3 +21,7 @@ weight: 2
 ## Solucionarios
 
 {{< resource-table resource="books-solutions.yaml" >}}
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}
