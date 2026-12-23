@@ -6,6 +6,7 @@ import { modern } from "./numbers/modern";
 import { nuclear } from "./numbers/nuclear";
 import { optics } from "./numbers/optics";
 import { relativity } from "./numbers/relativity";
+import { seismology } from "./numbers/seismology";
 import { solidState } from "./numbers/solid-state";
 import { statistical } from "./numbers/statistical";
 
@@ -48,6 +49,7 @@ for (const [folder, chapters] of Object.entries({
   "content/apuntes/mecánica-analítica": mechanics,
   "content/apuntes/relatividad-general": relativity,
   "content/apuntes/óptica": optics,
+  "content/apuntes/sismología": seismology,
 })) {
   for (const [chapter, entries] of Object.entries(chapters)) {
     const page = collapse(
