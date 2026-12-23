@@ -1,0 +1,348 @@
+- list: https://webific.ific.uv.es/web/personal
+  people:
+    - name: Iván Agulló Ródenas
+      areas: [particulas, astrofisica]
+      url: https://inspirehep.net/authors/1032638
+      works: Teoría de campos, astrofísica y cosmología, gravitación
+    - name: Miguel Albaladejo Serrano
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/1049873
+      works: Fenomenología de partículas, teoría nuclear
+    - name: Alejandro Algora
+      areas: [nuclear]
+      url: https://inspirehep.net/authors/1060218
+      works: Física nuclear experimental
+    - name: Luis Álvarez Ruso
+      areas: [nuclear, particulas]
+      url: https://inspirehep.net/authors/1018553
+      works: Teoría nuclear, fenomenología de partículas
+    - name: José Manuel Bordes Villagrasa
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1015785
+      works: Fenomenología de partículas, teoría de campos
+    - name: Francisco Campanario Pallás
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1042133
+      works: Fenomenología de partículas
+    - name: Josu Cantero García
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1067220
+      works: Experimentos de partículas
+    - name: Anselmo Cervera Villanueva
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1032864
+      works: Experimentos de partículas
+    - name: Leandro Javier Cieri
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1273330
+      works: Fenomenología de partículas
+    - name: María José Costa Mezquita
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1064745
+      works: Experimentos de partículas
+    - name: José Díaz Medina
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/1071901
+      works:
+        Experimentos de partículas, fenomenología de partículas, física nuclear
+        experimental
+    - name: Andrea Donini
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1011554
+      works:
+        Experimentos de partículas, QCD en retículo, fenomenología de partículas
+    - name: Carlos Escobar Ibáñez
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1070481
+      works: Experimentos de partículas
+    - name: Daniel Esperante Pereira
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1070789
+      works: Experimentos de partículas, aceleradores
+    - name: Alessandro Fabbri
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1010486
+      works: Gravitación, teoría de campos
+    - name: Daniel G. Figueroa
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1046060
+      works: Astrofísica y cosmología, gravitación, fenomenología de partículas
+    - name: Luca Fiorini
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1049342
+      works: Experimentos de partículas
+    - name: Juan A. Fuster Verdú
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1009147
+      works: Experimentos de partículas
+    - name: Camilo Alfredo García Cely
+      areas: [particulas, astrofisica]
+      url: https://inspirehep.net/authors/1251352
+      works: Fenomenología de partículas, gravitación
+    - name: Carmen García García
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1008890
+      works: Experimentos de partículas
+    - name: José Enrique Garcia Navarro
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1271318
+      works: Aceleradores
+    - name: Stefano Gariazzo
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1255353
+      works: Astrofísica y cosmología, fenomenología de partículas
+    - name: Juan José Gómez Cadenas
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1014784
+      works: Experimentos de partículas
+    - name: Martín González Alonso
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/1058698
+      works: Fenomenología de partículas, teoría nuclear
+    - name: Santiago González de la Hoz
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1005467
+      works: Fenomenología de partículas
+    - name: Pedro González Marhuenda
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1007985
+      works: Fenomenología de partículas
+    - name: Claudia Hagedorn
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1028262
+      works: Fenomenología de partículas
+    - name: Pilar Hernández Gamazo
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1006155
+      works: QCD en retículo, fenomenología de partículas
+    - name: Juan Jose Hernández Rey
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1037336
+      works: Astrofísica y cosmología, experimentos de partículas
+    - name: Juan Andrés Herrero García
+      areas: [particulas, astrofisica]
+      url: https://inspirehep.net/authors/1078234
+      works:
+        Fenomenología de partículas, astrofísica y cosmología, teoría de campos
+    - name: Martin Hirsch
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1005899
+      works: Fenomenología de partículas
+    - name: Adrian Irles Quiles
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1066942
+      works: Experimentos de partículas, detectores
+    - name: Carlos Lacasta LLacer
+      areas: [particulas, medica]
+      url: https://inspirehep.net/authors/1001331
+      works: Experimentos de partículas, física médica
+    - name: Mª Antonia Lledó Barrena
+      areas: [particulas]
+      url: https://inspirehep.net/authors/999966
+      works: Teoría de campos
+    - name: Neus Lopez March
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1041282
+      works: Experimentos de partículas
+    - name: Jacobo López Pavón
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1050355
+      works: Fenomenología de partículas
+    - name: Carlos Manuel Mariñas Pardo
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1269989
+      works: Experimentos de partículas
+    - name: Salvador Marti García
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1022209
+      works: Experimentos de partículas
+    - name: Justo Martín-Albo Simón
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1053077
+      works: Experimentos de partículas
+    - name: Fernando Martínez Vidal
+      areas: [particulas]
+      url: https://inspirehep.net/authors/998598
+      works: Experimentos de partículas
+    - name: Laura Molina Bueno
+      areas: [astrofisica]
+      url: https://inspirehep.net/authors/1121788
+      works: Astrofísica y cosmología
+    - name: Raquel Molina Peralta
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/1057377
+      works: QCD en retículo, fenomenología de partículas, teoría de campos
+    - name: José Navarro Salas
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/995983
+      works: Gravitación, teoría de campos
+    - name: Miguel Nebot Gómez
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1021075
+      works: Fenomenología de partículas
+    - name: Juan Miguel Nieves Pamplona
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/995644
+      works:
+        Experimentos de partículas, QCD en retículo, fenomenología de partículas
+    - name: Pau Novella Garijo
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1032896
+      works: Experimentos de partículas
+    - name: Gonzalo Olmo Alba
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1032639
+      works: Astrofísica y cosmología, gravitación, teoría de campos
+    - name: Sonja Elena Agata Orrigo
+      areas: [astrofisica, nuclear]
+      url: https://inspirehep.net/authors/1027755
+      works:
+        Astrofísica y cosmología, física nuclear experimental, teoría nuclear
+    - name: Arantza Oyanguren Campos
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1028348
+      works: Experimentos de partículas
+    - name: Sergio Palomares Ruiz
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/994426
+      works: Astrofísica y cosmología, fenomenología de partículas
+    - name: Ioannis Papavassiliou
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/994308
+      works: Fenomenología de partículas, teoría de campos, teoría nuclear
+    - name: Sergio Pastor Carpi
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/994098
+      works: Astrofísica y cosmología, fenomenología de partículas
+    - name: Armando Pérez Cañellas
+      areas: [astrofisica, particulas, nuclear, cuantica]
+      url: https://inspirehep.net/authors/993789
+      works:
+        Astrofísica y cosmología, fenomenología de partículas, teoría nuclear
+    - name: Antonio Pich Zardoya
+      areas: [particulas]
+      url: https://inspirehep.net/authors/993429
+      works: Fenomenología de partículas
+    - name: Jorge Portolés Ibáñez
+      areas: [particulas]
+      url: https://inspirehep.net/authors/992928
+      works: Fenomenología de partículas
+    - name: Joaquin Poveda Torres
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1062404
+      works: Experimentos de partículas
+    - name: Alberto Ramos Martínez
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1044533
+      works: QCD en retículo, fenomenología de partículas, teoría de campos
+    - name: Joshua Edward Renner
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1191507
+      works: Detectores, experimentos de partículas
+    - name: Nuria Rius Dionis
+      areas: [particulas]
+      url: https://inspirehep.net/authors/991635
+      works: Fenomenología de partículas
+    - name: Noemi Rocco
+      areas: [nuclear]
+      url: https://inspirehep.net/authors/1280460
+      works: Teoría nuclear
+    - name: Germán Rodrigo García
+      areas: [particulas, cuantica]
+      url: https://inspirehep.net/authors/991497
+      works:
+        Experimentos de partículas, fenomenología de partículas, teoría de
+        campos
+    - name: Sergi Rodriguez Bosca
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1412800
+      works: Experimentos de partículas
+    - name: Ana Ros Garcia
+      areas: [astrofisica]
+      url: https://inspirehep.net/authors/991279
+      works: Astrofísica y cosmología
+    - name: Roberto Ruiz de Austri Bazán
+      areas: [astrofisica]
+      url: https://inspirehep.net/authors/1258860
+      works: Astrofísica y cosmología
+    - name: Francisco Salesa Greus
+      areas: [astrofisica]
+      url: https://inspirehep.net/authors/1037384
+      works: Astrofísica y cosmología
+    - name: José Salt Cairols
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1231887
+      works: Experimentos de partículas
+    - name: Agustin Sanchez Losa
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1497180
+      works: Astrofísica y cosmología, experimentos de partículas
+    - name: Arcadi Santamaría Luna
+      areas: [particulas]
+      url: https://inspirehep.net/authors/990375
+      works: Fenomenología de partículas, teoría de campos
+    - name: Verónica Sanz González
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1019116
+      works: Fenomenología de partículas
+    - name: Ander Simón Estevez
+      areas: [particulas]
+      url: https://inspirehep.net/authors/2141582
+      works: Detectores
+    - name: Michel Sorel
+      areas: [particulas]
+      url: https://inspirehep.net/authors/988043
+      works: Experimentos de partículas
+    - name: Benjamin Stefanek
+      areas: [particulas, astrofisica]
+      url: https://inspirehep.net/authors/1657376
+      works: Fenomenología de partículas, astrofísica y cosmología, gravitación
+    - name: Emma Torró Pastor
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1066631
+      works: Experimentos de partículas
+    - name: Mª Amparo Tórtola Baixauli
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1035551
+      works: Fenomenología de partículas
+    - name: José Alberto Valero Biot
+      areas: [particulas]
+      url: https://inspirehep.net/authors/2972600
+      works: Experimentos de partículas
+    - name: Juan Antonio Valls Ferrer
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1010072
+      works: Experimentos de partículas
+    - name: Avelino Vicente Montesinos
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1073940
+      works: Fenomenología de partículas
+    - name: Manuel Vicente Vacas
+      areas: [particulas, nuclear]
+      url: https://inspirehep.net/authors/985129
+      works: Fenomenología de partículas, teoría nuclear
+    - name: Miguel Villaplana Pérez
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1066376
+      works: Experimentos de partículas
+    - name: Oscar Vives García
+      areas: [particulas]
+      url: https://inspirehep.net/authors/984553
+      works: Fenomenología de partículas
+    - name: Marcel Vos
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1020538
+      works: Experimentos de partículas
+    - name: Nadia Yahlali Haddou
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1066329
+      works: Experimentos de partículas
+    - name: Bryan Zaldívar Montero
+      areas: [astrofisica, particulas, cuantica]
+      url: https://inspirehep.net/authors/1239220
+      works:
+        Astrofísica y cosmología, fenomenología de partículas, física cuántica
+    - name: Juan de Dios Zornoza Gómez
+      areas: [astrofisica, particulas]
+      url: https://inspirehep.net/authors/1021171
+      works: Astrofísica y cosmología, experimentos de partículas

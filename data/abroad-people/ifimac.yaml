@@ -1,0 +1,311 @@
+- list: https://www.ifimac.uam.es/members/
+  people:
+    - name: Farkhad Aliev Kazanski
+      areas: [materia]
+      url: http://webs.fmc.uam.es/magnetrans.group/index.html
+      works: Materiales avanzados
+    - name: Carlos Antón Solanas
+      areas: [materia, cuantica]
+      url: https://www.uam.es/ss/Satellite?c=EPS_Persona_FA&cid=1446829135383&language=es&pagename=FacdCiencias%2FEPS_Persona_FA%2FFAC_detallePDI&pid=1446767153276&title=Ant%3Fn+Solanas+Carlos
+      works: Materiales avanzados, óptica cuántica y nanoóptica
+    - name: Jesús Álvarez Alonso
+      areas: [materia]
+      url: https://www.fmc.uam.es/
+      works: Materiales avanzados
+    - name: José Vicente Álvarez Carrera
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/jacarrer/
+      works: Simulación desde primeros principios, nanofísica
+    - name: Juan Luis Aragones Gomez
+      areas: [biofisica]
+      url: http://sites.google.com/view/lart-lab/home
+      works: Materia blanda y biofísica
+    - name: Pablo Ares García
+      areas: [materia]
+      url: https://www.pabloares.com/
+      works: Materiales avanzados, nanofísica
+    - name: Paloma Arroyo Huidobro
+      areas: [cuantica]
+      url: https://members.ifimac.uam.es/parroyohuidobro/
+      works: Óptica cuántica y nanoóptica
+    - name: Salvatore Assenza
+      areas: [biofisica]
+      url: http://www.salvatoreassenza.com/
+      works: Materia blanda y biofísica
+    - name: Luisa E. Bausá López
+      areas: [materia, cuantica]
+      url: http://spectroscopygroup.com/
+      works: Materiales avanzados, óptica cuántica y nanoóptica
+    - name: Miguel Bello Gamboa
+      areas: [cuantica]
+      works: Óptica cuántica y nanoóptica
+    - name: Jorge Bravo Abad
+      areas: [cuantica]
+      url: http://www.uam.es/jorge.bravo
+      works: Óptica cuántica y nanoóptica
+    - name: Iván Brihuega Álvarez
+      areas: [materia]
+      url: http://www.atombyatom.eu/
+      works: Materiales avanzados, nanofísica
+    - name: Pablo Burset Atienza
+      areas: [materia]
+      works: Nanofísica, materiales avanzados
+    - name: Enrique Burzurí Linares
+      areas: [materia]
+      url: https://www.uam.es/ss/Satellite?c=EPS_Persona_FA&cid=1446823478059&language=es&pagename=FacdCiencias%2FEPS_Persona_FA%2FFAC_detallePDI&pid=1446783579029&title=Burzur%3F+Linares%2C+Enrique
+      works: Nanofísica, materiales avanzados
+    - name: Giorgio Cinacchi
+      areas: [biofisica, materia]
+      works: Materia blanda y biofísica, materiales avanzados
+    - name: Erving Clayton Ximendes
+      areas: [cuantica]
+      works: Óptica cuántica y nanoóptica
+    - name: Juan Carlos Cuevas Rodríguez
+      areas: [materia, cuantica]
+      url: http://webs.ftmc.uam.es/juancarlos.cuevas/
+      works: Nanofísica, óptica cuántica y nanoóptica
+    - name: Rafael Delgado Buscalioni
+      areas: [biofisica]
+      url: http://www.uam.es/personal_pdi/ciencias/rdelgado/
+      works: Materia blanda y biofísica
+    - name: Iolanda Di Bernardo
+      areas: [materia]
+      url: https://members.ifimac.uam.es/stm2d/
+      works: Materia condensada
+    - name: Sergio Díaz-Tendero Victoria
+      areas: [materia]
+      url: https://sergiodiaztendero.wixsite.com/uran/
+      works: Simulación desde primeros principios
+    - name: Daniel Farías Tejerina
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/farias-tejerina-daniel/
+      works: Nanofísica
+    - name: Johannes Feist
+      areas: [cuantica]
+      url: http://www.johannesfeist.eu/
+      works: Óptica cuántica y nanoóptica
+    - name: Antonio I. Fernández-Domínguez
+      areas: [cuantica, materia]
+      url: http://webs.ftmc.uam.es/a.fernandez-dominguez/
+      works: Óptica cuántica y nanoóptica, materiales avanzados
+    - name: Pablo García González
+      areas: [materia, cuantica]
+      works: Simulación desde primeros principios, óptica cuántica y nanoóptica
+    - name: Enrique García Michel
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/full-professors/garcia-michel-enrique/
+      works: Materiales avanzados, nanofísica
+    - name: Pedro García Mochales
+      areas: [materia]
+      url: http://www.uam.es/departamentos/ciencias/fismateriac/pagesmem/pedro_mochales.html
+      works: Simulación desde primeros principios
+    - name: Francisco José García Vidal
+      areas: [cuantica]
+      url: https://members.ifimac.uam.es/fjgarcia/
+      works: Óptica cuántica y nanoóptica
+    - name: Julio Gómez Herrero
+      areas: [materia]
+      url: http://www.nanoforces.es/
+      works: Nanofísica, materiales avanzados
+    - name: Cristina Gómez-Navarro González
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/associate-professors/gomez-navarro-gonzalez-cristina/
+      works: Materiales avanzados, nanofísica
+    - name: David Míguez Gómez
+      areas: [biofisica]
+      url: https://www.fmc.uam.es/members/research-fellows/ramon-y-cajal/miguez-gomez-david/
+      works: Materia blanda y biofísica
+    - name: Guillermo Gómez Santos
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/gomez-santos-guillermo/
+      works: Simulación desde primeros principios
+    - name: Héctor González Herrero
+      areas: [materia]
+      works: Materiales avanzados, nanofísica
+    - name: Raúl Guantes Navacerrada
+      areas: [biofisica]
+      url: http://www.uam.es/raul.guantes
+      works: Materia blanda y biofísica
+    - name: Isabel Guillamón Gómez
+      areas: [materia]
+      url: http://www.uam.es/isabel.guillamon
+      works: Materiales avanzados
+    - name: Mercedes Hernando Pérez
+      areas: [biofisica]
+      url: https://www.uam.es/ss/Satellite?c=EPS_Persona_FA&cid=1446813629825&language=es&pagename=FacdCiencias%2FEPS_Persona_FA%2FFAC_detallePDI&pid=1446767153276&title=Hernando+P%3Frez+Mercedes
+      works: Materia blanda y biofísica
+    - name: Edwin Herrera Vasco
+      areas: [materia]
+      url: https://scholar.google.com/citations?hl=en&user=tqG2D-8AAAAJ&view_op=list_works
+      works: Superconductividad
+    - name: Snezana Lazic
+      areas: [materia]
+      url: http://www.uam.es/gruposinv/semicuam/
+      works: Nanofísica
+    - name: Eduardo Jian Hua Lee
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/research-fellows/ramon-y-cajal/lee-eduardo-jian-hua/
+      works: Nanofísica, materiales avanzados
+    - name: Alfredo Levy Yeyati
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/alevyyey/
+      works: Nanofísica, materiales avanzados
+    - name: Guillermo Lopez-Polin Peña
+      areas: [materia]
+      works: Nanofísica, materiales avanzados
+    - name: Amadeo López Vázquez de Parga
+      areas: [materia]
+      url: https://members.ifimac.uam.es/stm2d/
+      works: Nanofísica
+    - name: Francesca Maria Marchetti
+      areas: [cuantica]
+      url: http://webs.ftmc.uam.es/francesca.marchetti/
+      works: Óptica cuántica y nanoóptica
+    - name: Beata Maria Szydlowska
+      areas: [materia]
+      url: https://www.fmc.uam.es/
+      works: Materiales avanzados
+    - name: Manuel Marqués Ponce
+      areas: [cuantica]
+      url: http://www.uam.es/departamentos/ciencias/fisicamateriales/
+      works: Óptica cuántica y nanoóptica
+    - name: Diego Martín Cano
+      areas: [cuantica]
+      url: http://www.diegomartincano.weebly.com/
+      works: Óptica cuántica y nanoóptica
+    - name: María Dolores Martín Fernández
+      areas: [cuantica]
+      works: Óptica cuántica y nanoóptica
+    - name: Antonio Javier Martínez Galera
+      areas: [materia]
+      works: Materiales avanzados, nanofísica
+    - name: Jaime Merino Troncoso
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/jmtronco/
+      works: Materiales avanzados
+    - name: Juan José de Miguel Llorente
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/de-miguel-llorente-juan-jose/
+      works: Materiales avanzados, nanofísica
+    - name: Rosa Monreal Vélez
+      areas: [materia, cuantica]
+      works: Nanofísica, óptica cuántica y nanoóptica
+    - name: Esteban Moreno Soriano
+      areas: [cuantica]
+      url: http://www.uam.es/personal_pdi/ciencias/emoreno/
+      works: Óptica cuántica y nanoóptica
+    - name: Paula Mori Sánchez
+      areas: [materia]
+      url: http://www.uam.es/ss/Satellite/Ciencias/es/1242668083665/1242668176064/persona/detallePDI/Mori_Sanchez,_Paula.htm
+      works: Simulación desde primeros principios
+    - name: Jorge Olmos Trigo
+      areas: [cuantica]
+      url: http://www.uam.es/personal_pdi/ciencias/jortega/
+      works: Óptica cuántica y nanoóptica
+    - name: José Ortega Mateo
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/jortega/
+      works: Simulación desde primeros principios
+    - name: Roberto Otero Martín
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/associate-professors/otero-martin-roberto/
+      works: Nanofísica, materiales avanzados
+    - name: Pedro José de Pablo Gómez
+      areas: [biofisica, materia]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/pablo-gomez-pedro-jose-de/
+      works: Materia blanda y biofísica, nanofísica
+    - name: Juan José Palacios Burgos
+      areas: [materia]
+      url: https://members.ifimac.uam.es/atomelix/
+      works: Nanofísica, simulación desde primeros principios
+    - name: Alicia Palacios Cañas
+      areas: [materia]
+      url: https://aliciapalacios.es/
+      works: Nanofísica, simulación desde primeros principios
+    - name: Rubén Pérez Pérez
+      areas: [materia]
+      url: http://www.uam.es/gruposinv/spmth/people.html
+      works: Nanofísica, simulación desde primeros principios
+    - name: Javier del Pino Gutiérrez
+      areas: [cuantica, materia]
+      url: https://jdelpino.github.io/
+      works: Óptica cuántica y nanoóptica, nanofísica
+    - name: Celia Polop
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/polop-jorda-celia/
+      works: Materiales avanzados, nanofísica
+    - name: Juan Antonio Porto Ortega
+      areas: [cuantica]
+      url: http://www.uam.es/personal_pdi/ciencias/jporto/
+      works: Óptica cuántica y nanoóptica
+    - name: Pablo Pou Bell
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/ppou/
+      works: Simulación desde primeros principios, nanofísica
+    - name: Ferry Prins
+      areas: [materia, cuantica]
+      url: https://www.ferryprinslab.com/
+      works: Materiales avanzados, óptica cuántica y nanoóptica
+    - name: Mariola Ramirez Herrero
+      areas: [materia, cuantica]
+      url: http://spectroscopygroup.com/
+      works: Materiales avanzados, óptica cuántica y nanoóptica
+    - name: Miguel Ángel Ramos Ruiz
+      areas: [materia, biofisica]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/ramos-ruiz-miguel-angel/
+      works: Materiales avanzados, materia blanda y biofísica
+    - name: José Gabriel Rodrigo Rodríguez
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/jgr/
+      works: Materiales avanzados
+    - name: Laura Rodríguez Arriaga
+      areas: [biofisica]
+      works: Materia blanda y biofísica
+    - name: Gabino Rubio Bollinger
+      areas: [materia]
+      url: https://sites.google.com/site/gabinouam/home
+      works: Nanofísica
+    - name: Rafael Sánchez Rodrigo
+      areas: [materia]
+      url: http://webs.ftmc.uam.es/rafael.sanchez/
+      works: Nanofísica
+    - name: Pilar Segovia Cabrero
+      areas: [materia]
+      url: https://www.fmc.uam.es/members/academic-staff/professors/segovia-cabrero-pilar/
+      works: Materiales avanzados, nanofísica
+    - name: Sanchar Sharma
+      areas: [materia, cuantica]
+      url: https://sancharsharma.com/
+      works: Nanofísica, óptica cuántica y nanoóptica
+    - name: Hermann Suderow Rodríguez
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/suderow/
+      works: Materiales avanzados, nanofísica
+    - name: Elena del Valle Reboul
+      areas: [cuantica, materia]
+      url: http://laussy.org/wiki/Elena
+      works: Óptica cuántica y nanoóptica, nanofísica
+    - name: Herko P. van der Meulen
+      areas: [materia, cuantica]
+      url: https://www.uam.es/ss/Satellite?c=EPS_Persona_FA&cid=1446761416559&language=es&pagename=FacdCiencias%2FEPS_Persona_FA%2FFAC_detallePDI&pid=1446767153276&title=van+der+Meulen+Herko
+      works: Materiales avanzados, óptica cuántica y nanoóptica
+    - name: Enrique Velasco Caravaca
+      areas: [biofisica]
+      url: http://www.uam.es/personal_pdi/ciencias/evelasco
+      works: Materia blanda y biofísica
+    - name: Saül Vélez Centoral
+      areas: [materia]
+      url: https://www.velezlab.es/
+      works: Materiales avanzados, nanofísica
+    - name: Luis Viña Liste
+      areas: [cuantica]
+      url: http://www.uam.es/departamentos/ciencias/fisicamateriales/
+      works: Óptica cuántica y nanoóptica
+    - name: Félix Zamora Abanades
+      areas: [materia]
+      url: http://www.uam.es/personal_pdi/ciencias/fzamora/
+      works: Simulación desde primeros principios
+    - name: Linda Angela Zotti
+      areas: [materia]
+      url: https://members.ifimac.uam.es/lindazotti/
+      works: Simulación desde primeros principios, nanofísica
