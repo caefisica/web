@@ -310,11 +310,12 @@ $$
 j_c \approx \frac{en_s\Delta}{\hbar k_F}. \tag{18}
 $$
 
-En el estaño son unos $2\times 10^7$ A/cm². Un cable grueso se rinde antes, por
-su propio campo. El plomo lleva la corriente en la superficie, y un alambre de
-radio $R$ deja de ser superconductor cuando $\mu_0I/2\pi R = B_c$. Con $R = 1$
-mm son 400 A. Es mucho menos de lo que permite (18), y no alcanza para un buen
-electroimán.
+En el estaño se miden unos $2\times 10^7$ A/cm². Con sus cuatro electrones de
+valencia por átomo, (18) da $1.2\times 10^8$, seis veces más: solo sirve para
+estimar un límite. Un cable grueso se rinde antes, por su propio campo. El plomo
+lleva la corriente en la superficie, y un alambre de radio $R$ deja de ser
+superconductor cuando $\mu_0I/2\pi R = B_c$. Con $R = 1$ mm son 400 A. Es mucho
+menos de lo que permite (18), y no alcanza para un buen electroimán.
 
 ### El flujo avanza a pasos
 
@@ -622,7 +623,7 @@ plomo. Con $\eta$ 10 % mayor:
 
 | Metal    | $T_c$ (K) | Con $1.1\,\eta$ (K) | Cambio |
 | -------- | --------- | ------------------- | ------ |
-| Aluminio | 1.2       | 2.0                 | 71 %   |
+| Aluminio | 1.2       | 2.0                 | 70 %   |
 | Plomo    | 7.22      | 9.2                 | 28 %   |
 
 El exponente amplifica cualquier error, y más si el acoplamiento es débil. Por

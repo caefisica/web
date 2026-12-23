@@ -164,6 +164,11 @@ compilación falla y nombra el archivo y la fórmula. Las ecuaciones no se numer
 solas: escribe `\tag{3}` dentro de un bloque para darle el número 3 y
 `$\eqref{3}$` en el texto para enlazarlo.
 
+Los números de los ejemplos de Estado Sólido tienen su cuenta en
+`scripts/numbers/solid-state.ts`. Cada entrada cita la frase con el número entre
+corchetes dobles. Si cambias la frase o el número, cambia la entrada, y corre
+`bun run numbers` para compararlos.
+
 Un enlace a un archivo o carpeta de Google Drive (`/file/d/…` o
 `/drive/folders/…`) en el texto o en una lista de libros lleva al mismo elemento
 en el índice de Drive (`driveIndex` en `params.toml`), que lo reproduce o lo
