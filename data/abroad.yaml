@@ -358,6 +358,70 @@ institutions:
         Física teórica:
           https://www.gov.br/cbpf/pt-br/pesquisa-e-desenvolvimento/fisica-teorica-1
 
+  - id: puc-rio
+    short: PUC-Rio
+    name: Departamento de Física de la PUC-Rio
+    place: puc-rio
+    city: Río de Janeiro
+    country: BR
+    research: https://www.fis.puc-rio.br/category/pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: UNIPÓSRIO, admisión conjunta de Río
+        url: https://uniposrio-fisica.cbpf.br/
+        note:
+          Con una sola postulación y tu nota del EUF, el examen de posgrado en
+          física de Brasil, postulas a la PUC-Rio, el CBPF, la UERJ, la UFRJ y
+          la UFF.
+        proof:
+          - CBPF, PUC-Rio, UERJ, UFRJ e UFF selecionam juntos
+          - usa a nota do EUF
+    funding:
+      url: https://www.fis.puc-rio.br/pos-graduacao/
+      note:
+        La maestría y el doctorado son gratuitos. Hay becas de la CAPES, el
+        CNPq, la FAPERJ y la misma PUC-Rio.
+      proof:
+        - stricto sensu (mestrado e doutorado) é gratuito
+        - CAPES, CNPq, FAPERJ e a mesma PUC-Rio
+    groups:
+      particulas:
+        Fenomenología de partículas:
+          https://www.fis.puc-rio.br/fenomenologia-de-fisica-de-particulas/
+        Quarks pesados experimental:
+          https://www.fis.puc-rio.br/fisica-de-quarks-pesados-experimental/
+        Astropartículas y neutrinos:
+          https://www.fis.puc-rio.br/fisica-de-astroparticulas-e-fenomenologia-de-neutrinos/
+      astrofisica:
+        Astropartículas y neutrinos:
+          https://www.fis.puc-rio.br/fisica-de-astroparticulas-e-fenomenologia-de-neutrinos/
+        Física experimental para astrofísica y ciencias planetarias:
+          https://www.fis.puc-rio.br/astrofisicaexp/
+      materia:
+        Teoría de la materia condensada:
+          https://www.fis.puc-rio.br/teoria-da-materia-condensada/
+        Materiales cuánticos 2D:
+          https://www.fis.puc-rio.br/materiais-quanticos-2d/
+        Optoelectrónica molecular:
+          https://www.fis.puc-rio.br/optoeletronica-molecular/
+        Recubrimientos y materiales nanoestructurados:
+          https://www.fis.puc-rio.br/revestimentos-protetores-e-materiais-nanoestruturados-2/
+        Caracterización magnética de materiales:
+          https://www.fis.puc-rio.br/caracterizacao-magnetica-nao-destrutiva-de-materiais/
+        Nanotribología y mecánica de materiales:
+          https://www.fis.puc-rio.br/caratcerizacao-nanotribologica-e-mecanica-de-materiais/
+      cuantica:
+        Óptica cuántica: https://www.fis.puc-rio.br/otica-quantica/
+        Dispositivos fotónicos en fibras y vidrios:
+          https://www.fis.puc-rio.br/dispositivos-fotonicos-em-fibras-e-vidros/
+      complejos:
+        Sistemas complejos: https://www.fis.puc-rio.br/sistemas-complexos/
+        Física estadística fuera del equilibrio y sistemas granulares:
+          https://www.fis.puc-rio.br/fisica-estatistica-de-nao-equilibrio-e-sistemas-de-graos/
+      biofisica:
+        Biofísica de nanopartículas:
+          https://www.fis.puc-rio.br/biofisica-das-nanoparticulas/
+
   - id: ufsc
     short: UFSC
     name: Programa de Posgrado en Física de la UFSC
@@ -430,6 +494,47 @@ institutions:
       complejos:
         Física no lineal y estadística:
           https://www.ictp-saifr.org/ift-unesp-research-groups/
+
+  - id: ufabc
+    short: UFABC
+    name: Programa de Posgrado en Física de la UFABC
+    place: ufabc
+    city: Santo André
+    country: BR
+    research: https://fisica.ufabc.edu.br/linhas-de-pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://fisica.ufabc.edu.br/mestrado-e-doutorado/
+        note:
+          Un profesor del programa tiene que aceptarte antes de que postules.
+          Cuentan el EUF, el examen de posgrado en física de Brasil, tu
+          currículum y tus notas. Hay admisión dos veces por año.
+        proof:
+          - obtenha o aceite de um orientador para se inscrever
+          - Exame Unificado das Pós-Graduações em Física (EUF)
+          - ocorrem duas vezes por ano
+    funding:
+      url: https://propg.ufabc.edu.br/bolsas-de-estudo-2/
+      note:
+        La beca es de 2100 reales al mes en la maestría y 3100 en el doctorado.
+      proof:
+        - "MESTRADO: R$ 2.100,00"
+        - "DOUTORADO: R$ 3.100,00"
+    groups:
+      particulas:
+        Partículas y campos: https://fisica.ufabc.edu.br/linhas-de-pesquisa/
+      astrofisica:
+        Gravitación y cosmología:
+          https://fisica.ufabc.edu.br/linhas-de-pesquisa/
+      materia:
+        Materia condensada: https://fisica.ufabc.edu.br/linhas-de-pesquisa/
+        Materiales avanzados y nanociencia:
+          https://fisica.ufabc.edu.br/linhas-de-pesquisa/
+      cuantica:
+        Información cuántica: https://fisica.ufabc.edu.br/linhas-de-pesquisa/
+        Sistemas atómicos, moleculares y ópticos:
+          https://fisica.ufabc.edu.br/linhas-de-pesquisa/
 
   - id: balseiro
     short: Balseiro
@@ -579,6 +684,9 @@ institutions:
       complejos:
         Sistemas complejos:
           https://www.fisica.unam.mx/investigacion/departamentos/sistemas_complejos/?lang=es
+      medica:
+        Física experimental:
+          https://www.fisica.unam.mx/investigacion/departamentos/fisica_experimental/?lang=es
       matematica:
         Física teórica:
           https://www.fisica.unam.mx/investigacion/departamentos/fisica_teorica/?lang=es
@@ -748,6 +856,9 @@ institutions:
         Altas energías teórica:
           https://www.physics.utoronto.ca/research/theoretical-high-energy-physics/
         Partículas experimental:
+          https://www.physics.utoronto.ca/research/experimental-particle-physics/
+      astrofisica:
+        Partículas y astrofísica experimental:
           https://www.physics.utoronto.ca/research/experimental-particle-physics/
       materia:
         Materia condensada cuántica:

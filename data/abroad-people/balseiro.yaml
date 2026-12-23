@@ -1,0 +1,126 @@
+- list: https://www.ib.edu.ar/investigacion/particulas-y-campos/
+  also:
+    - https://www.ib.edu.ar/investigacion/fisica/fisica-estadistica-e-interdisciplinaria/
+    - https://www.ib.edu.ar/investigacion/fisica/magnetismo-y-materiales-magneticos/
+    - https://www.ib.edu.ar/investigacion/fisica-y-biologia-aplicada-a-la-salud/laboratorio-de-espectroscopia-e-imagenes-por-resonancia-magnetica-nuclear/
+  people:
+    - name: Gerardo Aldazabal
+      areas: [particulas]
+      works: Teoría de cuerdas
+    - name: Ingomar Allekotte
+      areas: [astrofisica]
+      works: Observatorio Pierre Auger
+    - name: Horacio Casini
+      areas: [particulas]
+      works: Teoría cuántica de campos, gravedad cuántica y entropía geométrica
+    - name: Leandro Da Rold
+      areas: [particulas]
+      works: Modelo estándar y más allá
+    - name: César Fosco
+      areas: [particulas]
+      works: Teoría cuántica de campos y efecto Casimir
+    - name: Geraldina Golup
+      areas: [astrofisica]
+      works: Astropartículas en el Observatorio Pierre Auger
+    - name: Marina Huerta
+      areas: [particulas]
+      works: Teoría cuántica de campos y gravedad cuántica
+    - name: Javier Magán
+      areas: [particulas]
+      works: Gravedad cuántica y caos cuántico
+    - name: Francisco Mazzitelli
+      areas: [particulas, astrofisica]
+      works: Campos cuánticos en espacios curvos y efecto Casimir
+    - name: Silvia Mollerach
+      areas: [astrofisica]
+      works: Astropartículas
+    - name: Esteban Roulet
+      areas: [astrofisica, particulas]
+      works: Astropartículas y neutrinos
+    - name: Gonzalo Torroba
+      areas: [particulas]
+      works: Teoría cuántica de campos y cuerdas
+    - name: Roberto Trinchero
+      areas: [particulas]
+      works: Teoría cuántica de campos y renormalización
+    - name: Guillermo Abramson
+      areas: [complejos]
+      url: https://www.ib.edu.ar/docentes/guillermo-abramson/
+    - name: Sebastián Bouzat
+      areas: [complejos]
+    - name: Adrián Budini
+      areas: [complejos]
+    - name: Laila Kazimierski
+      areas: [complejos]
+    - name: Fabiana Laguna
+      areas: [complejos]
+    - name: Karina Laneri
+      areas: [complejos]
+      url: https://www.ib.edu.ar/docentes/karina-laneri/
+    - name: David Schneider
+      areas: [complejos]
+    - name: Damián Zanette
+      areas: [complejos]
+      url: https://www.ib.edu.ar/docentes/damian-horacio-zanette/
+    - name: Gabriela Alejandro
+      areas: [materia]
+      works: Magnetismo de películas delgadas
+    - name: Alejandro Butera
+      areas: [materia]
+      url: https://www.ib.edu.ar/docentes/alejandro-butera/
+      works: Magnetismo de películas delgadas
+    - name: Javier Curiale
+      areas: [materia]
+      url: https://www.ib.edu.ar/docentes/javier-curiale/
+      works: Magnetismo de películas delgadas
+    - name: Javier Gómez
+      areas: [materia]
+      works: Magnetismo de películas delgadas
+    - name: Mara Granada
+      areas: [materia]
+      url: https://www.ib.edu.ar/docentes/mara-granada/
+      works: Magnetismo de películas delgadas
+    - name: Julian Milano
+      areas: [materia]
+      url: https://www.ib.edu.ar/docentes/julian-milano/
+      works: Magnetismo de películas delgadas
+    - name: Martin Sirena
+      areas: [materia]
+      works: Magnetismo de películas delgadas
+    - name: Emilio De Biasi
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Enio Lima Jr.
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Mariana Raineri
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Dina Tobia
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Marcelo Vazquez Mansilla
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Elin Winkler
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Roberto Zysler
+      areas: [materia]
+      works: Nanopartículas magnéticas
+    - name: Martin Saleta
+      areas: [materia]
+      url: https://www.ib.edu.ar/docentes/martin-saleta/
+      works: Óxidos multiferroicos
+    - name: Rodolfo Sánchez
+      areas: [materia]
+      url: https://www.ib.edu.ar/docentes/rodolfo-daniel-sanchez/
+      works: Óxidos multiferroicos
+    - name: Gonzalo Alvarez
+      areas: [medica]
+      url: https://www.ib.edu.ar/docentes/gonzalo-alvarez/
+      works: Resonancia magnética nuclear y tecnologías cuánticas
+    - name: Analia Zwick
+      areas: [medica]
+      url: https://www.ib.edu.ar/docentes/analia-zwick/
+      works: Resonancia magnética nuclear y tecnologías cuánticas

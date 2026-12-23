@@ -38,6 +38,7 @@ exclude = [
   # UNABLE_TO_VERIFY_LEAF_SIGNATURE
   '^http://www\.bne\.es/',
   '^https://hemerotecadigital\.bne\.es/',
+  '^https://(fisica|propg)\.ufabc\.edu\.br/',
 
   '^https://www\.doitpoms\.ac\.uk/',
   '^https://([a-z]+\.)?annas-archive\.gd/',

@@ -1,0 +1,210 @@
+- list: https://www.physics.utoronto.ca/members/department_groups/thep/
+  also:
+    - https://www.physics.utoronto.ca/members/department_groups/ehep/
+    - https://www.physics.utoronto.ca/members/department_groups/biophy/
+    - https://www.physics.utoronto.ca/members/department_groups/eapp/
+    - https://www.physics.utoronto.ca/members/department_groups/physed/
+    - https://www.physics.utoronto.ca/members/department_groups/qcmp/
+    - https://www.physics.utoronto.ca/members/department_groups/qo/
+  people:
+    - name: David Curtin
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/curtin-david/
+    - name: Yonatan Kahn
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/kahn-yonatan-yoni/
+    - name: Michael Luke
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/luke-michael/
+    - name: A.W. Peet
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/peet-aw/
+    - name: Erich Poppitz
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/poppitz-erich/
+    - name: Miriam Diamond
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/diamond-miriam/
+    - name: Ziqing Hong
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/hong-ziqing/
+    - name: Nikolina Ilic
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/ilic-nikolina/
+    - name: Peter Krieger
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/krieger-peter/
+    - name: Barth Netterfield
+      areas: [astrofisica]
+      url: https://www.physics.utoronto.ca/members/netterfield-barth/
+    - name: Pierre Savard
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/savard-pierre/
+    - name: Pekka Sinervo
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/sinervo-pekka-k/
+    - name: Richard Teuscher
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/teuscher-richard/
+    - name: William Trischuk
+      areas: [particulas]
+      url: https://www.physics.utoronto.ca/members/trischuk-william/
+    - name: Virginijus Barzda
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/barzda-virginijus/
+    - name: Sidhartha Goyal
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/goyal-sidhartha/
+    - name: Claudiu Gradinaru
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/gradinaru-claudiu/
+    - name: David Hathcock
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/hathcock-david/
+    - name: Andreas Hilfinger
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/hilfinger-andreas/
+    - name: Robin S. Marjoribanks
+      areas: [biofisica, cuantica]
+      url: https://www.physics.utoronto.ca/members/marjoribanks-robin-s/
+      works: Óptica no lineal y láser ultrarrápido
+    - name: R.J. Dwayne Miller
+      areas: [biofisica, cuantica]
+      url: https://www.physics.utoronto.ca/members/miller-rj-dwayne/
+      works: Óptica no lineal y láser ultrarrápido
+    - name: Joshua N. Milstein
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/milstein-joshua-n/
+    - name: Sarah Rauscher
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/rauscher-sarah/
+    - name: William Ryu
+      areas: [biofisica]
+      url: https://www.physics.utoronto.ca/members/ryu-william/
+    - name: Nicolas Grisouard
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/grisouard-nicolas/
+    - name: Dylan Jones
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/jones-dylan/
+    - name: Paul Kushner
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/kushner-paul/
+    - name: Yaowei Li
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/li-yaowei/
+    - name: Qinya Liu
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/liu-qinya/
+    - name: Julian Lowman
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/lowman-julian/
+    - name: G.W. Kent Moore
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/moore-gw-kent/
+    - name: Morgan O'Neill
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/oneill-morgan/
+    - name: W. Richard Peltier
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/peltier-w-richard/
+    - name: Kimberly Strong
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/strong-kimberly/
+    - name: Kaley Walker
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/walker-kaley/
+    - name: Debra Wunch
+      areas: [atmosfera]
+      url: https://www.physics.utoronto.ca/members/wunch-debra/
+    - name: Ania Harlick
+      areas: [ensenanza]
+      url: https://www.physics.utoronto.ca/members/harlick-ania/
+    - name: Jason Harlow
+      areas: [ensenanza]
+      url: https://www.physics.utoronto.ca/members/harlow-jason/
+    - name: Matthew Robbins
+      areas: [ensenanza]
+      url: https://www.physics.utoronto.ca/members/robbins-matthew/
+    - name: Brian Wilson
+      areas: [ensenanza]
+      url: https://www.physics.utoronto.ca/members/wilson-brian/
+    - name: Valentin Crepel
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/crepel-valentin/
+    - name: Sajeev John
+      areas: [materia, cuantica]
+      url: https://www.physics.utoronto.ca/members/john-sajeev/
+      works: Teoría de materia condensada
+    - name: Stephen R. Julian
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/julian-stephen-r/
+      works: Experimentos con materiales cuánticos
+    - name: Hae-Young Kee
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/kee-hae-young/
+      works: Teoría de materia condensada
+    - name: Yong Baek Kim
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/kim-yong-baek/
+      works: Teoría de materia condensada
+    - name: Young-June Kim
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/kim-young-june/
+      works: Experimentos con materiales cuánticos
+    - name: Xiang Li
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/li-xiang/
+      works: Experimentos con materiales cuánticos
+    - name: Arun Paramekanti
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/paramekanti-arun/
+      works: Teoría de materia condensada
+    - name: Rhine Samajdar
+      areas: [materia, cuantica]
+      url: https://www.physics.utoronto.ca/members/samajdar-rhine/
+      works: Información cuántica
+    - name: Dvira Segal
+      areas: [materia, cuantica]
+      url: https://www.physics.utoronto.ca/members/segal-dvira/
+      works: Información cuántica
+    - name: John Sipe
+      areas: [materia, cuantica]
+      url: https://www.physics.utoronto.ca/members/sipe-john/
+      works: Teoría de espintrónica e información cuántica
+    - name: Chen Wang
+      areas: [materia, cuantica]
+      url: https://www.physics.utoronto.ca/members/wang-chen/
+      works: Experimentos con materiales cuánticos
+    - name: John Y.T. Wei
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/wei-john-yt/
+      works: Experimentos con materiales cuánticos
+    - name: Sergio de la Barrera
+      areas: [materia]
+      url: https://www.physics.utoronto.ca/members/de-la-barrera-sergio/
+      works: Experimentos con materiales cuánticos
+    - name: Boris Braverman
+      areas: [cuantica]
+      url: https://www.physics.utoronto.ca/members/braverman-boris/
+      works: Espectroscopia de precisión
+    - name: Daniel F.V. James
+      areas: [cuantica]
+      url: https://www.physics.utoronto.ca/members/james-daniel-fv/
+      works: Información cuántica
+    - name: Peter Love
+      areas: [cuantica]
+      url: https://www.physics.utoronto.ca/members/love-peter/
+      works: Información cuántica
+    - name: Aephraim M. Steinberg
+      areas: [cuantica]
+      url: https://www.physics.utoronto.ca/members/steinberg-aephraim-m/
+      works: Óptica no lineal y láser ultrarrápido
+    - name: Joseph Thywissen
+      areas: [cuantica]
+      url: https://www.physics.utoronto.ca/members/thywissen-joseph/
+      works: Átomos ultrafríos
+    - name: Amar Vutha
+      areas: [cuantica]
+      url: https://www.physics.utoronto.ca/members/vutha-amar/
+      works: Espectroscopia de precisión

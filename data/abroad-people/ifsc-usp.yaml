@@ -1,0 +1,301 @@
+- list: https://www2.ifsc.usp.br/portal-ifsc/lista-de-docentes/
+  people:
+    - name: Adriano Defini Andricopulo
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=4276
+      works: Química medicinal y diseño de fármacos
+    - name: Alberto Tannús
+      areas: [medica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=150
+      works: Imágenes por resonancia magnética e instrumentación
+    - name: Alessandro Silva Nascimento
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7237
+      works: Cristalografía de proteínas y modelado molecular
+    - name: Ana Paula Ulian de Araújo
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=180
+      works: Producción de proteínas y estructura de las septinas
+    - name: Andre Luis Berteli Ambrosio
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7272
+      works: Biología estructural
+    - name: Antonio Carlos Hernandes
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=158
+      works: Crecimiento de cristales, cerámicas y vidrios
+    - name: Antonio Ricardo Zanatta
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=179
+      works: Semiconductores amorfos y películas delgadas
+    - name: Attilio Cucchieri
+      areas: [particulas]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1437
+      works: Teorías de gauge en la red
+    - name: Cibelle Celestino Silva
+      areas: [ensenanza]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=2879
+      works: Historia y filosofía de la ciencia en la enseñanza
+    - name: Cleber Renato Mendonça
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1176
+      works: Óptica no lineal y microfabricación con láser
+    - name: Cristina Kurachi
+      areas: [medica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1162
+      works: Terapia fotodinámica y diagnóstico óptico
+    - name: Daniel Augusto Turolla Vanzella
+      areas: [astrofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=2986
+      works: Campos cuánticos en espacio curvo y efecto Unruh
+    - name: Daniel Varela Magalhães
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7296
+      works: Metrología, patrones de frecuencia y física atómica
+    - name: Débora Gonçalves
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=193
+      works: Polímeros conductores y biosensores
+    - name: Diogo de Oliveira Soares Pinto
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7241
+      works: Información cuántica con resonancia magnética nuclear
+    - name: Diogo Rodrigues Boito
+      areas: [particulas]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7259
+      works: Partículas elementales y resonancias
+    - name: Eduardo Ribeiro de Azevêdo
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1433
+      works: Resonancia magnética nuclear en materiales orgánicos blandos
+    - name: Emanuel Alves de Lima Henn
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7251
+      works: Gases cuánticos y turbulencia cuántica
+    - name: Esmerindo de Sousa Bernardes
+      areas: [matematica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=220
+      works: Métodos matemáticos para espintrónica y cosmología
+    - name: Euclydes Marega Júnior
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=168
+      works: Semiconductores nanoestructurados y nanofabricación
+    - name: Fernando Fernandes Paiva
+      areas: [medica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7228
+      works: Imágenes por resonancia magnética para uso clínico y preclínico
+    - name: Francisco Castilho Alcaraz
+      areas: [complejos]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1212
+      works: Transiciones de fase y modelos exactamente integrables
+    - name: Francisco Eduardo Gontijo Guimarães
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=169
+      works: Semiconductores orgánicos y dispositivos optoelectrónicos
+    - name: Geraldo Rodrigues Sartori
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7317
+      works: Biología estructural
+    - name: Gonzalo Travieso
+      areas: [complejos]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=161
+      works: Redes complejas y computación distribuida
+    - name: Gregório Couto Faria
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7243
+      works: Electrónica orgánica
+    - name: Guilherme Matos Sipahi
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1149
+      works: Simulación de semiconductores y espintrónica
+    - name: Hai Guoqiang
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=170
+      works:
+        Estructura electrónica y transporte en nanoestructuras semiconductoras
+    - name: Henrik Bradtmüller
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7315
+      works: Espectroscopia de resonancia magnética nuclear
+    - name: Igor Polikarpov
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1178
+      works: Cristalografía de proteínas y biología molecular
+    - name: Iouri Poussep
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1177
+      works: Efecto Hall cuántico y nanoestructuras semiconductoras
+    - name: Javier Alcides Ellena
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1390
+      works: Formas sólidas de fármacos y cristalografía
+    - name: Jean Claude M`Peko
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1770
+      works: Cerámicas, electrolitos sólidos y ferroeléctricos
+    - name: João Renato Carvalho Muniz
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7252
+      works: Estructura y función de proteínas
+    - name: José Abel Hoyos Neto
+      areas: [materia, complejos]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7186
+      works: Sistemas desordenados y fuertemente correlacionados
+    - name: José Carlos Egues de Menezes
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=214
+      works: Materia topológica y fermiones de Majorana
+    - name: José Fabián Schneider
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1188
+      works: Estructura de vidrios por resonancia magnética nuclear
+    - name: José Fernando Fontanari
+      areas: [complejos]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=401
+      works:
+        Modelos matemáticos del comportamiento social e inteligencia colectiva
+    - name: Leonardo De Boni
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7253
+      works: Espectroscopia no lineal ultrarrápida y láser aleatorio
+    - name: Leonardo Luiz Gomes Ferreira
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7294
+      works: Diseño de fármacos para enfermedades tropicales desatendidas
+    - name: Leonardo Paulo Maia
+      areas: [complejos, biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7138
+      works: Sistemas complejos y neurociencia teórica
+    - name: Lino Misoguti
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=4509
+      works: Pulsos láser ultracortos
+    - name: Luís Felipe Barbosa Faria Gonçalves
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7330
+      works: Átomos de Rydberg y sensores cuánticos
+    - name: Luis Felipe Santos Mendes
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7295
+      works: Biofísica
+    - name: Luis Gustavo Marcassa
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=191
+      works: Átomos fríos, colisiones e instrumentación óptica
+    - name: Luiz Agostinho Ferreira
+      areas: [particulas, matematica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1785
+      works: Solitones y teorías integrables
+    - name: Luiz Vitor de Souza Filho
+      areas: [astrofisica, particulas]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7144
+      works: Astropartículas en los observatorios CTA y Pierre Auger
+    - name: Marcelo Alves Barros
+      areas: [ensenanza]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7143
+      works: Formación de profesores e innovación curricular
+    - name: Marcos de Oliveira Júnior
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7278
+      works: Espectroscopia de resonancia magnética nuclear
+    - name: Miled Hassan Youssef Moussa
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=4393
+      works: Óptica e información cuánticas
+    - name: Nelma Regina Segnini Bossolan
+      areas: [ensenanza, biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1439
+      works: Microbiología y recursos para enseñar ciencias
+    - name: Odemir Martinez Bruno
+      areas: [complejos]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7146
+      works: Visión artificial y reconocimiento de patrones
+    - name: Osvaldo Novais de Oliveira Junior
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=181
+      works: Películas orgánicas y polímeros conductores y luminiscentes
+    - name: Otavio Henrique Thiemann
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1179
+      works: Estructura de proteínas y diseño de fármacos
+    - name: Patrícia Christina Marques Castilho
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7277
+      works: Condensados atómicos de Bose-Einstein
+    - name: Paula Maria Pincela Lins
+      areas: [medica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7329
+      works: Nanomedicina
+    - name: Paulo Barbeitas Miranda
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=1436
+      works: Espectroscopia no lineal de interfaces
+    - name: Pedro Henrique Suman
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7326
+      works: Semiconductores nanoestructurados y sensores de gas
+    - name: Philippe Wilhelm Courteille
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7187
+      works: Interacción de luz y materia, sensores cuánticos y redes ópticas
+    - name: Rafael Alves Batista
+      areas: [astrofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7337
+      works: Rayos cósmicos ultraenergéticos, neutrinos y materia oscura
+    - name: Rafael Victório Carvalho Guido
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7192
+      works: Cristalografía de proteínas y búsqueda de nuevos fármacos
+    - name: Reginaldo de Jesus Napolitano
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=192
+      works: Teoría de la información cuántica y física atómica
+    - name: Renato Vitalino Gonçalves
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7257
+      works: Semiconductores para energía renovable y fotosíntesis artificial
+    - name: Reynaldo Daniel Pinto
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7145
+      works: Neurobiofísica
+    - name: Richard Charles Garratt
+      areas: [biofisica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=210
+      works: Cristalografía de proteínas y biología molecular
+    - name: Sebastião Pratavieira
+      areas: [medica, cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7263
+      works: Biofotónica, diagnóstico óptico y terapia fotodinámica
+    - name: Sérgio Ricardo Muniz
+      areas: [cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=7246
+      works: Simulación cuántica y potenciales ópticos
+    - name: Tereza Cristina da Rocha Mendes
+      areas: [particulas]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=3301
+      works: Cromodinámica cuántica en la red
+    - name: Tito José Bonagamba
+      areas: [materia, cuantica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=148
+      works:
+        Resonancia magnética nuclear en medios porosos e información cuántica
+    - name: Tomaz Catunda
+      areas: [materia, ensenanza]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=176
+      works: Espectroscopia de sólidos dopados y enseñanza de la física
+    - name: Valmor Roberto Mastelaro
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=195
+      works: Vidrios y cerámicas nanoestructuradas
+    - name: Valtencir Zucolotto
+      areas: [medica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=4392
+      works: Nanomedicina, biosensores y nanotoxicología
+    - name: Valter Luiz Líbero
+      areas: [materia]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=205
+      works: Efecto Kondo y sistemas fuertemente correlacionados
+    - name: Vanderlei Salvador Bagnato
+      areas: [cuantica, medica]
+      url: https://www2.ifsc.usp.br/portal-ifsc/pagina-pessoal-docente?codigo=187
+      works: Átomos fríos, fluidos cuánticos y láser en ciencias de la vida

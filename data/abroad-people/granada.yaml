@@ -1,0 +1,61 @@
+- list: https://famn.ugr.es/docencia/profesorado
+  also:
+    - https://ftae.ugr.es/index.php/pages/people
+  people:
+    - name: Francisco Javier Gálvez Cifuentes
+      areas: [cuantica, nuclear]
+      url: https://famn.ugr.es/informacion/directorio-personal/francisco-javier-galvez-cifuentes
+      works: Estructura atómica y nuclear
+    - name: José Enrique Amaro Soriano
+      areas: [nuclear]
+      url: https://famn.ugr.es/informacion/directorio-personal/jose-enrique-amaro-soriano
+      works: Física nuclear y hadrónica a energías intermedias
+    - name: Enrique Ruiz Arriola
+      areas: [nuclear]
+      url: https://famn.ugr.es/informacion/directorio-personal/enrique-ruiz-arriola
+      works: Física nuclear y hadrónica a energías intermedias
+    - name: Lorenzo Luis Salcedo Moreno
+      areas: [nuclear]
+      url: https://famn.ugr.es/informacion/directorio-personal/lorenzo-luis-salcedo-moreno
+      works: Física nuclear y hadrónica a energías intermedias
+    - name: Elvira Romera Gutiérrez
+      areas: [materia]
+      url: https://famn.ugr.es/informacion/directorio-personal/elvira-romera-gutierrez
+      works: Nanoestructuras y propiedades cuánticas
+    - name: Blanca Biel Ruiz
+      areas: [materia]
+      url: https://famn.ugr.es/informacion/directorio-personal/blanca-biel-ruiz
+      works: Simulación de nanomateriales 2D
+    - name: Antonio Miguel Lallena Rojo
+      areas: [medica]
+      url: https://famn.ugr.es/informacion/directorio-personal/antonio-miguel-lallena-rojo
+    - name: Mar Bastero Gil
+      areas: [particulas]
+    - name: Antonio Bueno Villar
+      areas: [particulas]
+    - name: Mikael Chala
+      areas: [particulas]
+    - name: Fernando Cornet Sánchez del Aguila
+      areas: [particulas]
+    - name: Abdelhak Djouadi
+      areas: [particulas]
+    - name: Diego García Gámez
+      areas: [particulas]
+    - name: María Elvira Gámiz Sánchez
+      areas: [particulas]
+    - name: José Ignacio Illana Calero
+      areas: [particulas]
+    - name: Bert Janssen
+      areas: [particulas]
+    - name: Manuel Masip Mellado
+      areas: [particulas]
+    - name: Sergio Navas Concha
+      areas: [particulas]
+    - name: Javier Olmedo Nieto
+      areas: [particulas]
+    - name: Manuel Pérez-Victoria Moreno de Barreda
+      areas: [particulas]
+    - name: José Santiago Pérez
+      areas: [particulas]
+    - name: Bruno Zamorano García
+      areas: [particulas]
