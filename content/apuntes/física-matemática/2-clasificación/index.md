@@ -308,3 +308,8 @@ primeras integrales del algoritmo:
 - **Parabólico:** $\xi = \delta$ da $\bar{a}_{11} = 0$ y, como $\bar{a}_{12}^2 =
   \bar{a}_{11} \bar{a}_{22} = 0$, también $\bar{a}_{12} = 0$. Queda solo
   $\bar{a}_{22} V_{\eta\eta}$, la forma canónica parabólica.
+
+Que el tipo no cambia y que estas coordenadas anulan los coeficientes indicados
+tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/MathematicalPhysics/EquationType.lean),
+revisada por computadora.

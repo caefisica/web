@@ -1190,7 +1190,7 @@ Por inspección, notamos que la acción es invariante sobre una transformación
 finita. Haciendo
 
 $$
-t = t' + \alpha, \qquad x'(t') = e^{-\gamma\alpha/2} x(t)
+t' = t + \alpha, \qquad x'(t') = e^{-\gamma\alpha/2} x(t)
 $$
 
 entonces
@@ -1224,6 +1224,11 @@ $$
 $$
 e^{\gamma t} \left( \frac{m\dot{x}^2}{2} + \frac{m\omega^2}{2} x^2 + \frac{m\gamma}{2} x\dot{x} \right) = C
 $$
+
+El teorema de Noether, la conservación de la energía y del momento de una
+coordenada cíclica, y este último ejemplo tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/ClassicalMechanics/NoetherTheorem.lean),
+revisada por computadora.
 
 ## Problemas
 

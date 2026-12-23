@@ -248,9 +248,9 @@ $$
 - Una función armónica en $\Omega$ tiene, dentro de $\Omega$, derivadas de todos
   los órdenes.
 
-- **Principio del máximo.** Una función armónica en la región $\Omega$ (abierta
-  y conexa), continua en $\bar{\Omega}$, alcanza sus valores máximos y mínimos
-  en la frontera $\partial \Omega$ de la región $\Omega$.
+- **Principio del máximo.** Una función armónica en la región $\Omega$ (abierta,
+  conexa y acotada), continua en $\bar{\Omega}$, alcanza sus valores máximos y
+  mínimos en la frontera $\partial \Omega$ de la región $\Omega$.
 
   **Prueba.** Sea $u_0 = \max_{\bar{\Omega}} u(M) = u(M_0) \geq u(M)$ con $M_0
   \in \Omega$. Para $\rho$ pequeño:
@@ -268,6 +268,12 @@ $$
   continuidad. Como $\Omega$ es conexa, $u \equiv u_0$ en $\Omega$ y, por
   continuidad, también en $\partial \Omega$. Así el máximo se alcanza en la
   frontera. Para el mínimo se aplica el resultado a $-u$.
+
+  Por eso el problema de Dirichlet en $\Omega$ tiene a lo más una solución: la
+  diferencia de dos soluciones es armónica y vale cero en la frontera. El
+  principio y esta consecuencia tienen una
+  [demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/MathematicalPhysics/MaximumPrinciple.lean),
+  revisada por computadora.
 
 ## Método de la función de Green
 
