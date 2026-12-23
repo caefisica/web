@@ -52,17 +52,13 @@ exclude = [
   '^https://www\.sbs\.gob\.pe/',
 
   # ECONNRESET
+  '^https://phys\.washington\.edu/',
   '^https://www\.chompchomp\.com/',
   '^https://dictionary\.cambridge\.org/es/diccionario/espanol-ingles/',
 
   # CERT_HAS_EXPIRED
   '^https://www\.fis\.puc-rio\.br/en/',
 ]
-
-# Resets the connection on a burst.
-[hosts."phys.washington.edu"]
-concurrency = 1
-request_interval = "2s"
 
 # A burst from a CI runner's address sends YouTube links to Google's bot wall.
 [hosts."www.youtube.com"]
