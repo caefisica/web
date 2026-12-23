@@ -1,9 +1,5 @@
-{{- $resourcePath := .Get "resource" -}}
-{{- $type := .Get "type" -}}
-{{- if not $resourcePath -}}
+{{- $resource := .Get "resource" -}}
+{{- if not $resource -}}
 	{{- errorf "The %q shortcode requires a resource parameter. See %s" .Name .Position -}}
 {{- end -}}
-{{- if not $type -}}
-	{{- errorf "The %q shortcode requires a type parameter. See %s" .Name .Position -}}
-{{- end -}}
-{{- partial "docs/resource-table.html" (dict "page" .Page "resource" $resourcePath "type" $type) -}}
+{{- partial "docs/resource-table.html" (dict "page" .Page "resource" $resource) -}}

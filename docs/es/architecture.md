@@ -86,12 +86,16 @@ sus páginas. `single.html` llama a
   ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) reúne los
   cursos que tienen exámenes.
 
-**Los shortcodes.** Las páginas de libros y videos usan `resource-table`
+- `videos/index.md` usa `layout: "playlists"`: `docs/playlists.html` lee el
+  `playlists.yaml` y busca la página de cada lista en `/videos/`. Con varias
+  listas dibuja filas; con una sola, el reproductor (`videos/watch.html`, el
+  mismo de la página de la lista).
+
+**Los shortcodes.** Las páginas de libros usan `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), ver
 [shortcodes](shortcodes.md)). `resource-table` llama a
 `docs/resource-table.html`, que hace `Get` del YAML dentro del bundle y lo
-vuelca con `transform.Unmarshal` en una lista de filas, una por libro o lista de
-reproducción, con un botón por enlace.
+vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace.
 
 **Los estilos y los scripts.**
 
@@ -127,10 +131,10 @@ reproducción, con un botón por enlace.
   instant.page según `params.toml`, y clipboard solo si el contenido tiene un
   `<pre>`; highlight.js y `math.ts` (la copia de fórmulas) se cargan solo donde
   se usan, y el reproductor de video (`player.ts`) solo en las páginas de
-  `/videos/` y en las charlas de YouTube o Facebook, y el de mp4 (`video.ts`)
-  solo en las de Educast. El buscador (`assets/js/search.ts`, sobre la API de
-  Pagefind) se carga en todas las páginas, con sus atajos Ctrl/⌘ K y `/`; su
-  diálogo está en
+  `/videos/`, en la de videos de un curso con una sola lista y en las charlas de
+  YouTube o Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El
+  buscador (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas
+  las páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). El paquete
   base y el buscador se piden después de `load` y del primer pintado
   (`site/load-after.html`).

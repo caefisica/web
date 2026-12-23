@@ -85,12 +85,16 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) gathers the
   courses that have exams.
 
-**The shortcodes.** The books and videos pages use `resource-table`
+- `videos/index.md` uses `layout: "playlists"`: `docs/playlists.html` reads the
+  `playlists.yaml` and finds each list's page in `/videos/`. Several lists are
+  drawn as rows; a single one, as the player (`videos/watch.html`, the same as
+  on the list's own page).
+
+**The shortcodes.** The books pages use `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), see
 [shortcodes](shortcodes.md)). `resource-table` calls `docs/resource-table.html`,
 which does `Get` on the YAML inside the bundle and unmarshals it with
-`transform.Unmarshal` into a list of rows, one per book or playlist, with a
-button per link.
+`transform.Unmarshal` into one row per book, with a button per link.
 
 **The styles and the scripts.**
 
@@ -125,10 +129,10 @@ button per link.
   (`scroll-focus.ts`), instant.page according to `params.toml`, and clipboard
   only if the content has a `<pre>`; highlight.js and `math.ts` (copying
   formulas) load only where they are used, and the video player (`player.ts`)
-  only on the pages of `/videos/` and on YouTube or Facebook talks, and the mp4
-  one (`video.ts`) only on Educast ones. The search (`assets/js/search.ts`, over
-  the Pagefind API) loads on every page, with its Ctrl/⌘ K and `/` shortcuts;
-  its dialog is in
+  only on the pages of `/videos/`, on the videos page of a course with a single
+  playlist and on YouTube or Facebook talks, and the mp4 one (`video.ts`) only
+  on Educast ones. The search (`assets/js/search.ts`, over the Pagefind API)
+  loads on every page, with its Ctrl/⌘ K and `/` shortcuts; its dialog is in
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). The base
   bundle and the search are requested after `load` and the first paint
   (`site/load-after.html`).

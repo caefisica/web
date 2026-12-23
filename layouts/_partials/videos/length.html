@@ -1,0 +1,4 @@
+{{- /* How long a playlist is: "29 clases · 52 h". Context: the playlist's page. */ -}}
+{{- $total := 0 }}{{ range .Params.lessons }}{{ $total = add $total .duration }}{{ end -}}
+{{- $count := len .Params.lessons -}}
+{{- $count }} {{ cond (eq $count 1) "clase" "clases" }} · {{ partial "ui/duration.html" (dict "seconds" $total "total" true) -}}

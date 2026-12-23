@@ -1,0 +1,460 @@
+{
+  "fetched": "2026-12-23",
+  "host": "youtube",
+  "title": "Temas de la carrera de Ingeniería Electrónica",
+  "channel": "El Traductor de Ingeniería",
+  "description": "",
+  "updated": "2021-04-23",
+  "lessons": [
+    {
+      "id": "kHZ8SD7jiiA",
+      "title": "CIRCUITOS ELÉCTRICOS, pero SIN memorizar fórmulas",
+      "duration": 3586
+    },
+    {
+      "id": "23zivMuTxwE",
+      "title": "🔴 EN VIVO - Clase Práctica: Circuitos Eléctricos Básicos en Ingeniería",
+      "duration": 8332
+    },
+    {
+      "id": "n-ajkNO3rBY",
+      "title": "¿Las señales existen en la realidad? | El Traductor",
+      "duration": 629
+    },
+    {
+      "id": "EDHXPDbXyKU",
+      "title": "Todo sobre Señales Sinusoidales - Parte 1 de 2 | El Traductor",
+      "duration": 689
+    },
+    {
+      "id": "SSz1VqZYQsw",
+      "title": "Todo sobre Señales Sinusoidales - Parte 2 de 2 | El Traductor",
+      "duration": 601
+    },
+    {
+      "id": "_wKus3Ctk7Q",
+      "title": "SERIE DE FOURIER: Parte 1: Idea Intuitiva | El Traductor",
+      "duration": 658
+    },
+    {
+      "id": "EFGrElc0FRk",
+      "title": "SERIE DE FOURIER: Parte 2: La Interpretación | El Traductor",
+      "duration": 740
+    },
+    {
+      "id": "F0gLIX-gViU",
+      "title": "SERIE DE FOURIER: Parte 3: Serie de Exponenciales Complejas | El Traductor",
+      "duration": 220
+    },
+    {
+      "id": "jF0Vl12BrKw",
+      "title": "Fourier y el Sonido - Parte 1 de 2 | El Traductor",
+      "duration": 892
+    },
+    {
+      "id": "ceuRhnywL_w",
+      "title": "Fourier y el Sonido - Parte 2 de 2: Audio en Tiempo Real | El Traductor",
+      "duration": 897
+    },
+    {
+      "id": "Ls-NAlJTkeI",
+      "title": "Relación entre SERIE DE FOURIER y TRANSFORMADA DE FOURIER | El Traductor",
+      "duration": 1381
+    },
+    {
+      "id": "SLfDrsVaZFU",
+      "title": "Coeficientes de Fourier: Serie Trigonométrica vs. Serie Exponencial Compleja | El Traductor",
+      "duration": 1077
+    },
+    {
+      "id": "MhgNP_UGy5U",
+      "title": "Código P de GPS: ¿Por qué EE.UU. quiere tanta precisión? | El Traductor",
+      "duration": 546
+    },
+    {
+      "id": "a-QXYJF9wrw",
+      "title": "Amplificador de Audio Clase A [IMPROVISADO]",
+      "duration": 420
+    },
+    {
+      "id": "cRQeCTgq5s0",
+      "title": "Escalamiento y Desplazamiento Simultáneo de Señales | El Traductor",
+      "duration": 242
+    },
+    {
+      "id": "4BGkLxldK1s",
+      "title": "Desplazamiento de Señales | El Traductor",
+      "duration": 181
+    },
+    {
+      "id": "-dOOU70IAsw",
+      "title": "Escalamiento y Reflexión de Señales | El Traductor",
+      "duration": 681
+    },
+    {
+      "id": "veGppkFFTKQ",
+      "title": "Señales ALEATORIAS: Interpretación Práctica | El Traductor",
+      "duration": 514
+    },
+    {
+      "id": "fC5zTmZd3rQ",
+      "title": "¿POR QUÉ usamos COMPLEJOS en Ingeniería? | El Traductor",
+      "duration": 517
+    },
+    {
+      "id": "KWBrCjNBVoE",
+      "title": "La MATEMÁTICA que se estudia en INGENIERÍA",
+      "duration": 746
+    },
+    {
+      "id": "qen5RnpSgSU",
+      "title": "¿Cuál es la UNIDAD de ω? Esto nos trae problemas | El Traductor",
+      "duration": 763
+    },
+    {
+      "id": "9qGRU9soP4A",
+      "title": "Variables Aleatorias: Explicación para todos! | El Traductor",
+      "duration": 716
+    },
+    {
+      "id": "Bz0JCiaRUvs",
+      "title": "La famosa RECTA DE CARGA | El Traductor",
+      "duration": 601
+    },
+    {
+      "id": "t_k4XkAIvDA",
+      "title": "La MAGIA de los TRANSISTORES: Modelo Teórico | El Traductor de Ingeniería",
+      "duration": 547
+    },
+    {
+      "id": "BgH6cQcWrWk",
+      "title": "Así es la Modulación 16QAM - Parte 3 de 3 | El Traductor",
+      "duration": 363
+    },
+    {
+      "id": "IzZaM6Wws6Y",
+      "title": "Así es la Modulación 16QAM - Parte 2 de 3 | El Traductor",
+      "duration": 417
+    },
+    {
+      "id": "yx56CUGUoOU",
+      "title": "Así es la Modulación 16QAM - Parte 1 | El Traductor",
+      "duration": 535
+    },
+    {
+      "id": "Zng62f9KGJA",
+      "title": "¿Qué es el ANCHO DE BANDA de una señal temporal? | El Traductor",
+      "duration": 257
+    },
+    {
+      "id": "-Ca7jTu98qo",
+      "title": "¿Cómo VIAJAN bits POR EL AIRE? | El Traductor",
+      "duration": 228
+    },
+    {
+      "id": "pPHjkKiMUfU",
+      "title": "Tips para Estudiar Ingeniería - Parte 3 | El Traductor",
+      "duration": 405
+    },
+    {
+      "id": "aSD8NCfw8oo",
+      "title": "Tips para Estudiar Ingeniería - Parte 2 | El Traductor",
+      "duration": 317
+    },
+    {
+      "id": "fJsvsHA2MOQ",
+      "title": "Tips para Estudiar Ingeniería - Parte 1 | El Traductor",
+      "duration": 368
+    },
+    {
+      "id": "cpMW40XWhT4",
+      "title": "TRANSFORMADA Z - Parte 4: Otro ejemplo! | El Traductor",
+      "duration": 386
+    },
+    {
+      "id": "5JBODgzocGo",
+      "title": "TRANSFORMADA Z - Parte 3: Ejemplos! | El Traductor",
+      "duration": 570
+    },
+    {
+      "id": "gv9n-yQ3BDg",
+      "title": "TRANSFORMADA Z - Parte 2: La Serie Geométrica | El Traductor",
+      "duration": 583
+    },
+    {
+      "id": "JIUUgep4w_c",
+      "title": "TRANSFORMADA Z - Parte 1: Definición (REVISAR DESCRIPCIÓN) | El Traductor",
+      "duration": 336
+    },
+    {
+      "id": "QlAyIjaldpA",
+      "title": "IMPORTANTE: Relación entre Laplace y Fourier | El Traductor",
+      "duration": 458
+    },
+    {
+      "id": "xBuXfjjoMlY",
+      "title": "La Transferencia de LAZO CERRADO | El Traductor",
+      "duration": 532
+    },
+    {
+      "id": "ouRTdeBV5D8",
+      "title": "Cómo Resolver CIRCUITOS en CONTINUA - Parte 3 | El Traductor",
+      "duration": 911
+    },
+    {
+      "id": "_5iT9yhqmk4",
+      "title": "Cómo Resolver CIRCUITOS en CONTINUA - Parte 2 | El Traductor",
+      "duration": 315
+    },
+    {
+      "id": "Fwg2BPNYelQ",
+      "title": "Cómo Resolver CIRCUITOS en CONTINUA - Parte 1 | El Traductor",
+      "duration": 247
+    },
+    {
+      "id": "I9sfuYHjIKA",
+      "title": "COMUNICACIONES DIGITALES: Parte 3 | El Traductor",
+      "duration": 460
+    },
+    {
+      "id": "NQL1BO7bS8o",
+      "title": "COMUNICACIONES DIGITALES: Parte 2 | El Traductor",
+      "duration": 443
+    },
+    {
+      "id": "S-R8X2CYYt0",
+      "title": "COMUNICACIONES DIGITALES: Parte 1 | El Traductor",
+      "duration": 464
+    },
+    {
+      "id": "RCCaL6VVNOY",
+      "title": "¿Qué son los DECIBELES? + dBm, dBW, dBi, dB-lo que sea | El Traductor",
+      "duration": 840
+    },
+    {
+      "id": "soMw5WKKylg",
+      "title": "TRANSFORMADA DE FOURIER - Parte 5: Más Ejemplos! | El Traductor",
+      "duration": 399
+    },
+    {
+      "id": "mz9-SdVFA8w",
+      "title": "TRANSFORMADA DE FOURIER - Parte 4: Ejemplos | El Traductor",
+      "duration": 899
+    },
+    {
+      "id": "d_dA35MKnrU",
+      "title": "TRANSFORMADA DE FOURIER - Parte 3: La Traslación y el Escalamiento | El Traductor",
+      "duration": 543
+    },
+    {
+      "id": "fJtdgW7Buj4",
+      "title": "TRANSFORMADA DE FOURIER - Parte 1: Interpretación Frecuencial para Ingeniería | El Traductor",
+      "duration": 838
+    },
+    {
+      "id": "qMGDXF2qEfM",
+      "title": "TRANSFORMADA DE FOURIER - Parte 2: Antitransformada y Convolución | El Traductor",
+      "duration": 642
+    },
+    {
+      "id": "4yaVjF5AP_U",
+      "title": "RUIDO TÉRMICO en Resistores - Parte 3 de 3 | El Traductor",
+      "duration": 524
+    },
+    {
+      "id": "rSR-xcwogm0",
+      "title": "RUIDO TÉRMICO en Resistores - Parte 2 de 3 | El Traductor",
+      "duration": 448
+    },
+    {
+      "id": "4eNd3PJZnXg",
+      "title": "RUIDO TÉRMICO en Resistores - Parte 1 de 3 | El Traductor",
+      "duration": 320
+    },
+    {
+      "id": "aIAmnPqsR3U",
+      "title": "ENERGÍA de Señales | El Traductor",
+      "duration": 314
+    },
+    {
+      "id": "HNpEbhHrWv4",
+      "title": "Resumen de COMUNICACIONES | El Traductor",
+      "duration": 451
+    },
+    {
+      "id": "WvwS_3UGykA",
+      "title": "La PULSACIÓN, la FASE y la FRECUENCIA | El Traductor",
+      "duration": 869
+    },
+    {
+      "id": "vstBIp2cxcw",
+      "title": "El VALOR MEDIO de las Señales | El Traductor",
+      "duration": 961
+    },
+    {
+      "id": "mJC2NHGr8Sg",
+      "title": "¿Qué es una Señal COMPLEJA? | El Traductor",
+      "duration": 719
+    },
+    {
+      "id": "YfgoPV5qUHs",
+      "title": "Transistor MOSFET - Parte 4: Consejos para analizar la Polarización | El Traductor",
+      "duration": 483
+    },
+    {
+      "id": "lkpmIJtOuww",
+      "title": "Transistor MOSFET - Parte 3: Zona Activa | El Traductor",
+      "duration": 881
+    },
+    {
+      "id": "pP7WWM63Upc",
+      "title": "Transistor MOSFET - Parte 2: Curvas Características | El Traductor",
+      "duration": 705
+    },
+    {
+      "id": "xIvMhAWDIog",
+      "title": "Transistor MOSFET - Parte 1: Modelo Teórico | El Traductor",
+      "duration": 823
+    },
+    {
+      "id": "9C-1emH_mgY",
+      "title": "Escalas NO LINEALES: Construcción Fácil | El Traductor",
+      "duration": 520
+    },
+    {
+      "id": "dsNMfkR8KJo",
+      "title": "Transistor BIPOLAR BJT - Parte 4: Consejos para Analizar la Polarización | El Traductor",
+      "duration": 576
+    },
+    {
+      "id": "mRbLm4Zp08o",
+      "title": "Transistor BIPOLAR BJT - Parte 3: Modelo para Polarización para Pequeña Señal | El Traductor",
+      "duration": 666
+    },
+    {
+      "id": "aPKfQll8JqU",
+      "title": "Transistor BIPOLAR BJT - Parte 2: Curvas Características | El Traductor",
+      "duration": 387
+    },
+    {
+      "id": "1Fb1PNbYf8w",
+      "title": "Transistor BIPOLAR BJT - Parte 1: Modelo de Ebers-Moll | El Traductor",
+      "duration": 943
+    },
+    {
+      "id": "jg5_NNh9hq4",
+      "title": "Propagación de ERRORES | El Traductor",
+      "duration": 741
+    },
+    {
+      "id": "QwiiOlPuCh8",
+      "title": "Integral de CONVOLUCIÓN: Parte 2 | El Traductor",
+      "duration": 827
+    },
+    {
+      "id": "bDvDX70VwEE",
+      "title": "Integral de CONVOLUCIÓN: Parte 1 | El Traductor",
+      "duration": 596
+    },
+    {
+      "id": "Sxzzh-OUZjg",
+      "title": "FLIP-FLOPS Sincrónicos | El Traductor",
+      "duration": 1094
+    },
+    {
+      "id": "0xTPQlvqEMo",
+      "title": "SIGNIFICADO de la Integral | El Traductor",
+      "duration": 414
+    },
+    {
+      "id": "DJ9C8iSE8tk",
+      "title": "SEÑALES Y SISTEMAS - Parte 4: Transformadas | El Traductor",
+      "duration": 1241
+    },
+    {
+      "id": "UyWh9JOQgvQ",
+      "title": "SEÑALES Y SISTEMAS - Parte 3: Sistemas | El Traductor",
+      "duration": 915
+    },
+    {
+      "id": "cQSZW_v-NwA",
+      "title": "SEÑALES Y SISTEMAS - Parte 2: Correlación, Energía, Potencia y Periodicidad | El Traductor",
+      "duration": 806
+    },
+    {
+      "id": "6UesXY1376w",
+      "title": "SEÑALES Y SISTEMAS - Parte 1: Señales | El Traductor",
+      "duration": 579
+    },
+    {
+      "id": "JSnm1vGaWBE",
+      "title": "Fuentes REALES de Tensión y de Corriente | El Traductor",
+      "duration": 660
+    },
+    {
+      "id": "pxNVCCgFx1o",
+      "title": "PROCESOS ESTOCÁSTICOS - Definición Informal | El Traductor",
+      "duration": 682
+    },
+    {
+      "id": "K0bxQo9Qanw",
+      "title": "AMPLIFICADORES OPERACIONALES - Parte 2 | El Traductor",
+      "duration": 979
+    },
+    {
+      "id": "NnPMUMojFBo",
+      "title": "AMPLIFICADORES OPERACIONALES - Parte 1 | El Traductor",
+      "duration": 541
+    },
+    {
+      "id": "lWhtonNPwJc",
+      "title": "El Diodo Semiconductor, Un Bicho Alineal | El Traductor",
+      "duration": 907
+    },
+    {
+      "id": "gUQAHtLCg2c",
+      "title": "¿Qué son los DECIBELES? | El Traductor",
+      "duration": 743
+    },
+    {
+      "id": "f9iWhtRXg2E",
+      "title": "COSAS RARAS en Electrotecnia | El Traductor",
+      "duration": 372
+    },
+    {
+      "id": "gaiYQddOF7M",
+      "title": "Ideas Informales de Estadística Básica | El Traductor",
+      "duration": 792
+    },
+    {
+      "id": "HonwOVt0zvo",
+      "title": "Circuitos en Alterna - Fasores | El Traductor",
+      "duration": 978
+    },
+    {
+      "id": "sho9Qqr4-Gs",
+      "title": "Circuitos en Alterna - Inductores y Capacitores | El Traductor",
+      "duration": 918
+    },
+    {
+      "id": "-rcYsgMbVwo",
+      "title": "El ABC de los Circuitos Eléctricos - Ley de Ohm | El Traductor",
+      "duration": 643
+    },
+    {
+      "id": "Uh2xSFVi2S8",
+      "title": "Transformada de Laplace - Parte 3 de 3 | El Traductor",
+      "duration": 441
+    },
+    {
+      "id": "nBynfjQYghk",
+      "title": "Transformada de Laplace - Parte 2 de 3 | El Traductor",
+      "duration": 547
+    },
+    {
+      "id": "McSN9g7DbYA",
+      "title": "Transformada de Laplace - Parte 1 de 3 | El Traductor",
+      "duration": 933
+    }
+  ]
+}

@@ -60,8 +60,7 @@ El cuerpo es una introducción corta, y puede faltar. No pongas ahí la lista de
 temas, los prerrequisitos ni los libros: los temas van en
 [`data/temas/`](#temas), que dibuja el temario.
 
-Los libros y los videos van en `libros/index.md` y `videos/index.md`, con el
-shortcode `resource-table`:
+Los libros van en `libros/index.md`, con el shortcode `resource-table`:
 
 ```markdown
 ---
@@ -71,16 +70,19 @@ layout: "resources"
 weight: 2
 ---
 
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 ```
 
-`resource` es el nombre de un archivo YAML en esa carpeta. `videos/` lleva
-`linkTitle: "Videos"`, `weight: 3` y `type="playlist"`. Si hay varias listas de
-libros, separa cada una con un título `##`.
+`resource` es el nombre de un archivo YAML en esa carpeta. Si hay varias listas
+de libros, separa cada una con un título `##`.
+
+Los videos van en `videos/index.md`, con `linkTitle: "Videos"`,
+`layout: "playlists"` y `weight: 3`. La página dibuja las listas de su
+`playlists.yaml`; el cuerpo es una introducción, y puede faltar.
 
 ## Libros
 
-`type="book"`. Cada elemento de la lista es un libro:
+Cada elemento de la lista es un libro:
 
 ```yaml
 - author: Mesherski
@@ -109,7 +111,7 @@ lista `links`; cada enlace lleva `url`, `edition` y `year`:
 
 ## Listas de reproducción
 
-`type="playlist"`:
+Cada elemento de `videos/playlists.yaml` es una lista:
 
 ```yaml
 - title: "Physics I: Classical Mechanics (1999)"
@@ -120,6 +122,10 @@ lista `links`; cada enlace lleva `url`, `edition` y `year`:
   description: >-
     Las clases de 8.01 que Walter Lewin dictó en el MIT en 1999…
 ```
+
+La página del curso muestra cada lista con la imagen de su primera clase, su
+`description` y su duración. Si el curso tiene una sola lista, la reproduce ahí
+mismo. Escribe siempre `description`: es lo que ayuda a elegir.
 
 Cada entrada aparece también en `/videos/`, agrupada por curso. Una lista de
 YouTube (una `url` con `list=`) o una carpeta compartida de Google Drive (una

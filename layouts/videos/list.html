@@ -20,8 +20,7 @@
 						</div>
 						<span class="row-meta max-md:hidden">
 							{{- if $count }}
-								{{- $total := 0 }}{{ range .Params.lessons }}{{ $total = add $total .duration }}{{ end }}
-								{{- $count }} clases · {{ partial "ui/duration.html" (dict "seconds" $total "total" true) }}
+								{{- partial "videos/length.html" . }}
 							{{- else }}
 								{{- (urls.Parse .Params.url).Host | strings.TrimPrefix "www." }}
 							{{- end }}

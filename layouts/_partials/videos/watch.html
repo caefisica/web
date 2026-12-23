@@ -1,0 +1,41 @@
+{{- /*
+A playlist's player beside its lessons. A YouTube list plays in YouTube's player, a Drive folder in the drive index's, one file at a time.
+A Drive folder's subfolders become sections of the lesson list, each numbered from 1 as the lecturer numbered them.
+Context: dict with list, the playlist's page, and class (optional; "course-stacked" puts the lessons under the player). The page that shows it sets "player" in its Store, which loads the script.
+*/ -}}
+{{- $list := .list.Params.playlist -}}
+{{- $drive := eq .list.Params.host "drive" -}}
+{{- $lessons := .list.Params.lessons -}}
+{{- $first := index $lessons 0 -}}
+{{- $sections := slice }}{{ range $lessons }}{{ $sections = $sections | append (.section | default "") }}{{ end -}}
+<div class="course{{ with .class }} {{ . }}{{ end }}">
+	<div class="player" data-host="{{ cond $drive "drive" "youtube" }}" data-playlist="{{ $list }}">
+		<a class="player-start" href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" $first.id "list" $list) }}" data-video="{{ $first.id }}">
+			{{- partial "videos/thumb.html" .list }}
+			<span class="player-label">
+				{{ partial "ui/icon.html" (dict "name" "play" "size" 20) }}
+				<span>Clase 1 · {{ $first.title }}</span>
+			</span>
+		</a>
+	</div>
+	<nav class="lessons" aria-label="Clases">
+		{{- range $s, $section := uniq $sections }}
+			{{- with $section }}<p class="lessons-head" id="seccion-{{ add $s 1 }}">{{ . }}</p>{{ end }}
+			<ol{{ if $section }} aria-labelledby="seccion-{{ add $s 1 }}"{{ end }}>
+				{{- $n := 0 }}
+				{{- range $lessons }}
+					{{- if eq (.section | default "") $section }}
+						{{- $n = add $n 1 }}
+						<li>
+							<a href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" .id "list" $list) }}" data-video="{{ .id }}"{{ if eq .id $first.id }} aria-current="true"{{ end }}>
+								<span class="lesson-n">{{ $n }}</span>
+								<span class="lesson-title">{{ .title }}</span>
+								<span class="lesson-time">{{ partial "ui/duration.html" (dict "seconds" .duration) }}</span>
+							</a>
+						</li>
+					{{- end }}
+				{{- end }}
+			</ol>
+		{{- end }}
+	</nav>
+</div>

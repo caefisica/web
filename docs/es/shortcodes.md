@@ -7,20 +7,17 @@ usan dentro del Markdown de `content/`.
 
 ## `resource-table`
 
-Lista de libros o de listas de reproducción desde un YAML de la carpeta de la
-página. Cada fila muestra título, autor y editorial (o docente, canal y número
-de videos) y un botón por enlace: la edición y el año de un libro, «Ver lista»
-de una lista. Los campos del YAML están en [cursos](cursos.md#libros).
+Lista de libros desde un YAML de la carpeta de la página. Cada fila muestra
+título, autor y editorial, y un botón por enlace con la edición y el año. Los
+campos del YAML están en [cursos](cursos.md#libros).
 
 ```markdown
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
-{{< resource-table resource="playlists.yaml" type="playlist" >}}
+{{< resource-table resource="books-theoretical.yaml" >}}
 ```
 
-| Parámetro  | Valores                                                              |
-| ---------- | -------------------------------------------------------------------- |
-| `resource` | Nombre del YAML dentro de la carpeta de la página. Obligatorio.      |
-| `type`     | `book` o `playlist`. Obligatorio; otro valor detiene la compilación. |
+| Parámetro  | Valores                                                         |
+| ---------- | --------------------------------------------------------------- |
+| `resource` | Nombre del YAML dentro de la carpeta de la página. Obligatorio. |
 
 ## `research-groups`
 
