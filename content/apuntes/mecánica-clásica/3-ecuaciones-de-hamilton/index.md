@@ -386,6 +386,10 @@ $$
 Si $\dfrac{\partial H}{\partial t} = 0$, entonces $\dfrac{dH}{dt} = 0$ y $H =
 \mathrm{cte}$.
 
+Este teorema y las ecuaciones de Hamilton tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/ClassicalMechanics/HamiltonEquations.lean),
+revisada por computadora.
+
 Pueden suceder las siguientes condiciones:
 
 1. $H = \mathrm{cte}$ pero $H \neq E$.
