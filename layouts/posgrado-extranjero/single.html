@@ -32,7 +32,7 @@
 				<li class="group">
 					<div class="row-main">
 						<a class="card-link" href="{{ .url }}">{{ .name }}</a>
-						<p>{{ .note }}</p>
+						{{ partial "posgrado-extranjero/requirement.html" . }}
 					</div>
 				</li>
 			{{- end }}
@@ -40,7 +40,7 @@
 				<li class="group">
 					<div class="row-main">
 						<a class="card-link" href="{{ .url }}">Becas y financiamiento</a>
-						<p>{{ .note }}</p>
+						{{ partial "posgrado-extranjero/requirement.html" . }}
 					</div>
 				</li>
 			{{- end }}
@@ -61,7 +61,7 @@
 			{{- end }}
 		</ul>
 		<p class="person-note text-muted">
-			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Las fechas y los requisitos cambian: confírmalos ahí antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa. Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Cada semana revisamos que sigan diciendo lo mismo y quitamos lo que ya no coincide, pero confirma ahí las fechas y los requisitos antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa. Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 		{{ partial "article/page-footer.html" . }}
 	</div>

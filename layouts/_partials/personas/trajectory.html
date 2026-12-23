@@ -4,7 +4,7 @@
 {{- $events := slice -}}
 {{- range $p.studied -}}
 	{{- $place := index $places .place -}}
-	{{- $events = $events | append (dict "start" .start "end" .end "text" (.field | default (printf "%s en física" .level)) "place" $place "name" $place.name) -}}
+	{{- $events = $events | append (dict "start" .start "end" .end "text" (.field | default (printf "%s en física" .level)) "place" $place "name" $place.name "thesis" .thesis) -}}
 {{- end -}}
 {{- range $p.jobs -}}
 	{{- $events = $events | append (dict "start" .start "end" .end "text" .role "place" (and .place (index $places .place)) "name" .name) -}}
@@ -56,7 +56,7 @@
 						{{- range .items }}
 							<li>
 								{{- with strings.TrimSpace (partial "fisicos/years.html" .) }}<span class="timeline-years">{{ . }}</span>{{ end }}
-								<span>{{ .text }}{{ with .program }}{{ with site.GetPage (printf "/programas/%s" .) }} · <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}</span>
+								<span>{{ .text }}{{ with .program }}{{ with site.GetPage (printf "/programas/%s" .) }} · <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ with .thesis }} · Tesis: <a href="{{ .url }}">{{ .title }}</a>, con {{ .advisor }}{{ end }}</span>
 							</li>
 						{{- end }}
 					</ul>

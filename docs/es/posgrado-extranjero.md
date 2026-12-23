@@ -11,17 +11,19 @@ institutos por área y por país; cada uno tiene su página, que crea el adaptad
 
 `data/abroad.yaml` se escribe a mano.
 
-| Campo      | Contenido                                                                           |
-| ---------- | ----------------------------------------------------------------------------------- |
-| `areas`    | Las áreas, en el orden en que salen. Un área que no está aquí detiene el build.     |
-| `short`    | El nombre corto que lista cada área.                                                |
-| `place`    | El `id` del lugar en `data/physicists.json`, si lo tiene. Enlaza las dos páginas.   |
-| `country`  | Código del país. Su nombre está en `layouts/_partials/fisicos/country.html`.        |
-| `research` | La página oficial de investigación.                                                 |
-| `study`    | Los posgrados: nombre, página de admisión y lo que esa página pide.                 |
-| `funding`  | La página de becas y lo que dice. Se omite si el instituto no publica una.          |
-| `groups`   | Por área, el nombre de cada grupo en español y su página. Un grupo puede repetirse. |
-| `checked`  | El día en que se leyeron las páginas del instituto. La ficha lo muestra al lector.  |
+| Campo      | Contenido                                                                               |
+| ---------- | --------------------------------------------------------------------------------------- |
+| `areas`    | Las áreas, en el orden en que salen. Un área que no está aquí detiene el build.         |
+| `short`    | El nombre corto que lista cada área.                                                    |
+| `place`    | El `id` del lugar en `data/physicists.json`, si lo tiene. Enlaza las dos páginas.       |
+| `country`  | Código del país. Su nombre está en `layouts/_partials/fisicos/country.html`.            |
+| `research` | La página oficial de investigación.                                                     |
+| `study`    | Los posgrados: nombre, página de admisión (`url`) y, en `note`, lo que esa página pide. |
+| `funding`  | La página de becas y lo que dice. Se omite si el instituto no publica una.              |
+| `proof`    | Frases exactas de la página de `url` que sustentan la `note`. Toda nota las necesita.   |
+| `until`    | El último día en que vale una `note` que nombra un año o una fecha de cierre.           |
+| `groups`   | Por área, el nombre de cada grupo en español y su página. Un grupo puede repetirse.     |
+| `checked`  | El día en que se leyeron las páginas del instituto. La ficha lo muestra al lector.      |
 
 ## Qué entra
 
@@ -30,9 +32,29 @@ admisión a un posgrado en física. Primero van aquellos donde ya estudiaron
 físicos del Perú. Una nota dice solo lo que afirma la página que enlaza. Las
 noticias y los eventos no entran.
 
-## Actualizar
+## Requisitos que cambian
 
-`bun run links` revisa los enlaces cada semana, pero no sabe si cambió un
-requisito. Al releer las páginas de un instituto, corrige las notas y cambia
-`checked`. Conviene hacerlo en julio, antes de las convocatorias que cierran en
-diciembre.
+Un requisito se quita solo cuando su página oficial deja de decirlo.
+`bun run requirements`
+([`scripts/requirements.ts`](../../scripts/requirements.ts)) abre cada página,
+busca las frases de `proof` y anota en `data/abroad-seen.json` el último día en
+que vio cada una. La comparación no distingue mayúsculas, tildes ni puntuación.
+La ficha muestra una `note` solo si todas sus frases se vieron en los últimos 28
+días y `until` no ha pasado. Si no, manda al lector a la página oficial.
+
+| Qué pasa                                 | Efecto en el sitio                      |
+| ---------------------------------------- | --------------------------------------- |
+| La página quita una frase o ya no existe | La nota se quita ese día                |
+| Pasa la fecha de `until`                 | La nota se quita ese día                |
+| El sitio no responde                     | La nota sigue 28 días                   |
+| La revisión misma deja de correr         | Todas las notas se quitan a los 28 días |
+
+`requirements.yml` la ejecuta cada lunes, publica el resultado y falla si se
+quitó una nota o si nadie relee un instituto hace un año, para que GitHub mande
+un correo. El registro nombra el instituto, la página y la frase.
+
+Para arreglarlo, lee la página, corrige `note`, `proof` y `until`, cambia
+`checked` si releíste todo el instituto, ejecuta `bun run requirements` y sube
+`data/abroad-seen.json` con el cambio. Elige para `proof` la frase que contiene
+el dato: la fecha, el examen o el monto. Si la página no tiene texto que citar,
+deja la `note` fuera.

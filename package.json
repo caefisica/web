@@ -46,6 +46,7 @@
     "harvest": "uvx --with pypdf python -I harvest/opportunities/run.py",
     "harvest:age": "bun scripts/harvest-age.ts",
     "links": "bun scripts/links.ts",
+    "requirements": "bun scripts/requirements.ts",
     "drive": "bun scripts/drive.ts",
     "clean": "shx rm -rf public resources node_modules"
   },
