@@ -88,5 +88,5 @@ El trabajo es $W_0 = h\nu_0 = hc/\lambda_0$, así que:
 $$
 v^2 = \frac{2hc}{m}\left(\frac{1}{\lambda} - \frac{1}{\lambda_0}\right)
 \quad\Longrightarrow\quad
-v \approx 5{,}35 \times 10^5\ \text{m/s}
+v \approx 5{,}34 \times 10^5\ \text{m/s}
 $$

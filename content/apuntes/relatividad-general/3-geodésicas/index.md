@@ -292,10 +292,10 @@ y para una órbita elíptica $L_z^2 \simeq GM(1 - e^2)a$:
 $$\Delta\varphi = \frac{6\pi GM}{(1 - e^2)a}.$$
 
 Para Mercurio, los parámetros relevantes son $GM_\odot =
-1{,}48\times10^3\ \mathrm{m}$, $a = 5{,}79\times10^{10}\
+1{,}477\times10^3\ \mathrm{m}$, $a = 5{,}79\times10^{10}\
 \mathrm{m}$ y $e = 0{,}2056$:
 
-$$\Delta\varphi_{\text{Mercurio}} = 5{,}01\times10^{-7}\ \mathrm{rad}/\text{órbita} = 0{,}103''/\text{órbita}.$$
+$$\Delta\varphi_{\text{Mercurio}} = 5{,}02\times10^{-7}\ \mathrm{rad}/\text{órbita} = 0{,}104''/\text{órbita}.$$
 
 Con el período $T = 88$ días, $\Delta\varphi_{\text{Mercurio}} =
 43{,}0''$/siglo. La precesión total observada es de $574''$/siglo; de ella,

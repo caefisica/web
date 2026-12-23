@@ -162,10 +162,11 @@ build fails and names the file and the formula. Equations are not numbered
 automatically: write `\tag{3}` inside a block to give it the number 3, and
 `$\eqref{3}$` in the text to link to it.
 
-The numbers in the examples of solid state, nuclear physics and optics have
-their calculation in `scripts/numbers/`, one file per subject. Each entry quotes
-the sentence, with the number in double brackets. If you change the sentence or
-the number, change the entry, and run `bun run numbers` to compare them.
+The calculated numbers of the notes have their calculation in
+`scripts/numbers/`, one file per subject. Each entry quotes the sentence, with
+the number in double brackets. If you change the sentence or the number, change
+the entry, and run `bun run numbers` to compare them. If you add an example with
+numbers, add its entry.
 
 A link to a Google Drive file or folder (`/file/d/…` or `/drive/folders/…`) in
 the text or in a book list leads to the same item in the Drive index

@@ -615,7 +615,7 @@ $$
 v_e \simeq 11{,}2 \ \mathrm{km/s} \simeq 40\,000 \ \mathrm{km/h}. \tag{49}
 $$
 
-Para el Sol es de 617,5 km/s y para Plutón, de 1,2 km/s.
+Para el Sol es de 617,7 km/s y para Plutón, de 1,2 km/s.
 
 Esta cuenta supone un solo impulso inicial y ninguna fuerza más, ni siquiera el
 aire. Un cohete no funciona así, porque acelera de forma continua. Aun así, la
