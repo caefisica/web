@@ -97,7 +97,7 @@ $B\,\hat\imath$, en la dirección que se muestra. El movimiento se da en el plan
 $ZY$. La fuerza que actúa es $\vec F = q(\vec E+\vec v\times\vec B)$. Las
 condiciones iniciales para $t=0$ son $\dot y(0)=\dot z(0)=0$, $y(0)=z(0)=0$.
 
-{{< img src="cicloide.png" alt="Ejes x, y, z con el campo B a lo largo de x y el campo E a lo largo de z. La trayectoria son arcos iguales sobre el eje y que tocan el eje en 0, a, b y c." >}}
+{{< svg src="cicloide.typ" alt="Ejes x, y, z con el campo B a lo largo de x y el campo E a lo largo de z. La trayectoria son arcos iguales sobre el eje y que tocan el eje en 0, a, b y c." >}}
 
 Demuestre que el movimiento es circular y está dado por la siguiente relación:
 

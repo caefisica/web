@@ -19,7 +19,7 @@ presión en el agua en el tubo más grande es de $8{,}0\times10^{4}\ \text{Pa}$ 
 en el tubo más chico es de $6{,}0\times10^{4}\ \text{Pa}$, ¿a qué tasa circula
 el agua a través de los tubos?
 
-{{< img src="reduccion.png" alt="Tubo horizontal de diámetro H que se estrecha de forma simétrica hasta el diámetro h" >}}
+{{< svg src="reduccion.typ" alt="Tubo horizontal de diámetro H que se estrecha de forma simétrica hasta el diámetro h" >}}
 
 {{< details "Solución" >}}
 
@@ -51,7 +51,7 @@ altura que alcanza la corriente de agua al salir del lado derecho del tanque? El
 área de la sección transversal en $A$ es mucho mayor que en $B$. Considere $h =
 10\ \text{m}$, $L = 2{,}0\ \text{m}$ y $\theta = 30°$.
 
-{{< img src="tanque.png" alt="Tanque abierto con agua hasta la altura h sobre la válvula; de la válvula sale un tubo de longitud L inclinado un ángulo θ sobre la horizontal, con el extremo B arriba" >}}
+{{< svg src="tanque.typ" alt="Tanque abierto con agua hasta la altura h sobre la válvula; de la válvula sale un tubo de longitud L inclinado un ángulo θ sobre la horizontal, con el extremo B arriba" >}}
 
 {{< details "Solución" >}}
 

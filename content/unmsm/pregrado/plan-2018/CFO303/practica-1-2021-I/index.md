@@ -61,7 +61,7 @@ de acelerar. Calcule:
 - **a)** La amplitud y la frecuencia de la oscilación del bloque.
 - **b)** La rapidez máxima del bloque en relación con el móvil.
 
-{{< img src="movil.png" alt="Un carro con una caja; dentro, un bloque unido por un resorte a la pared izquierda, desplazado una distancia x del equilibrio" >}}
+{{< svg src="movil.typ" alt="Un carro con una caja; dentro, un bloque unido por un resorte a la pared izquierda, desplazado una distancia x del equilibrio" >}}
 
 **Nota:** el enunciado no da la masa $m$ del bloque ni la constante $k$ del
 resorte. La respuesta queda en función de $\omega = \sqrt{k/m}$.
@@ -98,7 +98,7 @@ alambre calcule:
 - **a)** La deformación por tensión.
 - **b)** El alargamiento.
 
-{{< img src="alambres.png" alt="Un cilindro cuelga del techo por un alambre; de su base sale otro alambre que sostiene un cubo" >}}
+{{< svg src="alambres.typ" alt="Un cilindro cuelga del techo por un alambre; de su base sale otro alambre que sostiene un cubo" >}}
 
 **Nota:** el enunciado dice «alambre de acero», pero los dos alambres son de
 cobre.
@@ -140,7 +140,7 @@ $0{,}143\ \text{m}$.
 - **a)** Calcule el ángulo $\theta$.
 - **b)** Indique la posición del bloque al cabo de $1{,}65$ horas.
 
-{{< img src="plastilina.png" alt="Bloque unido por un resorte a una pared a la izquierda; una plastilina llega desde arriba a la izquierda con velocidad v0 que forma un ángulo θ con la horizontal" >}}
+{{< svg src="plastilina.typ" alt="Bloque unido por un resorte a una pared a la izquierda; una plastilina llega desde arriba a la izquierda con velocidad v0 que forma un ángulo θ con la horizontal" >}}
 
 {{< details "Solución" >}}
 

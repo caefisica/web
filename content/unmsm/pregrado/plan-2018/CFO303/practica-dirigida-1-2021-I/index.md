@@ -135,7 +135,7 @@ del alambre se leen las elongaciones:
 **a)** Los puntos están sobre una recta hasta los $60\ \text{N}$. Con
 $70\ \text{N}$ el alambre se alarga mucho más.
 
-{{< img src="cobre.png" alt="Carga adicional en función del aumento de longitud: recta hasta 60 N y 0,30 cm, y un último punto en 70 N y 1,25 cm" >}}
+{{< svg src="cobre.typ" alt="Carga adicional en función del aumento de longitud: recta hasta 60 N y 0,30 cm, y un último punto en 70 N y 1,25 cm" >}}
 
 **b)** En la parte recta, cada $10\ \text{N}$ alargan el alambre
 $0{,}05\ \text{cm}$. El área es $A = \pi(0{,}5\times10^{-3})^2 =
@@ -366,7 +366,7 @@ $A$ es $24\times10^{10}\ \text{Pa}$ y el de $B$ es $16\times10^{10}\ \text{Pa}$.
 - **a)** igual esfuerzo en $A$ y $B$?
 - **b)** igual deformación en $A$ y $B$?
 
-{{< img src="varilla.png" alt="Varilla horizontal colgada del techo por dos alambres, A a la izquierda y B a la derecha, con un peso mg suspendido cerca de A" >}}
+{{< svg src="varilla.typ" alt="Varilla horizontal colgada del techo por dos alambres, A a la izquierda y B a la derecha, con un peso mg suspendido cerca de A" >}}
 
 {{< details "Solución" >}}
 

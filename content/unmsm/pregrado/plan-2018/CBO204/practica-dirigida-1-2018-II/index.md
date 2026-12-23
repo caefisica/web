@@ -208,7 +208,7 @@ Bosqueje las siguientes gráficas:
 2. Si $f$ es una función continua, $f(0) = 1$ y la figura 2 corresponde a la
    gráfica de $f'$, bosqueje la gráfica de la función $f$.
 
-{{< img src="derivadas.png" alt="Figura 1: la segunda derivada vale 1 hasta x = 0, baja en línea recta hasta −1 en x = 2 y sigue en −1. Figura 2: la derivada vale −1 entre 0 y 2, 2 entre 2 y 3, y 0 entre 3 y 4." >}}
+{{< svg src="derivadas.typ" alt="Figura 1: la segunda derivada vale 1 hasta x = 0, baja en línea recta hasta −1 en x = 2 y sigue en −1. Figura 2: la derivada vale −1 entre 0 y 2, 2 entre 2 y 3, y 0 entre 3 y 4." >}}
 
 {{< details "Solución" >}}
 
@@ -234,7 +234,7 @@ segmentos. Baja con pendiente $-1$ desde $(0, 1)$ hasta $(2, -1)$, sube con
 pendiente $2$ hasta $(3, 1)$ y sigue horizontal hasta $(4, 1)$. En $x = 2$ y
 $x = 3$ hay esquinas.
 
-{{< img src="bosquejos.png" alt="Parte 1: curva con mínimo en x = −1/2, que cruza el eje en x = 1 y tiene un máximo en x = 5/2. Parte 2: línea quebrada por (0, 1), (2, −1), (3, 1) y (4, 1)." >}}
+{{< svg src="bosquejos.typ" alt="Parte 1: curva con mínimo en x = −1/2, que cruza el eje en x = 1 y tiene un máximo en x = 5/2. Parte 2: línea quebrada por (0, 1), (2, −1), (3, 1) y (4, 1)." >}}
 
 {{< /details >}}
 

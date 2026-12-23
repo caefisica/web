@@ -6,6 +6,7 @@
 #import "@preview/cetz:0.5.3"
 #import "colores.typ": *
 #import "dibujo.typ": *
+#import "graficas.typ": *
 
 #let figura(body) = {
   set page(width: auto, height: auto, margin: 2pt, fill: none)

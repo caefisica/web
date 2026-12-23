@@ -133,7 +133,7 @@ tiende a $-\infty$. Por la derecha no puede tender a infinito: una función que
 decrece y es cóncava hacia abajo parte de un valor finito. La asíntota vertical
 se debe solo a la rama izquierda.
 
-{{< img src="esbozo.png" alt="Esbozo de f: se acerca a la recta y igual a x más 4 por la izquierda, máximo en (0, 3), mínimo en (1, 0), máximo en (3, 5), cae a menos infinito en x igual a 5 y sigue con una rama que baja" >}}
+{{< svg src="esbozo.typ" alt="Esbozo de f: se acerca a la recta y igual a x más 4 por la izquierda, máximo en (0, 3), mínimo en (1, 0), máximo en (3, 5), cae a menos infinito en x igual a 5 y sigue con una rama que baja" >}}
 
 {{< /details >}}
 
@@ -187,7 +187,7 @@ semiesféricos iguales, donde $L$ es el largo del cilindro y $R$ es el radio de
 los extremos semiesféricos. El costo por metro cuadrado de los extremos
 semiesféricos es el doble del de la parte cilíndrica.
 
-{{< img src="tanque.png" alt="Tanque formado por un cilindro horizontal de largo L con una semiesfera de radio R en cada extremo" >}}
+{{< svg src="tanque.typ" alt="Tanque formado por un cilindro horizontal de largo L con una semiesfera de radio R en cada extremo" >}}
 
 **a)** (2 puntos) Modele la expresión que nos permita determinar el costo del
 tanque en función de la longitud de su radio $R$, si la capacidad deseada es

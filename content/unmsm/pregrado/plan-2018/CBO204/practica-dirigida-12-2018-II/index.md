@@ -208,7 +208,7 @@ es cóncava hacia abajo y los trapecios quedan debajo de ella.
 Aproxime el área de la región sombreada, por el método de Simpson, de la
 siguiente figura:
 
-{{< img src="region.png" alt="Región sombreada entre el eje x y una curva que pasa por los puntos (1; 2,9), (2; 1,8), (3; 2,4), (4; 2,6), (5; 1,3), (6; 1,2), (7; 2,1), (8; 0,9) y (9; 0,4)." >}}
+{{< svg src="region.typ" alt="Región sombreada entre el eje x y una curva que pasa por los puntos (1; 2,9), (2; 1,8), (3; 2,4), (4; 2,6), (5; 1,3), (6; 1,2), (7; 2,1), (8; 0,9) y (9; 0,4)." >}}
 
 {{< details "Solución" >}}
 

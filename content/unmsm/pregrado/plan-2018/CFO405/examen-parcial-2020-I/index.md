@@ -18,7 +18,7 @@ Una partícula de masa $m$ está unida al techo por una varilla sin masa de
 longitud $l$. La posición de esta masa puntual está determinada por dos ángulos,
 $\phi$ y $\theta$.
 
-{{< img src="pendulo.png" alt="Varilla de longitud l que cuelga del techo con una masa en su extremo. El ángulo theta se mide desde la vertical y el ángulo phi gira alrededor de ella." >}}
+{{< svg src="../../CFO503/examen-parcial-2020-I/pendulo.typ" alt="Varilla de longitud l que cuelga del techo con una masa en su extremo. El ángulo theta se mide desde la vertical y el ángulo phi gira alrededor de ella." >}}
 
 a) Escriba las expresiones para las energías cinética y potencial en términos de
 $m,g,l,\phi,\theta,\dot\phi$ y $\dot\theta$. (1 punto)
@@ -95,7 +95,7 @@ del campo gravitatorio. La partícula parte del reposo del punto $P(y_0/a, y_0)$
 como se indica en la figura. Usando el método de multiplicadores de Lagrange
 determine:
 
-{{< img src="parabola.png" alt="Arco de parábola que sale del origen casi vertical y se curva hacia la derecha. El punto P está sobre la curva, en x0, y0." >}}
+{{< svg src="../../CFO503/examen-parcial-2020-I/parabola.typ" alt="Arco de parábola que sale del origen casi vertical y se curva hacia la derecha. El punto P está sobre la curva, en x0, y0." >}}
 
 a) Las ecuaciones de movimiento. (2 puntos)
 

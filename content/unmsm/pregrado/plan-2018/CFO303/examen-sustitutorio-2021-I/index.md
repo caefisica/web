@@ -35,7 +35,7 @@ Se toma el estado del gas al final de cada proceso y $R =
 8{,}314\ \text{J/(mol·K)}$. El producto $nRT_1$ vale $1{,}247\times
 10^5\ \text{J}$.
 
-{{< img src="ciclo.png" alt="Ciclo en el diagrama de presión contra volumen: tramo horizontal de 0,246 a 0,492 m³, curva adiabática hasta 1,39 m³ e isoterma de regreso" >}}
+{{< svg src="ciclo.typ" alt="Ciclo en el diagrama de presión contra volumen: tramo horizontal de 0,246 a 0,492 m³, curva adiabática hasta 1,39 m³ e isoterma de regreso" >}}
 
 **a)** El volumen inicial es $V_1 = nRT_1/p_1 = 0{,}246\ \text{m}^3$. Al final
 del proceso I, $V_2 = 2V_1 = 0{,}492\ \text{m}^3$ y $T_2 = 1200\ \text{K}$.

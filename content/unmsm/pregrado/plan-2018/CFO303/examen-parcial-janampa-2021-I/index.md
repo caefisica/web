@@ -23,7 +23,7 @@ el punto de equilibrio, $m_2$ pierde contacto con $m_1$ y se mueve a la derecha
 con cierta rapidez. Si $m_1 = 4m_2$, calcule la distancia de separación entre
 los objetos cuando el resorte se estira por completo, por segunda vez.
 
-{{< img src="dos-bloques.png" alt="Resorte unido a una pared, seguido de los bloques m1 y m2 en contacto; se marca la distancia L0" >}}
+{{< svg src="dos-bloques.typ" alt="Resorte unido a una pared, seguido de los bloques m1 y m2 en contacto; se marca la distancia L0" >}}
 
 {{< details "Solución" >}}
 
@@ -180,7 +180,7 @@ está abierto a la atmósfera y el otro está cerrado y contiene aire. Determine
 presión en los puntos $A$ y $B$ si la presión atmosférica es de
 $1{,}00\ \text{atm}$.
 
-{{< img src="sifon.png" alt="Un tubo en U invertida une un recipiente abierto con aceite y otro cerrado con aire; el nivel del cerrado está 0,5 m más arriba y el punto A está 2 m encima de ese nivel" >}}
+{{< svg src="sifon.typ" alt="Un tubo en U invertida une un recipiente abierto con aceite y otro cerrado con aire; el nivel del cerrado está 0,5 m más arriba y el punto A está 2 m encima de ese nivel" >}}
 
 {{< details "Solución" >}}
 

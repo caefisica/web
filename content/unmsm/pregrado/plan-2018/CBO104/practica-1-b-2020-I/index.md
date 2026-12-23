@@ -45,7 +45,7 @@ $$
 Comprobación: en $x = 1$ los dos lados valen $\dfrac{11}{7}$, y en $x = 2$ los
 dos valen 3.
 
-{{< img src="continua.png" alt="Gráfica continua de f: parábola hasta (1, 11/7), segmento hasta (2, 3) y recta de pendiente 1 desde ese punto" >}}
+{{< svg src="continua.typ" alt="Gráfica continua de f: parábola hasta (1, 11/7), segmento hasta (2, 3) y recta de pendiente 1 desde ese punto" >}}
 
 {{< /details >}}
 
@@ -103,7 +103,7 @@ $$
 
 **b)** La curva y las rectas en los dos puntos:
 
-{{< img src="implicita.png" alt="Curva implícita con dos ramas y, en los puntos (1, 1) y (1, -0,5), su recta tangente y su recta normal" >}}
+{{< svg src="implicita.typ" alt="Curva implícita con dos ramas y, en los puntos (1, 1) y (1, -0,5), su recta tangente y su recta normal" >}}
 
 {{< /details >}}
 
