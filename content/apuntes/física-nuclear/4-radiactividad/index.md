@@ -40,6 +40,10 @@ Se mide en becquerel (1 Bq = 1 decaimiento por segundo) o en curie (1 Ci =
 $3.7\times10^{10}$ Bq). Para hallar $N$ a partir de una masa $m$, usa $N =
 mN_A/M$ y pon $\lambda$ en $\text{s}^{-1}$.
 
+Si mides la actividad varias veces, cada conteo da un número algo distinto. El
+capítulo de [estadística nuclear]({{< relref "8-estadística-nuclear" >}})
+explica cuánto.
+
 ### Fechar
 
 Si conoces cuánto queda, puedes despejar el tiempo:

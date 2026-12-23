@@ -12,6 +12,9 @@ topics:
   - id: radiactividad
     title: "Radiactividad"
     notes: ["/apuntes/física-nuclear/4-radiactividad"]
+  - id: estadistica
+    title: "Estadística nuclear"
+    notes: ["/apuntes/física-nuclear/8-estadística-nuclear"]
   - id: reacciones
     title: "Reacciones y cinemática relativista"
     notes: ["/apuntes/física-nuclear/5-reacciones-nucleares"]
