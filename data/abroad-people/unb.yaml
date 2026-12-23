@@ -1,0 +1,106 @@
+- list: https://ppgfis.unb.br/docentes-permanentes/
+  people:
+    - name: Aleksandr N. Pinzul
+      areas: [particulas]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-aleksandr-pinzul
+      works: Partículas elementales y campos
+    - name: Alexandre C. Dias
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-alexandre-dias
+      works: Materiales bidimensionales con cálculos de primeros principios
+    - name: Alexandre Dodonov
+      areas: [cuantica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-alexandre-dodonov
+      works: Electrodinámica cuántica de cavidades y sistemas abiertos
+    - name: David L. Azevedo
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-david-azevedo
+      works: Nanoestructuras y dinámica molecular
+    - name: Demétrio A. da Silva Filho
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-demetrio-silva-filho
+      works: Perovskitas híbridas y estructura electrónica
+    - name: Fermin F. Herrera Aragón
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-fermin-herrera-aragon
+      works: Películas delgadas, nanopartículas dopadas y sensores de gas
+    - name: Fernando A. de Oliveira
+      areas: [complejos]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-fernando-oliveira
+      works: Mecánica estadística y difusión anómala
+    - name: Geraldo Magela e Silva
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-geraldo-magela
+      works: Polímeros conductores y grafeno
+    - name: Guilherme S. Gomide
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-guilherme-gomide
+      works: Nanomagnetismo y coloides magnéticos
+    - name: Helena S. B. Rocha
+      areas: [materia, cuantica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-helena-rocha
+      works: Sistemas de muchos cuerpos, entrelazamiento y excitones
+    - name: Jérôme Depeyrot
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-jerome-depeyrot
+      works: Nanopartículas, ferrofluidos y magnetismo
+    - name: Jonas P. Pereira
+      areas: [astrofisica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-jonas-pereira
+      works: Estrellas compactas y ondas gravitacionales
+    - name: Jorlandio F. Felix
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-jorlandio-felix
+      works: Semiconductores, celdas solares y radiación
+    - name: José A. H. Coaquira
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-jose-coaquira
+      works: Materiales magnéticos y nanopartículas
+    - name: Luana C. Wouk
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-luana-wouk
+      works: Celdas solares, perovskitas y polímeros
+    - name: Luiz A. Ribeiro Jr.
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-luiz-ribeiro
+      works: Semiconductores orgánicos y fotovoltaicos
+    - name: Marcelo L. Pereira Jr.
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-marcelo-pereira
+      works: Nanomateriales y biomateriales con dinámica molecular
+    - name: Mariana Malard
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-mariana-malard
+      works: Sistemas fuertemente correlacionados y materiales topológicos
+    - name: Mariana Penna-Lima
+      areas: [astrofisica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-mariana-penna-lima
+      works: Cosmología y cúmulos de galaxias
+    - name: Paulo E. N. de Souza
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-paulo-souza
+      works: Resonancia paramagnética electrónica y nanomateriales
+    - name: Pedro H. de Oliveira Neto
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-pedro-oliveira-neto
+      works: Estructura electrónica de materiales orgánicos
+    - name: Raphael M. Tromer
+      areas: [materia]
+      url: https://orcid.org/0000-0002-6180-5641
+      works: Transporte en sistemas de baja dimensión
+    - name: Ricardo Gargano
+      areas: [cuantica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-ricardo-gargano
+      works: Colisiones atómicas
+    - name: Sebastião W. da Silva
+      areas: [materia]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-sebastiao-silva
+      works: Espectroscopia óptica de materiales nanoestructurados
+    - name: Sérgio C. Ulhoa
+      areas: [astrofisica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-sergio-ulhoa
+      works: Relatividad general y teleparalelismo
+    - name: Tarcísio M. Rocha Filho
+      areas: [complejos, matematica]
+      url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-tarcisio-rocha-filho
+      works: Física matemática, estadística y sistemas complejos
