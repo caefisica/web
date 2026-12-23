@@ -66,7 +66,7 @@ $$
 
 **a)** La función es continua: en $t=2$ las dos expresiones valen 1.
 
-{{< img src="funcion.png" alt="Gráfica de f: vale 0 hasta t = 1, sube como una parábola hasta 1 en t = 2 y baja en línea recta hasta 0 en t = 3." >}}
+{{< svg src="funcion.typ" alt="Gráfica de f: vale 0 hasta t = 1, sube como una parábola hasta 1 en t = 2 y baja en línea recta hasta 0 en t = 3." >}}
 
 **b)** Se escribe $f$ con escalones. En $t=2$ se suma $(3-t)-(t-1)^2$, que en
 potencias de $t-2$ es $-3(t-2)-(t-2)^2$:

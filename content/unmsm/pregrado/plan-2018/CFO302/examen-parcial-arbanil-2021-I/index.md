@@ -163,6 +163,6 @@ $$
 **b)** La corriente parte de cero y se acerca a 5 con constante de tiempo
 $\tau=\dfrac15$.
 
-{{< img src="corriente.png" alt="Gráfica de la corriente contra el tiempo: sube desde 0 y se acerca a la recta horizontal I = 5." >}}
+{{< svg src="corriente.typ" alt="Gráfica de la corriente contra el tiempo: sube desde 0 y se acerca a la recta horizontal I = 5." >}}
 
 {{< /details >}}

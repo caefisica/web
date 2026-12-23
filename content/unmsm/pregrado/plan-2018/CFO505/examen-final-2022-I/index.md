@@ -19,7 +19,7 @@ resultado y el segundo por ser ordenado y detallado.
 realizado una gráfica de potencial de frenado versus la frecuencia de la luz
 incidente sobre una superficie de metal.
 
-{{< img src="potencial-de-frenado.png" alt="Potencial de frenado, en voltios, contra la frecuencia, en unidades de 10 a la 15 hertz. Una recta sale del eje horizontal en 1,25 y sube hasta cerca de 7,6 voltios en 3,25." >}}
+{{< svg src="potencial-de-frenado.typ" alt="Potencial de frenado, en voltios, contra la frecuencia, en unidades de 10 a la 15 hertz. Una recta sale del eje horizontal en 1,25 y sube hasta cerca de 7,6 voltios en 3,25." >}}
 
 a) Determine la función trabajo de este metal.
 

@@ -24,7 +24,7 @@ $$
 
 se mantiene a lo largo de la boca de la ranura en $x=0$.
 
-{{< img src="ranura.png" alt="Ranura rectangular de aire en un conductor, de profundidad a en el eje x, desde x = −a hasta la boca en x = 0, y de ancho b en el eje y. En la boca el potencial es Vs(y)" >}}
+{{< svg src="ranura.typ" alt="Ranura rectangular de aire en un conductor, de profundidad a en el eje x, desde x = −a hasta la boca en x = 0, y de ancho b en el eje y. En la boca el potencial es Vs(y)" >}}
 
 Suponiendo que este sistema es infinitamente largo en la dirección $z$,
 determine dentro de la ranura de aire:

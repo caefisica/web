@@ -15,7 +15,7 @@ math: true
 Sea un móvil que inicia su movimiento a 8 m del origen de coordenadas y cuya
 velocidad en función del tiempo es descrita por el gráfico de la figura adjunta.
 
-{{< img src="velocidad.png" alt="Velocidad en función del tiempo: sube de 2 a 6 m/s entre 0 y 3 s, se mantiene en 6 m/s hasta 6 s y sube a 9 m/s en 9 s" >}}
+{{< svg src="velocidad.typ" alt="Velocidad en función del tiempo: sube de 2 a 6 m/s entre 0 y 3 s, se mantiene en 6 m/s hasta 6 s y sube a 9 m/s en 9 s" >}}
 
 Determinar la posición del móvil en $t=0$; 1,5; 3,0; 4,5; 6,0; 7,5 y 9,0
 segundos.

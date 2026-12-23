@@ -39,7 +39,7 @@ $m=9{,}10938\times10^{-31}\ \text{kg}$) y $E$ la energía del electrón, igual a
 25 J. El pozo de potencial que la partícula debe atravesar está representado por
 la siguiente figura:
 
-{{< img src="pozo.png" alt="Pozo cuadrado: V vale V0 para x menor que −2 y para x mayor que 2, y cero entre −2 y 2" >}}
+{{< svg src="pozo.typ" alt="Pozo cuadrado: V vale V0 para x menor que −2 y para x mayor que 2, y cero entre −2 y 2" >}}
 
 Calcular, de manera analítica y numérica, la función $\varphi(x)$ en cada uno de
 los siguientes intervalos:
@@ -175,6 +175,6 @@ La comparación con la fórmula es:
 La figura muestra la solución para $E=25$ y la del nivel más cercano,
 $E=27{,}099$, que sí se anula lejos del pozo.
 
-{{< img src="onda.png" alt="Dos funciones de onda en el pozo: la de E igual a 25 oscila dentro y crece en valor absoluto para x mayor que 2; la de E igual a 27,1 decae a los dos lados" >}}
+{{< svg src="onda.typ" alt="Dos funciones de onda en el pozo: la de E igual a 25 oscila dentro y crece en valor absoluto para x mayor que 2; la de E igual a 27,1 decae a los dos lados" >}}
 
 {{< /details >}}

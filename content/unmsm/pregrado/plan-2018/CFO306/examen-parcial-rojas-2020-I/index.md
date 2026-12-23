@@ -14,7 +14,7 @@ math: true
 Sea un móvil que inicia su movimiento a 2,5 m del origen de coordenadas y cuya
 velocidad en función del tiempo es descrita por el gráfico de la figura adjunta.
 
-{{< img src="velocidad.png" alt="Velocidad en función del tiempo: baja de 12 a 6 m/s entre 0 y 4 s, se mantiene en 6 m/s hasta 10 s y después sube 1,5 m/s cada segundo" >}}
+{{< svg src="velocidad.typ" alt="Velocidad en función del tiempo: baja de 12 a 6 m/s entre 0 y 4 s, se mantiene en 6 m/s hasta 10 s y después sube 1,5 m/s cada segundo" >}}
 
 Determinar la distancia recorrida por el móvil en los tres primeros segundos de
 cada tramo.

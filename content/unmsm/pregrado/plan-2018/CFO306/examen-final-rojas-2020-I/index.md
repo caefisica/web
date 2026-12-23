@@ -19,7 +19,7 @@ $$
 \varphi(r)=\begin{cases}a\,r^2 & r\lt r_1\\b & r_1\lt r\lt r_2\\c\,r^{-2} & r\gt r_2\end{cases}
 $$
 
-{{< img src="conductor.png" alt="Dos circunferencias concéntricas de radios r1 y r2; el conductor ocupa la región entre ellas" >}}
+{{< svg src="conductor.typ" alt="Dos circunferencias concéntricas de radios r1 y r2; el conductor ocupa la región entre ellas" >}}
 
 Se pide implementar una función para determinar el potencial para cualquier
 punto $r$.

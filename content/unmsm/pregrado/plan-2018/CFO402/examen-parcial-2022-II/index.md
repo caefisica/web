@@ -17,7 +17,7 @@ En el siguiente gráfico se muestran las configuraciones de la esfera, con
 $t_A<t_B<t_C<t_D<t_E$. Considere que en la configuración E la esfera pierde
 contacto con el carril.
 
-{{< img src="rizo.png" alt="Una esfera parte de A, a una altura h = 2R, baja por un plano inclinado y entra por B en un carril circular de radio R. Pasa por C y D y pierde contacto en E. En B se dibujan la normal N, la fricción f_s y el peso Mg. El ángulo θ se mide desde la horizontal que pasa por el centro, y θ_c es el ángulo de E por encima de esa horizontal." >}}
+{{< svg src="rizo.typ" alt="Una esfera parte de A, a una altura h = 2R, baja por un plano inclinado y entra por B en un carril circular de radio R. Pasa por C y D y pierde contacto en E. En B se dibujan la normal N, la fricción f_s y el peso Mg. El ángulo θ se mide desde la horizontal que pasa por el centro, y θ_c es el ángulo de E por encima de esa horizontal." >}}
 
 El estudiante deberá entregar un documento PDF con las imágenes y los
 desarrollos de los problemas solicitados. Además deberá adjuntar el archivo de
@@ -167,7 +167,7 @@ $$
 \frac{N}{M}=\frac{g}{7}(10-17\operatorname{sen}\theta)
 $$
 
-{{< img src="normal.png" alt="Curva teórica de N/M contra θ. Llega a su máximo de 37,8 m/s² en el punto más bajo, θ = −90°, baja a 14 m/s² en θ = 0° y se anula en θ = 36,03°." >}}
+{{< svg src="normal.typ" alt="Curva teórica de N/M contra θ. Llega a su máximo de 37,8 m/s² en el punto más bajo, θ = −90°, baja a 14 m/s² en θ = 0° y se anula en θ = 36,03°." >}}
 
 La normal es máxima en el punto más bajo, $N/M=27g/7=37{,}8$ m/s². En D, con
 $\theta=0$, vale $10g/7=14$ m/s². En E se anula. El punto B está antes del punto

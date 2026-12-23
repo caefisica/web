@@ -84,7 +84,7 @@ ya = filtfilt(b, a, y);
 
 Queda $y_a(t) \approx 0{,}25\operatorname{sen}(10t)$.
 
-{{< img src="filtros.png" alt="Cuatro gráficas: la señal original, su espectro de dos picos, la señal pasabajo, que es un seno de amplitud 1, y la señal pasaalto, que es un seno rápido de amplitud 0,25." >}}
+{{< svg src="filtros.typ" alt="Cuatro gráficas: la señal original, su espectro de dos picos, la señal pasabajo, que es un seno de amplitud 1, y la señal pasaalto, que es un seno rápido de amplitud 0,25." >}}
 
 {{< /details >}}
 

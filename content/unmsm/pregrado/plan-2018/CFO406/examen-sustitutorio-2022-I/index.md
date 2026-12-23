@@ -54,7 +54,7 @@ se muestran en la figura (la dirección de la curva está indicada por la flecha
 en la figura). Realizar el cálculo de dos formas: a) directamente (2 ptos) y b)
 utilizando el teorema de Stokes (2 pto).
 
-{{< img src="arcos.png" alt="Curva cerrada l formada por dos semicírculos de radio a. El primero va de (a, 0, 0) a (−a, 0, 0) por (0, a, 0) en el plano xy. El segundo vuelve de (−a, 0, 0) a (a, 0, 0) por (0, 0, a) en el plano xz" >}}
+{{< svg src="arcos.typ" alt="Curva cerrada l formada por dos semicírculos de radio a. El primero va de (a, 0, 0) a (−a, 0, 0) por (0, a, 0) en el plano xy. El segundo vuelve de (−a, 0, 0) a (a, 0, 0) por (0, 0, a) en el plano xz" >}}
 
 {{< details "Solución" >}}
 
