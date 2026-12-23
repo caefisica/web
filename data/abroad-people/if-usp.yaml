@@ -1,0 +1,343 @@
+- list: https://portal.if.usp.br/pg/pt-br/relacao/orientadores/nome
+  people:
+    - name: Carla Goldman
+      areas: [biofisica]
+      url: https://portal.if.usp.br/pg/node/323#LP-Goldman-Bio
+      works: Transporte en sistemas biológicos
+    - name: Cristiano Luis Pinto de Oliveira
+      areas: [biofisica]
+      url: https://portal.if.usp.br/pg/node/323#LP-Cristiano-Bio
+      works: Proteínas y materia blanda con rayos X
+    - name: Elisabeth Mateus Yoshimura
+      areas: [medica]
+      url: https://portal.if.usp.br/pg/node/323#LP-Yoshimura-Bio
+      works: Dosimetría de la radiación
+    - name: Erix Alexander Milán Garcés
+      areas: [biofisica]
+      url: https://portal.if.usp.br/pg/node/323#LP-Erix-Bio
+      works: Agregación de proteínas y membranas
+    - name: Kaline Rabelo Coutinho
+      areas: [biofisica, materia]
+      url: https://portal.if.usp.br/pg/node/323#LP-Kaline-Bio
+      works: Simulación de moléculas de interés biológico
+    - name: Leandro Ramos Souza Barbosa
+      areas: [biofisica]
+      url: https://portal.if.usp.br/pg/node/323#LP-Leandro-Bio
+      works: Estructura de proteínas en solución
+    - name: Maria Teresa Lamy
+      areas: [biofisica]
+      url: https://portal.if.usp.br/pg/node/323#LP-Lamy-Bio
+      works: Membranas y moléculas bioactivas
+    - name: Paulo Roberto Costa
+      areas: [medica]
+      url: https://portal.if.usp.br/pg/node/323#LP-RobertoCosta-Bio
+      works: Protección radiológica e imágenes médicas
+    - name: Iberê Luiz Caldas
+      areas: [plasmas, complejos]
+      url: https://portal.if.usp.br/pg/node/324#LP-Ibere-Caos
+      works: Caos y confinamiento de plasmas en tokamaks
+    - name: Elcio Abdalla
+      areas: [astrofisica, particulas]
+      url: https://portal.if.usp.br/pg/node/325#LP-Elcio-Cosmologia
+      works: Cosmología y supercuerdas
+    - name: Edivaldo Moura Santos
+      areas: [astrofisica, particulas]
+      url: https://portal.if.usp.br/pg/node/325#LP-Edivaldo-Cosmologia
+      works: Astropartículas
+    - name: Ivone Freire da Mota Albuquerque
+      areas: [astrofisica, particulas]
+      url: https://portal.if.usp.br/pg/node/325#LP-Ivone-Cosmologia
+      works: Rayos cósmicos, neutrinos y materia oscura
+    - name: Luis Raul Weber Abramo
+      areas: [astrofisica]
+      url: https://portal.if.usp.br/pg/node/325#LP-Abramo-Cosmologia
+      works: Universo primordial, materia y energía oscuras
+    - name: Fernando Assis Garcia
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/326#LP-Fernando-Cristalografia
+      works: Electrones fuertemente correlacionados y rayos X
+    - name: Marcia Carvalho de Abreu Fantini
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/326#LP-Fantini-Cristalografia
+      works: Nuevos materiales y películas delgadas
+    - name: Rosângela Itri
+      areas: [materia, biofisica]
+      url: https://portal.if.usp.br/pg/node/326#LP-Itri-Cristalografia
+      works: Nanomateriales y proteínas con rayos X
+    - name: Sérgio Luiz Morelhão
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/326#LP-Morelhao-Cristalografia
+      works: Difracción de rayos X en cristales y semiconductores
+    - name: Ana Regina Blak
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Blak-FAP
+      works: Defectos por radiación en materiales aislantes
+    - name: Antônio Domingues dos Santos
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Domingues-FAP
+      works: Nanociencia y nanotecnología
+    - name: Euzi Conceição Fernandes da Silva
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Euzi-FAP
+      works: Semiconductores, detectores de luz y láseres
+    - name: José Fernando Diniz Chubaci
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Chubaci-FAP
+      works: Cristales naturales y artificiales
+    - name: Manfredo Harri Tabacniks
+      areas: [materia, nuclear]
+      url: https://portal.if.usp.br/pg/node/327#LP-Manfredo-FAP
+      works: Análisis y modificación de materiales con haces de iones
+    - name: Márcia de Almeida Rizzutto
+      areas: [nuclear, materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Rizzutto-FAP
+      works: Análisis de materiales con haces de iones
+    - name: Maria Cecília Barbosa da Silveira Salvadori
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Salvadori-FAP
+      works: Películas delgadas y superficies
+    - name: Nora Lia Maidana
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/327#LP-Nora-FisNuclear
+      works: Interacción de electrones y fotones con la materia
+    - name: Renato Figueiredo Jardim
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/327#LP-Jardim-FAP
+      works: Superconductores de alta temperatura
+    - name: Alexandre Lima Correia
+      areas: [atmosfera]
+      url: https://portal.if.usp.br/pg/node/328#LP-Alexandre-FisAtmosf
+      works: Aerosoles, nubes y clima
+    - name: Henrique de Melo Jorge Barbosa
+      areas: [atmosfera]
+      url: https://portal.if.usp.br/pg/node/328#LP-Henrique-FisAtmosf
+      works: Vapor de agua y nubes en el clima
+    - name: Arnaldo Gammal
+      areas: [cuantica]
+      url: https://portal.if.usp.br/pg/node/329#LP-Gammal-FisMateriais
+      works: Condensados de Bose-Einstein
+    - name: Marcio Teixeira do Nascimento Varella
+      areas: [cuantica]
+      url: https://portal.if.usp.br/pg/node/329#LP-Varella-FisAtomica
+      works: Colisiones de electrones y positrones con moléculas
+    - name: Sylvio Roberto Accioly Canuto
+      areas: [materia, cuantica]
+      url: https://portal.if.usp.br/pg/node/329#LP-Canuto-FisAtomica
+      works: Estructura electrónica de moléculas y líquidos
+    - name: Adalberto Fazzio
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Fazzio-FisMateriais
+      works: Propiedades electrónicas de nanomateriales
+    - name: Alain André Quivy
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Quivy-FisMateriais
+      works: Semiconductores para dispositivos
+    - name: André Bohomoletz Henriques
+      areas: [materia, cuantica]
+      url: https://portal.if.usp.br/pg/node/330#LP-Andre-FisMateriais
+      works: Espín y entrelazamiento de electrones en semiconductores
+    - name: Antônio José Roque da Silva
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Roque-FisMateriais
+      works: Simulación de la estructura electrónica
+    - name: Antonio Martins Figueiredo Neto
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Figueiredo-FisMateriais
+      works: Óptica de fluidos complejos
+    - name: Caetano Rodrigues Miranda
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Miranda-FisMateriais
+      works: Simulación de materiales para energía
+    - name: Daniel Reinaldo Cornejo
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Cornejo-FisMateriais
+      works: Magnetismo en nanoestructuras
+    - name: Danilo Mustafa
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Mustafa-Materiais
+      works: Materiales luminiscentes con tierras raras
+    - name: Elisabeth Andreoli de Oliveira
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Andreoli-FisMateriais
+      works: Cristales líquidos
+    - name: Felix Hernandez
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Hernandez-FisMateriais
+      works: Propiedades cuánticas de nanoestructuras
+    - name: Gennady Gusev
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Guennadii-FisMateriais
+      works: Semiconductores y espintrónica
+    - name: Lucy Vitoria Credidio Assali
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Lucy-Materiais
+      works: Cálculo de propiedades de materiales
+    - name: Luis Gregório Dias da Silva
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Gregorio-FisMateriais
+      works: Correlación electrónica en nanoestructuras
+    - name: Luiz Carlos Camargo Miranda Nagamine
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Nagamine-FisMateriais
+      works: Multicapas magnéticas
+    - name: Maria Cristina dos Santos
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-MariaCristina-FisMateriais
+      works: Grafeno, nanotubos y moléculas de carbono
+    - name: Marília Junqueira Caldas
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Caldas-FisMateriais
+      works: Semiconductores y electrónica orgánica
+    - name: Nei Fernandes de Oliveira Junior
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Nei-FisMateriais
+      works: Magnetismo a muy bajas temperaturas
+    - name: Rafael Sá de Freitas
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Rafael-FisMateriais
+      works: Magnetismo y electrones correlacionados
+    - name: Walber Hugo de Brito
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/330#LP-Chitta-FisMateriais
+      works: Teoría de materiales correlacionados
+    - name: Alexandre Alarcon do Passo Suaide
+      areas: [nuclear, particulas]
+      url: https://portal.if.usp.br/pg/node/331#LP-Suaide-FisNuclear
+      works: Colisiones de núcleos pesados
+    - name: José Roberto Brandão de Oliveira
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Brandao-FisNuclear
+      works: Estructura nuclear con espectroscopia gamma
+    - name: Kelly Cristina Cezaretto Pires
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Kelly-FisNuclear
+      works: Núcleos ligeros
+    - name: Leandro Romero Gasques
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Leandro-FisNuclear
+      works: Reacciones nucleares con iones pesados
+    - name: Luiz Carlos Chamon
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Chamon-FisNuclear
+      works: Reacciones nucleares con iones pesados
+    - name: Marcelo Gameiro Munhoz
+      areas: [nuclear, particulas]
+      url: https://portal.if.usp.br/pg/node/331#LP-Gameiro-FisNuclear
+      works: Materia nuclear en colisiones de muy alta energía
+    - name: Matthew Luzum
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-luzum
+      works: Teoría de colisiones de iones pesados
+    - name: Nelson Carlin Filho
+      areas: [astrofisica]
+      url: https://portal.if.usp.br/pg/node/331#LP-Carlin-FisNuclear
+      works: Detección directa de materia oscura
+    - name: Nilberto Heder Medina
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Medina-FisNuclear
+      works: Estructura nuclear y radiación natural
+    - name: Renato Higa
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Higa-FisNuclear
+      works: Teoría de núcleos ligeros y sistemas de pocos cuerpos
+    - name: Valdir Guimarães
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/331#LP-Valdir-FisNuclear
+      works: Núcleos exóticos
+    - name: Vito Roberto Vanin
+      areas: [nuclear]
+      url: https://portal.if.usp.br/pg/node/329#LP-Vanin-FisNuclear
+      works: Interacción de fotones y electrones con la materia
+    - name: João Carlos Alves Barata
+      areas: [matematica, particulas]
+      url: https://portal.if.usp.br/pg/node/332#LP-Barata-FisMat
+      works: Problemas matemáticos de la teoría de campos
+    - name: José Helder Facundo Severo
+      areas: [plasmas]
+      url: https://portal.if.usp.br/pg/node/333#LP-Severo-FisPlasmas
+      works: Rotación y transporte en plasmas
+    - name: Ivan Cunha Nascimento
+      areas: [plasmas]
+      url: https://portal.if.usp.br/pg/node/333#LP-Ivan-FisPlasmas
+      works: Turbulencia y transporte en el tokamak TCABR
+    - name: Ricardo Magnus Osório Galvão
+      areas: [plasmas]
+      url: https://portal.if.usp.br/pg/node/333#LP-Galvao-FisPlasmas
+      works: Equilibrio, calentamiento y diagnóstico de plasmas
+    - name: Zwinglio de Oliveira Guimarães Filho
+      areas: [plasmas]
+      url: https://portal.if.usp.br/pg/node/333#LP-Zwinglio-FisPlasmas
+      works: Turbulencia e inestabilidades en plasmas
+    - name: Adriano Mesquita Alencar
+      areas: [complejos, biofisica]
+      url: https://portal.if.usp.br/pg/node/334#LP-Alencar-MecStat
+      works: Física estadística aplicada a la medicina
+    - name: André de Pinho Vieira
+      areas: [complejos]
+      url: https://portal.if.usp.br/pg/node/334#LP-Pinho-MecStat
+      works: Sistemas desordenados y cristales líquidos
+    - name: Carlos Eduardo Fiore dos Santos
+      areas: [complejos]
+      url: https://portal.if.usp.br/pg/node/334#LP-Fiore-MecStat
+      works: Termodinámica estocástica y transiciones de fase
+    - name: Nestor Felipe Caticha
+      areas: [complejos]
+      url: https://portal.if.usp.br/pg/node/334#LP-Caticha-MecStat
+      works: Teoría de la información y aprendizaje
+    - name: Mikiya Muramatsu
+      areas: [materia]
+      url: https://portal.if.usp.br/pg/node/338#LP-Mikiya-OticaClassica
+      works: Metrología óptica y holografía
+    - name: Marcelo Martinelli
+      areas: [cuantica]
+      url: https://portal.if.usp.br/pg/node/339#LP-Martinelli-OticaQuantica
+      works: Óptica e información cuánticas
+    - name: Paulo Alberto Nussenzveig
+      areas: [cuantica]
+      url: https://portal.if.usp.br/pg/node/339#LP-Paulo-OticaQuantica
+      works: Átomos fríos y óptica cuántica
+    - name: Fernando Silveira Navarra
+      areas: [nuclear, particulas]
+      url: https://portal.if.usp.br/pg/node/342#LP-Navarra-Particulas
+      works: Colisiones de hadrones y núcleos
+    - name: Frédérique Grassi
+      areas: [nuclear, particulas]
+      url: https://portal.if.usp.br/pg/node/342#LP-Grassi-Particulas
+      works: Colisiones de núcleos a muy alta energía
+    - name: Gustavo Alberto Burdman
+      areas: [particulas]
+      url: https://portal.if.usp.br/pg/node/342#LP-Burdman-Particulas
+      works: Física más allá del modelo estándar
+    - name: Oscar José Pinto Éboli
+      areas: [particulas]
+      url: https://portal.if.usp.br/pg/node/342#LP-Eboli-Particulas
+      works: Búsqueda de nueva física
+    - name: Renata Funchal Zukanovich
+      areas: [particulas]
+      url: https://portal.if.usp.br/pg/node/342#LP-Funchal-Particulas
+      works: Neutrinos
+    - name: Dmitri Maximovitch Guitman
+      areas: [particulas, matematica]
+      url: https://portal.if.usp.br/pg/node/343#LP-Gitman-TeoriaCampos
+      works: Teoría cuántica de campos y soluciones exactas
+    - name: Fernando Tadeu Caldeira Brandt
+      areas: [particulas]
+      url: https://portal.if.usp.br/pg/node/343#LP-Caldeira-TeoriaCampos
+      works: Teorías de campos de calibre
+    - name: Jorge José Leite Noronha Junior
+      areas: [particulas, nuclear]
+      url: https://portal.if.usp.br/pg/node/343#LP-Noronha-TeoriaCampos
+      works: Teoría de campos, cuerdas y hadrones
+    - name: Josif Frenkel
+      areas: [particulas]
+      url: https://portal.if.usp.br/pg/node/343#LP-Frenkel-TeoriaCampos
+      works: Teorías de calibre y cromodinámica cuántica
+    - name: Marcelo Otávio Caminha Gomes
+      areas: [particulas]
+      url: https://portal.if.usp.br/pg/node/343#LP-Gomes-TeoriaCampos
+      works: Teoría cuántica de campos y renormalización
+    - name: Walter Alberto de Siqueira Pedra
+      areas: [matematica, particulas]
+      url: https://portal.if.usp.br/pg/node/343#LP-Pedra-TeoriaCampos
+      works:
+        Estructura matemática de la mecánica estadística y la teoría de campos

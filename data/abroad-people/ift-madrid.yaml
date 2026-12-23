@@ -1,0 +1,167 @@
+- list: https://projects.ift.uam-csic.es/doctorado/standard-model-phenomenology-and-beyond-astroparticle-physics-and-gravitation/
+  also:
+    - https://projects.ift.uam-csic.es/doctorado/string-theory-and-supergravity/
+    - https://projects.ift.uam-csic.es/doctorado/experimental-high-energy-physics/
+    - https://projects.ift.uam-csic.es/doctorado/nuclear-structure-lattice-field-theories-and-condensed-matter/
+  people:
+    - name: Juan A. Aguilar-Saavedra
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-5475-8920
+    - name: Ernesto Arganda
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-6943-469X
+    - name: Yashar Akrami
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0002-2407-7956
+    - name: Guillermo Ballesteros Martinez
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0001-8055-1563
+    - name: Alberto Casas
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-5538-1398
+    - name: David Cerdeño
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0002-7649-1956
+    - name: Pilar Coloma
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-1164-9900
+    - name: José Ramón Espinosa
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-7069-5050
+    - name: Enrique Fernández Martínez
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-6274-4473
+    - name: Matteo Fasiello
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0002-2532-5202
+    - name: Juan García-Bellido Capdevila
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0002-9370-8360
+    - name: Maria Belén Gavela Legazpi
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-2321-9190
+    - name: Violeta Gonzalez Perez
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0001-9938-2755
+    - name: Sven Heinemeyer
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-6893-4155
+    - name: María José Herrero Solans
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-2322-1629
+    - name: Sachiko Kuroyanagi
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0001-6538-1447
+    - name: Michele Maltoni
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-7444-4542
+    - name: Luca Merlo
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-5876-4105
+    - name: Jesús M. Moreno
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-2941-0690
+    - name: Carlos Muñoz López
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-6345-0023
+    - name: Savvas Nesseris
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0002-0567-0324
+    - name: Jose Miguel No Redondo
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-1321-8960
+    - name: Agustín Sabio Vera
+      areas: [particulas]
+      url: https://orcid.org/0000-0003-0228-5313
+    - name: Miguel Angel Sánchez Conde
+      areas: [astrofisica]
+      url: https://orcid.org/0000-0002-3849-9164
+    - name: Javi Serra
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-7329-5573
+    - name: Daniel Areán Fraga
+      areas: [particulas]
+      url: https://orcid.org/0000-0003-2164-2777
+      works: Teoría de cuerdas y supergravedad
+    - name: José Fernández Barbón
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-3602-9310
+      works: Teoría de cuerdas y supergravedad
+    - name: Karl Landsteiner
+      areas: [particulas]
+      works: Teoría de cuerdas y supergravedad
+    - name: Fernando Marchesano
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-3660-4602
+      works: Teoría de cuerdas y supergravedad
+    - name: Tomás Ortín
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-6810-1279
+      works: Teoría de cuerdas y supergravedad
+    - name: Ángel Uranga
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-8203-2545
+      works: Teoría de cuerdas y supergravedad
+    - name: Irene Valenzuela
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-6658-8121
+      works: Teoría de cuerdas y supergravedad
+    - name: Ana R. Cueto Gómez
+      areas: [particulas]
+      url: https://orcid.org/0000-0003-1494-7898
+      works: Física experimental de altas energías
+    - name: José María Del Peso Malagón
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-7090-4134
+      works: Física experimental de altas energías
+    - name: Jorge Fernández de Trocóniz Acha
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-0798-9806
+      works: Física experimental de altas energías
+    - name: Claudia Beatriz Glasman Kuguel
+      areas: [particulas]
+      url: https://orcid.org/0000-0003-2025-3817
+      works: Física experimental de altas energías
+    - name: Luis Labarga Echeverría
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-6395-9142
+      works: Física experimental de altas energías
+    - name: Juan Terrón Cuadrado
+      areas: [particulas]
+      url: https://orcid.org/0000-0003-0132-5723
+      works: Física experimental de altas energías
+    - name: Álvaro M. Alhambra
+      areas: [materia]
+      url: https://orcid.org/0000-0002-5889-4022
+    - name: Alejandro Bermúdez Carballo
+      areas: [materia]
+      url: https://orcid.org/0000-0002-7331-1139
+    - name: Margarita García
+      areas: [particulas]
+      url: https://orcid.org/0000-0001-6566-2687
+      works: Teoría de campos en la red
+    - name: Samuel A. Giuliani
+      areas: [nuclear]
+      url: https://orcid.org/0000-0002-9814-0719
+    - name: Gregorio Herdoíza Bolaños
+      areas: [particulas]
+      url: https://orcid.org/0000-0002-8187-5671
+      works: Teoría de campos en la red
+    - name: Esperanza López
+      areas: [materia]
+      url: https://orcid.org/0000-0002-6017-9458
+    - name: Belén Paredes
+      areas: [materia]
+      url: https://orcid.org/0000-0002-8013-2884
+    - name: Carlos Roberto Pena Ruano
+      areas: [particulas]
+      url: https://orcid.org/0000-0003-4830-9245
+      works: Teoría de campos en la red
+    - name: Luis Miguel Robledo Martín
+      areas: [nuclear]
+      url: https://orcid.org/0000-0002-6061-1319
+    - name: Carlos Sabín
+      areas: [materia]
+      url: https://orcid.org/0000-0001-7099-597X
+    - name: Germán Sierra
+      areas: [materia]

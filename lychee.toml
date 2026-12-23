@@ -38,6 +38,7 @@ exclude = [
   # UNABLE_TO_VERIFY_LEAF_SIGNATURE
   '^http://www\.bne\.es/',
   '^https://hemerotecadigital\.bne\.es/',
+  '^https://(fisica|propg)\.ufabc\.edu\.br/',
 
   '^https://www\.doitpoms\.ac\.uk/',
   '^https://([a-z]+\.)?annas-archive\.gd/',
@@ -47,7 +48,11 @@ exclude = [
   '^https://www\.fuw\.edu\.pl/faculty-of-physics-home\.html',
   '^https://physics\.dfa\.unipd\.it/index\.php\?id=143',
 
+  # Redirects to itself for a client that keeps no cookies.
+  '^https://www\.sbs\.gob\.pe/',
+
   # ECONNRESET
+  '^https://phys\.washington\.edu/',
   '^https://www\.chompchomp\.com/',
   '^https://dictionary\.cambridge\.org/es/diccionario/espanol-ingles/',
 

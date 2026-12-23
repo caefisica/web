@@ -1,0 +1,422 @@
+- list: https://www.fisica.unam.mx/organizacion/directorio.php?var=inv&lang=es
+  people:
+    - name: Dwight Roberto Acosta Najarro
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=134&lang=es
+      works: Películas delgadas, grafeno y ahorro de energía
+    - name: José Rubén Alfaro Molina
+      areas: [particulas, astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=65&lang=es
+      works: Rayos cósmicos, rayos gamma y materia oscura
+    - name: Héctor Alva Sánchez
+      areas: [medica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=546&lang=es
+      works: Tomografía y mamografía por emisión de positrones
+    - name: Eduardo Andrade Ibarra
+      areas: [nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=67&lang=es
+      works: Análisis de materiales con haces de iones
+    - name: Jesús Ángel Arenas Alatorre
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=143&lang=es
+      works: Nanopartículas y microscopía de piezas arqueológicas
+    - name: Lizbeth Rossana Ayala Domínguez
+      areas: [medica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=799&lang=es
+      works: Biomarcadores en imágenes médicas
+    - name: Rubén Gerardo Barrera y Pérez
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=112&lang=es
+      works: Propiedades ópticas de sistemas complejos
+    - name: Rafael Ángel Barrio Paredes
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=64&lang=es
+      works: Dinámica no lineal, redes y pandemias
+    - name: Libertad Barrón Palos
+      areas: [nuclear, particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=188&lang=es
+      works: Física fundamental con neutrones
+    - name: Jaime Besprosvany Fridzon
+      areas: [particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=56&lang=es
+      works: Extensiones del modelo estándar y energía oscura
+    - name: Yonatan Betancur Ocampo
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=736&lang=es
+      works: Materiales bidimensionales y metamateriales
+    - name: Denis Pierre Boyer
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=16&lang=es
+      works: Ecosistemas, redes y formación de patrones
+    - name: María Ester Brandan Siqués
+      areas: [medica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=103&lang=es
+      works: Mamografía, calidad de imagen y dosis
+    - name: Lauro Bucio Galindo
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=109&lang=es
+      works: Difracción de rayos X y análisis de materiales
+    - name: Carlos Federico Bunge Molina
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=6&lang=es
+      works: Estructura electrónica de moléculas
+    - name: Santiago Francisco Caballero Benitez
+      areas: [cuantica, materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=450&lang=es
+      works: Óptica cuántica de muchos cuerpos
+    - name: Arturo Camacho Guardian
+      areas: [materia, cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=711&lang=es
+      works: Sistemas bidimensionales e híbridos de iones y átomos
+    - name: Enrique Camarillo García
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=111&lang=es
+      works: Espectroscopia de tierras raras en sólidos
+    - name: Rolando Crisostomo Castillo Caballero
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=66&lang=es
+    - name: Shunashi Guadalupe Castillo López
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=668&lang=es
+      works: Plasmónica y metamateriales
+    - name: Ana María Beatriz Cetto Kramis
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=168&lang=es
+      works: Fundamentos de la mecánica cuántica
+    - name: Efraín Rafael Chávez Lomelí
+      areas: [nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=55&lang=es
+      works: Física nuclear a bajas energías y neutrones
+    - name: Juan Carlos Cheang Wong
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=26&lang=es
+      works: Nanopartículas y nanoestructuras con haces de iones
+    - name: Adolfo Ernesto Cordero Borboa
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=25&lang=es
+      works: Cristalografía y defectos en cristales
+    - name: Alejandro Crespo Sosa
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=50&lang=es
+      works: Nanopartículas metálicas y sus propiedades ópticas
+    - name: Axel Ricardo De la Macorra Pettersson Moriel
+      areas: [astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=132&lang=es
+      works: Cosmología, energía oscura y el proyecto DESI
+    - name: Marcelo Del Castillo Mussot
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=48&lang=es
+      works: Física estadística, teoría de juegos y tráfico vehicular
+    - name: Oscar Genaro De Lucio Morales
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=290&lang=es
+      works: Física atómica y positrones
+    - name: Juan Carlos del Valle Rosales
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=794&lang=es
+      works: Física atómica de pocos cuerpos
+    - name: Gabriela Alicia Díaz Guerrero
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=142&lang=es
+      works: Catálisis con materiales bidimensionales
+    - name: Rebeca Díaz Pardo
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=760&lang=es
+      works: Espintrónica y magnetismo
+    - name: Juan Valentín Escobar Sotomayor
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=399&lang=es
+      works: Mojado de superficies e interacciones entre líquidos y sólidos
+    - name: María Catalina Espinoza Hernández
+      areas: [particulas, astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=537&lang=es
+      works: Materia oscura y neutrinos
+    - name: Raúl Patricio Esquivel Sirvent
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=36&lang=es
+      works: Ondas en medios no homogéneos y ultrasonido
+    - name: Marcos Alejandro García García
+      areas: [astrofisica, particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=710&lang=es
+      works: Inflación y agujeros negros primordiales
+    - name: Jorge Alfonso García Macedo
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=59&lang=es
+      works: Nanopartículas y películas para óptica no lineal
+    - name: Gerardo García Naumis
+      areas: [complejos, materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=32&lang=es
+      works: Nuevos materiales, física no lineal y materia blanda
+    - name: Gastón Daniel García y Calderón
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=37&lang=es
+    - name: Ignacio Luis Garzón Sosa
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=35&lang=es
+    - name: Juan Rubén Gómez Solano
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=639&lang=es
+      works: Coloides, microrreología y termodinámica estocástica
+    - name: Ricardo Gutiérrez Jáuregui
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=764&lang=es
+    - name: Sandra Julieta Gutiérrez Ojeda
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=778&lang=es
+      works: Cálculos de superficies y semiconductores
+    - name: Rocio Jáuregui Renaud
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=31&lang=es
+      works: Óptica cuántica y haces de luz no convencionales
+    - name: Manfred Kraus
+      areas: [particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=756&lang=es
+      works: Fenomenología de colisionadores y ondas gravitacionales
+    - name: Hugo Alberto Lara García
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=643&lang=es
+      works: Captura de CO2, catálisis y semiconductores
+    - name: Hermes León Vargas
+      areas: [particulas, astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=482&lang=es
+      works: Chorros de partículas en colisiones de hadrones
+    - name: Alejandra López Suárez
+      areas: [materia, nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=155&lang=es
+      works: Materiales nanoestructurados e hidrógeno
+    - name: Luis Fernando Magaña Solís
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=41&lang=es
+      works: Grafeno y adsorción de moléculas
+    - name: Daniel José Marin Lámbarri
+      areas: [nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=617&lang=es
+    - name: Arnulfo Martínez Dávalos
+      areas: [medica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=160&lang=es
+      works: Transporte de radiación en la materia
+    - name: Claudia Teresa Martínez Martínez
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=811&lang=es
+      works: Sistemas complejos y matrices aleatorias
+    - name: Guerda Massillon
+      areas: [medica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=189&lang=es
+      works:
+        Efectos de la radiación ionizante y pérdida de energía de partículas
+    - name: José Luis Mateos Trigos
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=21&lang=es
+    - name: Arturo Alejandro Menchaca Rocha
+      areas: [astrofisica, nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=164&lang=es
+      works: Rayos cósmicos y reacciones nucleares
+    - name: Carmen Grisel Méndez García
+      areas: [nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=585&lang=es
+      works: Radiactividad ambiental y espectrometría de masas
+    - name: Marco Antonio Merchand Medina
+      areas: [astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=824&lang=es
+      works: Inflación, universo temprano y ondas gravitacionales
+    - name: Octavio Reymundo Miramontes Vidal
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=181&lang=es
+      works: Redes complejas y dinámica social
+    - name: Javier Miranda Martín Del Campo
+      areas: [nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=14&lang=es
+      works: Análisis elemental y física atómica
+    - name: Myriam Mondragón Ceballos
+      areas: [particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=158&lang=es
+      works: Física más allá del modelo estándar y astropartículas
+    - name: Guillermo Monsivais Galindo
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=107&lang=es
+      works: Transporte de ondas y túnel cuántico
+    - name: Jorge Antonio Montemayor Aldrete
+      areas: [materia, complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=30&lang=es
+      works: Propiedades mecánicas de materiales y física estadística
+    - name: Ana Cecilia Noguez Garrido
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=17&lang=es
+      works: Nanociencia computacional y propiedades ópticas
+    - name: Alicia María Oliver Y Gutiérrez
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=23&lang=es
+      works: Óptica de materiales nanoestructurados
+    - name: César Leonardo Ordóñez Romero
+      areas: [materia, cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=394&lang=es
+      works: Interacción de luz y materia, magnones y espintrónica
+    - name: Silvana Palacios Álvarez
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=814&lang=es
+      works: Sensores con sistemas cuánticos y vapores atómicos
+    - name: Rosario Paredes Gutiérrez
+      areas: [cuantica, materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=19&lang=es
+      works: Gases ultrafríos y superfluidez
+    - name: Asaf Paris Mandoki
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=618&lang=es
+      works: Óptica cuántica y átomos de Rydberg
+    - name: Eduardo Peinado Rodríguez
+      areas: [particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=550&lang=es
+      works: Neutrinos y física más allá del modelo estándar
+    - name: Luis Antonio Pérez López
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=24&lang=es
+      works: Superconductividad no convencional
+    - name: J. Guadalupe Pérez Ramírez
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=125&lang=es
+      works: Superconductores e inteligencia artificial en física del sólido
+    - name: Carlos Francisco Pineda Zorrilla
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=292&lang=es
+      works: Información cuántica y matrices aleatorias
+    - name: Giuseppe Pirruccio
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=571&lang=es
+      works: Transferencia de calor en la nanoescala
+    - name: Freddy Jackson Poveda Cuevas
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=586&lang=es
+      works: Termodinámica de gases confinados
+    - name: Saúl Noé Ramos Sánchez
+      areas: [particulas, astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=398&lang=es
+      works: Teoría de cuerdas y materia oscura
+    - name: Juan Adrián Reyes Cervantes
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=135&lang=es
+      works: Cristales líquidos
+    - name: Jorge Alejandro Reyes Esqueda
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=13&lang=es
+    - name: José Reyes Gasga
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=12&lang=es
+      works: Microscopía electrónica y física de materiales
+    - name: Margarita Rivera Hernandez
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=45&lang=es
+      works: Superficies, sensores y películas moleculares
+    - name: Alberto Robledo Nieto
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=123&lang=es
+      works: Mecánica estadística de sistemas complejos
+    - name: Luis Rodríguez Fernández
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=9&lang=es
+      works: Implantación de iones en materiales
+    - name: Arturo Rodríguez Gómez
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=499&lang=es
+      works: Conductores transparentes y recubrimientos
+    - name: Mercedes Rodríguez Villafuerte
+      areas: [medica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=156&lang=es
+      works: Tomografía, dosimetría y simulación Monte Carlo
+    - name: Penélope Rodríguez Zamora
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=625&lang=es
+    - name: Rosalío Fernando Rodríguez Zepeda
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=157&lang=es
+      works: Procesos estocásticos y suspensiones activas
+    - name: Víctor Manuel Romero Rochín
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=18&lang=es
+      works: Física estadística de gases cuánticos
+    - name: David Ángel Ruiz Tijerina
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=696&lang=es
+    - name: José Luis Ruvalcaba Sil
+      areas: [materia, nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=68&lang=es
+      works: Análisis de piezas arqueológicas con radiación
+    - name: Daniel Sahagún Sánchez
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=540&lang=es
+      works: Información cuántica con átomos y fotones
+    - name: Francisco Sánchez Ochoa
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=605&lang=es
+      works: Estructura electrónica y materiales bidimensionales
+    - name: Andrés Sandoval Espinosa
+      areas: [astrofisica, particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=97&lang=es
+      works: Rayos gamma de muy alta energía y muones atmosféricos
+    - name: Rubén Santamaría Ortiz
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=115&lang=es
+      works: Dinámica molecular y métodos cuánticos
+    - name: Victor Augusto Sant'Anna Valderramos Bittencourt
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=826&lang=es
+      works: Magnones en cavidades y circuitos cuánticos
+    - name: Huziel Enoc Sauceda Felix
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=709&lang=es
+      works: Aprendizaje automático y dinámica molecular
+    - name: Jorge Amin Seman Harutinian
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=539&lang=es
+      works: Gases cuánticos ultrafríos y turbulencia cuántica
+    - name: Francisco Javier Sevilla Pérez
+      areas: [complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=280&lang=es
+      works: Difusión anómala y sistemas fuera del equilibrio
+    - name: Miguel Ángel Solís Atala
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=44&lang=es
+      works: Superconductividad y superfluidez
+    - name: Corina Solís Rosales
+      areas: [nuclear]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=137&lang=es
+      works: Datación con carbono 14 y contaminantes atmosféricos
+    - name: Genaro Toledo Sanchez
+      areas: [particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=52&lang=es
+      works: Partículas elementales
+    - name: Manuel Torres Labansat
+      areas: [particulas]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=63&lang=es
+      works: Teorías de campos y solitones
+    - name: Andrea Valdés Hernández
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=486&lang=es
+      works: Fundamentos de la mecánica cuántica y entrelazamiento
+    - name: Mariana Vargas Magaña
+      areas: [astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=572&lang=es
+      works: Cosmología con censos de galaxias
+    - name: Alejandro Vásquez Arzola
+      areas: [cuantica, complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=531&lang=es
+      works: Micromanipulación óptica y materia activa
+    - name: Gerardo Jorge Vázquez Fonseca
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=29&lang=es
+      works: Heteroestructuras semiconductoras
+    - name: Eric Vázquez Jáuregui
+      areas: [particulas, astrofisica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=563&lang=es
+      works: Neutrinos y materia oscura en laboratorios subterráneos
+    - name: Carlos Javier Villagómez Ojeda
+      areas: [materia]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=477&lang=es
+      works: Moléculas sobre superficies
+    - name: Carlos Villarreal Luján
+      areas: [cuantica, complejos]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=98&lang=es
+      works: Gases ultrafríos y modelos matemáticos en biología
+    - name: Karen Patricia Volke Sepúlveda
+      areas: [cuantica]
+      url: https://www.fisica.unam.mx/organizacion/personal.php?id=27&lang=es
+      works: Pinzas ópticas y propiedades de la luz

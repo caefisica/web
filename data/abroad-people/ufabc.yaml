@@ -1,0 +1,142 @@
+- list: https://fisica.ufabc.edu.br/orientadores/
+  people:
+    - name: Alexsandre Figueiredo Lago
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/9104907557893841
+      works: Espectroscopia electrónica y radiación de sincrotrón
+    - name: Alysson Fabio Ferrari
+      areas: [particulas]
+      url: http://lattes.cnpq.br/2215905569987646
+      works: Teoría cuántica de campos y violación de la simetría de Lorentz
+    - name: Ana Melva Champi Farfán
+      areas: [materia]
+      url: http://lattes.cnpq.br/3123140907050713
+      works: Grafeno, espectroscopia Raman y biosensores
+    - name: André Gustavo Scagliusi Landulfo
+      areas: [astrofisica, cuantica]
+      url: http://lattes.cnpq.br/2705752886744456
+      works: Campos cuánticos en espacios curvos e información cuántica
+    - name: Breno Marques
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/1748393426314227
+      works: Información cuántica experimental con fotones
+    - name: Carlos Augusto Mera Acosta
+      areas: [materia]
+      url: http://lattes.cnpq.br/0651113080276062
+      works: Aislantes topológicos y aprendizaje automático para materiales
+    - name: Celio Adrega Moura
+      areas: [particulas]
+      url: http://lattes.cnpq.br/8398704568012847
+      works: Neutrinos en los experimentos SBND y DUNE
+    - name: Celso Nishi
+      areas: [particulas]
+      url: http://lattes.cnpq.br/7175000735822504
+      works: Violación de CP y física de neutrinos
+    - name: Chee Sheng Fong
+      areas: [particulas]
+      url: http://lattes.cnpq.br/8978505337111729
+      works: Universo primitivo, materia oscura y neutrinos
+    - name: Dmitry Vasilevich
+      areas: [astrofisica, particulas]
+      url: http://lattes.cnpq.br/3497305821646721
+      works: Teoría cuántica de campos y nuevos materiales
+    - name: Eduardo de Moraes Gregores
+      areas: [particulas]
+      url: http://lattes.cnpq.br/6024077393559967
+      works: Experimento CMS del LHC
+    - name: Fabio Furlan Ferreira
+      areas: [materia]
+      url: http://lattes.cnpq.br/5022093326416720
+      works: Cristalografía y difracción de rayos X
+    - name: Fernando Semião
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/2560747542543947
+      works: Sistemas cuánticos abiertos e iones atrapados
+    - name: German Lugones
+      areas: [astrofisica]
+      url: http://lattes.cnpq.br/6502085395622858
+      works: Estrellas de neutrones y ondas gravitacionales
+    - name: José Javier Sáez Acuña
+      areas: [materia]
+      url: http://lattes.cnpq.br/9804914021709297
+      works: Microscopía electrónica de materiales nanoestructurados
+    - name: Leticie Mendonça Ferreira
+      areas: [materia]
+      url: http://lattes.cnpq.br/0781577612002688
+      works: Superconductividad y magnetismo a altas presiones
+    - name: Luciano Soares da Cruz
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/0367855345515175
+      works: Óptica cuántica experimental
+    - name: Marcelo Augusto Leigui de Oliveira
+      areas: [particulas]
+      url: http://lattes.cnpq.br/0794170311040612
+      works: Rayos cósmicos en Pierre Auger, CTA y LAGO
+    - name: Marcos de Abreu Avila
+      areas: [materia]
+      url: http://lattes.cnpq.br/4753625269613971
+      works: Descubrimiento de materiales con electrones correlacionados
+    - name: Marcos Roberto da Rocha Gesualdi
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/4628431262205595
+      works: Fotónica, holografía y luz estructurada
+    - name: Maurício Richartz
+      areas: [astrofisica]
+      url: http://lattes.cnpq.br/5449180201123682
+      works: Agujeros negros y gravitación análoga
+    - name: Mauro Rogerio Cosentino
+      areas: [particulas]
+      url: http://lattes.cnpq.br/1773689092647155
+      works: Iones pesados en el experimento ALICE
+    - name: Maximiliano Ujevic Tonino
+      areas: [astrofisica]
+      url: http://lattes.cnpq.br/7792523318472138
+      works: Relatividad numérica y ondas gravitacionales
+    - name: Nail Khusnutdinov
+      areas: [astrofisica, particulas]
+      url: http://lattes.cnpq.br/2641658914827944
+      works: Gravitación y efecto Casimir
+    - name: Olexandr Zhydenko
+      areas: [astrofisica]
+      url: http://lattes.cnpq.br/8148556628123287
+      works: Agujeros negros y agujeros de gusano
+    - name: Pedro Galli Mercadante
+      areas: [particulas]
+      url: http://lattes.cnpq.br/3222374562566665
+      works: Fenomenología y experimento CMS del LHC
+    - name: Roberto Menezes Serra
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/2538824540800669
+      works: Computación, comunicación y termodinámica cuánticas
+    - name: Roldão da Rocha
+      areas: [particulas]
+      url: http://lattes.cnpq.br/6017951215928479
+      works: Dualidad holográfica y agujeros negros
+    - name: Romarly Fernandes da Costa
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/5358286408119219
+      works: Colisiones de electrones con moléculas
+    - name: Ronaldo Savioli Sumé Vieira
+      areas: [astrofisica]
+      url: http://lattes.cnpq.br/8830306823289547
+      works: Relatividad y dinámica galáctica
+    - name: Thiago Branquinho de Queiroz
+      areas: [materia, cuantica]
+      url: http://lattes.cnpq.br/8299607666463460
+      works: Materiales luminiscentes y conversión de energía
+    - name: Valery Shchesnovich
+      areas: [cuantica]
+      url: http://lattes.cnpq.br/9363652746485185
+      works: Interferencia de fotones y condensados de Bose-Einstein
+    - name: Vladislav Kupriyanov
+      areas: [astrofisica, particulas]
+      url: http://lattes.cnpq.br/4837352995409547
+      works: Física matemática, teorías de gauge y cuerdas
+    - name: Vilson Tonin Zanchin
+      areas: [astrofisica]
+      url: http://lattes.cnpq.br/2262120637290369
+      works: Agujeros negros y objetos compactos
+    - name: Vitor Hugo Paschoal
+      areas: [materia, cuantica]
+      url: http://lattes.cnpq.br/0069325528179582
+      works: Espectroscopia de terahertz, Raman e infrarroja

@@ -1,0 +1,110 @@
+- list: https://ppgfsc.posgrad.ufsc.br/pt/docentes-credenciados/
+  people:
+    - name: Antônio Nemer Kanaan Neto
+      areas: [astrofisica]
+      url: https://ppgfsc.posgrad.ufsc.br/antonio-nemer-kanaan-neto/
+      works: Enanas blancas pulsantes e instrumentación astronómica
+    - name: Carlos Eduardo Maduro de Campos
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/carlos-eduardo-maduro-de-campos/
+      works: Nanomateriales a altas presiones y temperaturas
+    - name: Celso de Camargo Barros Junior
+      areas: [particulas, nuclear]
+      url: https://ppgfsc.posgrad.ufsc.br/celso-de-camargo-barros-junior/
+      works: Partículas elementales y su relación con la cosmología
+    - name: Cristiani Campos Pla Cid
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/cristiani-campos-pla-cid/
+      works: Espectroscopia Raman y películas delgadas
+    - name: Debora Peres Menezes
+      areas: [nuclear, astrofisica]
+      url: https://ppgfsc.posgrad.ufsc.br/debora-peres-menezes/
+      works: Física de hadrones y astrofísica nuclear
+    - name: Eduardo Inácio Duzzioni
+      areas: [cuantica]
+      url: https://ppgfsc.posgrad.ufsc.br/eduardo-inacio-duzzioni/
+      works: Computación y control cuánticos
+    - name: Emmanuel Gräve de Oliveira
+      areas: [particulas, matematica]
+      url: https://ppgfsc.posgrad.ufsc.br/emmanuel-grave-de-oliveira/
+      works: Quarks y gluones en el gran colisionador
+    - name: Felipe Arretche
+      areas: [cuantica]
+      url: https://ppgfsc.posgrad.ufsc.br/felipe-arretche/
+      works: Colisiones de positrones con átomos y moléculas
+    - name: Igor Alencar Vellame
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/igor-alencar-vellame/
+      works: Efectos de la radiación en sólidos
+    - name: Ivan Helmuth Bechtold
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/ivan-helmuth-bechtold/
+      works: Semiconductores orgánicos para pantallas y celdas solares
+    - name: Juliana Eccher
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/juliana-eccher-2/
+      works: Cristales líquidos y semiconductores orgánicos
+    - name: Lucas Nicolao
+      areas: [materia, complejos]
+      url: https://ppgfsc.posgrad.ufsc.br/lucas-nicolao/
+      works: Magnetismo, materia blanda y simulación
+    - name: Luis Cesar Nunes dos Santos
+      areas: [matematica, astrofisica]
+      url: http://pgfsc.paginas.ufsc.br/luis-cesar-nunes-dos-santos/
+      works: Relatividad general y objetos compactos
+    - name: Luis Guilherme de Carvalho Rego
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/luis-guilherme-de-carvalho-rego/
+      works: Simulación de nanoestructuras
+    - name: Marcelo Henrique Romano Tragtenberg
+      areas: [complejos]
+      url: https://ppgfsc.posgrad.ufsc.br/marcelo-henrique-romano-tragtenberg/
+      works: Sistemas magnéticos y modelos de neuronas
+    - name: Marcus Emmanuel Benghi Pinto
+      areas: [particulas, matematica]
+      url: https://ppgfsc.posgrad.ufsc.br/marcus-emmanuel-benghi-pinto/
+      works: Cromodinámica cuántica y estrellas compactas
+    - name: Maria Luisa Sartorelli
+      areas: [materia]
+      url: https://ppgfsc.posgrad.ufsc.br/maria-luisa-sartorelli/
+      works: Nanoestructuras magnéticas
+    - name: Mauricio Girardi Schappo
+      areas: [complejos]
+      url: https://ppgfsc.posgrad.ufsc.br/mauricio-girardi-schappo/
+      works: Neurociencia computacional y redes neuronales
+    - name: Nara Rubiano da Silva
+      areas: [cuantica]
+      url: http://pgfsc.paginas.ufsc.br/nara-rubiano-da-silva/
+      works: Óptica clásica y cuántica e imágenes
+    - name: Natalia Vale Asari
+      areas: [astrofisica]
+      url: https://ppgfsc.posgrad.ufsc.br/natalia-vale-asari/
+      works: Evolución y composición de las galaxias
+    - name: Paulo Henrique Souto Ribeiro
+      areas: [cuantica]
+      url: https://ppgfsc.posgrad.ufsc.br/paulo-henrique-souto-ribeiro/
+      works: Óptica cuántica
+    - name: Pawel Klimas
+      areas: [particulas, matematica]
+      url: https://ppgfsc.posgrad.ufsc.br/pawel-klimas/
+      works: Teoría de campos y métodos matemáticos
+    - name: Renné Luiz Câmara Medeiros de Araujo
+      areas: [cuantica]
+      url: https://ppgfsc.posgrad.ufsc.br/renne-luiz-camara-medeiros-de-araujo/
+      works: Óptica e información cuánticas
+    - name: Roberto Cid Fernandes Junior
+      areas: [astrofisica]
+      url: https://ppgfsc.posgrad.ufsc.br/roberto-cid-fernandes-junior/
+      works: Núcleos activos de galaxias y supernovas
+    - name: Roberto Kalbusch Saito
+      areas: [astrofisica]
+      url: https://ppgfsc.posgrad.ufsc.br/roberto-kalbusch-saito/
+      works: Astronomía estelar y de la Vía Láctea
+    - name: Sidney dos Santos Avancini
+      areas: [nuclear]
+      url: https://ppgfsc.posgrad.ufsc.br/sidney-dos-santos-avancini/
+      works: Materia nuclear y estrellas de neutrones
+    - name: Tiago Jose Nunes da Silva
+      areas: [particulas, nuclear]
+      url: https://ppgfsc.posgrad.ufsc.br/tiago-jose-nunes-da-silva/
+      works: Física más allá del modelo estándar e iones pesados

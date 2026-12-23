@@ -75,6 +75,10 @@ mail. The log names the institute, the page and the phrase.
 A professor follows the same rule: they leave the page when `list` stops naming
 them.
 
+The UFABC server does not send the GlobalSign intermediate certificate. The
+check reads it from `scripts/globalsign-rsa-ov-2018.pem`, which expires on 21
+November 2028.
+
 To fix it, read the page, correct `note`, `proof` and `until`, change `checked`
 if you reread the whole institute, run `bun run requirements` and commit
 `data/abroad-seen.json` with the change. Choose for `proof` the phrase that

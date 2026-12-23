@@ -1,0 +1,58 @@
+- list: https://www.fis.puc-rio.br/tipo-de-docente/docentes-permanentes/
+  people:
+    - name: Arman Esmaili Taklimi
+      areas: [particulas, astrofisica]
+      url: https://www.fis.puc-rio.br/colaborador/arman-esmaili-taklimi/
+      works: Neutrinos de altas energías y materia oscura
+    - name: Carla Göbel Burlamaqui de Mello
+      areas: [particulas]
+      url: https://www.fis.puc-rio.br/colaborador/carla-gobel-burlamaqui-de-mello/
+      works: Mesones con quarks charm y beauty en el experimento LHCb
+    - name: Celia Anteneodo
+      areas: [complejos]
+      url: https://www.fis.puc-rio.br/colaborador/celia-anteneodo/
+      works: Fenómenos estocásticos y no lineales
+    - name: Fernando Lázaro Freire Junior
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/fernando-lazaro-freire-junior/
+      works: Películas delgadas, nanotubos y materiales 2D
+    - name: Gero von Gersdorff
+      areas: [particulas]
+      url: https://www.fis.puc-rio.br/colaborador/gero-arthur-h-thilo-freiherr-von-gersdorff/
+      works: Fenomenología más allá del modelo estándar
+    - name: Hiroshi Nunokawa
+      areas: [particulas, astrofisica]
+      url: https://www.fis.puc-rio.br/colaborador/hiroshi-nunokawa/
+      works: Física y astrofísica de neutrinos
+    - name: Isabel Cristina dos Santos Carvalho
+      areas: [cuantica]
+      url: https://www.fis.puc-rio.br/colaborador/isabel-cristina-dos-santos-carvalho/
+      works: Optoelectrónica, fibras especiales y sensores ópticos
+    - name: Jefferson Ferraz Damasceno Felix Araujo
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/jefferson-ferraz-damasceno-felix-araujo/
+      works: Magnetometría, microscopía magnética y nanopartículas
+    - name: Marco Cremona
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/marco-cremona/
+      works: Dispositivos orgánicos emisores de luz y películas delgadas
+    - name: Rodrigo Prioli Menezes
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/rodrigo-prioli-menezes/
+      works: Microscopía de fuerza atómica y nanolitografía
+    - name: Tommaso Del Rosso
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/tommaso-del-rosso/
+      works: Nanomateriales por ablación láser e interfaces metal-orgánicas
+    - name: Victor Carozo
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/victor-carozo/
+      works: Materiales cuánticos 2D
+    - name: Wei Chen
+      areas: [materia]
+      url: https://www.fis.puc-rio.br/colaborador/wei-chen/
+      works: Teoría de espintrónica, aislantes topológicos y superconductividad
+    - name: Welles Antonio Martinez Morgado
+      areas: [complejos]
+      url: https://www.fis.puc-rio.br/colaborador/welles-antonio-martinez-morgado/
+      works: Termodinámica estocástica y sistemas granulares

@@ -74,6 +74,10 @@ un correo. El registro nombra el instituto, la página y la frase.
 Un profesor sigue la misma regla: sale de la ficha cuando `list` deja de
 nombrarlo.
 
+El servidor de la UFABC no envía el certificado intermedio de GlobalSign. La
+revisión lo toma de `scripts/globalsign-rsa-ov-2018.pem`, que vence el 21 de
+noviembre de 2028.
+
 Para arreglarlo, lee la página, corrige `note`, `proof` y `until`, cambia
 `checked` si releíste todo el instituto, ejecuta `bun run requirements` y sube
 `data/abroad-seen.json` con el cambio. Elige para `proof` la frase que contiene
