@@ -1,0 +1,30 @@
+#import "/assets/typst/figura.typ": *
+#show: figura
+
+#lienzo({
+  import cetz.draw: *
+  let (h, x, ic) = (2.2, 8.5, 42deg)
+  let y = h * calc.tan(ic)
+  rect((-0.7, 0), (x + 0.9, -h), stroke: none, fill: relleno)
+  line((-0.7, 0), (x + 0.9, 0), stroke: borde)
+  line((-0.7, -h), (x + 0.9, -h), stroke: borde)
+  line((0, -h), (0, -h + 0.01), stroke: none)
+  line((y, 0), (y, -h), stroke: guia)
+  flecha((0, 0.08), (x, 0.08), color: tinta)
+  recorrido(((0, 0), (x / 2, -h)), color: calido)
+  recorrido(((x / 2, -h), (x, 0)), color: calido)
+  recorrido(((0, 0), (y, -h)), color: acento)
+  recorrido(((y, -h), (x - y, -h)), color: acento)
+  recorrido(((x - y, -h), (x, 0)), color: acento)
+  angulo((y, -h), 90deg, 90deg + ic, radio: 0.75, nombre: $i_c$)
+  punto((0, 0))
+  punto((x, 0))
+  rotulo((x / 2, 0.08), [directa], ancla: "south")
+  rotulo((x / 2, -h + 0.75), text(fill: calido)[reflejada], ancla: "south")
+  rotulo((x / 2, -h), text(fill: acento)[de cabeza], ancla: "north")
+  rotulo((0, 0), [fuente], ancla: "south-east")
+  rotulo((x, 0), [receptor], ancla: "south-west")
+  rotulo((-0.7, -h / 2), $v_0$, ancla: "west")
+  rotulo((-0.7, -h), $v_1$, ancla: "north-west")
+  cota((x + 0.6, 0), (x + 0.6, -h), $h$, ancla: "west")
+})

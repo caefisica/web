@@ -22,8 +22,11 @@ Sismología]({{< relref "/unmsm/pregrado/plan-2018/CFE911C" >}}). Siguen el orde
 de las clases de Mohit Agrawal en
 [NPTEL](https://nptel.ac.in/courses/105105225), que puedes ver en la pestaña de
 videos del curso. Cada capítulo dice qué clases cubre. El texto, las figuras y
-varios ejemplos son propios. Para profundizar, usa el libro de Stein y
-Wysession, que es el que siguen las clases.
+varios ejemplos son propios. La teoría está revisada con el libro de Stein y
+Wysession, que es el que siguen las clases. Úsalo para profundizar.
+
+Necesitas derivadas, vectores y matrices. Lo demás se explica paso a paso,
+empezando por una cuerda.
 
 El eje $z$ apunta hacia abajo, salvo que el texto diga otra cosa. Un esfuerzo de
 tensión es positivo. $\alpha$ es la velocidad de la onda P y $\beta$, la de la
