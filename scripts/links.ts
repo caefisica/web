@@ -30,12 +30,49 @@ async function certificates(): Promise<string> {
   return path;
 }
 
+interface Result {
+  url: string;
+  status: { text: string; details?: string };
+  span?: { line: number };
+}
+
+interface Report {
+  total: number;
+  error_map: Record<string, Result[]>;
+  timeout_map: Record<string, Result[]>;
+}
+
 const since = process.argv[2];
 const files = since ? await changedFiles(since) : EVERY_FILE;
 if (files.length) {
-  const { exitCode } = await $`lychee ${files}`
+  const run = await $`lychee --format json ${files}`
     .env({ ...process.env, SSL_CERT_FILE: await certificates() })
-    .nothrow();
-  process.exit(exitCode);
+    .nothrow()
+    .quiet();
+  // 2 means a link failed. Any other code means lychee did not finish.
+  if (run.exitCode !== 0 && run.exitCode !== 2) {
+    console.error(run.stderr.toString());
+    process.exit(run.exitCode);
+  }
+  const report: Report = run.json();
+  const list = (results: Report["error_map"]) =>
+    Object.entries(results).flatMap(([path, links]) =>
+      links.map(({ url, status, span }) => ({
+        url,
+        line: `${path}:${span?.line ?? 1} ${url} ${status.details ?? status.text}`,
+      })),
+    );
+  const timeouts = list(report.timeout_map);
+  const unanswered = new Set(timeouts.map(({ url }) => url));
+  // lychee reports a timed-out link as an error when another file repeats it.
+  const errors = list(report.error_map).filter(
+    ({ url }) => !unanswered.has(url),
+  );
+  for (const { line } of timeouts) console.log(`Sin respuesta: ${line}`);
+  for (const { line } of errors) console.error(`::error::${line}`);
+  console.log(
+    `${report.total} enlaces, ${errors.length} rotos, ${timeouts.length} sin respuesta.`,
+  );
+  process.exit(errors.length ? 1 : 0);
 }
 console.log(`No file with links changed since ${since}.`);

@@ -26,7 +26,15 @@ exclude = [
 concurrency = 1
 request_interval = "1s"
 
-# Stops answering a client that opens many pages at once.
+# These stop answering a client that opens many pages at once.
 [hosts."fisica.uc.cl"]
+concurrency = 2
+request_interval = "500ms"
+
+[hosts."ppgfsc.posgrad.ufsc.br"]
+concurrency = 2
+request_interval = "500ms"
+
+[hosts."www.nikhef.nl"]
 concurrency = 2
 request_interval = "500ms"
