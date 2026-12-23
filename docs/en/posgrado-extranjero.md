@@ -42,9 +42,10 @@ each one works on before choosing.
 | ------- | ---------------------------------------------------------------------------------- |
 | `list`  | The official page that names these people.                                         |
 | `also`  | The other pages of that list, if it takes more than one. Optional.                 |
+| `read`  | The address with the names, if `list` loads them with JavaScript. Optional.        |
 | `name`  | The name, in words that are on that page. Their order does not matter.             |
 | `areas` | Their areas. Each one needs a group in `data/abroad.yaml`, or the build stops.     |
-| `url`   | Their own page or their group's.                                                   |
+| `url`   | Their own page or their group's. Without one, the name has no link.                |
 | `works` | What they research, by their page or the institution's. Left out without a source. |
 
 Emeriti, adjuncts from another institution and people who say they no longer
@@ -75,9 +76,10 @@ mail. The log names the institute, the page and the phrase.
 A professor follows the same rule: they leave the page when `list` stops naming
 them.
 
-The UFABC server does not send the GlobalSign intermediate certificate. The
-check reads it from `scripts/globalsign-rsa-ov-2018.pem`, which expires on 21
-November 2028.
+Some servers do not send their intermediate certificate. This check and
+`bun run links` read it from `scripts/intermediates.pem`: GlobalSign for the
+UFABC, until 21 November 2028, and SSL.com for the University of Texas, until 18
+October 2032.
 
 To fix it, read the page, correct `note`, `proof` and `until`, change `checked`
 if you reread the whole institute, run `bun run requirements` and commit

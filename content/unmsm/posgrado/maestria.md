@@ -162,7 +162,7 @@ La duración es de 2 años (4 semestres).
 - [Master of Science Physics - Physical Sciences in Mainz, Germany: Bachelor, Master, PHD in Physics](https://physik.uni-mainz.de/en/start/studies-2/msc-physik/)
 - [School of Physics and Astronomy](https://cse.umn.edu/physics)
 - [Master of Science](https://www.physik.fu-berlin.de/en/studium/master/index.html)
-- [Second-cycle Degree Overview](https://physics.dfa.unipd.it/index.php?id=143)
+- [Second-cycle Degree Overview](http://physics.dfa.unipd.it/second-cycle-degree/second-cycle-degree-overview/)
 - [Master of Science](https://physik.uni-koeln.de/en/studies-teaching/master-of-science)
 
 ### Historia de la Física

@@ -27,9 +27,11 @@ interface Institution {
 }
 
 // An official list and the people on it who can supervise a student. `also`
-// holds the other pages of a list that does not fit in one.
+// holds the other pages of a list that does not fit in one. `read` is where the
+// check finds the names when `list` loads them with JavaScript.
 interface Roster {
   list: string;
+  read?: string;
   also?: string[];
   people: { name: string }[];
 }
@@ -75,6 +77,14 @@ const plain = (text: string) =>
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
 
+// A site that builds its page in the browser answers with JSON, or with HTML
+// inside an XML CDATA section, which HTMLRewriter would skip as a comment.
+function markup(body: string, type: string): string {
+  if (type.includes("json")) return JSON.stringify(JSON.parse(body));
+  if (type.includes("xml")) return body.replace(/<!\[CDATA\[|\]\]>/g, " ");
+  return body;
+}
+
 async function pageText(html: string): Promise<string> {
   let text = "";
   await new HTMLRewriter()
@@ -100,7 +110,10 @@ async function read(url: string): Promise<string | null> {
         signal: AbortSignal.timeout(20_000),
       });
       if (response.status === 404 || response.status === 410) return "";
-      if (response.ok) return plain(await pageText(await response.text()));
+      if (response.ok) {
+        const type = response.headers.get("content-type") ?? "";
+        return plain(await pageText(markup(await response.text(), type)));
+      }
     } catch {
       // Tried again below.
     }
@@ -123,8 +136,8 @@ const hasName: Test = (page, name) => {
 interface Claim {
   id: string;
   url: string;
-  // Other pages where a text counts as found, all under the key of `url`.
-  also?: string[];
+  // Pages where a text counts as found, all under the key of `url`.
+  sources: string[];
   texts: string[];
   test: Test;
 }
@@ -136,22 +149,21 @@ const claims: Claim[] = [
   ...items.map(({ id, url, proof = [] }) => ({
     id,
     url,
+    sources: [url],
     texts: proof,
     test: hasPhrase,
   })),
-  ...rosters.map(({ id, list, also, people }) => ({
+  ...rosters.map(({ id, list, read = list, also = [], people }) => ({
     id,
     url: list,
-    also,
+    sources: [read, ...also],
     texts: people.map(({ name }) => name),
     test: hasName,
   })),
 ];
 
 const urls = new Set(
-  claims
-    .filter(({ texts }) => texts.length)
-    .flatMap(({ url, also = [] }) => [url, ...also]),
+  claims.filter(({ texts }) => texts.length).flatMap(({ sources }) => sources),
 );
 const pages = new Map(
   await Promise.all(
@@ -161,8 +173,8 @@ const pages = new Map(
 
 const seen: Seen = {};
 const problems: string[] = [];
-for (const { id, url, also = [], texts, test } of claims) {
-  const answers = [url, ...also].map((address) => pages.get(address) ?? null);
+for (const { id, url, sources, texts, test } of claims) {
+  const answers = sources.map((address) => pages.get(address) ?? null);
   const unread = answers.includes(null);
   for (const text of texts) {
     const found = answers.some((page) => page !== null && test(page, text));

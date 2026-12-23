@@ -30,7 +30,7 @@
       areas: [medica]
       url: https://famn.ugr.es/informacion/directorio-personal/antonio-miguel-lallena-rojo
     - name: Mar Bastero Gil
-      areas: [particulas]
+      areas: [particulas, astrofisica]
     - name: Antonio Bueno Villar
       areas: [particulas]
     - name: Mikael Chala
@@ -48,11 +48,11 @@
     - name: Bert Janssen
       areas: [particulas]
     - name: Manuel Masip Mellado
-      areas: [particulas]
+      areas: [particulas, astrofisica]
     - name: Sergio Navas Concha
-      areas: [particulas]
+      areas: [astrofisica, particulas]
     - name: Javier Olmedo Nieto
-      areas: [particulas]
+      areas: [astrofisica]
     - name: Manuel Pérez-Victoria Moreno de Barreda
       areas: [particulas]
     - name: José Santiago Pérez

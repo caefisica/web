@@ -1,0 +1,108 @@
+- list: https://theory.web.nikhef.nl/people/
+  people:
+    - name: Melissa van Beekveld
+      areas: [particulas]
+      url: https://theory.web.nikhef.nl/people/
+      works: Cromodinámica cuántica y cascadas de partones
+    - name: Robert Fleischer
+      areas: [particulas]
+      url: https://theory.web.nikhef.nl/people/
+      works: Física del sabor y violación de CP
+    - name: Eric Laenen
+      areas: [particulas]
+      url: https://www.uva.nl/profiel/l/a/e.l.m.p.laenen/e.l.m.p.laenen.html
+      works: Fenomenología del modelo estándar y cromodinámica cuántica
+    - name: Marieke Postma
+      areas: [particulas, astrofisica]
+      url: https://theory.web.nikhef.nl/people/
+      works: Física de partículas en el universo temprano
+    - name: Juan Rojo
+      areas: [particulas]
+      url: http://juanrojo.com
+      works: Estructura del protón y bosón de Higgs
+    - name: Jordy de Vries
+      areas: [particulas]
+      url: https://theory.web.nikhef.nl/people/
+      works: Física más allá del modelo estándar y neutrinos
+    - name: Wouter Waalewijn
+      areas: [particulas]
+      url: https://www.nikhef.nl/personnel/wouter-waalewijn/
+      works: Bosón de Higgs, jets y teorías de campos efectivas
+- list: https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/
+  people:
+    - name: Marco van Leeuwen
+      areas: [nuclear]
+      url: https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/
+      works: Plasma de quarks y gluones en ALICE
+    - name: Raimond Snellings
+      areas: [nuclear]
+      url: https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/
+      works: Plasma de quarks y gluones en ALICE
+- list: https://www.nikhef.nl/en/research/research-themes/atlas-known-and-unknown-particles/
+  people:
+    - name: Flavia de Almeida Dias
+      areas: [particulas]
+      url: https://www.nikhef.nl/en/research/research-themes/atlas-known-and-unknown-particles/
+      works: Altas energías experimental en ATLAS
+    - name: Frank Filthaut
+      areas: [particulas]
+      url: https://www.nikhef.nl/personnel/frank-filthaut/
+      works: Altas energías experimental en ATLAS
+    - name: Ivo van Vulpen
+      areas: [particulas]
+      url: https://www.nikhef.nl/personnel/ivo-van-vulpen/
+      works: Altas energías experimental en ATLAS
+- list: https://www.nikhef.nl/en/research/research-themes/auger-cosmic-particle-accelerators/
+  people:
+    - name: Charles Timmermans
+      areas: [astrofisica]
+      url: https://www.nikhef.nl/en/research/research-themes/auger-cosmic-particle-accelerators/
+      works: Rayos cósmicos en el observatorio Pierre Auger
+- list: https://www.nikhef.nl/en/research/research-themes/dark-matter-the-invisible-universe/
+  people:
+    - name: Patrick Decowski
+      areas: [astrofisica]
+      url: https://www.nikhef.nl/en/research/research-themes/dark-matter-the-invisible-universe/
+      works: Materia oscura en XENON
+- list: https://www.nikhef.nl/en/research/research-themes/eedm-asymmetry-in-the-electron/
+  people:
+    - name: Steven Hoekstra
+      areas: [particulas]
+      url: https://www.nikhef.nl/en/research/research-themes/eedm-asymmetry-in-the-electron/
+      works: Momento dipolar eléctrico del electrón
+- list: https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/
+  people:
+    - name: Dorothea Samtleben
+      areas: [astrofisica]
+      url: https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/
+      works: Neutrinos cósmicos en KM3NeT
+    - name: Aart Heijboer
+      areas: [astrofisica]
+      url: https://www.nikhef.nl/personnel/aart-heijboer/
+      works: Neutrinos cósmicos en KM3NeT
+- list: https://www.nikhef.nl/en/research/research-themes/learning-from-gravitational-waves/
+  people:
+    - name: Stefan Hild
+      areas: [astrofisica]
+      url: https://www.nikhef.nl/en/research/research-themes/learning-from-gravitational-waves/
+      works: Ondas gravitacionales
+    - name: Andreas Freise
+      areas: [astrofisica]
+      url: https://www.nikhef.nl/personnel/andreas-freise/
+      works: Ondas gravitacionales
+- list: https://www.nikhef.nl/en/research/research-themes/lhcb-matter-and-antimatter/
+  people:
+    - name: Mara Senghi Soares
+      areas: [particulas]
+      url: https://www.nikhef.nl/en/research/research-themes/lhcb-matter-and-antimatter/
+      works: Altas energías experimental en LHCb
+    - name: Niels Tuning
+      areas: [particulas]
+      url: https://www.nikhef.nl/personnel/niels-tuning/
+      works: Altas energías experimental en LHCb
+- list: https://www.nikhef.nl/en/research/research-themes/detector-rd-faster-and-more-accurate-detectors/
+  people:
+    - name: Niels van Bakel
+      areas: [particulas]
+      url: https://www.nikhef.nl/en/research/research-themes/detector-rd-faster-and-more-accurate-detectors/
+      works: Desarrollo de detectores

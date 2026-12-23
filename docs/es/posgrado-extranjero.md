@@ -42,9 +42,10 @@ vea en qué trabaja cada uno antes de elegir.
 | ------- | ----------------------------------------------------------------------------------- |
 | `list`  | La página oficial que nombra a esas personas.                                       |
 | `also`  | Las demás páginas de esa lista, si no cabe en una. Opcional.                        |
+| `read`  | La dirección con los nombres, si `list` los carga con JavaScript. Opcional.         |
 | `name`  | El nombre, con palabras que estén en esa página. El orden no importa.               |
 | `areas` | Sus áreas. Cada una necesita un grupo en `data/abroad.yaml`, o el build se detiene. |
-| `url`   | Su página o la de su grupo.                                                         |
+| `url`   | Su página o la de su grupo. Sin ella, el nombre no lleva enlace.                    |
 | `works` | Lo que investiga, según su página o la del instituto. Sin fuente, se omite.         |
 
 No entran eméritos, profesores adjuntos de otra institución ni quien dice que ya
@@ -74,9 +75,10 @@ un correo. El registro nombra el instituto, la página y la frase.
 Un profesor sigue la misma regla: sale de la ficha cuando `list` deja de
 nombrarlo.
 
-El servidor de la UFABC no envía el certificado intermedio de GlobalSign. La
-revisión lo toma de `scripts/globalsign-rsa-ov-2018.pem`, que vence el 21 de
-noviembre de 2028.
+Algunos servidores no envían su certificado intermedio. Esta revisión y
+`bun run links` lo toman de `scripts/intermediates.pem`: el de GlobalSign para
+la UFABC, hasta el 21 de noviembre de 2028, y el de SSL.com para la Universidad
+de Texas, hasta el 18 de octubre de 2032.
 
 Para arreglarlo, lee la página, corrige `note`, `proof` y `until`, cambia
 `checked` si releíste todo el instituto, ejecuta `bun run requirements` y sube

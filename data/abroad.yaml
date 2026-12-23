@@ -469,7 +469,7 @@ institutions:
     place: unesp
     city: São Paulo
     country: BR
-    research: https://www.ictp-saifr.org/ift-unesp-research-groups/
+    research: https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
     checked: 2026-12-23
     study:
       - name: Maestría y doctorado en Física
@@ -478,22 +478,28 @@ institutions:
       particulas:
         ? "Campos y cuerdas, fenomenología de partículas y altas energías
           experimental"
-        : https://www.ictp-saifr.org/ift-unesp-research-groups/
+        : https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
       astrofisica:
         Gravitación y cosmología:
-          https://www.ictp-saifr.org/ift-unesp-research-groups/
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
       nuclear:
         Física nuclear, hadrónica y de pocos cuerpos:
-          https://www.ictp-saifr.org/ift-unesp-research-groups/
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
       materia:
         Materia condensada:
-          https://www.ictp-saifr.org/ift-unesp-research-groups/
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
       cuantica:
         Física atómica, molecular y óptica:
-          https://www.ictp-saifr.org/ift-unesp-research-groups/
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
       complejos:
         Física no lineal y estadística:
-          https://www.ictp-saifr.org/ift-unesp-research-groups/
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
+      biofisica:
+        Física estadística de sistemas vivos:
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
+      matematica:
+        Física matemática:
+          https://www.ift.unesp.br/#!/pesquisa74/linhas-de-pesquisa/
 
   - id: ufabc
     short: UFABC
@@ -634,6 +640,9 @@ institutions:
       matematica:
         Física matemática:
           https://fisica.uc.cl/investigacion/areas-de-investigacion/fisica-matematica/
+      ensenanza:
+        Enseñanza de la física:
+          https://fisica.uc.cl/academico/macarena-dominguez/
 
   - id: if-unam
     short: UNAM
@@ -1060,6 +1069,9 @@ institutions:
       materia:
         Estructura nuclear, campos en la red y materia condensada:
           https://projects.ift.uam-csic.es/doctorado/nuclear-structure-lattice-field-theories-and-condensed-matter/
+      cuantica:
+        Estructura nuclear, campos en la red y materia condensada:
+          https://projects.ift.uam-csic.es/doctorado/nuclear-structure-lattice-field-theories-and-condensed-matter/
 
   - id: granada
     short: Granada
@@ -1085,6 +1097,8 @@ institutions:
     groups:
       particulas:
         Altas energías teórica: https://ftae.ugr.es
+      astrofisica:
+        Cosmología, gravitación y astropartículas: https://ftae.ugr.es
       nuclear:
         Física nuclear y hadrónica:
           https://famn.ugr.es/investigacion/grupos/fisica-nuclear-hadronica

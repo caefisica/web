@@ -1,0 +1,233 @@
+- list: https://posgrad.coedu.cbpf.br/cbpfbr/docentes-academicos
+  people:
+    - name: Alberto Correa dos Reis
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Sabores pesados en LHCb
+    - name: Alexandre Martins de Souza
+      areas: [cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Información cuántica con resonancia magnética nuclear
+    - name: Andreij de Carvalho Gadelha
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Materiales 2D rotados
+    - name: André Linhares Rossi
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Biomateriales y biomineralización
+    - name: André Massafferri Rodrigues
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Altas energías experimental en LHCb
+    - name: Antonio Vilela Pereira
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Altas energías experimental en CMS
+    - name: Bernardo Machado de Oliveira Fraga
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Aprendizaje profundo y lentes gravitacionales
+    - name: Bruno Azevedo Lemos Moraes
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Cosmología observacional
+    - name: Carla Brenda Bonifazi
+      areas: [astrofisica, particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Rayos cósmicos y neutrinos
+    - name: Carmem Maia Gilardoni
+      areas: [materia, cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Fotones y sistemas cuánticos en materiales
+    - name: Carsten Hensel
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Supersimetría en CMS
+    - name: Clécio Roque de Bom
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+    - name: Davi Araujo Dalbuquerque Chaves
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Superconductividad y tecnologías cuánticas
+    - name: Eduardo Matzenbacher Bittar
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Electrones correlacionados y superconductividad
+    - name: Evaldo Mendonça Fleury Curado
+      areas: [complejos]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Física estadística
+    - name: Felipe Tovar Falciano
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Cosmología cuántica y modelos de rebote
+    - name: Fernando Loureiro Stavale Junior
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Superficies y óxidos
+    - name: Fernando da Rocha Vaz Bandeira de Melo
+      areas: [cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Información cuántica
+    - name: Flavio Garcia
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Nanomagnetismo y efecto magnetocalórico
+    - name: Francesco Toppan
+      areas: [matematica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Supersimetría y estructuras algebraicas
+    - name: Gabriel Aguilar
+      areas: [cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Redes de comunicación cuántica
+    - name: Gabriela Antunes Marques
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Fondo cósmico de microondas
+    - name: Gilvan Augusto Alves
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Altas energías experimental en CMS
+    - name: Guilherme Brando de Oliveira
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Cosmología a gran escala
+    - name: Hélio da Motta Filho
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Neutrinos
+    - name: Ignácio Alfonso de Bediaga e Hickman
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Altas energías experimental en LHCb
+    - name: Itzhak Roditi
+      areas: [matematica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Sistemas exactamente solubles
+    - name: Ivan dos Santos Oliveira Junior
+      areas: [cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Computación cuántica con resonancia magnética nuclear
+    - name: José Abdalla Helayël-Neto
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Teoría cuántica de campos y supergravedad
+    - name: João Paulo Sinnecker
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Materiales magnéticos
+    - name: Karín Menéndez-Delmestre
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Formación y evolución de galaxias
+    - name: Leonardo Chataignier Moreira da Rocha
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Gravitación cuántica y cosmología
+    - name: Luiz Carlos Sampaio Lima
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Magnetismo en nanoestructuras
+    - name: Magda Bittencourt Fontes
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Magnetismo y fermiones pesados
+    - name: Marc Casals
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Agujeros negros y ondas gravitacionales
+    - name: Marcelo A. Pires
+      areas: [complejos]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Sistemas complejos y caos
+    - name: Maria Clemencia Rosario Mora Herrera
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Protones dispersados en CMS
+    - name: Martin Makler
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Lentes gravitacionales y energía oscura
+    - name: Mauricio Hippert Teixeira
+      areas: [particulas, astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Cromodinámica cuántica, estrellas compactas e iones pesados
+    - name: Miguel Quartin
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Cosmología observacional
+    - name: Nami Fux Svaiter
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Teoría cuántica de campos y energía del vacío
+    - name: Nelson Pinto Neto
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Cosmología cuántica
+    - name: Nicholas Figueiredo Prestes
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Espintrónica y aislantes topológicos
+    - name: Obed Alves Santos
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Espintrónica y magnónica
+    - name: Philipe Osorio de Fabritiis
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Teoría cuántica de campos
+    - name: Rafael Silva Coutinho
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Altas energías experimental
+    - name: Ramon Cardias Alves de Almeida
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Estructura electrónica y magnetismo de nanoestructuras
+    - name: Raniere Maciel de Menezes
+      areas: [astrofisica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Rayos gamma y núcleos activos de galaxias
+    - name: Raúl Oscar Vallejos
+      areas: [complejos, cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Caos cuántico
+    - name: Roberto Silva Sarthour Júnior
+      areas: [cuantica]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Resonancia magnética nuclear
+    - name: Rodrigo Arouca de Albuquerque
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Sistemas topológicos y superconductividad
+    - name: Rodrigo Carlos Viana Coelho
+      areas: [complejos]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Simulación de fluidos
+    - name: Rubem Luis Sommer
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Dinámica de la magnetización y nanofabricación
+    - name: Sebastião Alves Dias
+      areas: [particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Teorías de gauge
+    - name: Sílvio Manuel Duarte Queirós
+      areas: [complejos]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Sistemas estocásticos fuera del equilibrio
+    - name: Tatiana Rappoport
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Espintrónica y orbitrónica en materiales 2D
+    - name: Tobias Micklitz
+      areas: [materia]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Física mesoscópica
+    - name: Ulisses Barres de Almeida
+      areas: [astrofisica, particulas]
+      url: https://www.gov.br/cbpf/pt-br/o-cbpf/pessoal/corpo-de-pesquisadores
+      works: Astronomía de rayos gamma

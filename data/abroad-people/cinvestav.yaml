@@ -1,0 +1,159 @@
+- list: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion
+  also:
+    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/2
+    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/3
+    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/4
+    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/5
+  people:
+    - name: David Bermúdez Rosales
+      areas: [cuantica, astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/david-berm250dez-rosales
+      works: Análogo óptico de la radiación de Hawking
+    - name: Nora Eva Bretón Báez
+      areas: [astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/nora-eva-bret243n-b225ez
+      works: Relatividad general y electrodinámica no lineal
+    - name: Heriberto Castilla Valdez
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/heriberto-castilla-valdez
+      works: Hadrones B y plasma de quarks y gluones
+    - name: Agustín Conde Gallardo
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/agustin-conde-gallardo
+      works: Superconductores y espintrónica
+    - name: Alonso Contreras Astorga
+      areas: [matematica, cuantica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/alonso-contreras-astorga
+      works: Mecánica cuántica supersimétrica y grafeno
+    - name: Alfredo Cruz Orea
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/alfredo-cruz-orea
+      works: Técnicas fototérmicas
+    - name: Eduard De La Cruz Burelo
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/eduard-de-la-cruz-burelo
+      works: Sabor pesado y leptón tau
+    - name: Josué De Santiago Sanabria
+      areas: [astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/josu233-de-santiago-sanabria
+      works: Cosmología
+    - name: Ciro Falcony Guajardo
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/ciro-falcony-guajardo
+      works: Materiales luminiscentes
+    - name: David José Fernández Cabrera
+      areas: [matematica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/david-jos233-fern225ndez-cabrera
+      works: Mecánica cuántica supersimétrica
+    - name: Salvador Gallardo Hernández
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/salvador-gallardo-hernandez
+      works: Interacción de radiación y materia, biosensores
+    - name: Héctor Hugo García Compeán
+      areas: [particulas, matematica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/h233ctor-hugo-garc237a-compe225n
+      works: Teoría de cuerdas y fases topológicas
+    - name: Miguel García Rocha
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/miguel-garcia-rocha
+      works: Semiconductores nanométricos y 2D
+    - name: Gerardo Acacio González de la Cruz
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/gerardo-acacio-gonzalez-de-la-cruz
+      works: Plasmónica en grafeno
+    - name: Iván Heredia de la Cruz
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/ivan-heredia-de-la-cruz
+      works: Altas energías experimental
+    - name: Isaac Hernández Calderón
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/isaac-hern225ndez-calder243n
+      works: Semiconductores crecidos por haces moleculares
+    - name: Martín Hernández Contreras
+      areas: [complejos, materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/mart237n-hern225ndez-contreras
+      works: Materia blanda y activa
+    - name: Gabriel López Castro
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/gabriel-l243pez-castro
+      works: Interacciones fundamentales
+    - name: Ricardo López Fernández
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/ricardo-lopez-fernandez
+      works: Altas energías experimental en CMS
+    - name: Máximo López López
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/m225ximo-l243pez-l243pez
+      works: Nanoestructuras crecidas por haces moleculares
+    - name: Vladimir Manko
+      areas: [astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/vladimir-manko
+      works: Ecuaciones de Einstein y agujeros negros
+    - name: Tonatiuh Matos Chassin
+      areas: [astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/tonatiuh-matos-chassin
+      works: Gravitación y materia oscura
+    - name: Miguel Ángel Meléndez Lira
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/miguel-angel-melendez-lira
+      works: Materiales fotovoltaicos y termoeléctricos
+    - name: José Miguel Méndez Alcaraz
+      areas: [complejos, materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/jos233-miguel-m233ndez-alcaraz
+      works: Coloides
+    - name: Julio Gregorio Mendoza Álvarez
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/julio-gregorio-mendoza-193lvarez
+      works: Semiconductores
+    - name: Omar Gustavo Miranda Romagnoli
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/omar-gustavo-miranda-romagnoli
+      works: Neutrinos
+    - name: Luis Manuel Montaño Zetina
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/luis-manuel-monta241o-zetina
+      works: Detectores de partículas y física médica
+    - name: Merced Montesinos Velásquez
+      areas: [astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/merced-montesinos-vel225squez
+      works: Gravedad cuántica
+    - name: Miguel Ángel Pérez Angón
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/miguel-angel-perez-angon
+      works: Fenomenología de partículas
+    - name: Abdel Pérez Lorenzana
+      areas: [particulas, astrofisica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/abdel-p233rez-lorenzana
+      works: Neutrinos y cosmología
+    - name: Pablo Roig Garcés
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/pablo-roig-garc233s
+      works: Leptón tau y violación del sabor leptónico
+    - name: Luis Fernando Rojas Ochoa
+      areas: [complejos, materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/luis-fernando-rojas-ochoa
+      works: Materia blanda y óptica estadística
+    - name: Oscar Rosas-Ortiz
+      areas: [cuantica, matematica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/oscar-rosas-ortiz
+      works: Control cuántico
+    - name: Alberto Sánchez Hernández
+      areas: [particulas]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/alberto-s225nchez-hern225ndez
+      works: Altas energías experimental en CMS
+    - name: Jaime Santoyo Salazar
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/jaime-santoyo-salazar
+      works: Nanopartículas magnéticas
+    - name: Sergio Armando Tomás Velázquez
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/sergio-armando-tomas-velazquez
+      works: Fotocatálisis
+    - name: Gabino Torres Vega
+      areas: [cuantica]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/gabino-torres-vega
+      works: Mecánica cuántica discreta
+    - name: Carlos Vázquez López
+      areas: [materia]
+      url: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/carlos-v225zquez-l243pez
+      works: Semiconductores y trazas nucleares
