@@ -152,6 +152,10 @@ $$
 Los giros viajan con la velocidad $\beta$. Un sólido isótropo no tiene más que
 esas dos ondas.
 
+Para las ondas planas, este resultado tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/BodyWaves.lean),
+revisada por computadora.
+
 ### Los potenciales
 
 A veces conviene escribir el desplazamiento como la suma de esas dos partes:

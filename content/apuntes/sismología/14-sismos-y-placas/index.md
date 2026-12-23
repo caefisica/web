@@ -175,7 +175,7 @@ y, quizá, el [cambio de fase de 660
 km]({{< relref "/apuntes/sismología/9-composición-del-interior" >}}), que se
 retrasa en la roca fría.
 
-Queda un problema. A 600 km la presión es de unos 22 GPa. Con un rozamiento de
+Queda un problema. A 600 km la presión es de unos 21 GPa. Con un rozamiento de
 0.6 harían falta 13 GPa de corte, y un sismo relaja unos pocos MPa. Una falla no
 puede deslizar por rozamiento común. Se propone que ayudan el agua que sueltan
 los minerales, en los intermedios, y un cambio de fase repentino del olivino, en

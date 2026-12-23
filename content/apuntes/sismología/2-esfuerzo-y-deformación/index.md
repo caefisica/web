@@ -157,6 +157,11 @@ Su tamaño es máximo cuando $2\theta = 90°$. El cortante más grande está en 
 planos a 45° de los ejes principales y vale la mitad de la diferencia. En el
 ejemplo son 25 MPa.
 
+Que siempre existen los tres ejes y que ningún plano tiene más cortante que ese
+tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/PrincipalStress.lean),
+revisada por computadora.
+
 Una roca se rompe por cortante. Por eso las fallas aparecen inclinadas respecto
 de los esfuerzos principales. La fricción aparta el ángulo de 45°: en la
 práctica, la falla queda más cerca del eje de mayor compresión, a unos 30°.

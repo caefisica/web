@@ -124,13 +124,15 @@ sólido, pero fluye despacio, unos centímetros por año.
 
 Una roca que sube o baja sin intercambiar calor también cambia de temperatura.
 Al comprimirse se calienta, como el aire en una bomba de bicicleta. Ese cambio
-se llama **gradiente adiabático**. En el manto es de 0.3 a 0.4 °C por km.
+se llama **gradiente adiabático**. En el manto es de unos 0.5 °C por km cerca de
+la litosfera y baja a cerca de 0.25 en el fondo
+([Katsura, 2022](https://epub.uni-bayreuth.de/id/eprint/6715/)).
 
 | Zona                  | Temperatura al fondo | Cambio                     |
 | --------------------- | -------------------- | -------------------------- |
 | Litosfera, 0 a 100 km | Unos 1300 °C         | 13 °C por km               |
 | Manto en convección   | Unos 2250 °C         | Cerca de 0.35 °C por km    |
-| D″                    | De 3300 a 3800 °C    | Muy rápido, en unos 200 km |
+| D″                    | De 3000 a 4000 °C    | Muy rápido, en unos 200 km |
 
 La primera y la última zona son **capas límite**: ahí manda la conducción. La
 temperatura del núcleo no se mide, se deduce del punto de fusión del hierro, y
@@ -175,6 +177,11 @@ segundo baja.
 **Ejemplo.** La placa está 500 K más fría. Toma valores típicos: 3 MPa/K y un
 aumento de presión de 35 MPa por kilómetro. El límite de 410 km sube 43 km. Con
 $-2$ MPa/K y 40 MPa por kilómetro, el de 660 km baja 25 km.
+
+La pendiente de 660 km se discute. Las estimaciones van de casi 0 a unos $-3$
+MPa/K. Experimentos recientes la ponen cerca de cero y explican el descenso con
+otro mineral, la akimotoita, que solo aparece en placas muy frías
+([Chanyshev y otros, 2022](https://www.nature.com/articles/s41586-021-04157-z)).
 
 Los dos movimientos actúan sobre la placa. Cerca de 410 km ya tiene la fase
 densa mientras el manto de al lado no: pesa más y se hunde mejor. Cerca de 660

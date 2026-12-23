@@ -243,6 +243,10 @@ v) + \hat d(\hat n\cdot\vec v)]$. Prueba tres vectores:
 La traza es la suma de los tres valores: $M_0 - M_0 + 0 = 0$. Deslizar no cambia
 el volumen.
 
+Estos tres ejes y la traza tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/DoubleCouple.lean),
+revisada por computadora.
+
 Los nombres confunden. El eje T, de tensión, está en el cuadrante de compresión:
 allí las fuerzas jalan desde el foco y empujan a la estación. Además, T y P
 están a 45° de la falla por construcción. Una falla nueva suele romperse a unos

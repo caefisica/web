@@ -92,6 +92,10 @@ $$
 Las raíces son 4, 3.155 y 0.845. Solo la última cumple $c < \beta$, y da $c =
 0.919\,\beta$. La onda de Rayleigh es un poco más lenta que la S.
 
+El valor exacto es $c = \beta\sqrt{2 - 2/\sqrt3}$. Tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/RayleighWave.lean),
+revisada por computadora.
+
 La frecuencia no aparece en (1). En un medio uniforme todos los periodos viajan
 igual.
 

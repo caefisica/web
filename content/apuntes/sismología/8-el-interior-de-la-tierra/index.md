@@ -218,12 +218,12 @@ solo tiempo no revela las capas. Hace falta la curva completa.
 
 {{< /details >}}
 
-**3.** ScS llega justo encima del sismo 15.5 min después. Halla la velocidad
+**3.** ScS llega justo encima del sismo 15.6 min después. Halla la velocidad
 media de la S en el manto.
 
 {{< details "Solución" >}}
 
-Recorre dos veces 2891 km: $5782/930 = 6.2$ km/s.
+Recorre dos veces 2891 km: $5782/936 = 6.2$ km/s.
 
 {{< /details >}}
 
