@@ -23,7 +23,7 @@ $0{,}187\ \text{atm}$, ¿qué diámetro de la constricción en $B$ alcanzará un
 presión de $0{,}100\ \text{atm}$ en el recipiente? Suponga un flujo laminar no
 viscoso.
 
-{{< img src="aspirador.png" alt="Tubo horizontal ancho en A, angosto en B y de ancho intermedio en C; de B baja un tubo vertical hasta un recipiente" >}}
+{{< svg src="aspirador.typ" alt="Tubo horizontal ancho en A, angosto en B y de ancho intermedio en C; de B baja un tubo vertical hasta un recipiente" >}}
 
 {{< details "Solución" >}}
 
@@ -97,7 +97,7 @@ de un material de densidad $\rho_0$ y flota en un líquido de densidad $2\rho_0$
 El interior ahora está lleno de una sustancia de densidad $\rho$, de modo que la
 esfera flota a ras del líquido pero completamente sumergida. Encuentre $\rho$.
 
-{{< img src="esfera-hueca.png" alt="Esfera hueca sumergida en un líquido, con su punto más alto justo en la superficie" >}}
+{{< svg src="esfera-hueca.typ" alt="Esfera hueca sumergida en un líquido, con su punto más alto justo en la superficie" >}}
 
 {{< details "Solución" >}}
 
@@ -125,7 +125,7 @@ Para un tanque grande de agua con un orificio de salida:
 - **c)** Se sabe que existe un valor máximo de $x$. ¿Cuál es el valor de esta
   distancia máxima $x$? Suponga un flujo laminar no viscoso.
 
-{{< img src="tanque.png" alt="Tanque con agua hasta una altura H; el agua sale por un orificio a una profundidad h y cae a una distancia x" >}}
+{{< svg src="tanque.typ" alt="Tanque con agua hasta una altura H; el agua sale por un orificio a una profundidad h y cae a una distancia x" >}}
 
 **Nota:** en la parte (b), el promedio de los dos valores de $h$ es $H/2$, no
 $H$.

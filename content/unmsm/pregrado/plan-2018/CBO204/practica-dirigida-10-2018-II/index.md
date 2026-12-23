@@ -300,7 +300,7 @@ encontrar la longitud de arco de la curva trazada en a).
 
 **a)** La curva tiene un pico en el origen, con tangente vertical.
 
-{{< img src="curva.png" alt="Curva y igual a x elevado a dos tercios entre x igual a menos 1 y x igual a 8. Baja de (-1, 1) al origen, donde tiene un pico, y sube hasta (8, 4)." >}}
+{{< svg src="curva.typ" alt="Curva y igual a x elevado a dos tercios entre x igual a menos 1 y x igual a 8. Baja de (-1, 1) al origen, donde tiene un pico, y sube hasta (8, 4)." >}}
 
 **b)** La fórmula pide que $f'$ sea continua en todo el intervalo. Aquí $f'(x) =
 \frac{2}{3}x^{-1/3}$ no existe en $x = 0$.
@@ -371,7 +371,7 @@ $$
 Determine el perímetro de la hipocicloide de cuatro cúspides $x^{2/3} +
 y^{2/3} = 1$.
 
-{{< img src="hipocicloide.png" alt="Hipocicloide de cuatro cúspides, con forma de estrella y puntas en (1, 0), (0, 1), (-1, 0) y (0, -1)." >}}
+{{< svg src="hipocicloide.typ" alt="Hipocicloide de cuatro cúspides, con forma de estrella y puntas en (1, 0), (0, 1), (-1, 0) y (0, -1)." >}}
 
 {{< details "Solución" >}}
 
@@ -424,7 +424,7 @@ $$
 La recta corta a $y = x^2$ en $(2, 4)$ y a $y = \frac{x^2}{2}$ en $(4, 8)$. Las
 dos parábolas se tocan en el origen.
 
-{{< img src="region.png" alt="Región entre las parábolas y igual a x al cuadrado e y igual a x al cuadrado entre 2, cerrada arriba por la recta y igual a 2x entre los puntos (2, 4) y (4, 8)." >}}
+{{< svg src="region.typ" alt="Región entre las parábolas y igual a x al cuadrado e y igual a x al cuadrado entre 2, cerrada arriba por la recta y igual a 2x entre los puntos (2, 4) y (4, 8)." >}}
 
 El borde tiene tres partes:
 

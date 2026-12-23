@@ -24,7 +24,7 @@ $$
 T_F = \frac{9}{5}T_C + 32
 $$
 
-{{< img src="escalas.png" alt="Recta de la temperatura Fahrenheit en función de la Celsius, que corta a la recta de temperaturas iguales en menos 40 grados" >}}
+{{< svg src="escalas.typ" alt="Recta de la temperatura Fahrenheit en función de la Celsius, que corta a la recta de temperaturas iguales en menos 40 grados" >}}
 
 Con $T_F = T_C = T$ queda $T = \dfrac{9}{5}T + 32$, de donde $T = -40$. Las dos
 escalas marcan lo mismo a $-40\ \text{°C} = -40\ \text{°F}$.

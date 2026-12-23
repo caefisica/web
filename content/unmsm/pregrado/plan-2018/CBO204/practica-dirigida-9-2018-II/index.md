@@ -41,7 +41,7 @@ Temas: cálculo de áreas de regiones planas y volúmenes de sólidos de revoluc
 14. Encuentre el área de la región en forma de media luna acotada por arcos de
     círculos de radio $r$ y $R$ (vea la figura adjunta).
 
-{{< img src="luna.png" alt="Un círculo de radio R y otro menor de radio r, con el centro más arriba. El diámetro horizontal del círculo menor es una cuerda del mayor. Está sombreada la parte del círculo menor que queda fuera del mayor." >}}
+{{< svg src="luna.typ" alt="Un círculo de radio R y otro menor de radio r, con el centro más arriba. El diámetro horizontal del círculo menor es una cuerda del mayor. Está sombreada la parte del círculo menor que queda fuera del mayor." >}}
 
 **Nota:** en la 7 la curva es $y=|x|^3+1$, que nunca baja de 1 y no corta a la
 recta $y=0$. Con esos datos no hay región acotada. En la 11 falta un borde; se
@@ -142,7 +142,7 @@ $$
 16. Obtenga el volumen del casquete (superior) de esfera con radio $r$ y altura
     $h$.
 
-{{< img src="casquete-y-tronco.png" alt="A la izquierda, una esfera de radio r con un casquete superior de altura h. A la derecha, un tronco de cono de altura h, con radio r arriba y radio R abajo." >}}
+{{< svg src="casquete-y-tronco.typ" alt="A la izquierda, una esfera de radio r con un casquete superior de altura h. A la derecha, un tronco de cono de altura h, con radio r arriba y radio R abajo." >}}
 
 {{< details "Solución" >}}
 

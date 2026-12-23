@@ -70,7 +70,7 @@ respuestas.
     y $C$, como muestra la figura. ¿Cómo es la fuerza de flotación en cada uno
     de los bloques?
 
-{{< img src="tres-bloques.png" alt="Recipiente con agua y tres bloques iguales A, B y C sumergidos a profundidades distintas" >}}
+{{< svg src="tres-bloques.typ" alt="Recipiente con agua y tres bloques iguales A, B y C sumergidos a profundidades distintas" >}}
 
 {{< details "Solución" >}}
 
@@ -125,7 +125,7 @@ respuestas.
 interfaz entre aceite y agua. La cara inferior está $5\ \text{cm}$ debajo de la
 interfaz, como muestra la figura. ($\rho_{\text{aceite}} = 750\ \text{kg/m}^3$).
 
-{{< img src="interfaz.png" alt="Bloque de madera entre una capa de 10,0 cm de aceite y otra de agua; la cara superior está 5,0 cm bajo la superficie del aceite y la inferior 5,0 cm bajo la interfaz" >}}
+{{< svg src="interfaz.typ" alt="Bloque de madera entre una capa de 10,0 cm de aceite y otra de agua; la cara superior está 5,0 cm bajo la superficie del aceite y la inferior 5,0 cm bajo la interfaz" >}}
 
 - **a)** ¿Cuál es la presión manométrica en la cara inferior del bloque?
 - **b)** ¿Cuál es la presión manométrica en la cara superior del bloque?
@@ -167,7 +167,7 @@ superior del resorte, por lo que este se alarga. Determine el alargamiento del
 resorte cuando llega al equilibrio. ($\rho_{\text{He}} =
 0{,}180\ \text{kg/m}^3$).
 
-{{< img src="globo.png" alt="Resorte vertical sin deformar sobre una mesa y, al lado, el mismo resorte alargado una distancia L por un globo atado a su extremo" >}}
+{{< svg src="globo.typ" alt="Resorte vertical sin deformar sobre una mesa y, al lado, el mismo resorte alargado una distancia L por un globo atado a su extremo" >}}
 
 {{< details "Solución" >}}
 

@@ -29,6 +29,22 @@
 /// The points `f(t)` for `t` from `desde` to `hasta`: `line(..puntos(f, 0, 1))`.
 #let puntos(f, desde, hasta, n: 90) = range(n + 1).map(i => f(desde + (hasta - desde) * i / n))
 
+/// A smooth curve through the points `ps`, as the list of its points.
+#let suave(ps, cerrada: false, n: 14) = {
+  let k = ps.len()
+  let q(i) = if cerrada { ps.at(calc.rem(i + k, k)) } else { ps.at(calc.clamp(i, 0, k - 1)) }
+  let tramo(i) = range(n).map(j => {
+    let t = j / n
+    let (a, b, c, d) = (q(i - 1), q(i), q(i + 1), q(i + 2))
+    range(2).map(e => 0.5 * (
+      2 * b.at(e) + (c.at(e) - a.at(e)) * t
+      + (2 * a.at(e) - 5 * b.at(e) + 4 * c.at(e) - d.at(e)) * t * t
+      + (3 * b.at(e) - a.at(e) - 3 * c.at(e) + d.at(e)) * t * t * t
+    ))
+  })
+  range(if cerrada { k } else { k - 1 }).map(tramo).join() + (if cerrada { ps.first() } else { ps.last() },)
+}
+
 /// A curve through `ps` that ends in an arrow head.
 #let curva-flecha(ps, color: tinta, grosor: 0.6pt, escala: 0.7) = {
   // The head needs a straight end longer than itself to point along the curve.
@@ -156,6 +172,19 @@
   cetz.draw.circle(centro, radius: radio, fill: fondo, stroke: none)
   cetz.draw.circle(centro, radius: radio, fill: relleno, stroke: borde)
   cetz.draw.circle(centro, radius: 0.06, fill: tinta, stroke: none)
+}
+
+// Fluids.
+
+#let agua = acento.transparentize(80%)
+#let aceite = calido.transparentize(80%)
+
+/// An open vessel whose lower left corner is `p`, filled up to `nivel`.
+#let recipiente(p, ancho, alto, nivel, color: agua) = {
+  let q(x, y) = suma(p, (x, y))
+  cetz.draw.rect(p, q(ancho, nivel), fill: color, stroke: none)
+  cetz.draw.line(q(0, nivel), q(ancho, nivel), stroke: acento + 0.9pt)
+  cetz.draw.line(q(0, alto), p, q(ancho, 0), q(ancho, alto), stroke: borde)
 }
 
 /// The arrow of gravity.

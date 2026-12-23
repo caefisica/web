@@ -29,7 +29,7 @@ $$
 
 **a)** Es la parte del disco de radio 1 que queda sobre la parábola $y = x^2$.
 
-{{< img src="relaciones.png" alt="Disco de radio 1 centrado en el origen y parábola y igual a x al cuadrado; la región entre la parábola y el arco superior está sombreada" >}}
+{{< svg src="relaciones.typ" alt="Disco de radio 1 centrado en el origen y parábola y igual a x al cuadrado; la región entre la parábola y el arco superior está sombreada" >}}
 
 **b)** La relación inversa intercambia las coordenadas de cada par:
 
@@ -73,7 +73,7 @@ $-1$, así que $f(x) = x - 1$ en ese tramo.
 
 El rango es la unión: $[2, 7\rangle$. Los dos tramos se unen en $(3, 2)$.
 
-{{< img src="tramos.png" alt="Gráfica de f: recta que baja desde el punto abierto (-2, 7) hasta (3, 2) y recta que sube desde (3, 2) hasta (5, 4)" >}}
+{{< svg src="tramos.typ" alt="Gráfica de f: recta que baja desde el punto abierto (-2, 7) hasta (3, 2) y recta que sube desde (3, 2) hasta (5, 4)" >}}
 
 {{< /details >}}
 
@@ -101,7 +101,7 @@ La función no es decreciente en todo $\langle -\infty, 1\rangle$: al pasar por
 $x = 0$ salta de 0 a valores muy grandes. Por ejemplo, $f(0) = 0$ y $f(0{,}5) =
 2$.
 
-{{< img src="crecimiento.png" alt="Gráfica de f: parábola que baja hasta el origen, hipérbola que baja entre 0 y 1, y logaritmo que sube desde (1, 0)" >}}
+{{< svg src="crecimiento.typ" alt="Gráfica de f: parábola que baja hasta el origen, hipérbola que baja entre 0 y 1, y logaritmo que sube desde (1, 0)" >}}
 
 {{< /details >}}
 

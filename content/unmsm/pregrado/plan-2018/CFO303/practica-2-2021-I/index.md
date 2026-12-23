@@ -180,7 +180,7 @@ sistema se pone en oscilación:
 - **b)** ¿En qué porcentaje difiere del periodo de un péndulo simple de
   $1{,}00\ \text{m}$ de largo?
 
-{{< img src="regla.png" alt="Barra ligera que sale del pivote O y continúa en línea con una regla; el conjunto está inclinado respecto de la vertical" >}}
+{{< svg src="regla.typ" alt="Barra ligera que sale del pivote O y continúa en línea con una regla; el conjunto está inclinado respecto de la vertical" >}}
 
 {{< details "Solución" >}}
 
@@ -217,7 +217,7 @@ $I_{CM}$ el momento de inercia del sistema respecto a su centro de masa ($CM$).
 - **D)** Teniendo en cuenta sus respuestas a los ítems anteriores, halle las
   condiciones que se tienen que dar para obtener un valor mínimo del periodo.
 
-{{< img src="pendulo-fisico.png" alt="Cuerpo de forma irregular colgado de un pivote O, con el centro de masa a una distancia d del pivote" >}}
+{{< svg src="pendulo-fisico.typ" alt="Cuerpo de forma irregular colgado de un pivote O, con el centro de masa a una distancia d del pivote" >}}
 
 {{< details "Solución" >}}
 

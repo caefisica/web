@@ -103,7 +103,7 @@ Una suma de cuadrados es cero solo si los dos son cero. Entonces $a = 5$, $b =
 
 Sea el triángulo de la figura. Pruebe que $\bar{y} = \frac{h}{3}$.
 
-{{< img src="triangulo.png" alt="Triángulo de vértices (0; 0), (b; 0) y (c; h). La base está sobre el eje x y la altura h cae en x igual a c." >}}
+{{< svg src="triangulo.typ" alt="Triángulo de vértices (0; 0), (b; 0) y (c; h). La base está sobre el eje x y la altura h cae en x igual a c." >}}
 
 {{< details "Solución" >}}
 
@@ -122,7 +122,7 @@ $$
 Encuentre el centro de gravedad de las láminas homogéneas de densidad $\rho$
 mostradas.
 
-{{< img src="laminas.png" alt="Dos láminas. La primera está formada por tres rectángulos: R1, de 14 por 6, arriba a la derecha; R2, de 20 por 12, en el centro y apoyado en el eje y; y R3, de 8 por 6, abajo a la derecha y apoyado en el eje x. La altura total es 24. La segunda tiene vértices en (0; 0), (18; 9), (18; 13), (9; 13), (9; 9) y (0; 9)." >}}
+{{< svg src="laminas.typ" alt="Dos láminas. La primera está formada por tres rectángulos: R1, de 14 por 6, arriba a la derecha; R2, de 20 por 12, en el centro y apoyado en el eje y; y R3, de 8 por 6, abajo a la derecha y apoyado en el eje x. La altura total es 24. La segunda tiene vértices en (0; 0), (18; 9), (18; 13), (9; 13), (9; 9) y (0; 9)." >}}
 
 {{< details "Solución" >}}
 

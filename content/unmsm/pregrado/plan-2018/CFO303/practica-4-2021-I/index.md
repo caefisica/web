@@ -92,7 +92,7 @@ $$
 un gas ideal, a una temperatura de $24{,}0\ \text{°C}$. Marque las afirmaciones
 correctas.
 
-{{< img src="isoterma.png" alt="Diagrama de presión contra volumen: una curva que baja de V = 0,01 m³ a V = 0,02 m³" >}}
+{{< svg src="isoterma.typ" alt="Diagrama de presión contra volumen: una curva que baja de V = 0,01 m³ a V = 0,02 m³" >}}
 
 **Nota:** la práctica no incluye las afirmaciones. La solución calcula las
 cantidades del proceso.
@@ -153,7 +153,7 @@ $(5/3)L_3 = L_1$, determine la suma de los flujos de calor por las varillas 3
 y 2. Considere que $k_2 = (4/3)k_1$ y $k_3 = (5/3)k_1$, siendo $k_1/L_1 =
 1000\ \text{J/(kg·K·m)}$.
 
-{{< img src="varillas.png" alt="Tres varillas soldadas en un punto: la 1 a la izquierda, la 2 hacia arriba a la derecha y la 3 hacia abajo a la derecha" >}}
+{{< svg src="varillas.typ" alt="Tres varillas soldadas en un punto: la 1 a la izquierda, la 2 hacia arriba a la derecha y la 3 hacia abajo a la derecha" >}}
 
 **Nota:** la unidad de $k_1/L_1$ debe ser $\text{W/(m}^2\text{·K)}$.
 

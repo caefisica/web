@@ -44,7 +44,7 @@ Los valores de cada tramo son muy distintos, así que la gráfica se dibuja en
 tres partes. En el primer tramo va de 2 a 2 y toca el eje en 1 y 2. En el
 segundo baja de $-6$ a $-120$. En el tercero sube de 864 a 3072.
 
-{{< img src="producto.png" alt="Tres paneles con la gráfica del producto: de 0 a 3 toca el eje en 1 y en 2, de 3 a 6 baja de -6 a -120, y de 6 a 8 sube de 864 a 3072" >}}
+{{< svg src="producto.typ" alt="Tres paneles con la gráfica del producto: de 0 a 3 toca el eje en 1 y en 2, de 3 a 6 baja de -6 a -120, y de 6 a 8 sube de 864 a 3072" >}}
 
 {{< /details >}}
 
@@ -98,7 +98,7 @@ el numerador tiende a $-3 + 8 = 5$ y el denominador crece sin límite.
 La asíntota por la derecha es $y = x$. Como $f$ es par, por la izquierda es $y =
 -x$. No hay asíntotas horizontales.
 
-{{< img src="asintotas.png" alt="Gráfica de f: dos ramas en forma de U sobre x menor que -4 y x mayor que 4, con asíntotas verticales en 4 y -4 y oblicuas y igual a x, y igual a menos x" >}}
+{{< svg src="asintotas.typ" alt="Gráfica de f: dos ramas en forma de U sobre x menor que -4 y x mayor que 4, con asíntotas verticales en 4 y -4 y oblicuas y igual a x, y igual a menos x" >}}
 
 El mínimo de cada rama está en $x = \pm\sqrt{29}$, con $f = 2\sqrt{13} \approx
 7{,}2$.
@@ -147,7 +147,7 @@ $\delta \le \dfrac19$, si $x$ está a menos de $\delta$ de 3, la función está 
 menos de 0,5 de 4. La fórmula de la parte a) da $\delta = \dfrac{1}{16}$, que
 cumple.
 
-{{< img src="epsilon.png" alt="Curva 4 entre x menos 2 cerca de x igual a 3, con la franja horizontal de 3,5 a 4,5 y la franja vertical de radio un noveno alrededor de 3" >}}
+{{< svg src="epsilon.typ" alt="Curva 4 entre x menos 2 cerca de x igual a 3, con la franja horizontal de 3,5 a 4,5 y la franja vertical de radio un noveno alrededor de 3" >}}
 
 {{< /details >}}
 
@@ -159,7 +159,7 @@ metros) la distancia dirigida del cuerpo desde su posición central, que
 consideramos el origen, después de $t$ segundos. El sentido positivo es hacia
 arriba. La gráfica pasa por el punto $(0; -1)$.
 
-{{< img src="resorte.png" alt="Onda senoidal de amplitud 2 y periodo 2 pi que empieza en el punto (0, -1) y sube" >}}
+{{< svg src="resorte.typ" alt="Onda senoidal de amplitud 2 y periodo 2 pi que empieza en el punto (0, -1) y sube" >}}
 
 **a)** (2 puntos) Encuentre el modelo de la vibración del resorte que está
 trasladada en el plano e indique su dominio.

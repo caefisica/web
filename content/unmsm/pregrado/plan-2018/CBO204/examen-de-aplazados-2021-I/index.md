@@ -159,7 +159,7 @@ parábola.
 **a)** Las curvas se cortan donde $\ln(x+1) = 2$, es decir, en $x = e^2-1$ e
 $y = 2$.
 
-{{< img src="area.png" alt="La curva decreciente 4 - ln(x+1) y la curva creciente ln(x+1). La región entre ellas va desde x = 0 hasta el corte en x = 6,39, y = 2." >}}
+{{< svg src="area.typ" alt="La curva decreciente 4 - ln(x+1) y la curva creciente ln(x+1). La región entre ellas va desde x = 0 hasta el corte en x = 6,39, y = 2." >}}
 
 $$
 A = \int_0^{e^2-1}\left[4-2\ln(x+1)\right]dx

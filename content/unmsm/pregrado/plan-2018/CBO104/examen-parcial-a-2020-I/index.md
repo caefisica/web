@@ -125,7 +125,7 @@ izquierda la asíntota es $y = -x$.
 
 La gráfica es la mitad superior de la hipérbola $x^2 - y^2 = 1$.
 
-{{< img src="hiperbola.png" alt="Mitad superior de la hipérbola x cuadrado menos y cuadrado igual a 1, con vértices en (-1, 0) y (1, 0) y las asíntotas y igual a x, y igual a menos x" >}}
+{{< svg src="hiperbola.typ" alt="Mitad superior de la hipérbola x cuadrado menos y cuadrado igual a 1, con vértices en (-1, 0) y (1, 0) y las asíntotas y igual a x, y igual a menos x" >}}
 
 {{< /details >}}
 

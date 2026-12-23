@@ -57,7 +57,7 @@ x^3+6x^2-25$.
 27$. Los puntos son $(-3, 2)$ y $(3, 56)$. Entre ellos la primera curva está
 arriba: en $x = 0$ vale 2 y la otra vale $-25$.
 
-{{< img src="region.png" alt="Las dos curvas cúbicas y la región sombreada entre x = -3 y x = 3. Las curvas se cortan en (-3, 2) y (3, 56)." >}}
+{{< svg src="region.typ" alt="Las dos curvas cúbicas y la región sombreada entre x = -3 y x = 3. Las curvas se cortan en (-3, 2) y (3, 56)." >}}
 
 **b)** El área es la integral de la diferencia:
 
@@ -78,7 +78,7 @@ Al sumar las ecuaciones queda $\frac{3x^2}{4} = 2$. Entonces $x^2 = \frac{8}{3}$
 e $y^2 = \frac{1}{3}$. La hipérbola divide la elipse en tres figuras: una
 central y dos laterales iguales.
 
-{{< img src="elipse.png" alt="Elipse cortada por las dos ramas de la hipérbola. Quedan una figura central y dos figuras laterales iguales, a la derecha y a la izquierda." >}}
+{{< svg src="elipse.typ" alt="Elipse cortada por las dos ramas de la hipérbola. Quedan una figura central y dos figuras laterales iguales, a la derecha y a la izquierda." >}}
 
 **Figura lateral.** Se integra en $y$, desde la hipérbola $x =
 \sqrt{2}\sqrt{1+y^2}$ hasta la elipse $x = 2\sqrt{1-y^2}$. Con $h =

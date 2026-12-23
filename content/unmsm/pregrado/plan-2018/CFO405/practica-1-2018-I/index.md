@@ -107,7 +107,7 @@ si el segmento de la tangente, que se encuentra entre el punto de tangencia $T$
 y el punto de su intersección con el eje $x$ tiene una longitud constante $p$
 (ver figura).
 
-{{< img src="tractriz.png" alt="Curva decreciente en el plano xy. Desde el punto T de la curva baja una tangente hasta el punto C del eje x, donde forma el ángulo alfa." >}}
+{{< svg src="tractriz.typ" alt="Curva decreciente en el plano xy. Desde el punto T de la curva baja una tangente hasta el punto C del eje x, donde forma el ángulo alfa." >}}
 
 {{< details "Solución" >}}
 Sea $\alpha$ el ángulo de la tangente con el eje $x$. El segmento $TC$ mide $p$,

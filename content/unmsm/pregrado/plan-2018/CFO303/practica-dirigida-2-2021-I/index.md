@@ -327,7 +327,7 @@ el resorte tiene una constante elástica de $1\times10^{3}\ \text{Pa}$ y el
 pistón tiene un diámetro de $2{,}5\ \text{cm}$, determine a qué profundidad el
 resorte estará comprimido $0{,}5\ \text{cm}$.
 
-{{< img src="medidor.png" alt="Recipiente con agua; a la profundidad h hay un cilindro cerrado con un pistón que comprime un resorte" >}}
+{{< svg src="medidor.typ" alt="Recipiente con agua; a la profundidad h hay un cilindro cerrado con un pistón que comprime un resorte" >}}
 
 **Nota:** la constante elástica debe estar en $\text{N/m}$.
 

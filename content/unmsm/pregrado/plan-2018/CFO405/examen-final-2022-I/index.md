@@ -50,7 +50,7 @@ dispersándose con ángulos $\theta_3$ y $\theta_4$ (ver figura). Determine la
 energía $Q$ que es absorbida en la reacción en términos de las masas, ángulos y
 $p_1$.
 
-{{< img src="colision.png" alt="La masa m1 llega por la izquierda hasta m2. Después, m3 sale hacia arriba con ángulo theta 3 y m4 sale hacia abajo con ángulo theta 4." >}}
+{{< svg src="colision.typ" alt="La masa m1 llega por la izquierda hasta m2. Después, m3 sale hacia arriba con ángulo theta 3 y m4 sale hacia abajo con ángulo theta 4." >}}
 
 {{< details "Solución" >}}
 El momento se conserva en las dos direcciones:
@@ -108,7 +108,7 @@ dichas fuerzas.
 c) Reduzca el sistema del cubo a un sistema de una sola fuerza más un torque
 paralelo a él.
 
-{{< img src="cubo.png" alt="Cubo de 1 pie de lado. Cara superior: 4 lb hacia arriba en la esquina posterior izquierda, 3 lb hacia abajo en la posterior derecha, 8 lb hacia la izquierda en la frontal izquierda y 2 lb hacia la derecha en la frontal derecha. Cara inferior: 8 lb hacia abajo en la esquina frontal izquierda y 7 lb hacia abajo en la frontal derecha." >}}
+{{< svg src="cubo.typ" alt="Cubo de 1 pie de lado. Cara superior: 4 lb hacia arriba en la esquina posterior izquierda, 3 lb hacia abajo en la posterior derecha, 8 lb hacia la izquierda en la frontal izquierda y 2 lb hacia la derecha en la frontal derecha. Cara inferior: 8 lb hacia abajo en la esquina frontal izquierda y 7 lb hacia abajo en la frontal derecha." >}}
 
 {{< details "Solución" >}}
 Ponemos el origen en el centro del cubo, con $x$ hacia la derecha, $y$ hacia

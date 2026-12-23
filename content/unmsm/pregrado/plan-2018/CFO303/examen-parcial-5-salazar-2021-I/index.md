@@ -144,7 +144,7 @@ ligeramente de su posición de equilibrio y se la deja rodar libremente,
 experimenta un movimiento armónico libre con frecuencia angular $\omega =
 \sqrt{2g/3(R - r)}$.
 
-{{< img src="pista.png" alt="Bola de radio r sobre una pista en forma de arco de circunferencia de radio R" >}}
+{{< svg src="pista.typ" alt="Bola de radio r sobre una pista en forma de arco de circunferencia de radio R" >}}
 
 **Nota:** la frecuencia del enunciado corresponde a un cilindro, con $I =
 \dfrac{1}{2}mr^2$. Para una esfera maciza el resultado es otro, como muestra la
