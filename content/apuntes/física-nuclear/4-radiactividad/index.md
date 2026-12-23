@@ -73,6 +73,10 @@ $$
 N_2 = \frac{\lambda_1N_{10}}{\lambda_2 - \lambda_1}\left(e^{-\lambda_1t} - e^{-\lambda_2t}\right). \tag{6}
 $$
 
+Es la única solución. Lo prueba esta
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/NuclearPhysics/DecayChain.lean),
+revisada por computadora, que también incluye la ecuación (8).
+
 Lo que pasa después depende de cuál vive más:
 
 - **Equilibrio secular.** El padre vive muchísimo más que el hijo. Tras unos

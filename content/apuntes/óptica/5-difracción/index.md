@@ -90,9 +90,13 @@ $$
 d\operatorname{sen}\theta = m\lambda. \tag{7}
 $$
 
-Cambia su forma. Con muchas rendijas, un ángulo un poco distinto ya hace que
-unas cancelen a otras, y los máximos son muy delgados. Por eso la red separa
-colores. Dos cuidados al calcular:
+Solo en esos ángulos se suman por completo todas las ondas, como muestra esta
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Optics/DiffractionGrating.lean),
+revisada por computadora.
+
+Cambia la forma de los máximos. Con muchas rendijas, un ángulo un poco distinto
+ya hace que unas cancelen a otras, y los máximos son muy delgados. Por eso la
+red separa colores. Dos cuidados al calcular:
 
 - Si la red tiene 500 líneas por milímetro, $d = 1/500$ mm $= 2\times10^{-6}$ m.
 - Los ángulos no son pequeños. Usa el seno, no $y/L$. El orden más alto que
