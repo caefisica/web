@@ -1,5 +1,4 @@
 - list: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/
-  read: https://www.ift.unesp.br/?xajax=exibeCorpo&xajaxargs%5B%5D=86
   people:
     - name: Alexandre Reily Rocha
       areas: [materia]

@@ -1,6 +1,4 @@
 - list: https://famn.ugr.es/docencia/profesorado
-  also:
-    - https://ftae.ugr.es/index.php/pages/people
   people:
     - name: Francisco Javier Gálvez Cifuentes
       areas: [cuantica, nuclear]

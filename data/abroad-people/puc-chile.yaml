@@ -1,5 +1,4 @@
 - list: https://fisica.uc.cl/planta-academica/cuerpo-docente/
-  read: https://fisica.uc.cl/wp-json/wp/v2/academico?per_page=100
   people:
     - name: Alberto Faraggi
       areas: [particulas]

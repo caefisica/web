@@ -1,8 +1,4 @@
 - list: https://www.ib.edu.ar/investigacion/particulas-y-campos/
-  also:
-    - https://www.ib.edu.ar/investigacion/fisica/fisica-estadistica-e-interdisciplinaria/
-    - https://www.ib.edu.ar/investigacion/fisica/magnetismo-y-materiales-magneticos/
-    - https://www.ib.edu.ar/investigacion/fisica-y-biologia-aplicada-a-la-salud/laboratorio-de-espectroscopia-e-imagenes-por-resonancia-magnetica-nuclear/
   people:
     - name: Gerardo Aldazabal
       areas: [particulas]

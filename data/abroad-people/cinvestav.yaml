@@ -1,9 +1,4 @@
 - list: https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion
-  also:
-    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/2
-    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/3
-    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/4
-    - https://www.cinvestav.mx/zacatenco/fisica/investigacion/directorio-de-investigacion/PgrID/2132/PageID/5
   people:
     - name: David Bermúdez Rosales
       areas: [cuantica, astrofisica]

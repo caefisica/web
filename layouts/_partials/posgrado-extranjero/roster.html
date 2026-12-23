@@ -1,13 +1,12 @@
 {{- /*
 The professors of one area of an institution, by data/abroad-people/. Takes
-`lists`, the institution's lists, and `area`. A professor shows only while the
-official list keeps naming them.
+`lists`, the institution's lists, and `area`.
 */ -}}
 {{- $area := .area -}}
 {{- $people := slice -}}
 {{- range $roster := .lists -}}
 	{{- range .people -}}
-		{{- if and (in .areas $area) (partial "posgrado-extranjero/seen.html" (dict "url" $roster.list "texts" (slice .name))) -}}
+		{{- if in .areas $area -}}
 			{{- $people = $people | append . -}}
 		{{- end -}}
 	{{- end -}}
