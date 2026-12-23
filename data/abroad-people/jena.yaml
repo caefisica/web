@@ -1,0 +1,106 @@
+- list: https://www.physik.uni-jena.de/en/30/staff
+  people:
+    - name: Martin Ammon
+      areas: [particulas]
+      url: https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+      works: Teoría cuántica
+    - name: Sebastiano Bernuzzi
+      areas: [astrofisica]
+      url: https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+      works: Teoría de la gravitación
+    - name: Bernd Brügmann
+      areas: [astrofisica]
+      url: https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+      works: Teoría de la gravitación
+    - name: Holger Cartarius
+      areas: [ensenanza]
+      url: https://www.physik.uni-jena.de/en/16/institutes
+      works: Didáctica de la física
+    - name: Andréa de Camargo
+      areas: [materia]
+      url: https://www.osim.uni-jena.de/en
+      works: Ciencia de materiales
+    - name: Tomás Cizmár
+      areas: [cuantica, biofisica]
+      url: https://www.physik.uni-jena.de/en/52/institute-for-applied-optics-and-biophysics
+      works: Microscopía con fibra óptica
+    - name: Christian Eggeling
+      areas: [biofisica]
+      url: https://www.physik.uni-jena.de/en/52/institute-for-applied-optics-and-biophysics
+      works: Microscopía de superresolución
+    - name: Stefan Flörchinger
+      areas: [particulas]
+      url: https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+      works: Teoría cuántica
+    - name: Torsten Fritz
+      areas: [materia]
+      url: https://www.physik.uni-jena.de/en/16819/institute-of-solid-state-physics
+      works: Física aplicada del estado sólido
+    - name: Martin Gärttner
+      areas: [cuantica]
+      url: https://www.physik.uni-jena.de/en/19855/institute-of-condensed-matter-theory-and-optics
+      works: Teoría de la información cuántica
+    - name: Janine George
+      areas: [materia]
+      url: https://www.physik.uni-jena.de/en/19855/institute-of-condensed-matter-theory-and-optics
+      works: Informática de materiales
+    - name: Holger Gies
+      areas: [particulas]
+      url: https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
+      works: Teoría cuántica
+    - name: Klaus D. Jandt
+      areas: [materia]
+      url: https://www.osim.uni-jena.de/en
+      works: Ciencia de materiales
+    - name: Malte Christoph Kaluza
+      areas: [plasmas, cuantica]
+      url: https://www.physik.uni-jena.de/en/60/institute-for-optics-and-quantum-electronics
+      works: Física de láseres relativistas
+    - name: Alexander Krivov
+      areas: [astrofisica]
+      url: https://www.physik.uni-jena.de/en/19613/aiu
+      works: Astronomía
+    - name: Heidemarie Krüger
+      areas: [cuantica]
+      url: https://www.physik.uni-jena.de/en/16819/institute-of-solid-state-physics
+      works: Detección cuántica
+    - name: Frank A. Müller
+      areas: [materia]
+      url: https://www.osim.uni-jena.de/en
+      works: Tecnología de superficies e interfaces
+    - name: Ralph Neuhäuser
+      areas: [astrofisica]
+      url: https://www.physik.uni-jena.de/en/19613/aiu
+      works: Astrofísica
+    - name: Gerhard G. Paulus
+      areas: [cuantica]
+      url: https://www.physik.uni-jena.de/en/60/institute-for-optics-and-quantum-electronics
+      works: Óptica no lineal
+    - name: Ulf Peschel
+      areas: [cuantica, materia]
+      url: https://www.physik.uni-jena.de/en/19855/institute-of-condensed-matter-theory-and-optics
+      works: Óptica del estado sólido
+    - name: Carsten Ronning
+      areas: [materia]
+      url: https://www.physik.uni-jena.de/en/16819/institute-of-solid-state-physics
+      works: Física del estado sólido
+    - name: Marek Sierka
+      areas: [materia]
+      url: https://www.osim.uni-jena.de/en
+      works: Ciencia computacional de materiales
+    - name: Christian Spielmann
+      areas: [cuantica]
+      url: https://www.physik.uni-jena.de/en/60/institute-for-optics-and-quantum-electronics
+      works: Electrónica cuántica
+    - name: Thomas Stöhlker
+      areas: [cuantica]
+      url: https://www.physik.uni-jena.de/en/60/institute-for-optics-and-quantum-electronics
+      works: Física atómica de iones muy cargados
+    - name: Lothar Wondraczek
+      areas: [materia]
+      url: https://www.osim.uni-jena.de/en
+      works: Ciencia de materiales
+    - name: Uwe Detlef Zeitner
+      areas: [cuantica]
+      url: https://www.physik.uni-jena.de/en/iap/16984/institute-of-applied-physics
+      works: Sistemas micro y nanoópticos

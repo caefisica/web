@@ -1,0 +1,98 @@
+- list: https://www2.uis.edu.co/unidades-academicas/facultad-ciencias/escuela-de-fisica/
+  people:
+    - name: Andrés Camilo García Castro
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/andres-camilo-garcia-castro-es/
+      works: Materiales magnéticos y cálculos de primeros principios
+    - name: Antonio Calixto Gutiérrez Piñeres
+      areas: [astrofisica, matematica]
+      url: https://profesores.uis.edu.co/escuela-fisica/antonio-calixto-gutierrez-pineres-es
+      works: Relatividad general y geometría diferencial
+    - name: Arturo Plata Gómez
+      areas: [cuantica]
+      url: https://profesores.uis.edu.co/escuela-fisica/arturo-plata-gomez-es/
+      works: Metrología óptica de materiales
+    - name: Carlos José Páez González
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/carlos-jose-paez-gonzalez-es/
+      works: Grafeno, efecto Hall cuántico y sistemas de baja dimensión
+    - name: Carlos Leonardo Beltrán Ríos
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/carlos-leonardo-beltran-rios-es
+      works: Sistemas de baja dimensionalidad
+    - name: David Alejandro Miranda Mercado
+      areas: [biofisica, materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/david-alejandro-miranda-mercado-es
+      works: Nanociencia, biomateriales y bioingeniería
+    - name: Eduardo Alberto Orozco Ospino
+      areas: [plasmas]
+      url: https://profesores.uis.edu.co/escuela-fisica/eduardo-alberto-orozco-ospino-es/
+      works: Simulación de plasmas y haces de partículas cargadas
+    - name: Esperanza Aguilar de Flórez
+      areas: [ensenanza]
+      url: https://profesores.uis.edu.co/escuela-fisica/esperanza-aguilar-de-florez-es/
+      works: Tecnología en la enseñanza
+    - name: Guillermo Alfonso González Villegas
+      areas: [astrofisica, matematica]
+      url: https://profesores.uis.edu.co/escuela-fisica/guillermo-alfonso-gonzalez-villegas-es
+      works: Gravitación y física matemática
+    - name: Harold Paredes Gutiérrez
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/harold-paredes-gutierrez-es
+      works: Puntos cuánticos y física computacional
+    - name: Jaime Enrique Meneses Fonseca
+      areas: [cuantica]
+      url: https://profesores.uis.edu.co/escuela-fisica/jaime-enrique-meneses-fonseca-es/
+      works: Metrología óptica
+    - name: Jorge Hernán Quintero Orozco
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/jorge-hernan-quintero-orozco-es/
+      works: Nitruros metálicos y materiales
+    - name: Jorge Humberto Martínez Téllez
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/jorge-humberto-martinez-tellez-es/
+      works: Cristales semiconductores
+    - name: José David Sanabria Gómez
+      areas: [astrofisica, atmosfera]
+      url: https://profesores.uis.edu.co/escuela-fisica/jose-david-sanabria-gomez-es/
+      works: Astropartículas, colapso gravitacional y sismología
+    - name: Luis Alberto Núñez de Villavicencio Martínez
+      areas: [astrofisica]
+      url: https://profesores.uis.edu.co/escuela-fisica/luis-alberto-nunez-de-villavicencio-martinez-es/
+      works: Astrofísica relativista y astropartículas
+    - name: Luis Francisco García Russi
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/luis-francisco-garcia-russi-es
+      works: Materia condensada
+    - name: Manuel Alberto Flórez Torres
+      areas: [atmosfera]
+      url: https://profesores.uis.edu.co/escuela-fisica/manuel-alberto-florez-torres-es/
+      works: Sismología y ciencia de datos
+    - name: Rafael Angel Torres Amaris
+      areas: [cuantica]
+      url: https://profesores.uis.edu.co/escuela-fisica/rafael-angel-torres-amaris-es
+      works: Óptica cuántica y tratamiento de señales
+    - name: Rafael Cabanzo Hernández
+      areas: [cuantica]
+      url: https://profesores.uis.edu.co/escuela-fisica/rafael-cabanzo-hernandez-es/
+      works: Espectroscopía y plasmas inducidos
+    - name: Rogelio Ospina Ospina
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/rogelio-ospina-ospina-es/
+      works: Materiales y catálisis
+    - name: Willian Gutiérrez Niño
+      areas: [materia]
+      url: https://profesores.uis.edu.co/escuela-fisica/willian-gutierrez-nino-es/
+      works: Física computacional de materiales
+    - name: Yeinzon Rodriguez García
+      areas: [particulas, astrofisica]
+      url: https://profesores.uis.edu.co/escuela-fisica/yeinzon-rodriguez-garcia-es
+      works: Física de partículas y cosmología
+    - name: Yezid Torres Moreno
+      areas: [cuantica]
+      url: https://profesores.uis.edu.co/escuela-fisica/yezid-torres-moreno-es/
+      works: Óptica cuántica y fibras ópticas
+    - name: Zandra Yoana Lizarazo Mejía
+      areas: [cuantica]
+      url: https://profesores.uis.edu.co/escuela-fisica/zandra-yoana-lizarazo-mejia-es/
+      works: Tratamiento de señales ópticas
