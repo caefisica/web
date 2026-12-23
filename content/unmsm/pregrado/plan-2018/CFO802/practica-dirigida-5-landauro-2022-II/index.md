@@ -176,7 +176,7 @@ $$
 **(b)** Como $|\cos ka|\le 1$, solo se permiten las energías para las que el
 lado derecho está entre $-1$ y $1$. La figura usa $mU_0a/\hbar^2 = 3$.
 
-{{< img src="kronig-penney.png" alt="Las tres primeras bandas de energía contra k, entre menos pi sobre a y pi sobre a. Dos franjas sombreadas marcan las brechas: una entre la primera y la segunda banda, en los bordes de la zona, y otra entre la segunda y la tercera, en el centro." >}}
+{{< svg src="kronig-penney.typ" alt="Las tres primeras bandas de energía contra k, entre menos pi sobre a y pi sobre a. Dos franjas sombreadas marcan las brechas: una entre la primera y la segunda banda, en los bordes de la zona, y otra entre la segunda y la tercera, en el centro." >}}
 
 En unidades de $\hbar^2/(2ma^2)$, la primera banda va de $3{,}91$ a $\pi^2 =
 9{,}87$, la segunda de $18{,}92$ a $4\pi^2 = 39{,}48$ y la tercera empieza en
@@ -381,7 +381,7 @@ El borde de la primera zona está a $\pi/a$ del centro y su esquina a
 $\sqrt{2}\,\pi/a = 1{,}414\,\pi/a$. El círculo de Fermi sale por los lados y no
 llega a las esquinas.
 
-{{< img src="superficie-de-fermi.png" alt="Primeras tres zonas de Brillouin de la red cuadrada con el círculo de Fermi. El círculo sobresale por los cuatro lados de la primera zona, que es un cuadrado, y deja vacías sus cuatro esquinas." >}}
+{{< svg src="superficie-de-fermi.typ" alt="Primeras tres zonas de Brillouin de la red cuadrada con el círculo de Fermi. El círculo sobresale por los cuatro lados de la primera zona, que es un cuadrado, y deja vacías sus cuatro esquinas." >}}
 
 En la primera zona quedan vacías las cuatro esquinas. Los electrones que faltan
 allí ocupan cuatro casquetes en la segunda zona, uno sobre cada lado del
@@ -437,7 +437,7 @@ $$
 $\pm|\beta_1-\beta_2|$. Entre ellas queda una brecha $2|\beta_1-\beta_2|$. La
 figura usa $\beta_2 = \beta_1/2$.
 
-{{< img src="peierls.png" alt="Dos bandas simétricas contra k entre menos pi sobre 2a y pi sobre 2a. En el centro valen más y menos 1,5 beta 1; en los bordes se acercan hasta más y menos 0,5 beta 1, con una brecha entre ellas." >}}
+{{< svg src="peierls.typ" alt="Dos bandas simétricas contra k entre menos pi sobre 2a y pi sobre 2a. En el centro valen más y menos 1,5 beta 1; en los bordes se acercan hasta más y menos 0,5 beta 1, con una brecha entre ellas." >}}
 
 Con un electrón por átomo hay dos por celda. La banda inferior se llena, la
 superior queda vacía y la cadena es aislante. Si $\beta_1 = \beta_2$ la brecha

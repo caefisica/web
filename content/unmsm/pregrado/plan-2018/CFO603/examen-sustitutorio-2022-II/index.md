@@ -23,7 +23,7 @@ $$
 
 el cual es un potencial escalera 2D.
 
-{{< img src="escalon.png" alt="Plano dividido por una línea horizontal, y = 0. Desde abajo a la izquierda llega el vector k1, que forma el ángulo θ1 con la normal. Desde el punto de llegada salen el vector reflejado k1 prima, hacia abajo a la derecha con ángulo θ1 prima, y el transmitido k2, hacia arriba a la derecha con ángulo θ2." >}}
+{{< svg src="escalon.typ" alt="Plano dividido por una línea horizontal, y = 0. Desde abajo a la izquierda llega el vector k1, que forma el ángulo θ1 con la normal. Desde el punto de llegada salen el vector reflejado k1 prima, hacia abajo a la derecha con ángulo θ1 prima, y el transmitido k2, hacia arriba a la derecha con ángulo θ2." >}}
 
 Un flujo de partículas incide de la forma que se muestra en la figura. Analice
 el problema estableciendo las ecuaciones de Schrödinger en los medios donde las

@@ -114,7 +114,7 @@ donde $k$ es la magnitud de $\vec k=(k_x,k_y)$. Obtenga:
 
 Sugerencia: use la expansión de Sommerfeld.
 
-{{< img src="gas-bidimensional.png" alt="Dos semiconductores unidos por una superficie de área A, donde se encuentra el gas de electrones" >}}
+{{< svg src="gas-bidimensional.typ" alt="Dos semiconductores unidos por una superficie de área A, donde se encuentra el gas de electrones" >}}
 
 {{< details "Solución" >}}
 

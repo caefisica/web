@@ -55,7 +55,7 @@ $$
 D(\varepsilon)=\frac{V}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\varepsilon^{1/2}
 $$
 
-{{< img src="densidad.png" alt="Gráfica de la densidad de estados D en función de la energía. Parte de cero y crece como la raíz cuadrada de la energía." >}}
+{{< svg src="densidad.typ" alt="Gráfica de la densidad de estados D en función de la energía. Parte de cero y crece como la raíz cuadrada de la energía." >}}
 
 **(b) Ocupación media.** Es la distribución de Bose-Einstein:
 
@@ -67,7 +67,7 @@ La ocupación no puede ser negativa, ni siquiera en $\varepsilon=0$. Por eso
 $\mu\lt0$ cuando $T\gt T_0$. La curva tiene una asíntota vertical en
 $\varepsilon=\mu$, a la izquierda del origen.
 
-{{< img src="ocupacion.png" alt="Gráfica de la ocupación media en función de la energía, a temperatura mayor que la de transición. La curva decrece con la energía y tiene una asíntota vertical en el valor negativo del potencial químico. El tramo de energías negativas está punteado." >}}
+{{< svg src="ocupacion.typ" alt="Gráfica de la ocupación media en función de la energía, a temperatura mayor que la de transición. La curva decrece con la energía y tiene una asíntota vertical en el valor negativo del potencial químico. El tramo de energías negativas está punteado." >}}
 
 **(c) Ecuación para el potencial químico.** El número total de partículas es
 fijo:
@@ -264,7 +264,7 @@ $$
 La entropía tiende a cero cuando $T\to0$, como pide la tercera ley, y crece
 siempre con la temperatura.
 
-{{< img src="entropia.png" alt="Gráfica de la entropía por oscilador, dividida entre la constante de Boltzmann, en función de la temperatura. Vale casi cero a temperaturas bajas y luego crece como un logaritmo. Una línea punteada muestra el límite clásico, que se junta con la curva a temperaturas altas." >}}
+{{< svg src="entropia.typ" alt="Gráfica de la entropía por oscilador, dividida entre la constante de Boltzmann, en función de la temperatura. Vale casi cero a temperaturas bajas y luego crece como un logaritmo. Una línea punteada muestra el límite clásico, que se junta con la curva a temperaturas altas." >}}
 
 En el límite clásico $2x/(e^{2x}-1)\to1$ y $1-e^{-2x}\approx2x$:
 

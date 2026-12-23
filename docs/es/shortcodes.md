@@ -162,8 +162,11 @@ archivo y nómbralo desde la otra página:
 `plano` fija la escala, `marco` dibuja los ejes y `traza` dibuja una curva.
 [`flujo.typ`](../../assets/typst/flujo.typ) dibuja diagramas de flujo y
 [`circuitos.typ`](../../assets/typst/circuitos.typ), circuitos eléctricos: cada
-pieza va de un punto a otro con sus cables. La figura importa esos dos archivos
-después de `figura.typ`.
+pieza va de un punto a otro con sus cables.
+[`esfera.typ`](../../assets/typst/esfera.typ) dibuja una esfera vista en
+perspectiva: `esfera` fija la vista, `curva-esfera` traza una curva y puntea la
+parte de atrás, y `boveda`, `celeste` y `astro` arman la esfera celeste de una
+latitud. La figura importa esos tres archivos después de `figura.typ`.
 
 `mise exec -- typst compile --root . --format png ARCHIVO salida.png` dibuja una
 vista previa.

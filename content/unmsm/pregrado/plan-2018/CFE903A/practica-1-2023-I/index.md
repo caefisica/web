@@ -225,7 +225,7 @@ La figura muestra un tren de longitud en reposo $L$ desplazarse con rapidez $V$
 en la dirección positiva del eje X. Dentro del tren, otra persona está de pie
 observando un niño correr hacia ella con rapidez $u$.
 
-{{< img src="tren.png" alt="Tren que avanza hacia la derecha con rapidez V respecto de un observador en tierra; dentro, un niño corre hacia la derecha con rapidez u hacia una persona de pie" >}}
+{{< svg src="tren.typ" alt="Tren que avanza hacia la derecha con rapidez V respecto de un observador en tierra; dentro, un niño corre hacia la derecha con rapidez u hacia una persona de pie" >}}
 
 - a) Si la persona de pie dentro del tren observa que el niño se cansa y se
   detiene luego de un tiempo $\Delta t$, determine cuánto tiempo demora el niño

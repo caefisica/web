@@ -193,7 +193,7 @@ $$
 | $T\to0$      | 0                | 0          | 0   |
 | $T\to\infty$ | $4\varepsilon/3$ | $k_B\ln 3$ | 0   |
 
-{{< img src="tres-niveles.png" alt="Tres gráficas contra k_B T/ε: la energía sube de 0 hacia 4/3, la entropía sube de 0 hacia ln 3 y el calor específico tiene un máximo de 0.495 cerca de 0.58" >}}
+{{< svg src="../examen-final-2022-I/tres-niveles.typ" alt="Tres gráficas contra k_B T/ε: la energía sube de 0 hacia 4/3, la entropía sube de 0 hacia ln 3 y el calor específico tiene un máximo de 0.495 cerca de 0.58" >}}
 
 Son los mismos resultados que da la colectividad canónica en el
 [examen final 2022-I](../examen-final-2022-i/#problema-3).

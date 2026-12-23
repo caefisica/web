@@ -97,7 +97,7 @@ $$
 | 10          | 26,3          |
 | 11          | 22,5          |
 
-{{< img src="presion.png" alt="Curva de la presión en kilopascales contra la altura en kilómetros, de 0 a 11 km. Baja desde 101 kPa en el suelo hasta unos 22,5 kPa a 11 km y pasa por la mitad del valor inicial cerca de 5,5 km." >}}
+{{< svg src="presion.typ" alt="Curva de la presión en kilopascales contra la altura en kilómetros, de 0 a 11 km. Baja desde 101 kPa en el suelo hasta unos 22,5 kPa a 11 km y pasa por la mitad del valor inicial cerca de 5,5 km." >}}
 
 El modelo de la troposfera vale hasta unos 11 km de altura.
 

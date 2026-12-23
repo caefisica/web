@@ -12,7 +12,7 @@ math: true
 
 Explique acertadamente el siguiente gráfico.
 
-{{< img src="energia-de-enlace.png" alt="Curva de la energía de enlace por nucleón, en MeV, en función del número másico A. Sube con rapidez para los núcleos ligeros, con un pico en el helio 4, llega a su máximo de 8,8 MeV en el hierro 56 y baja despacio hasta el uranio 235. A la izquierda se marca el rendimiento de la fusión y a la derecha el de la fisión, desde la masa 119." >}}
+{{< svg src="energia-de-enlace.typ" alt="Curva de la energía de enlace por nucleón, en MeV, en función del número másico A. Sube con rapidez para los núcleos ligeros, con un pico en el helio 4, llega a su máximo de 8,8 MeV en el hierro 56 y baja despacio hasta el uranio 235. A la izquierda se marca el rendimiento de la fusión y a la derecha el de la fisión, desde la masa 119." >}}
 
 {{< details "Solución" >}}
 

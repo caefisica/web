@@ -101,7 +101,7 @@ que es la expresión pedida.
 
 **(c)** Con $b = 2{,}5a$ el solapamiento es $s = 3{,}5\,e^{-2{,}5} = 0{,}287$.
 
-{{< img src="enlace.png" alt="Dos gráficas contra x sobre a, con los iones en menos 1,25 y 1,25. Arriba, las densidades de los estados simétrico y antisimétrico; la antisimétrica es cero en el centro. Abajo, la diferencia: la simétrica es positiva entre los iones y negativa cerca de ellos y fuera; la antisimétrica es lo contrario." >}}
+{{< svg src="enlace.typ" alt="Dos gráficas contra x sobre a, con los iones en menos 1,25 y 1,25. Arriba, las densidades de los estados simétrico y antisimétrico; la antisimétrica es cero en el centro. Abajo, la diferencia: la simétrica es positiva entre los iones y negativa cerca de ellos y fuera; la antisimétrica es lo contrario." >}}
 
 - **Estado simétrico.** Entre los iones $\delta n^{(+)}\gt0$: en el centro vale
   $0{,}045/a$. La carga negativa se acumula ahí y atrae a los dos iones. El
@@ -140,7 +140,7 @@ distancia del centro a un vértice es $R+r$.
 Determine la constante de Madelung de una cadena infinita de iones cargados como
 en la siguiente figura.
 
-{{< img src="cadena.png" alt="Cadena de once iones en línea, alternados: grandes negativos y pequeños positivos. La distancia a va de un ion pequeño al siguiente ion pequeño." >}}
+{{< svg src="cadena.typ" alt="Cadena de once iones en línea, alternados: grandes negativos y pequeños positivos. La distancia a va de un ion pequeño al siguiente ion pequeño." >}}
 
 El NaCl tiene una constante de red de $a = 5{,}64$ Å. Si fuera posible la
 existencia de una cadena unidimensional de NaCl con la misma constante de red,
@@ -186,7 +186,7 @@ completamente los iones que se encuentran en la línea límite del cuadrado. ¿S
 puede reconocer una apreciable convergencia de la secuencia $\alpha_n$ cuando se
 incrementa $n$?
 
-{{< img src="red-madelung.png" alt="Red cuadrada de cinco por cinco iones alternados, grandes negativos y pequeños positivos. El ion i es el negativo del centro." >}}
+{{< svg src="red-madelung.typ" alt="Red cuadrada de cinco por cinco iones alternados, grandes negativos y pequeños positivos. El ion i es el negativo del centro." >}}
 
 {{< details "Solución" >}}
 
@@ -472,7 +472,7 @@ donde $g$ y $\rho$ son constantes positivas y $R$ es la distancia entre los dos
 
 **(a)** Las escalas de energía de los dos rangos son muy distintas.
 
-{{< img src="potencial.png" alt="Dos gráficas de U sobre g contra R sobre rho. En el rango corto hay un pozo profundo, de unos menos 1,2 millones, cerca de 0,087. En el rango largo hay una barrera baja, de altura 1,73, cerca de 1,03, y luego la curva baja hacia cero." >}}
+{{< svg src="potencial.typ" alt="Dos gráficas de U sobre g contra R sobre rho. En el rango corto hay un pozo profundo, de unos menos 1,2 millones, cerca de 0,087. En el rango largo hay una barrera baja, de altura 1,73, cerca de 1,03, y luego la curva baja hacia cero." >}}
 
 En el primer rango hay un mínimo profundo: es la longitud de enlace. En el
 segundo hay un máximo bajo, una barrera que los átomos deben pasar para

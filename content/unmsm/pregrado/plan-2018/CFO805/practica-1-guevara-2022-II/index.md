@@ -14,8 +14,8 @@ Esfera celeste.
 
 En las figuras de las soluciones, Z es el cenit, Nd el nadir, PNC y PSC los
 polos celestes norte y sur, y N, E, S, O los puntos cardinales. El horizonte va
-en verde, el ecuador celeste en azul y el eje del mundo en rojo. La línea
-punteada queda detrás de la esfera.
+en azul; el ecuador celeste y el eje del mundo, en naranja. La línea punteada
+queda detrás de la esfera.
 
 ## Problema 1
 
@@ -66,7 +66,7 @@ $S'$.
 
 **c)** Repita el cálculo para $S'$ si ahora $\varphi = 70^\circ $. Comente.
 
-{{< img src="esfera-arcos.png" alt="Esfera de centro O y eje PP'. Dos meridianos separados un ángulo θ cortan el arco S en el ecuador y el arco S' en un paralelo. El ángulo φ se mide en el centro, desde el eje hasta el paralelo" >}}
+{{< svg src="esfera-arcos.typ" alt="Esfera de centro O y eje PP'. Dos meridianos separados un ángulo θ cortan el arco S en el ecuador y el arco S' en un paralelo. El ángulo φ se mide en el centro, desde el eje hasta el paralelo" >}}
 
 {{< details "Solución" >}}
 
@@ -123,7 +123,7 @@ latitud es sur, el polo elevado es el sur (PSC), a $34^\circ 54'$ sobre el punto
 cardinal sur. El polo norte (PNC) queda a la misma profundidad bajo el punto
 norte.
 
-{{< img src="esfera-sur.png" alt="Esfera celeste para la latitud −34°54'. El polo sur celeste está sobre el horizonte, del lado sur, y el ecuador celeste se inclina hacia el norte" >}}
+{{< svg src="esfera-sur.typ" alt="Esfera celeste para la latitud −34°54'. El polo sur celeste está sobre el horizonte, del lado sur, y el ecuador celeste se inclina hacia el norte" >}}
 
 - El **horizonte** es el círculo máximo perpendicular a la vertical, que une el
   cenit con el nadir.
@@ -148,7 +148,7 @@ Ahora la latitud es norte. El polo elevado es el norte (PNC), a $19^\circ 49'$
 sobre el punto cardinal norte. El ecuador celeste cruza el meridiano hacia el
 sur, a $90^\circ - 19^\circ 49' = 70^\circ 11'$ de altura.
 
-{{< img src="esfera-mauna-kea.png" alt="Esfera celeste para la latitud 19°49'. El polo norte celeste está poco elevado sobre el punto norte y el ecuador celeste se inclina hacia el sur" >}}
+{{< svg src="esfera-mauna-kea.typ" alt="Esfera celeste para la latitud 19°49'. El polo norte celeste está poco elevado sobre el punto norte y el ecuador celeste se inclina hacia el sur" >}}
 
 {{< /details >}}
 
@@ -180,11 +180,11 @@ meridiano. En la superior (CS) la altura es máxima. En la inferior (CI) es
 mínima. La figura muestra un astro circumpolar, de declinación $\delta =
 -70^\circ $, que tiene las dos sobre el horizonte.
 
-{{< img src="culminaciones.png" alt="Esfera celeste para la latitud −34°54' con el paralelo de un astro circumpolar alrededor del polo sur celeste y sus culminaciones superior e inferior sobre el meridiano" >}}
+{{< svg src="culminaciones.typ" alt="Esfera celeste para la latitud −34°54' con el paralelo de un astro circumpolar alrededor del polo sur celeste y sus culminaciones superior e inferior sobre el meridiano" >}}
 
 **c)** Las tres configuraciones dependen de la latitud:
 
-{{< img src="esferas-recta-oblicua-paralela.png" alt="Tres esferas celestes. En la recta los paralelos son perpendiculares al horizonte, en la oblicua están inclinados y en la paralela son paralelos al horizonte" >}}
+{{< svg src="esferas-recta-oblicua-paralela.typ" alt="Tres esferas celestes. En la recta los paralelos son perpendiculares al horizonte, en la oblicua están inclinados y en la paralela son paralelos al horizonte" >}}
 
 - **Recta** ($\varphi = 0^\circ $, ecuador terrestre): los polos están en el
   horizonte y los astros se mueven en planos perpendiculares a él. Todos salen y

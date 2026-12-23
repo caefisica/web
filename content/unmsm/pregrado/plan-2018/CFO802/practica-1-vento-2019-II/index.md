@@ -168,7 +168,7 @@ La rama $\omega_-$ es la acústica y la rama $\omega_+$ es la óptica. En $k =
 \pi/a$ sus frecuencias son $\sqrt{2K/m_1}$ y $\sqrt{2K/m_2}$, y entre ellas hay
 una brecha.
 
-{{< img src="dispersion.png" alt="Dos gráficas de la frecuencia contra k entre menos pi sobre a y pi sobre a. Con masas distintas hay una brecha en los bordes entre la rama acústica y la óptica; con masas iguales las ramas se tocan en los bordes." >}}
+{{< svg src="dispersion.typ" alt="Dos gráficas de la frecuencia contra k entre menos pi sobre a y pi sobre a. Con masas distintas hay una brecha en los bordes entre la rama acústica y la óptica; con masas iguales las ramas se tocan en los bordes." >}}
 
 **Caso $m_1\gg m_2$.** Desarrollamos la raíz en potencias de $m_2/m_1$:
 

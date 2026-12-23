@@ -17,7 +17,7 @@ incide sobre una cadena de núcleos atómicos arreglados regularmente, como
 muestra la figura. El diámetro de un núcleo es $d\ll\ell$ y el detector de
 neutrones está situado como muestra la figura.
 
-{{< img src="neutrones.png" alt="Un haz horizontal de neutrones llega a una columna vertical de cinco núcleos separados una distancia l. El detector está en una dirección que forma un ángulo theta con la del haz" >}}
+{{< svg src="neutrones.typ" alt="Un haz horizontal de neutrones llega a una columna vertical de cinco núcleos separados una distancia l. El detector está en una dirección que forma un ángulo theta con la del haz" >}}
 
 - (a) El número de cuentas por segundo, como función de $E$, presenta una
   resonancia (conteo máximo) en $E=E_1$. Sabiendo que no hay otras resonancias

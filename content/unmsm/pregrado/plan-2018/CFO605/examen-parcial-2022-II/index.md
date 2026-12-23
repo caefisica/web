@@ -139,7 +139,7 @@ dos vectores son opuestos porque la carga del electrón es negativa.
 **2.** El electrón y el núcleo giran con la misma velocidad angular $\omega$
 alrededor del centro de masa:
 
-{{< img src="centro-de-masa.png" alt="Electrón y núcleo en órbitas circulares alrededor del centro de masa, en lados opuestos y con velocidades opuestas" >}}
+{{< svg src="centro-de-masa.typ" alt="Electrón y núcleo en órbitas circulares alrededor del centro de masa, en lados opuestos y con velocidades opuestas" >}}
 
 Con $r$ la distancia entre los dos,
 

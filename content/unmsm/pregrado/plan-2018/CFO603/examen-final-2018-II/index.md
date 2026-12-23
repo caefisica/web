@@ -172,7 +172,7 @@ $$
 
 La figura muestra el caso $z_0=4$.
 
-{{< img src="pozo.png" alt="Curvas z tan z, menos z cot z y raíz de z0 al cuadrado menos z al cuadrado, con z0 igual a 4. La última corta a las otras en tres puntos, que son los estados ligados" >}}
+{{< svg src="pozo.typ" alt="Curvas z tan z, menos z cot z y raíz de z0 al cuadrado menos z al cuadrado, con z0 igual a 4. La última corta a las otras en tres puntos, que son los estados ligados" >}}
 
 Los cortes son los estados ligados, primero uno par, luego uno impar, y así
 sucesivamente. Las raíces se separan en intervalos de ancho $\pi/2$, así que

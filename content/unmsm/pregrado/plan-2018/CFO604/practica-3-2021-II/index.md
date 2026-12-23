@@ -370,7 +370,7 @@ c(T) = \frac{du}{dT} = \frac{1}{kT^2}\left[\varepsilon^2\,
 \frac{e^{-\varepsilon/kT} + 9e^{-3\varepsilon/kT}}{z} - u^2\right].
 $$
 
-{{< img src="tres-niveles.png" alt="Gráficas de la energía interna, la entropía y el calor específico por partícula en función de la temperatura. La energía tiende a 4/3 de épsilon, la entropía al logaritmo de 3 y el calor específico tiene un máximo y luego decrece." >}}
+{{< svg src="tres-niveles.typ" alt="Gráficas de la energía interna, la entropía y el calor específico por partícula en función de la temperatura. La energía tiende a 4/3 de épsilon, la entropía al logaritmo de 3 y el calor específico tiene un máximo y luego decrece." >}}
 
 El calor específico tiende a cero en los dos extremos. A baja temperatura
 decrece como $k(\varepsilon/kT)^2 e^{-\varepsilon/kT}$. A alta temperatura

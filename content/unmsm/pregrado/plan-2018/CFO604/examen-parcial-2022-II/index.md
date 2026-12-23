@@ -103,7 +103,7 @@ $$
 Q=W=\int_{V_1}^{V_2}P\,dV=nRT\ln\frac{V_2}{V_1}
 $$
 
-{{< img src="isotermica.png" alt="Expansión isotérmica en el plano P-V. La curva es una hipérbola que baja de V1 a V2. El área bajo la curva es el trabajo." >}}
+{{< svg src="isotermica.typ" alt="Expansión isotérmica en el plano P-V. La curva es una hipérbola que baja de V1 a V2. El área bajo la curva es el trabajo." >}}
 
 **(b) Proceso isobárico.** Con $P$ constante, el volumen es proporcional a la
 temperatura:
@@ -120,7 +120,7 @@ $$
 
 De la última línea sale la relación de Mayer, $C_P-C_V=R$.
 
-{{< img src="isobarica.png" alt="Expansión isobárica en el plano P-V. La recta es horizontal, de V1 a V2. El área bajo la recta es el trabajo." >}}
+{{< svg src="isobarica.typ" alt="Expansión isobárica en el plano P-V. La recta es horizontal, de V1 a V2. El área bajo la recta es el trabajo." >}}
 
 {{< /details >}}
 

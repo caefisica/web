@@ -40,7 +40,7 @@ $$
 Es positivo y menor que $12^{\text{h}}$, así que la estrella está al oeste del
 meridiano.
 
-{{< img src="sirio.png" alt="Esfera celeste para la latitud −34°54' con Sirio hacia el oeste, su vertical desde el cenit y su círculo horario desde el polo sur celeste" >}}
+{{< svg src="sirio.typ" alt="Esfera celeste para la latitud −34°54' con Sirio hacia el oeste, su vertical desde el cenit y su círculo horario desde el polo sur celeste" >}}
 
 El triángulo de posición tiene vértices en el cenit, el PSC y Sirio. Sus
 elementos son:
@@ -90,7 +90,7 @@ gráficamente.
 
 {{< details "Solución" >}}
 
-{{< img src="astro.png" alt="Esfera celeste para la latitud 25° con el astro hacia el suroeste, su vertical desde el cenit y su círculo horario desde el polo norte celeste" >}}
+{{< svg src="astro.typ" alt="Esfera celeste para la latitud 25° con el astro hacia el suroeste, su vertical desde el cenit y su círculo horario desde el polo norte celeste" >}}
 
 La declinación sale del teorema del coseno:
 
@@ -137,7 +137,7 @@ de cada mes. Comentar el gráfico obtenido.
 La figura usa valores calculados para el mediodía de TU de los días 1 y 15 de
 cada mes de 2022.
 
-{{< img src="analema.png" alt="Curva en forma de ocho de la declinación del Sol contra la ecuación del tiempo, con los días 1 de cada mes señalados. El lazo de abajo, entre septiembre y abril, es más grande que el de arriba" >}}
+{{< svg src="analema.typ" alt="Curva en forma de ocho de la declinación del Sol contra la ecuación del tiempo, con los días 1 de cada mes señalados. El lazo de abajo, entre septiembre y abril, es más grande que el de arriba" >}}
 
 La curva se llama **analema**. Es la figura que dibuja el Sol en el cielo si se
 registra su posición todos los días a la misma hora de tiempo medio.

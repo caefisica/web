@@ -27,7 +27,7 @@ trabajo producido por el sistema y el calor entregado al mismo.
 
 {{< details "Solución" >}}
 
-{{< img src="ciclo.png" alt="Ciclo en el plano p V: expansión adiabática de (V1, p1) a (V2, p2), compresión isobárica hasta (V1, p2) y calentamiento a volumen constante hasta el estado inicial" >}}
+{{< svg src="ciclo.typ" alt="Ciclo en el plano p V: expansión adiabática de (V1, p1) a (V2, p2), compresión isobárica hasta (V1, p2) y calentamiento a volumen constante hasta el estado inicial" >}}
 
 El gas absorbe calor en el proceso a volumen constante y lo cede en el
 isobárico. En el adiabático no hay calor:
@@ -114,7 +114,7 @@ El ciclo de Otto consta de un proceso $1\to2$ de compresión y $3\to4$ de
 expansión adiabática, y dos procesos $2\to3$ y $4\to1$ isócoros. Considere que
 el sistema es un gas ideal con $\gamma=c_p/c_v$.
 
-{{< img src="otto.png" alt="Ciclo de Otto en el plano P V: compresión adiabática de 1 a 2, calentamiento a volumen constante de 2 a 3, expansión adiabática de 3 a 4 y enfriamiento a volumen constante de 4 a 1" >}}
+{{< svg src="otto.typ" alt="Ciclo de Otto en el plano P V: compresión adiabática de 1 a 2, calentamiento a volumen constante de 2 a 3, expansión adiabática de 3 a 4 y enfriamiento a volumen constante de 4 a 1" >}}
 
 - (a) Determine la eficiencia de este ciclo para $\gamma=1{,}4$ y razón de
   compresión $r=V_i/V_f=10$.

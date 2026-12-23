@@ -18,9 +18,10 @@ En las soluciones, el acimut $A$ se mide desde el norte hacia el este y el
 miden el acimut desde el sur hacia el oeste. Para pasar de una convención a la
 otra se suman o se restan $180^\circ $.
 
-En las figuras, el horizonte va en verde, el ecuador celeste en azul, el eje del
-mundo en rojo y el astro en naranja. El arco morado es su vertical y el arco
-rojo, su círculo horario. La línea punteada queda detrás de la esfera.
+En las figuras, el horizonte va en azul; el ecuador celeste y el eje del mundo,
+en naranja. El punto grande es el astro. El arco azul grueso es su vertical y el
+arco naranja grueso, su círculo horario. La línea punteada queda detrás de la
+esfera.
 
 ## Problema 1
 
@@ -97,7 +98,7 @@ Primero se ubica el polo elevado, a una altura $|\varphi|$ sobre el punto norte
 avanza $A$ sobre el horizonte, desde el norte hacia el este, y se sube $h$ por
 el vertical.
 
-{{< img src="astros-horizontales.png" alt="Cuatro esferas celestes con la posición de cada astro, su vertical y su círculo horario" >}}
+{{< svg src="astros-horizontales.typ" alt="Cuatro esferas celestes con la posición de cada astro, su vertical y su círculo horario" >}}
 
 - a) $h = 90^\circ - 100^\circ = -10^\circ $: el astro está bajo el horizonte,
   entre el sur y el este.
@@ -154,7 +155,7 @@ Se ubica el polo elevado y se traza el ecuador. Desde el meridiano superior se
 avanza $H$ hacia el oeste ($1^{\text{h}} = 15^\circ $) y se recorre $\delta$ por
 el círculo horario.
 
-{{< img src="astros-ecuatoriales.png" alt="Cuatro esferas celestes con la posición de cada astro, su vertical y su círculo horario" >}}
+{{< svg src="astros-ecuatoriales.typ" alt="Cuatro esferas celestes con la posición de cada astro, su vertical y su círculo horario" >}}
 
 Las [fórmulas del problema 10](#problema-10) dan la altura y el acimut de cada
 uno:
@@ -273,7 +274,7 @@ vértices opuestos a cada lado. La figura muestra el triángulo que más se usa 
 astronomía, el de posición, con vértices en el polo elevado, el cenit y el
 astro.
 
-{{< img src="triangulo-de-posicion.png" alt="Triángulo esférico con vértices en el cenit, el polo elevado y el astro. Los lados son 90° menos el valor absoluto de φ, p y z, y los ángulos son α_Z, H' y q" >}}
+{{< svg src="triangulo-de-posicion.typ" alt="Triángulo esférico con vértices en el cenit, el polo elevado y el astro. Los lados son 90° menos el valor absoluto de φ, p y z, y los ángulos son α_Z, H' y q" >}}
 
 Teorema del seno:
 
@@ -315,11 +316,11 @@ horario ($H$) y declinación ($\delta$).
 
 **a)** La figura usa $\varphi = -35^\circ $, $A = 75^\circ $ y $h = 35^\circ $.
 
-{{< img src="astro-hemisferio-sur.png" alt="Esfera celeste de un observador del hemisferio sur con un astro al este, su vertical desde el cenit y su círculo horario desde el polo sur celeste" >}}
+{{< svg src="astro-hemisferio-sur.typ" alt="Esfera celeste de un observador del hemisferio sur con un astro al este, su vertical desde el cenit y su círculo horario desde el polo sur celeste" >}}
 
-El acimut es el arco de horizonte desde N hasta el pie del vertical (morado) y
-la altura, el arco de vertical desde el horizonte hasta el astro. La declinación
-es el arco de círculo horario (rojo) entre el ecuador y el astro. El ángulo
+El acimut es el arco de horizonte desde N hasta el pie del vertical (azul) y la
+altura, el arco de vertical desde el horizonte hasta el astro. La declinación es
+el arco de círculo horario (naranja) entre el ecuador y el astro. El ángulo
 horario es el arco de ecuador desde el meridiano superior, hacia el oeste, hasta
 ese círculo.
 
@@ -389,7 +390,7 @@ posición definido entre el astro, el cenit y el polo celeste elevado.
 
 **a)** Las tres esferas son:
 
-{{< img src="estrellas-horizontales.png" alt="Tres esferas celestes con las estrellas 1, 2 y 3 y sus triángulos de posición" >}}
+{{< svg src="estrellas-horizontales.typ" alt="Tres esferas celestes con las estrellas 1, 2 y 3 y sus triángulos de posición" >}}
 
 **b)** Se usan las [fórmulas del problema 10](#problema-10). Para la estrella 1:
 
@@ -446,7 +447,7 @@ locales originales, de modo de verificar el resultado obtenido.
 
 **a)** Las tres esferas son:
 
-{{< img src="estrellas-ecuatoriales.png" alt="Tres esferas celestes con las estrellas 1, 2 y 3 y sus triángulos de posición" >}}
+{{< svg src="estrellas-ecuatoriales.typ" alt="Tres esferas celestes con las estrellas 1, 2 y 3 y sus triángulos de posición" >}}
 
 **b)** La distancia polar se toma desde el polo norte, como en el
 [problema 8](#problema-8). Para la estrella 3, $\delta = 90^\circ - 145^\circ =

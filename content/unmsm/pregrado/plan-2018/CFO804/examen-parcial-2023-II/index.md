@@ -51,7 +51,7 @@ una función de $x$ y $t$.
 
 (b) ¿Cuál es la máxima deformación de esta onda?
 
-{{< img src="onda.png" alt="Onda armónica del desplazamiento u contra x en t igual a 0. Vale cero en el origen y crece hacia la derecha. La amplitud es 0,04 m, la distancia entre dos crestas es 8 km y la onda viaja hacia la derecha a 5 km/s." >}}
+{{< svg src="../examen-parcial-2022-II/onda.typ" alt="Onda armónica del desplazamiento u contra x en t igual a 0. Vale cero en el origen y crece hacia la derecha. La amplitud es 0,04 m, la distancia entre dos crestas es 8 km y la onda viaja hacia la derecha a 5 km/s." >}}
 
 {{< details "Solución" >}}
 

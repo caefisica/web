@@ -78,7 +78,7 @@ punto):
 
 {{< details "Solución" >}}
 
-{{< img src="lineas-de-mundo.png" alt="Diagrama de Minkowski con cuatro líneas de mundo desde el origen: vertical para la partícula en reposo, a 45 grados para la partícula sin masa, entre ambas para la partícula masiva y por debajo de 45 grados para el taquión" >}}
+{{< svg src="lineas-de-mundo.typ" alt="Diagrama de Minkowski con cuatro líneas de mundo desde el origen: vertical para la partícula en reposo, a 45 grados para la partícula sin masa, entre ambas para la partícula masiva y por debajo de 45 grados para el taquión" >}}
 
 - a) En reposo, $x$ no cambia: la línea es vertical.
 - b) Sin masa, $v = c$: la línea forma 45° con los ejes.
@@ -97,7 +97,7 @@ pasado y del futuro causalmente conectados al evento P. (0,5 puntos)
 
 {{< details "Solución" >}}
 
-{{< img src="cono-de-luz.png" alt="Cono de luz del evento P: el futuro causal es la región superior entre las rectas a 45 grados, el pasado causal la inferior, y a los lados quedan los eventos sin conexión causal" >}}
+{{< svg src="cono-de-luz.typ" alt="Cono de luz del evento P: el futuro causal es la región superior entre las rectas a 45 grados, el pasado causal la inferior, y a los lados quedan los eventos sin conexión causal" >}}
 
 Con $s^2 = c^2t^2 - x^2 - y^2 - z^2$:
 
@@ -150,7 +150,7 @@ En el espacio-tiempo de Minkowski, grafique las trayectorias de
 
 {{< details "Solución" >}}
 
-{{< img src="trayectorias.png" alt="A la izquierda, línea de mundo recta de una partícula con velocidad constante; a la derecha, hipérbola de una partícula con aceleración propia constante, que tiende a la recta ct = x" >}}
+{{< svg src="trayectorias.typ" alt="A la izquierda, línea de mundo recta de una partícula con velocidad constante; a la derecha, hipérbola de una partícula con aceleración propia constante, que tiende a la recta ct = x" >}}
 
 **a)** Con velocidad constante la línea de mundo es una recta, $x = x_0 + vt$,
 inclinada menos de 45° respecto del eje $ct$.
@@ -203,7 +203,7 @@ espacio sea de Hausdorff y tenga una base numerable de abiertos.
 La variedad es **diferenciable** si, donde dos cartas se superponen, el cambio
 de coordenadas $\varphi_2 \circ \varphi_1^{-1}$ es una función diferenciable.
 
-{{< img src="variedad.png" alt="Variedad M con dos vecindades U1 y U2 que se superponen; cada una se proyecta mediante una carta sobre un abierto del plano, y una función de transición relaciona las dos cartas" >}}
+{{< svg src="variedad.typ" alt="Variedad M con dos vecindades U1 y U2 que se superponen; cada una se proyecta mediante una carta sobre un abierto del plano, y una función de transición relaciona las dos cartas" >}}
 
 La esfera es un ejemplo: cada región pequeña se puede representar en un mapa
 plano, pero ningún mapa plano la cubre toda sin cortes. En relatividad general
@@ -250,7 +250,7 @@ $$
 
 En cada paso infinitesimal el vector se mantiene paralelo a sí mismo.
 
-{{< img src="transporte-paralelo.png" alt="Transporte paralelo de un vector: en un triángulo plano el vector regresa con la misma dirección; en un triángulo sobre la esfera, formado por el ecuador y dos meridianos, regresa girado 90 grados" >}}
+{{< svg src="transporte-paralelo.typ" alt="Transporte paralelo de un vector: en un triángulo plano el vector regresa con la misma dirección; en un triángulo sobre la esfera, formado por el ecuador y dos meridianos, regresa girado 90 grados" >}}
 
 - **En el plano**, el vector vuelve al punto de partida con la misma dirección.
 - **En la esfera**, vuelve girado. En un triángulo con tres ángulos rectos,

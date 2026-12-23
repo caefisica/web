@@ -26,7 +26,7 @@ $$
 
 donde $V_0$ es constante, $\omega$ es la frecuencia y $t$ el tiempo.
 
-{{< img src="capacitor.png" alt="Capacitor de placas circulares de radio R separadas una distancia d, conectado por el centro de sus placas a una fuente V de t. El eje z es perpendicular a las placas." >}}
+{{< svg src="capacitor.typ" alt="Capacitor de placas circulares de radio R separadas una distancia d, conectado por el centro de sus placas a una fuente V de t. El eje z es perpendicular a las placas." >}}
 
 Los campos eléctrico y magnético generados entre las placas del capacitor pueden
 ser escritos en coordenadas cilíndricas $(\rho,\varphi,z)$ como series en la
@@ -247,9 +247,9 @@ una región en que existe un campo magnético uniforme, que empieza en $x = 0$.
    descargado (figura b), encuentre la velocidad del carrito como función del
    tiempo y la carga del condensador en el tiempo.
 
-{{< img src="carrito-r.png" alt="Figura a: carrito con un circuito de altura a y resistencia R que entra a una región con campo magnético uniforme B0 en la dirección z." >}}
+{{< svg src="../examen-final-2022-I/carrito-r.typ" alt="Figura a: carrito con un circuito de altura a y resistencia R que entra a una región con campo magnético uniforme B0 en la dirección z." >}}
 
-{{< img src="carrito-rc.png" alt="Figura b: el mismo carrito con una resistencia R en el lado superior y un condensador C en el lado izquierdo." >}}
+{{< svg src="../examen-final-2022-I/carrito-rc.typ" alt="Figura b: el mismo carrito con una resistencia R en el lado superior y un condensador C en el lado izquierdo." >}}
 
 En ninguno de los dos casos considere el campo magnético producido por la
 corriente en el circuito, por ser mucho menor al campo externo constante.
@@ -267,7 +267,7 @@ Por el cilindro interno circula una corriente total $I$ distribuida
 uniformemente por todo el volumen, en tanto que por la cubierta externa circula
 una corriente $-I$. El dieléctrico entre los metales es ideal.
 
-{{< img src="coaxial.png" alt="Cable coaxial de longitud h: el núcleo lleva una densidad de corriente J y la cubierta una corriente superficial K en sentido opuesto." >}}
+{{< svg src="../examen-final-2022-I/coaxial.typ" alt="Cable coaxial de longitud h: el núcleo lleva una densidad de corriente J y la cubierta una corriente superficial K en sentido opuesto." >}}
 
 1. Determine la energía magnética almacenada por unidad de longitud.
 2. Determine el coeficiente de autoinducción por unidad de longitud del cable

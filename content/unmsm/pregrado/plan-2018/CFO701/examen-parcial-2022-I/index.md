@@ -19,7 +19,7 @@ de radio $R$, que se encuentra en el plano $xy$ con centro de curvatura en el
 origen, como se muestra en la figura. Encuentre el campo magnético $\vec{B}$ en
 cualquier punto del eje $z$.
 
-{{< img src="arco.png" alt="Arco de circunferencia centrado en el origen, simétrico respecto al eje x, que abarca un ángulo alfa a cada lado. La corriente I lo recorre en sentido antihorario." >}}
+{{< svg src="arco.typ" alt="Arco de circunferencia centrado en el origen, simétrico respecto al eje x, que abarca un ángulo alfa a cada lado. La corriente I lo recorre en sentido antihorario." >}}
 
 {{< details "Solución" >}}
 
@@ -65,7 +65,7 @@ Considere una cinta de ancho $2a$ por la cual circula una corriente $I$
 homogéneamente distribuida. A una distancia $a$ de ella se encuentra un cable
 por el cual circula una corriente $I'$, como se muestra en la figura.
 
-{{< img src="cinta.png" alt="Cinta de ancho 2a en el plano xy, centrada en el eje y, con corriente I en la dirección y. Un cable paralelo con corriente I prima está a una distancia a del borde de la cinta." >}}
+{{< svg src="cinta.typ" alt="Cinta de ancho 2a en el plano xy, centrada en el eje y, con corriente I en la dirección y. Un cable paralelo con corriente I prima está a una distancia a del borde de la cinta." >}}
 
 1. Encuentre el campo magnético en todo el plano $x > a$.
 2. Determine la fuerza por unidad de longitud sobre la cinta debido al cable.
@@ -117,7 +117,7 @@ $$
 donde $J_0$ es una constante y $r$ es la distancia al eje del cilindro.
 Determine:
 
-{{< img src="tuberia.png" alt="Tubería cilíndrica de radio a con densidad de corriente J paralela a su eje." >}}
+{{< svg src="tuberia.typ" alt="Tubería cilíndrica de radio a con densidad de corriente J paralela a su eje." >}}
 
 1. El vector densidad de corriente y la intensidad de corriente eléctrica dentro
    de la tubería.
@@ -169,7 +169,7 @@ $$
 \vec{A} = -\frac{\mu_0 J_0}{4}(x^2+y^2)\,\hat{z}.
 $$
 
-{{< img src="potencial.png" alt="Figura del enunciado que representa el potencial vectorial." >}}
+{{< svg src="potencial.typ" alt="Figura del enunciado que representa el potencial vectorial." >}}
 
 1. Aplique la ecuación vectorial de Poisson ($\nabla^2\vec{A} = -\mu_0\vec{J}$)
    para confirmar el enunciado anterior.
@@ -223,7 +223,7 @@ $$
 \end{cases}
 $$
 
-{{< img src="solenoide.png" alt="Vista frontal y corte transversal de un solenoide de radio a. La mitad superior del corte tiene permeabilidad mu 1 y la mitad inferior mu 2." >}}
+{{< svg src="solenoide.typ" alt="Vista frontal y corte transversal de un solenoide de radio a. La mitad superior del corte tiene permeabilidad mu 1 y la mitad inferior mu 2." >}}
 
 Encuentre:
 
