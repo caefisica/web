@@ -123,6 +123,12 @@ El grosor que deja pasar la mitad es la **capa hemirreductora**, $x_{1/2} =
 | Efecto Compton       | El fotón choca con un electrón y sigue con menos energía              | Cerca de 1 MeV              |
 | Creación de pares    | El fotón se convierte en un electrón y un positrón cerca de un núcleo | Muy por encima de 1.022 MeV |
 
+El par necesita un núcleo cerca que se lleve parte del momento. En el vacío, un
+electrón y un positrón siempre tienen más energía que un fotón con el mismo
+momento total, así que no se pueden conservar las dos cosas. Hay una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/NuclearPhysics/PairProduction.lean),
+revisada por computadora.
+
 En los tres, el fotón libera electrones, y son ellos los que ionizan el
 material. Por eso se dice que los fotones son **indirectamente ionizantes**. El
 choque de Compton cambia la longitud de onda en

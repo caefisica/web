@@ -119,7 +119,10 @@ $$
 La razón es que los electrones del vidrio oscilan y emiten la luz reflejada,
 pero no emiten a lo largo de la dirección en que oscilan. Con el ángulo de
 Brewster, la componente que está en el plano de incidencia los hace oscilar
-justo en la dirección del rayo reflejado.
+justo en la dirección del rayo reflejado. Que solo pasa con ese ángulo sale de
+la ecuación de Fresnel y tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Optics/BrewsterAngle.lean),
+revisada por computadora.
 
 {{< svg src="brewster.typ" alt="Un rayo de luz natural incide sobre un vidrio con el ángulo de Brewster. El rayo reflejado y el refractado forman un ángulo recto. En el reflejado solo quedan puntos, que marcan el campo perpendicular al dibujo." caption="Reflexión con el ángulo de Brewster. Los puntos son el campo perpendicular al dibujo y las flechas, el campo en el plano. El rayo reflejado solo tiene puntos." >}}
 
