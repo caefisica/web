@@ -110,6 +110,14 @@ weight = 27
 description = "Escuelas y estancias a las que fueron físicos del Perú"
 
 [[main]]
+name = "Posgrado en el extranjero"
+pageRef = "/posgrado-extranjero"
+parent = "comunidad"
+weight = 28
+[main.params]
+description = "Qué se investiga fuera y cómo postular"
+
+[[main]]
 name = "Grupos de investigación"
 pageRef = "/grupos"
 parent = "comunidad"

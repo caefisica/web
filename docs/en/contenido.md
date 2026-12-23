@@ -20,6 +20,7 @@ content/
 ├── personas/<slug>/index.md           written text about a person
 ├── fisicos/_index.md                  the map of Peruvian physicists
 ├── videos/_content.gotmpl             one page per playlist in playlists.yaml
+├── posgrado-extranjero/_content.gotmpl  one page per institute in data/abroad.yaml
 ├── tesis/_content.gotmpl              one page per thesis in data/theses.json
 ├── grabaciones/_index.md              list of data/recordings.json
 ├── equipo/_index.md                   the team, from data/team.yaml

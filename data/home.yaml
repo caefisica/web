@@ -23,6 +23,8 @@ needs:
         menu: Tesis
       - need: Unirse a un grupo
         menu: Grupos de investigación
+      - need: Estudiar un posgrado fuera
+        menu: Posgrado en el extranjero
       - need: Escuchar una charla
         menu: Charlas
       - need: Buscar trabajo o prácticas

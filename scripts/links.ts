@@ -1,15 +1,16 @@
-// Checks the links of content/ with lychee. With a git ref, checks only the
+// Checks the links of content/ and data/abroad.yaml with lychee. With a git ref, checks only the
 // pages changed since it, or every page when lychee.toml changed.
 import { $ } from "bun";
 
-const EVERY_PAGE = ["content/**/*.md"];
+const ABROAD = "data/abroad.yaml";
+const EVERY_PAGE = ["content/**/*.md", ABROAD];
 
 async function changedPages(since: string): Promise<string[]> {
   const diff =
-    await $`git diff -z --name-only --diff-filter=d ${since} -- content lychee.toml`.text();
+    await $`git diff -z --name-only --diff-filter=d ${since} -- content ${ABROAD} lychee.toml`.text();
   const files = diff.split("\0").filter(Boolean);
   if (files.includes("lychee.toml")) return EVERY_PAGE;
-  return files.filter((file) => file.endsWith(".md"));
+  return files.filter((file) => file.endsWith(".md") || file === ABROAD);
 }
 
 const since = process.argv[2];

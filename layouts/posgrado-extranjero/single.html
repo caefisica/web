@@ -1,0 +1,69 @@
+{{ define "main" }}
+{{- $data := hugo.Data.abroad -}}
+{{- $i := index (where $data.institutions "id" .Params.abroad) 0 -}}
+<article class="story py-page">
+	{{ partial "article/breadcrumbs.html" . }}
+	<h1>{{ .Title }}</h1>
+	<div class="story-rule" aria-hidden="true"></div>
+	<div class="story-body">
+		<div class="story-lead">
+			<dl class="story-info">
+				<div>
+					<dt>Lugar</dt>
+					<dd>{{ $i.city }}, {{ partial "fisicos/country.html" $i.country }}</dd>
+				</div>
+				<div>
+					<dt>Investigación</dt>
+					<dd><a href="{{ $i.research }}">Página oficial</a></dd>
+				</div>
+				{{- with $i.place }}
+					{{- $place := index (where hugo.Data.physicists.places "id" .) 0 }}
+					{{- $n := (partialCached "fisicos/place-groups.html" $place $place.id).n }}
+					<div>
+						<dt>Del Perú</dt>
+						<dd><a href="{{ (site.GetPage (printf "/organizaciones/%s" $place.id)).RelPermalink }}">{{ $n }} {{ cond (eq $n 1) "persona" "personas" }} en {{ $place.name }}</a></dd>
+					</div>
+				{{- end }}
+			</dl>
+		</div>
+		<h2 id="postular">Cómo postular</h2>
+		<ul class="rows temario">
+			{{- range $i.study }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ .url }}">{{ .name }}</a>
+						<p>{{ .note }}</p>
+					</div>
+				</li>
+			{{- end }}
+			{{- with $i.funding }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ .url }}">Becas y financiamiento</a>
+						<p>{{ .note }}</p>
+					</div>
+				</li>
+			{{- end }}
+		</ul>
+		<h2 id="grupos">Qué investiga <span class="count">{{ len $i.groups }}</span></h2>
+		<ul class="rows temario">
+			{{- range $area := $data.areas }}
+				{{- with index $i.groups .id }}
+					{{- $links := slice }}
+					{{- range $name, $url := . }}{{ $links = $links | append (printf "<a href=%q>%s</a>" $url (htmlEscape $name)) }}{{ end }}
+					<li class="group" id="{{ $area.id }}">
+						<div class="row-main">
+							<span>{{ $area.name }}</span>
+							<p>{{ delimit $links " · " | safeHTML }}</p>
+						</div>
+					</li>
+				{{- end }}
+			{{- end }}
+		</ul>
+		<p class="person-note text-muted">
+			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Las fechas y los requisitos cambian: confírmalos ahí antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa. Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+		</p>
+		{{ partial "article/page-footer.html" . }}
+	</div>
+</article>
+{{ end }}
