@@ -1,8 +1,4 @@
 - list: https://www.ictp.it/hecap/people
-  also:
-    - https://www.ictp.it/cmsp/people
-    - https://www.ictp.it/qls/people
-    - https://www.ictp.it/esp/people
   people:
     - name: Bobby Acharya
       areas: [particulas]

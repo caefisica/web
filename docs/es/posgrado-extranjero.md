@@ -41,18 +41,16 @@ vea en qué trabaja cada uno antes de elegir.
 | Campo   | Contenido                                                                           |
 | ------- | ----------------------------------------------------------------------------------- |
 | `list`  | La página oficial que nombra a esas personas.                                       |
-| `also`  | Las demás páginas de esa lista, si no cabe en una. Opcional.                        |
-| `read`  | La dirección con los nombres, si `list` los carga con JavaScript. Opcional.         |
-| `name`  | El nombre, con palabras que estén en esa página. El orden no importa.               |
+| `name`  | El nombre, como lo escribe esa página.                                              |
 | `areas` | Sus áreas. Cada una necesita un grupo en `data/abroad.yaml`, o el build se detiene. |
 | `url`   | Su página o la de su grupo. Sin ella, el nombre no lleva enlace.                    |
 | `works` | Lo que investiga, según su página o la del instituto. Sin fuente, se omite.         |
 
 No entran eméritos, profesores adjuntos de otra institución ni quien dice que ya
-no recibe estudiantes. No se guardan correos ni teléfonos. Si la revisión no
-puede leer las páginas que los nombran (un control contra robots, por ejemplo),
-la ficha enlaza la lista oficial desde `study` y no nombra a nadie. No se
-esquiva ese control.
+no recibe estudiantes. No se guardan correos ni teléfonos.
+
+La revisión semanal no mira estas listas: un nombre se corrige a mano cuando
+alguien avisa o relee el instituto.
 
 ## Requisitos que cambian
 
@@ -74,9 +72,6 @@ días y `until` no ha pasado. Si no, manda al lector a la página oficial.
 `requirements.yml` la ejecuta cada lunes, publica el resultado y falla si se
 quitó una nota o si nadie relee un instituto hace un año, para que GitHub mande
 un correo. El registro nombra el instituto, la página y la frase.
-
-Un profesor sigue la misma regla: sale de la ficha cuando `list` deja de
-nombrarlo.
 
 Algunos servidores no envían su certificado intermedio. Esta revisión y
 `bun run links` lo toman de `scripts/intermediates.pem`: el de GlobalSign para

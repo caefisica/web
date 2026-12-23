@@ -1,6 +1,4 @@
 - list: https://perimeterinstitute.ca/people?view_by=field_research_position
-  also:
-    - https://perimeterinstitute.ca/people?view_by=field_research_position&page=1
   people:
     - name: Marcela Carena
       areas: [particulas]

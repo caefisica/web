@@ -41,18 +41,16 @@ each one works on before choosing.
 | Field   | Content                                                                            |
 | ------- | ---------------------------------------------------------------------------------- |
 | `list`  | The official page that names these people.                                         |
-| `also`  | The other pages of that list, if it takes more than one. Optional.                 |
-| `read`  | The address with the names, if `list` loads them with JavaScript. Optional.        |
-| `name`  | The name, in words that are on that page. Their order does not matter.             |
+| `name`  | The name, as that page writes it.                                                  |
 | `areas` | Their areas. Each one needs a group in `data/abroad.yaml`, or the build stops.     |
 | `url`   | Their own page or their group's. Without one, the name has no link.                |
 | `works` | What they research, by their page or the institution's. Left out without a source. |
 
 Emeriti, adjuncts from another institution and people who say they no longer
-take students are left out. No email addresses or phone numbers are stored. If
-the check cannot read the pages that name them (behind a bot check, for
-example), the page links the official list from `study` and names nobody. The
-check does not get around that control.
+take students are left out. No email addresses or phone numbers are stored.
+
+The weekly check does not read these lists: a name is fixed by hand when
+somebody reports it or rereads the institute.
 
 ## Requirements that change
 
@@ -75,9 +73,6 @@ page.
 `requirements.yml` runs it every Monday, publishes the result and fails when a
 note came down or nobody has reread an institute in a year, so GitHub sends a
 mail. The log names the institute, the page and the phrase.
-
-A professor follows the same rule: they leave the page when `list` stops naming
-them.
 
 Some servers do not send their intermediate certificate. This check and
 `bun run links` read it from `scripts/intermediates.pem`: GlobalSign for the

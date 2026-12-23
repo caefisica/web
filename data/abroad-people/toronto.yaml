@@ -1,11 +1,4 @@
 - list: https://www.physics.utoronto.ca/members/department_groups/thep/
-  also:
-    - https://www.physics.utoronto.ca/members/department_groups/ehep/
-    - https://www.physics.utoronto.ca/members/department_groups/biophy/
-    - https://www.physics.utoronto.ca/members/department_groups/eapp/
-    - https://www.physics.utoronto.ca/members/department_groups/physed/
-    - https://www.physics.utoronto.ca/members/department_groups/qcmp/
-    - https://www.physics.utoronto.ca/members/department_groups/qo/
   people:
     - name: David Curtin
       areas: [particulas]
