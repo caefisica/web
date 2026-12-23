@@ -16,7 +16,7 @@
 
   line((izq - 0.3, 0), (der + 0.5, 0), stroke: (paint: tinta, thickness: 0.7pt, dash: "dashed"))
   line((-1, b), (der, b), stroke: (paint: tenue, thickness: 0.6pt))
-  content((der, b + 0.1), text(fill: tenue, $r sin phi.alt = b$), anchor: "south-east")
+  content((der, b + 0.1), text(fill: tenue, $r sin phi = b$), anchor: "south-east")
 
   hobby(..range(0, 23).map(i => {
     let x = izq + i * (der - izq) / 22
@@ -30,7 +30,7 @@
   content((fx / 2, rayo(fx) / 2), $r$, anchor: "south-east", padding: 0.12)
   let a = calc.atan2(foton.at(0), foton.at(1))
   arc((0, 0), start: 0deg, stop: a, radius: 0.9, anchor: "origin", stroke: 0.6pt)
-  content((1.35 * calc.cos(a / 2), 1.35 * calc.sin(a / 2) - 0.05), $phi.alt$)
+  content((1.35 * calc.cos(a / 2), 1.35 * calc.sin(a / 2) - 0.05), $phi$)
 
   circle((0, 0), radius: 0.35, fill: calido, stroke: none)
 
@@ -40,5 +40,5 @@
 
   let salida = 180deg + calc.atan(pendiente)
   arc((cruce, 0), start: 180deg, stop: salida, radius: 1.3, anchor: "origin", stroke: 0.6pt)
-  content((cruce - 1.9, -0.25), $phi.alt_infinity$)
+  content((cruce - 1.9, -0.25), $phi_infinity$)
 })
