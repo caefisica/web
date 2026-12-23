@@ -631,3 +631,9 @@ Estos problemas de prácticas del curso tienen solución:
 - [Problema 6 de la práctica dirigida
   5]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-5-landauro-2022-II#problema-6" >}}):
   el gas de electrones en dos dimensiones.
+- [Problema 1 de la lista
+  1]({{< relref "/unmsm/pregrado/plan-2018/CFO802/lista-de-problemas-1-vento-2019-II#problema-1" >}}):
+  los helicones, ondas lentas de un metal en un campo magnético.
+- [Problema 2 de la lista
+  2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/lista-de-problemas-2-vento-2019-II#problema-2" >}}):
+  la dispersión de la energía de los electrones.

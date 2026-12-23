@@ -75,6 +75,13 @@ Un **subgrupo** es una parte del grupo que ya es un grupo. En $C_{3v}$, los
 giros $\{E, C_3, C_3^2\}$ forman uno. Es **cíclico**: todos sus elementos son
 potencias de uno solo.
 
+Dos grupos son **isomorfos** si puedes emparejar sus elementos uno a uno sin
+cambiar los productos: si $A$ va con $A'$ y $B$ con $B'$, entonces $AB$ va con
+$A'B'$. Tienen la misma tabla de multiplicación, aunque sus elementos sean cosas
+distintas. $C_{3v}$ es isomorfo al grupo de las seis permutaciones de tres
+objetos: cada operación reordena los vértices de una manera, y ninguna se
+repite.
+
 ## Por qué no hay ejes de orden 5
 
 Una molécula puede tener un eje de cualquier orden. Un cristal, no. Su red

@@ -121,6 +121,15 @@ Con $\Delta = 0$ el enlace es covalente puro. Con $\Delta \gg |H_{AB}|$, el
 electrón pasa por completo al átomo B y el enlace es iónico. Los cristales
 reales ocupan todo el intervalo.
 
+La cantidad (3) se llama **polaridad** del enlace, $\alpha_p$. Su compañera es
+la **covalencia**,
+
+$$
+\alpha_c = \frac{|H_{AB}|}{\sqrt{\Delta^2 + H_{AB}^2}}, \qquad \alpha_c^2 + \alpha_p^2 = 1.
+$$
+
+Las dos son iguales cuando $\Delta = |H_{AB}|$.
+
 La **electronegatividad** mide cuánto atrae un átomo los electrones de un
 enlace. En la escala de Pauling, el sodio tiene 0.9, el silicio 1.8, el carbono
 2.5 y el cloro 3.0. La diferencia es 0 en el silicio, 0.7 en el SiC y 2.1 en el
@@ -461,6 +470,16 @@ al ion y es lo que distingue un metal de otro.
 ## Para practicar
 
 Estos problemas de prácticas del curso tienen solución:
+
+- [Problema 6 de la práctica dirigida
+  1]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-1-landauro-2022-II#problema-6" >}}):
+  la superposición $S$ de dos orbitales 1s.
+- [Problema 8 de la práctica dirigida
+  1]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-1-landauro-2022-II#problema-8" >}}):
+  las energías de los dos estados de una molécula, ecuación (1).
+- [Problema 10 de la práctica dirigida
+  1]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-1-landauro-2022-II#problema-10" >}}):
+  una molécula con la misma covalencia que polaridad.
 
 - [Problema 2 de la práctica dirigida
   2]({{< relref "/unmsm/pregrado/plan-2018/CFO802/practica-dirigida-2-landauro-2022-II#problema-2" >}}):
