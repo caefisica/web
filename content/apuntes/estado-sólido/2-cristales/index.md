@@ -123,6 +123,10 @@ $$
 \mathbf{b}_3 = \frac{2\pi}{v}\,\mathbf{a}_1\times\mathbf{a}_2.
 $$
 
+Puedes leer la
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/EstadoSolido/Cristales.lean),
+revisada por computadora.
+
 La recíproca de una red cúbica simple de lado $a$ es otra cúbica simple, de lado
 $2\pi/a$. La de una red centrada en las caras es una centrada en el cuerpo, y al
 revés.

@@ -104,7 +104,9 @@ $$
 
 Los únicos giros posibles son los de 60°, 90°, 120°, 180° y 360°. Los ejes de un
 cristal son de orden 1, 2, 3, 4 o 6. Para el de orden 5, $1 + 2\cos 72° =
-1.618$, que no es entero.
+1.618$, que no es entero. La ecuación (1) también tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/EstadoSolido/Simetria.lean),
+revisada por computadora.
 
 En 1984, Dan Shechtman y sus colegas publicaron el patrón de difracción de una
 aleación de aluminio y manganeso con ejes de orden 5 y picos nítidos. No viola

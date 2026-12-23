@@ -184,6 +184,11 @@ salen tres resultados:
   da $E \simeq E_i - A - 6B + Ba^2k^2$. Es un electrón libre de masa $m^* =
   \hbar^2/(2Ba^2)$.
 
+La versión en una dimensión de la ecuación (7) tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/EstadoSolido/Bandas.lean),
+revisada por computadora: las ondas de Bloch son estados propios y la banda mide
+$4B$.
+
 **Ejemplo.** Con $a = 3\ \text{Å}$ y $B = 1\ \text{eV}$, el ancho es de 12 eV y
 $m^* = 0.42\,m$. Con $B = 0.1\ \text{eV}$, más parecido a una banda $d$, el
 ancho baja a 1.2 eV y la masa sube a $4.2\,m$. Una banda estrecha es una banda
