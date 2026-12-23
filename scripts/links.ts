@@ -42,6 +42,10 @@ interface Report {
   timeout_map: Record<string, Result[]>;
 }
 
+// A server that cuts the connection says nothing about the page. An expired
+// certificate and a dead domain have other messages and stay errors.
+const dropped = /Connection reset by peer|TLS handshake failed/;
+
 const since = process.argv[2];
 const files = since ? await changedFiles(since) : EVERY_FILE;
 if (files.length) {
@@ -62,16 +66,18 @@ if (files.length) {
         line: `${path}:${span?.line ?? 1} ${url} ${status.details ?? status.text}`,
       })),
     );
-  const timeouts = list(report.timeout_map);
-  const unanswered = new Set(timeouts.map(({ url }) => url));
-  // lychee reports a timed-out link as an error when another file repeats it.
-  const errors = list(report.error_map).filter(
-    ({ url }) => !unanswered.has(url),
-  );
-  for (const { line } of timeouts) console.log(`Sin respuesta: ${line}`);
+  const failures = list(report.error_map);
+  const silent = [
+    ...list(report.timeout_map),
+    ...failures.filter(({ line }) => dropped.test(line)),
+  ];
+  // lychee reports a repeated link that failed only as "Error (cached)".
+  const unanswered = new Set(silent.map(({ url }) => url));
+  const errors = failures.filter(({ url }) => !unanswered.has(url));
+  for (const { line } of silent) console.log(`Sin respuesta: ${line}`);
   for (const { line } of errors) console.error(`::error::${line}`);
   console.log(
-    `${report.total} enlaces, ${errors.length} rotos, ${timeouts.length} sin respuesta.`,
+    `${report.total} enlaces, ${errors.length} rotos, ${silent.length} sin respuesta.`,
   );
   process.exit(errors.length ? 1 : 0);
 }
