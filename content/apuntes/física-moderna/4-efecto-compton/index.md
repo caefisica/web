@@ -82,6 +82,10 @@ $$
 \lambda - \lambda_0 = \frac{h}{m_0c}(1 - \cos\theta)
 $$
 
+Que esta relación sale de las dos leyes de conservación tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/ModernPhysics/ComptonScattering.lean),
+revisada por computadora.
+
 Para $\theta = \pi/2$:
 
 $$

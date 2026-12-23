@@ -159,9 +159,13 @@ $$
 \boxed{e^{-x} + \frac{x}{5} - 1 = 0}
 $$
 
-Esta ecuación se resuelve numéricamente por aproximaciones sucesivas. Su raíz es
-$x \approx 4{,}965$, de donde $\lambda_{\text{máx}} T = hc/(4{,}965\, k) \approx
-2{,}898 \times 10^{-3}\ \text{m K}$, la ley de Wien.
+Esta ecuación se resuelve numéricamente por aproximaciones sucesivas. Su única
+raíz positiva es $x \approx 4{,}965$, de donde $\lambda_{\text{máx}} T =
+hc/(4{,}965\, k) \approx 2{,}898 \times 10^{-3}\ \text{m K}$, la ley de Wien.
+Que no hay otra raíz positiva, y que ahí está el único máximo de $\rho$, tiene
+una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/ModernPhysics/WienDisplacement.lean),
+revisada por computadora.
 
 La ley de Planck también se obtiene desde la física estadística, tratando la
 radiación como un gas de fotones. Esa deducción está en [Fotones y
