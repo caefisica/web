@@ -25,7 +25,7 @@ Numérico". Observaciones de la hoja:
 anchos $w_1 = 9$ pies y $w_2 = 7$ pies se intersecan y se encuentran a un ángulo
 $\alpha = 125^\circ$, como se muestra:
 
-{{< img src="pasillos.png" alt="Dos pasillos de anchos w1 y w2 que se unen en una esquina de ángulo α. La tabla toca la esquina interior y las dos paredes exteriores, con ángulos β y γ, y queda dividida en los tramos l1 y l2" >}}
+{{< svg src="pasillos.typ" alt="Dos pasillos de anchos w1 y w2 que se unen en una esquina de ángulo α. La tabla toca la esquina interior y las dos paredes exteriores, con ángulos β y γ, y queda dividida en los tramos l1 y l2" >}}
 
 Suponiendo una situación bidimensional, ¿cuál es la tabla más larga que puede
 girar? Ignore el espesor de la tabla. La relación entre los ángulos $\theta$ y
@@ -205,11 +205,11 @@ Para la figura 2, $V = 5{,}5$ volts.
 
 **Figura 2:**
 
-{{< img src="circuito-2.png" alt="Circuito con una fuente V entre A y G. Resistencias: AB 2 Ω, BF 5 Ω, BC 3 Ω, CE 2 Ω, CD 2 Ω, DE 1 Ω, EF 4 Ω y FG 3 Ω. Corrientes i1 en AB y FG, i2 en BF, i3 en BC y EF, i4 en CE, i5 en CD y DE" >}}
+{{< svg src="circuito-2.typ" alt="Circuito con una fuente V entre A y G. Resistencias: AB 2 Ω, BF 5 Ω, BC 3 Ω, CE 2 Ω, CD 2 Ω, DE 1 Ω, EF 4 Ω y FG 3 Ω. Corrientes i1 en AB y FG, i2 en BF, i3 en BC y EF, i4 en CE, i5 en CD y DE" >}}
 
 **Figura 3:**
 
-{{< img src="circuito-3.png" alt="Fuente de 300 volts en serie con 7 Ω, conectada a un puente. Brazos superiores de 2 Ω y 5 Ω, centrales de 4 Ω y 1 Ω, inferiores de 6 Ω y 11 Ω, y 9 Ω del centro al nodo inferior. Corrientes de malla x1, x2, x3 y x4 en sentido horario" >}}
+{{< svg src="circuito-3.typ" alt="Fuente de 300 volts en serie con 7 Ω, conectada a un puente. Brazos superiores de 2 Ω y 5 Ω, centrales de 4 Ω y 1 Ω, inferiores de 6 Ω y 11 Ω, y 9 Ω del centro al nodo inferior. Corrientes de malla x1, x2, x3 y x4 en sentido horario" >}}
 
 {{< details "Solución" >}}
 

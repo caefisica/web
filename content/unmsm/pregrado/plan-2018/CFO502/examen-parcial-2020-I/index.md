@@ -87,7 +87,7 @@ for Fw in (0.0, 0.1 * m * g):
 
 c) Resultados sin viento:
 
-{{< img src="caida.png" alt="Tres gráficas de la caída sin viento. La altura baja de 100 m a 0 en 7,5 s, la velocidad se estabiliza cerca de −15,7 m/s y la aceleración pasa de −9,8 m/s² a cero" >}}
+{{< svg src="caida.typ" alt="Tres gráficas de la caída sin viento. La altura baja de 100 m a 0 en 7,5 s, la velocidad se estabiliza cerca de −15,7 m/s y la aceleración pasa de −9,8 m/s² a cero" >}}
 
 - El cuerpo demora 7,50 s en caer.
 - La caída libre demora $\sqrt{2(100)/9{,}8} = 4{,}52$ s. La diferencia es 2,98

@@ -160,7 +160,10 @@ archivo y nómbralo desde la otra página:
 
 [`graficas.typ`](../../assets/typst/graficas.typ) dibuja gráficas de funciones:
 `plano` fija la escala, `marco` dibuja los ejes y `traza` dibuja una curva.
-[`flujo.typ`](../../assets/typst/flujo.typ) dibuja diagramas de flujo.
+[`flujo.typ`](../../assets/typst/flujo.typ) dibuja diagramas de flujo y
+[`circuitos.typ`](../../assets/typst/circuitos.typ), circuitos eléctricos: cada
+pieza va de un punto a otro con sus cables. La figura importa esos dos archivos
+después de `figura.typ`.
 
 `mise exec -- typst compile --root . --format png ARCHIVO salida.png` dibuja una
 vista previa.

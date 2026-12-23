@@ -17,7 +17,7 @@ Examen del 2 de diciembre de 2021. Duración: 2 horas.
 En el circuito que se muestra en la figura, calcule el valor de la corriente
 $i$.
 
-{{< img src="circuito.png" alt="Circuito de tres mallas con fuentes de 5 V, 12 V y 15 V. La fuente de 12 V tiene su terminal positivo en el nudo inferior central. La corriente i va de ese nudo hacia la derecha por una resistencia de 2 kΩ" >}}
+{{< svg src="circuito.typ" alt="Circuito de tres mallas con fuentes de 5 V, 12 V y 15 V. La fuente de 12 V tiene su terminal positivo en el nudo inferior central. La corriente i va de ese nudo hacia la derecha por una resistencia de 2 kΩ" >}}
 
 {{< details "Solución" >}}
 
@@ -66,9 +66,9 @@ condensador:
 1. Las ecuaciones de la corriente $i(t)$.
 2. Los voltajes en la resistencia, $V_{R1}(t)$.
 
-{{< img src="circuito-cr.png" alt="Circuito CR: la entrada Vi pasa por un condensador C1 de 1 µF y la salida Vo se toma en una resistencia R1 de 2 kΩ conectada a tierra" >}}
+{{< svg src="circuito-cr.typ" alt="Circuito CR: la entrada Vi pasa por un condensador C1 de 1 µF y la salida Vo se toma en una resistencia R1 de 2 kΩ conectada a tierra" >}}
 
-{{< img src="onda.png" alt="Onda rectangular de entrada entre +5 V y −5 V, con periodo de 40 µs" >}}
+{{< svg src="onda.typ" alt="Onda rectangular de entrada entre +5 V y −5 V, con periodo de 40 µs" >}}
 
 {{< details "Solución" >}}
 
@@ -134,7 +134,7 @@ fuente de voltaje entrega una onda sinusoidal de $10$ V de valor pico y una
 frecuencia de $2$ kHz. Además, $R = 100\ \Omega$, $L = 97.5\ \mu\text{H}$ y $C =
 65\ \mu\text{F}$.
 
-{{< img src="rlc-paralelo.png" alt="Fuente de voltaje V en paralelo con una resistencia R, una bobina L y un condensador C; la corriente I sale de la fuente" >}}
+{{< svg src="rlc-paralelo.typ" alt="Fuente de voltaje V en paralelo con una resistencia R, una bobina L y un condensador C; la corriente I sale de la fuente" >}}
 
 {{< details "Solución" >}}
 

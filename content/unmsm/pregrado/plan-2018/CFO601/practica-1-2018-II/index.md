@@ -85,7 +85,7 @@ Calcular la intensidad de campo eléctrico $\vec E$ a una distancia $R$ del eje
 de una barra cargada con densidad lineal de carga en función de la distancia
 $\lambda=cx^2+d|x|$; $c$ y $d$ son constantes.
 
-{{< img src="barra.png" alt="Barra sobre el eje x, desde una distancia a a la izquierda del origen hasta una distancia b a la derecha. El punto donde se pide el campo está en (0, R), sobre el eje y" >}}
+{{< svg src="barra.typ" alt="Barra sobre el eje x, desde una distancia a a la izquierda del origen hasta una distancia b a la derecha. El punto donde se pide el campo está en (0, R), sobre el eje y" >}}
 
 {{< details "Solución" >}}
 
@@ -139,7 +139,7 @@ cuartos de cilindro que se fijan a potenciales $V$, $0$, $-V$, $0$
 respectivamente. Calcule la distribución de potencial dentro y fuera del
 cilindro.
 
-{{< img src="cuadrantes.png" alt="Sección del cilindro dividida por los ejes x e y. El primer cuadrante está a potencial V, el segundo a 0, el tercero a -V y el cuarto a 0" >}}
+{{< svg src="cuadrantes.typ" alt="Sección del cilindro dividida por los ejes x e y. El primer cuadrante está a potencial V, el segundo a 0, el tercero a -V y el cuarto a 0" >}}
 
 {{< details "Solución" >}}
 
@@ -241,7 +241,7 @@ esférica en su polo norte, definido por $\theta=\alpha$.
 - c) Halle la magnitud y dirección de la intensidad de campo eléctrico en el
   origen.
 
-{{< img src="casquete.png" alt="Esfera de radio a con un casquete en el polo norte, sobre el eje z. Las rectas del centro al borde del casquete forman un ángulo alfa a cada lado del eje" >}}
+{{< svg src="casquete.typ" alt="Esfera de radio a con un casquete en el polo norte, sobre el eje z. Las rectas del centro al borde del casquete forman un ángulo alfa a cada lado del eje" >}}
 
 {{< details "Solución" >}}
 

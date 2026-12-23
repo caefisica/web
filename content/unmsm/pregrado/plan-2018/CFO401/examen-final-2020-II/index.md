@@ -20,7 +20,7 @@ $\vec E$ en coordenadas cartesianas en los puntos:
 - b) $b$
 - c) $c$
 
-{{< img src="mapa.png" alt="Equipotenciales de 102 a 112 voltios sobre una cuadrícula de 1 mm. El potencial crece hacia arriba. El punto a está sobre la curva de 104 V, b sobre la de 106 V y c entre las de 106 y 108 V" >}}
+{{< svg src="mapa.typ" alt="Equipotenciales de 102 a 112 voltios sobre una cuadrícula de 1 mm. El potencial crece hacia arriba. El punto a está sobre la curva de 104 V, b sobre la de 106 V y c entre las de 106 y 108 V" >}}
 
 {{< details "Solución" >}}
 
@@ -29,7 +29,7 @@ Es el mismo problema de la
 está el procedimiento. Las líneas de campo bajan y cortan a las equipotenciales
 en ángulo recto:
 
-{{< img src="mapa-campo.png" alt="El mismo mapa con ocho líneas de campo que bajan y cortan las equipotenciales en ángulo recto" >}}
+{{< svg src="mapa-campo.typ" alt="El mismo mapa con ocho líneas de campo que bajan y cortan las equipotenciales en ángulo recto" >}}
 
 Los valores aproximados, en kV/m, son
 
@@ -79,7 +79,7 @@ Los puntos $a$ y $b$ se encuentran conectados a una batería de 12 V. Si todas
 las capacidades están expresadas en µF, encontrar la capacitancia equivalente
 del circuito entre $a$ y $b$ y la carga en el capacitor de 30 µF.
 
-{{< img src="red.png" alt="Red de condensadores entre a y b con capacidades de 8, 6, 1, 5, 2, 0,5, 15, 0,5 y 30 microfaradios" >}}
+{{< svg src="red.typ" alt="Red de condensadores entre a y b con capacidades de 8, 6, 1, 5, 2, 0,5, 15, 0,5 y 30 microfaradios" >}}
 
 {{< details "Solución" >}}
 
@@ -121,7 +121,7 @@ que:
 - (b) se ha introducido una carga $Q$ en el condensador y se ha aislado
   posteriormente.
 
-{{< img src="dielectrico.png" alt="Bloque de dieléctrico que sobresale por la izquierda de un condensador plano, con una longitud x entre las placas. En (a) hay una batería V conectada. En (b) las placas tienen cargas +Q y -Q" >}}
+{{< svg src="dielectrico.typ" alt="Bloque de dieléctrico que sobresale por la izquierda de un condensador plano, con una longitud x entre las placas. En (a) hay una batería V conectada. En (b) las placas tienen cargas +Q y -Q" >}}
 
 {{< details "Solución" >}}
 
@@ -171,7 +171,7 @@ $\varepsilon_1 = 2$ V, $\varepsilon_2 = \varepsilon_3 = 4$ V. Calcular:
 - c) Intensidad y dirección de la corriente en la batería 3.
 - d) La diferencia de potencial $V_a-V_b$.
 
-{{< img src="circuito.png" alt="Tres ramas entre a, arriba, y b, abajo. La izquierda tiene dos resistencias R1 y la fem 1, la central R2 y la fem 2, y la derecha dos resistencias R1 y la fem 3. Las tres fem tienen el terminal positivo arriba" >}}
+{{< svg src="circuito.typ" alt="Tres ramas entre a, arriba, y b, abajo. La izquierda tiene dos resistencias R1 y la fem 1, la central R2 y la fem 2, y la derecha dos resistencias R1 y la fem 3. Las tres fem tienen el terminal positivo arriba" >}}
 
 {{< details "Solución" >}}
 

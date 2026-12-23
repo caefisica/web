@@ -180,7 +180,7 @@ potencial entre los electrodos es $\phi_0$, hallar:
 - b) el valor de la densidad superficial de carga en cualquier punto de la
   armadura conectada a tierra.
 
-{{< img src="electrodos.png" alt="Un electrodo vertical a potencial phi cero y un electrodo horizontal conectado a tierra forman un ángulo recto. El medio, de permitividad épsilon y conductividad g, llena el espacio entre ellos" >}}
+{{< svg src="electrodos.typ" alt="Un electrodo vertical a potencial phi cero y un electrodo horizontal conectado a tierra forman un ángulo recto. El medio, de permitividad épsilon y conductividad g, llena el espacio entre ellos" >}}
 
 {{< details "Solución" >}}
 

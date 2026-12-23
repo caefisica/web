@@ -65,7 +65,7 @@ $$
 d\vec B=\frac{\mu_0}{4\pi}\,\frac{I\,d\vec l\times\hat r}{r^2},\qquad B=\frac{\mu_0I}{4\pi}\,\frac{2a}{x\sqrt{x^2+a^2}}
 $$
 
-{{< img src="conductor.png" alt="Figura 1: conductor recto sobre el eje y, desde −a hasta a, con corriente I hacia arriba. El elemento dl está a la altura y. El vector unitario r̂ apunta de dl al punto P, que está en el eje x a la distancia x. La distancia es r, igual a la raíz de x² + y². El ángulo entre dl y r̂ es φ. En P el campo dB entra en la página." >}}
+{{< svg src="conductor.typ" alt="Figura 1: conductor recto sobre el eje y, desde −a hasta a, con corriente I hacia arriba. El elemento dl está a la altura y. El vector unitario r̂ apunta de dl al punto P, que está en el eje x a la distancia x. La distancia es r, igual a la raíz de x² + y². El ángulo entre dl y r̂ es φ. En P el campo dB entra en la página." >}}
 
 En el punto $P$, el campo $d\vec B$ causado por cada elemento del conductor
 apunta hacia el plano de la página, al igual que el campo total $\vec B$.

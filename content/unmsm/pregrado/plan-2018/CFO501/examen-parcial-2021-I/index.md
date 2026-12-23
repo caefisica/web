@@ -216,7 +216,7 @@ $\omega$, encuentre el valor de la intensidad del haz de luz que sale por la
 derecha cuando un haz de luz no polarizada incide sobre el polarizador izquierdo
 con intensidad $I_{\max}$.
 
-{{< img src="polarizadores.png" alt="Tres discos polarizadores. Los de los extremos están fijos con ejes perpendiculares y el central gira un ángulo theta igual a omega t" >}}
+{{< svg src="polarizadores.typ" alt="Tres discos polarizadores. Los de los extremos están fijos con ejes perpendiculares y el central gira un ángulo theta igual a omega t" >}}
 
 {{< details "Solución" >}}
 

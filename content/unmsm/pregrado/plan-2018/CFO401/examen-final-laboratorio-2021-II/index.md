@@ -15,7 +15,7 @@ Responda 10 preguntas (justifique y resuelva cada pregunta), 2 puntos cada una.
 
 En la siguiente figura explique debido a qué factores se produce la chispa.
 
-{{< img src="chispa.png" alt="Dos conductores terminados en esferas metálicas pequeñas y cercanas, con una chispa entre ellas" >}}
+{{< svg src="chispa.typ" alt="Dos conductores terminados en esferas metálicas pequeñas y cercanas, con una chispa entre ellas" >}}
 
 {{< details "Solución" >}}
 
@@ -63,9 +63,9 @@ correspondientes errores de lectura.
 
 $V =$ \_\_\_ ± \_\_\_ , $I =$ \_\_\_ ± \_\_\_
 
-{{< img src="voltimetro.png" alt="Voltímetro con escala de 0 a 15 V y divisiones de 0,5 V. La aguja está en la cuarta división después de 10" >}}
+{{< svg src="voltimetro.typ" alt="Voltímetro con escala de 0 a 15 V y divisiones de 0,5 V. La aguja está en la cuarta división después de 10" >}}
 
-{{< img src="amperimetro.png" alt="Amperímetro con escala de 0 a 100 mA y divisiones de 4 mA. La aguja está entre la segunda y la tercera división después de 60" >}}
+{{< svg src="amperimetro.typ" alt="Amperímetro con escala de 0 a 100 mA y divisiones de 4 mA. La aguja está entre la segunda y la tercera división después de 60" >}}
 
 {{< details "Solución" >}}
 
@@ -92,7 +92,7 @@ $$
 
 Estime el valor del campo eléctrico en los puntos 1 y 2 ($E_1$ y $E_2$).
 
-{{< img src="equipotenciales.png" alt="Equipotenciales verticales de 0, 10, 20, 30 y 40 V en x igual a 0, 1, 2, 3 y 4 m. El punto 1 está entre las dos primeras y el punto 2 entre las dos últimas" >}}
+{{< svg src="equipotenciales.typ" alt="Equipotenciales verticales de 0, 10, 20, 30 y 40 V en x igual a 0, 1, 2, 3 y 4 m. El punto 1 está entre las dos primeras y el punto 2 entre las dos últimas" >}}
 
 {{< details "Solución" >}}
 
@@ -113,7 +113,7 @@ equipotenciales y apunta hacia los potenciales menores, en el sentido $-x$.
 En el circuito que se muestra, si $\Delta V = 120$ V, $R_1 = 25$ Ω, $R_2 = R_3 =
 100$ Ω. Halle la potencia disipada en la resistencia $R_1$.
 
-{{< img src="circuito.png" alt="Batería conectada a R2 en serie con el paralelo de R1 y R3" >}}
+{{< svg src="circuito.typ" alt="Batería conectada a R2 en serie con el paralelo de R1 y R3" >}}
 
 {{< details "Solución" >}}
 
@@ -196,7 +196,7 @@ Hallar:
 - b) La magnitud de la componente horizontal $B_x$ del campo magnético
   terrestre.
 
-{{< img src="iman.png" alt="Imán horizontal con el polo norte hacia el punto P. La distancia entre polos es L y la del centro del imán a P es d. En P, el campo del imán Bp apunta a la izquierda y el terrestre Bx hacia arriba" >}}
+{{< svg src="iman.typ" alt="Imán horizontal con el polo norte hacia el punto P. La distancia entre polos es L y la del centro del imán a P es d. En P, el campo del imán Bp apunta a la izquierda y el terrestre Bx hacia arriba" >}}
 
 {{< details "Solución" >}}
 
@@ -240,7 +240,7 @@ eléctrica de la batería que alimenta el electroimán.
 
 $A$ es \_\_\_ , $B$ es \_\_\_ , $C$ es \_\_\_ y $D$ es \_\_\_ .
 
-{{< img src="brujula.png" alt="Electroimán horizontal con extremos A, a la izquierda, y B, a la derecha. Los tramos visibles del alambre bajan de izquierda a derecha por delante del núcleo. El cable D sube por delante junto a B. La brújula está a la derecha, con el extremo norte hacia B" >}}
+{{< svg src="brujula.typ" alt="Electroimán horizontal con extremos A, a la izquierda, y B, a la derecha. Los tramos visibles del alambre bajan de izquierda a derecha por delante del núcleo. El cable D sube por delante junto a B. La brújula está a la derecha, con el extremo norte hacia B" >}}
 
 - a) norte, sur, positivo, negativo
 - b) norte, sur, negativo, positivo
@@ -272,7 +272,7 @@ $R$ de 200 Ω y un hilo de nicrom de 1 metro de longitud. Cuando el puente
 unifilar está en equilibrio se obtuvo la lectura de $L_1 = 37{,}8$ cm.
 Determinar el valor de la resistencia desconocida $R_x$.
 
-{{< img src="puente.png" alt="Puente unifilar: R y Rx en serie arriba, el hilo abajo dividido en L1 y L2, y un galvanómetro entre la unión de las resistencias y el contacto deslizante" >}}
+{{< svg src="puente.typ" alt="Puente unifilar: R y Rx en serie arriba, el hilo abajo dividido en L1 y L2, y un galvanómetro entre la unión de las resistencias y el contacto deslizante" >}}
 
 - a) 239,10 Ω
 - b) 121,10 Ω
@@ -306,7 +306,7 @@ dirección de las líneas de campo magnético en ambos solenoides, cuando el
 solenoide 1 se acerca y se aleja del segundo, al permanecer cerrado el
 interruptor del solenoide 1.
 
-{{< img src="solenoides.png" alt="Dos solenoides con el mismo eje. El 1 está conectado a una batería y un interruptor, y el 2 a un amperímetro" >}}
+{{< svg src="solenoides.typ" alt="Dos solenoides con el mismo eje. El 1 está conectado a una batería y un interruptor, y el 2 a un amperímetro" >}}
 
 **Nota:** en la figura original no se distingue el sentido del arrollamiento,
 así que la solución describe el solenoide 2 en relación con el 1.
@@ -345,7 +345,7 @@ condensador está inicialmente descargado cuando el interruptor $S$ se cierra en
 el tiempo $t = 0$. En algún momento después, la corriente en el circuito es 0,50
 A. ¿Cuál es la magnitud del voltaje y la carga en el condensador en ese momento?
 
-{{< img src="rc.png" alt="Circuito en serie con un condensador C, una resistencia R, una batería y un interruptor S" >}}
+{{< svg src="rc.typ" alt="Circuito en serie con un condensador C, una resistencia R, una batería y un interruptor S" >}}
 
 {{< details "Solución" >}}
 

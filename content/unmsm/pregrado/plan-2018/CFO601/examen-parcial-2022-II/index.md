@@ -17,7 +17,7 @@ Tiempo de duración: 3 horas.
 Una superficie esférica de radio $a$, a la que le falta un casquete como se
 indica en la figura, tiene una distribución superficial de carga $\sigma$.
 
-{{< img src="esfera-sin-casquete.png" alt="Esfera de radio a con densidad de carga σ a la que le falta el casquete superior, de semiángulo θ medido desde el eje z" >}}
+{{< svg src="esfera-sin-casquete.typ" alt="Esfera de radio a con densidad de carga σ a la que le falta el casquete superior, de semiángulo θ medido desde el eje z" >}}
 
 1. Halle el campo eléctrico en los puntos sobre el eje $z$. (2 puntos)
 2. Halle el potencial eléctrico en los puntos del eje $z$. (1 punto)
@@ -270,7 +270,7 @@ $Q_{zy}$, son cero.
 Un cascarón cilíndrico infinito de radio $a$ es dividido longitudinalmente en
 dos mitades que se fijan a potenciales $+\phi_0$ y $-\phi_0$.
 
-{{< img src="mitades.png" alt="Sección del cilindro: la mitad superior, con y positivo, está a potencial +Φ0 y la inferior a −Φ0" >}}
+{{< svg src="mitades.typ" alt="Sección del cilindro: la mitad superior, con y positivo, está a potencial +Φ0 y la inferior a −Φ0" >}}
 
 1. Calcule la distribución de potencial para puntos dentro del cilindro. (2
    puntos)

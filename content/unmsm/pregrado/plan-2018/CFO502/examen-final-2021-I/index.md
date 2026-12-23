@@ -118,7 +118,7 @@ menor que 5 partes por millón.
 
 d) Las dos curvas, con $\theta_0=80^\circ$:
 
-{{< img src="pendulo.png" alt="Ángulo del péndulo en función del tiempo para Q = 0,2 y Q = 0,4. Las dos oscilaciones se amortiguan, la segunda más rápido" >}}
+{{< svg src="pendulo.typ" alt="Ángulo del péndulo en función del tiempo para Q = 0,2 y Q = 0,4. Las dos oscilaciones se amortiguan, la segunda más rápido" >}}
 
 **Tiempo de relajación, $Q=0{,}2$.** Para ángulos pequeños la amplitud decae
 como $e^{-Qt/2}$, y entonces $\tau=2/Q=10$ s. En la curva, los máximos sucesivos

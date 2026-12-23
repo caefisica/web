@@ -128,7 +128,7 @@ c) y d) Resultados con $dt=0{,}02$ s:
 | Viento a favor   | 8,69        | 1,13       | (4,12; 3,75)                | 24,9                       |
 | Viento en contra | 10,34       | 1,39       | (4,80; 4,54)                | 24,1                       |
 
-{{< img src="trayectoria.png" alt="Trayectorias del balón sin viento, con viento a favor y con viento en contra. Las tres salen de 1,8 m de altura y llegan a la canastilla; la de viento en contra es la más alta" >}}
+{{< svg src="trayectoria.typ" alt="Trayectorias del balón sin viento, con viento a favor y con viento en contra. Las tres salen de 1,8 m de altura y llegan a la canastilla; la de viento en contra es la más alta" >}}
 
 La razón de los tiempos es $t_{favor}/t_{encontra} = 1{,}134/1{,}390 = 0{,}82$.
 Con viento a favor el vuelo dura 18 % menos.

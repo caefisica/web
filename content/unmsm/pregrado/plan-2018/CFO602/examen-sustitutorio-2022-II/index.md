@@ -20,9 +20,9 @@ $50$ Hz. Grafique la forma de onda del voltaje que se obtendría en el capacitor
 y determine las ecuaciones que describirían esta forma de onda. (Sugerencia:
 utilice el teorema de Thévenin).
 
-{{< img src="onda.png" alt="Onda rectangular entre +12 V y −12 V con periodo de 20 ms" >}}
+{{< svg src="onda.typ" alt="Onda rectangular entre +12 V y −12 V con periodo de 20 ms" >}}
 
-{{< img src="circuito-rc.png" alt="Fuente de onda rectangular con una resistencia de 2 kΩ en cada conductor, conectada a un condensador de 100 nF en paralelo con una resistencia de 4 kΩ" >}}
+{{< svg src="circuito-rc.typ" alt="Fuente de onda rectangular con una resistencia de 2 kΩ en cada conductor, conectada a un condensador de 100 nF en paralelo con una resistencia de 4 kΩ" >}}
 
 {{< details "Solución" >}}
 
@@ -59,7 +59,7 @@ $$
 Si el capacitor empieza descargado, solo el primer tramo es distinto: $v_C(t) =
 6\,(1-e^{-t/0.2\,\text{ms}})$ V.
 
-{{< img src="voltaje-capacitor.png" alt="Voltaje del capacitor: sube de −6 V a +6 V en cerca de 1 ms, se mantiene, y a los 10 ms baja de +6 V a −6 V de la misma forma" >}}
+{{< svg src="voltaje-capacitor.typ" alt="Voltaje del capacitor: sube de −6 V a +6 V en cerca de 1 ms, se mantiene, y a los 10 ms baja de +6 V a −6 V de la misma forma" >}}
 
 La onda es casi rectangular, con los bordes redondeados y la mitad de la
 amplitud de la fuente.
@@ -73,7 +73,7 @@ fuente de voltaje entrega una onda sinusoidal de $10$ V de valor pico y una
 frecuencia de $2$ kHz. Además, $R = 100\ \Omega$, $L = 97.5\ \mu\text{H}$ y $C =
 65\ \mu\text{F}$.
 
-{{< img src="rlc-paralelo.png" alt="Fuente de voltaje V en paralelo con una resistencia R, una bobina L y un condensador C; la corriente I sale de la fuente" >}}
+{{< svg src="../examen-parcial-2021-II/rlc-paralelo.typ" alt="Fuente de voltaje V en paralelo con una resistencia R, una bobina L y un condensador C; la corriente I sale de la fuente" >}}
 
 {{< details "Solución" >}}
 
@@ -119,7 +119,7 @@ En el circuito que se muestra, calcule la corriente $i$ que circula a través de
 la resistencia de carga $R_L = 10\ \text{k}\Omega$. (Sugerencia: utilice el
 teorema de Thévenin).
 
-{{< img src="circuito.png" alt="Fuente de corriente de 2 mA hacia arriba, resistencias de 10 kΩ y 5 kΩ en la rama izquierda, 10 kΩ en el centro, fuente de 6 V con el positivo hacia abajo y 5 kΩ en la rama derecha, fuente de 5 V abajo con el positivo a la izquierda, y RL de 10 kΩ a la derecha con la corriente i hacia abajo" >}}
+{{< svg src="circuito.typ" alt="Fuente de corriente de 2 mA hacia arriba, resistencias de 10 kΩ y 5 kΩ en la rama izquierda, 10 kΩ en el centro, fuente de 6 V con el positivo hacia abajo y 5 kΩ en la rama derecha, fuente de 5 V abajo con el positivo a la izquierda, y RL de 10 kΩ a la derecha con la corriente i hacia abajo" >}}
 
 {{< details "Solución" >}}
 

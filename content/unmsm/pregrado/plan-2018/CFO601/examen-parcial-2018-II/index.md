@@ -18,7 +18,7 @@ indica en la figura, tiene una distribución superficial de carga $\sigma$.
 - b) Halle el potencial eléctrico en los puntos del eje $z$. (2 puntos)
 - c) Particularice para $\theta=0°$ y comente el resultado. (1 punto)
 
-{{< img src="casquete.png" alt="Esfera de radio a con carga superficial sigma y una abertura circular arriba. La recta del centro al borde de la abertura forma un ángulo theta con el eje vertical" >}}
+{{< svg src="casquete.typ" alt="Esfera de radio a con carga superficial sigma y una abertura circular arriba. La recta del centro al borde de la abertura forma un ángulo theta con el eje vertical" >}}
 
 {{< details "Solución" >}}
 
@@ -248,7 +248,7 @@ potenciales $+\phi_0$ y $-\phi_0$.
   puntos)
 - c) Halle el campo eléctrico en el centro del sistema. (1 punto)
 
-{{< img src="semiesferas.png" alt="Sección de la esfera con los ejes x (horizontal) e y (vertical). La mitad de arriba está a potencial más phi cero y la de abajo a menos phi cero" >}}
+{{< svg src="semiesferas.typ" alt="Sección de la esfera con los ejes x (horizontal) e y (vertical). La mitad de arriba está a potencial más phi cero y la de abajo a menos phi cero" >}}
 
 {{< details "Solución" >}}
 

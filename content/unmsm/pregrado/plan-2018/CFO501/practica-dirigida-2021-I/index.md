@@ -50,7 +50,7 @@ este último una lámina de metal de grosor $t$ con índice de refracción $n_2$
 Suponiendo que el haz que emerge en el medio 1 desde el otro lado es paralelo al
 haz incidente, ¿qué sucederá con $d$ si el grosor de la lámina se duplica?
 
-{{< img src="lamina.png" alt="Rayo que atraviesa una lámina de grosor t e índice n2 y sale paralelo al rayo incidente, desplazado una distancia d" >}}
+{{< svg src="lamina.typ" alt="Rayo que atraviesa una lámina de grosor t e índice n2 y sale paralelo al rayo incidente, desplazado una distancia d" >}}
 
 {{< details "Solución" >}}
 
@@ -116,7 +116,7 @@ recibe estas señales. ¿Qué sucede si el vehículo se encuentra en la posició
 segundo máximo, y cuál es la longitud de onda de las señales? ¿Cuánto más lejos
 debe viajar el auto para encontrar el siguiente mínimo de recepción?
 
-{{< img src="antenas.png" alt="Dos antenas separadas 300 m. El automóvil viaja al norte por una pista a 1000 m de ellas y está a 400 m de la línea central" >}}
+{{< svg src="antenas.typ" alt="Dos antenas separadas 300 m. El automóvil viaja al norte por una pista a 1000 m de ellas y está a 400 m de la línea central" >}}
 
 {{< details "Solución" >}}
 

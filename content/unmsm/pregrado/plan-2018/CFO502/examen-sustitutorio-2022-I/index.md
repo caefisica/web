@@ -175,7 +175,7 @@ contains
 end program estrellas
 ```
 
-{{< img src="orbitas.png" alt="Órbitas de las dos estrellas: dos elipses muy alargadas con un foco común en el centro de masa, la de la estrella 1 el doble de grande que la de la estrella 2" >}}
+{{< svg src="orbitas.typ" alt="Órbitas de las dos estrellas: dos elipses muy alargadas con un foco común en el centro de masa, la de la estrella 1 el doble de grande que la de la estrella 2" >}}
 
 Las dos órbitas son elipses con un foco en el centro de masa. La de $m_1$ es el
 doble de grande. El periodo es $1{,}197\times10^7$ s, unos 139 días.
@@ -193,7 +193,7 @@ Calcule por el método de Monte Carlo el volumen del sólido que está sobre el
 cono $z^2 = x^2+y^2$ y dentro de la esfera $x^2+y^2+(z-1)^2 = 1$. Use la caja
 $-1\le x\le1$, $-1\le y\le1$, $0\le z\le2$, de volumen 8 u³.
 
-{{< img src="cono-esfera.png" alt="Sólido con forma de cono de helado: un cono con el vértice en el origen, cubierto por la mitad superior de una esfera de radio 1 centrada en z = 1" >}}
+{{< svg src="cono-esfera.typ" alt="Sólido con forma de cono de helado: un cono con el vértice en el origen, cubierto por la mitad superior de una esfera de radio 1 centrada en z = 1" >}}
 
 {{< details "Solución" >}}
 

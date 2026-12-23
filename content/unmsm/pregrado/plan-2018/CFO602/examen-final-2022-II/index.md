@@ -17,7 +17,7 @@ Examen del 21 de diciembre de 2022. Duración: 1 hora.
 En el circuito con diodos que se muestra, determine la corriente que circula en
 las resistencias $R_1$ y $R_2$.
 
-{{< img src="diodos.png" alt="Fuente V1 de 12 V, resistencia R1 de 5 kΩ en paralelo con el diodo D1, y resistencia R2 de 2 kΩ en paralelo con el diodo D2, que apunta hacia arriba" >}}
+{{< svg src="diodos.typ" alt="Fuente V1 de 12 V, resistencia R1 de 5 kΩ en paralelo con el diodo D1, y resistencia R2 de 2 kΩ en paralelo con el diodo D2, que apunta hacia arriba" >}}
 
 {{< details "Solución" >}}
 
@@ -57,7 +57,7 @@ En el circuito RL siguiente, determine:
 3. ¿Qué conclusión se puede inferir a partir de $H(s)$ respecto del
    comportamiento del circuito en función de $s$ (frecuencia compleja)?
 
-{{< img src="circuito-rl.png" alt="La entrada Vi pasa por una resistencia de 10 kΩ y la salida Vo se toma en una bobina de 100 µH conectada a tierra" >}}
+{{< svg src="circuito-rl.typ" alt="La entrada Vi pasa por una resistencia de 10 kΩ y la salida Vo se toma en una bobina de 100 µH conectada a tierra" >}}
 
 {{< details "Solución" >}}
 

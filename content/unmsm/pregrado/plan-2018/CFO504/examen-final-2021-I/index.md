@@ -55,7 +55,7 @@ ecuaciones para hallar las soluciones $\theta_1(t)$ y $\theta_2(t)$. [Ayuda:
 considere que los desplazamientos angulares $\theta_1$ y $\theta_2$ son muy
 pequeños.]
 
-{{< img src="pendulos.png" alt="Dos péndulos de longitud L y masa m colgados del mismo techo, desviados los ángulos θ1 y θ2, con las masas unidas por un resorte k" >}}
+{{< svg src="pendulos.typ" alt="Dos péndulos de longitud L y masa m colgados del mismo techo, desviados los ángulos θ1 y θ2, con las masas unidas por un resorte k" >}}
 
 {{< details "Solución" >}}
 

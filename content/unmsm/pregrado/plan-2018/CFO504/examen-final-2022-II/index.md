@@ -212,7 +212,7 @@ $$
 \delta'_\varepsilon = -\frac{1}{\pi}\,\frac{2\varepsilon x}{(x^2+\varepsilon^2)^2}
 $$
 
-{{< img src="delta.png" alt="Gráficas de γε, δε y δ'ε para ε igual a 0.6, 0.3 y 0.15: el escalón se vuelve más abrupto, el pico más alto y angosto, y la derivada más intensa a cada lado del origen" >}}
+{{< svg src="delta.typ" alt="Gráficas de γε, δε y δ'ε para ε igual a 0.6, 0.3 y 0.15: el escalón se vuelve más abrupto, el pico más alto y angosto, y la derivada más intensa a cada lado del origen" >}}
 
 **b)** Cuando $\alpha \to 0^+$, $f$ tiende a $1$ si $x > x'$ y a $0$ si $x <
 x'$. Es el escalón $\gamma(x-x') = \theta(x-x')$. Al derivar respecto de $x$,
