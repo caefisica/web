@@ -542,6 +542,55 @@ institutions:
         Sistemas atómicos, moleculares y ópticos:
           https://fisica.ufabc.edu.br/linhas-de-pesquisa/
 
+  - id: unb
+    short: UnB
+    name: Programa de Posgrado en Física de la UnB
+    place: unb
+    city: Brasilia
+    country: BR
+    research: https://ppgfis.unb.br/areas-de-pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Física
+        url: https://ppgfis.unb.br/processo-seletivo/
+        note:
+          Hay admisión dos veces por año, con 12 plazas de maestría y 12 de
+          doctorado. Presentas un proyecto de investigación que encaje con una
+          de sus líneas, y cuentan tus notas y tu currículum.
+        proof:
+          - Edital publicado duas vezes por ano
+          - pré-projeto de pesquisa quanto ao alinhamento com as linhas de
+            pesquisa
+          - avaliações classificatórias do Histórico Escolar
+          - São oferecidas 12 vagas para o Mestrado e 12 para o Doutorado
+    groups:
+      particulas:
+        Relatividad general, gravitación y teoría de campos:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-gravitacao
+      astrofisica:
+        Astrofísica experimental:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-astrofisica
+        Relatividad general, gravitación y teoría de campos:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-gravitacao
+      materia:
+        Materia condensada experimental:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-experimental
+        Materia condensada teórica:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-teorica
+        Semiconductores y dispositivos:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-semicondutores
+      cuantica:
+        Física atómica y molecular:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-atomica
+        Óptica e información cuántica:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-optica
+      complejos:
+        Física estadística:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-estatistica
+      matematica:
+        Física matemática y computacional:
+          https://ppgfis.unb.br/areas-de-pesquisa/#grupo-matematica
+
   - id: balseiro
     short: Balseiro
     name: Instituto Balseiro
