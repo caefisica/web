@@ -1,0 +1,292 @@
+{
+  "fetched": "2026-12-23",
+  "host": "nptel",
+  "channel": "NPTEL",
+  "lessons": [
+    {
+      "id": "4TTiRwONZ0w",
+      "title": "Introduction",
+      "duration": 2633
+    },
+    {
+      "id": "xz_NazjeoJ4",
+      "title": "Waves on a String",
+      "duration": 4696
+    },
+    {
+      "id": "WhEdB4hCGMo",
+      "title": "Stress",
+      "duration": 2787
+    },
+    {
+      "id": "a0VgPJosGAM",
+      "title": "Strain tensor and Constitutive equations",
+      "duration": 1591
+    },
+    {
+      "id": "-8zskjQ9nck",
+      "title": "Equations of Motion",
+      "duration": 1958
+    },
+    {
+      "id": "CF-68S2gWok",
+      "title": "Wavenumber vector, Slowness, P-and S-wave Polarization",
+      "duration": 1338
+    },
+    {
+      "id": "e8d0rLZCqNk",
+      "title": "Seismic spectrum, Seismogram rotation, Spherical Waves",
+      "duration": 1907
+    },
+    {
+      "id": "fphMIUNa1cE",
+      "title": "Energy in the Plane Wave, Potentials at an Interface",
+      "duration": 1178
+    },
+    {
+      "id": "d_Sp_RXAlmg",
+      "title": "Boundary Conditions, Types Of Interfaces, Ray Theory, Reflection/Transmission",
+      "duration": 2114
+    },
+    {
+      "id": "GKBaCnNRLPE",
+      "title": "Snell’s law, Transmission and Reflection Coefficients, Fermat’s Principle, Huygen’s Principle",
+      "duration": 2337
+    },
+    {
+      "id": "UcMb5Yn8FBw",
+      "title": "Precritical, Critical, and Postcritical waves, reflection and transmission coefficients",
+      "duration": 1466
+    },
+    {
+      "id": "ulSBqGIhHTw",
+      "title": "Surface waves",
+      "duration": 1305
+    },
+    {
+      "id": "edDEDeUN_QY",
+      "title": "Rayleigh Waves",
+      "duration": 1467
+    },
+    {
+      "id": "rYYVm1NZGd4",
+      "title": "Love waves",
+      "duration": 1746
+    },
+    {
+      "id": "EgsZjLH1FpQ",
+      "title": "Dispersion",
+      "duration": 1280
+    },
+    {
+      "id": "jxnh7yefI3w",
+      "title": "Dispersion example in the Earth and Tsunamis",
+      "duration": 1363
+    },
+    {
+      "id": "x8mYEwtgYWY",
+      "title": "Normal modes",
+      "duration": 1963
+    },
+    {
+      "id": "CBDq8s2dL-4",
+      "title": "Torsional and Spheroidal Modes , Splitting , Normal modes Synthetic Seismogram",
+      "duration": 1713
+    },
+    {
+      "id": "ORVGvK48N9M",
+      "title": "Solving numerical problems",
+      "duration": 1643
+    },
+    {
+      "id": "lTKvQmZokTk",
+      "title": "Refraction seismology",
+      "duration": 2108
+    },
+    {
+      "id": "lKr7mkp_uH0",
+      "title": "Refraction seismology (Contd.)",
+      "duration": 2036
+    },
+    {
+      "id": "OupCbX_NvUY",
+      "title": "Reflection seismology (Contd.)",
+      "duration": 1786
+    },
+    {
+      "id": "ob_qzftCoDQ",
+      "title": "Earth as a constant velocity Distribution",
+      "duration": 1811
+    },
+    {
+      "id": "HTrMDKLSTEA",
+      "title": "Multi Channel Data Geometry",
+      "duration": 1620
+    },
+    {
+      "id": "z_NImiJ7E8U",
+      "title": "Seismic waves in spherical earth",
+      "duration": 1018
+    },
+    {
+      "id": "0w0XqCCk6Zw",
+      "title": "Velocity distribution",
+      "duration": 1708
+    },
+    {
+      "id": "koxnEfjCLV8",
+      "title": "Body waves",
+      "duration": 2328
+    },
+    {
+      "id": "QNJHsZ1aMnk",
+      "title": "Core Phases",
+      "duration": 1382
+    },
+    {
+      "id": "BBUUnYfjWZw",
+      "title": "Velocity structure of upper mantle and lower mantle",
+      "duration": 1395
+    },
+    {
+      "id": "f1Vz8vOlgzE",
+      "title": "Anisotropic earth structure",
+      "duration": 1806
+    },
+    {
+      "id": "gF05wTTaAzM",
+      "title": "Anisotropic earth structure (Contd.)",
+      "duration": 1509
+    },
+    {
+      "id": "ohYKvnG97pM",
+      "title": "Attenuation and Anelasticity",
+      "duration": 1525
+    },
+    {
+      "id": "ynviarxjfaE",
+      "title": "Attenuation and Anelasticity (Contd.)",
+      "duration": 1760
+    },
+    {
+      "id": "vfeWexPaWNk",
+      "title": "Attenuation and Anelasticity (Contd.)",
+      "duration": 1947
+    },
+    {
+      "id": "v7nqKvxFiHg",
+      "title": "Composition of the mantle and core",
+      "duration": 1607
+    },
+    {
+      "id": "yTCmtTRzfTE",
+      "title": "Composition of the mantle and core (Contd.)",
+      "duration": 1602
+    },
+    {
+      "id": "oF9qNLx5SdM",
+      "title": "Composition of the mantle and core (Contd.)",
+      "duration": 1640
+    },
+    {
+      "id": "rkILxqbGF5c",
+      "title": "Composition of the mantle and core (Contd.)",
+      "duration": 2274
+    },
+    {
+      "id": "bnjBBy2WHU8",
+      "title": "Earthquakes, focal mechanisms, moment tensors",
+      "duration": 1832
+    },
+    {
+      "id": "nKqUifnoWGI",
+      "title": "Earthquakes, focal mechanisms, moment tensors (Contd.)",
+      "duration": 1280
+    },
+    {
+      "id": "wkh0X8nVV1A",
+      "title": "Earthquakes, focal mechanisms, moment tensors (Contd.)",
+      "duration": 1648
+    },
+    {
+      "id": "93GY2N1uknM",
+      "title": "Earthquakes, focal mechanisms, moment tensors (Contd.)",
+      "duration": 1833
+    },
+    {
+      "id": "yBFsEKTDTk4",
+      "title": "Earthquakes, focal mechanisms, moment tensors (Contd.)",
+      "duration": 1657
+    },
+    {
+      "id": "CRMg8lxNu6M",
+      "title": "Brief on Earthquake geodesy",
+      "duration": 1339
+    },
+    {
+      "id": "6Wy55zQXQ2s",
+      "title": "Brief on Earthquake geodesy (Contd.)",
+      "duration": 1470
+    },
+    {
+      "id": "IWhZ46o6fJk",
+      "title": "Brief on Earthquake geodesy (Contd.)",
+      "duration": 1680
+    },
+    {
+      "id": "o-K2Y2j1GVQ",
+      "title": "Brief on Earthquake geodesy (Contd.)",
+      "duration": 1491
+    },
+    {
+      "id": "V7otNpeXpN4",
+      "title": "Source parameters, Earthquake statistics",
+      "duration": 1722
+    },
+    {
+      "id": "zmkL_N-HxNg",
+      "title": "Source parameters, Earthquake statistics (Contd.)",
+      "duration": 1760
+    },
+    {
+      "id": "V_cru2nT0ho",
+      "title": "Source parameters, Earthquake statistics (Contd.)",
+      "duration": 1345
+    },
+    {
+      "id": "WvI9PKo0yTo",
+      "title": "Source parameters, Earthquake statistics (Contd.)",
+      "duration": 1766
+    },
+    {
+      "id": "p-bjjyZ2L-A",
+      "title": "Source parameters, Earthquake statistics (Contd.)",
+      "duration": 1284
+    },
+    {
+      "id": "Snphza18bUk",
+      "title": "Seismology and Plate tectonics, Spreading centers, Subduction zones",
+      "duration": 2418
+    },
+    {
+      "id": "RST8b0AI8hw",
+      "title": "Seismology and Plate tectonics, Spreading centers, Subduction zones (Contd.)",
+      "duration": 1881
+    },
+    {
+      "id": "3LicYKdXu70",
+      "title": "Seismology and Plate tectonics, Spreading centers, Subduction zones (Contd.)",
+      "duration": 1420
+    },
+    {
+      "id": "1YA2vpvTsJ0",
+      "title": "Numerical Problems in Seismology",
+      "duration": 1985
+    },
+    {
+      "id": "MtZl90Sh7WY",
+      "title": "Numerical Problems in Seismology (Contd.)",
+      "duration": 2408
+    }
+  ]
+}

@@ -11,6 +11,10 @@ const DRIVE_FOLDER = (url: URL) =>
   url.hostname === "drive.google.com"
     ? /^\/drive\/folders\/([\w-]+)/.exec(url.pathname)?.[1]
     : undefined;
+const NPTEL_COURSE = (url: URL) =>
+  url.hostname === "nptel.ac.in"
+    ? /^\/courses\/(\d+)/.exec(url.pathname)?.[1]
+    : undefined;
 
 interface Lesson {
   id: string;
@@ -20,7 +24,7 @@ interface Lesson {
 }
 
 interface Data {
-  host: "youtube" | "drive";
+  host: "youtube" | "drive" | "nptel";
   title?: string;
   channel?: string;
   description?: string;
@@ -224,13 +228,69 @@ function byTopic(sections: string[]) {
   return (a: string, b: string) => rank(a) - rank(b) || order(a, b);
 }
 
-// A Drive file's length never changes, so a refresh asks yt-dlp only about files the list's
-// JSON does not hold yet. Drive answers a burst of lookups with 429.
+// A video's length never changes, so a refresh asks yt-dlp only about videos the list's JSON
+// does not hold yet. Drive and YouTube answer a burst of lookups with 429.
 async function knownDurations(id: string): Promise<Map<string, number>> {
   const file = Bun.file(join(DATA_DIR, `${id}.json`));
   if (!(await file.exists())) return new Map();
   const data = (await file.json()) as Data;
   return new Map(data.lessons.map((l) => [l.id, l.duration]));
+}
+
+// A video that cannot be played yet, or one removed since the listing, has no duration.
+async function durationsOf(
+  list: string,
+  videos: { id: string; url: string }[],
+): Promise<Map<string, number>> {
+  const durations = await knownDurations(list);
+  const unknown = videos.filter((v) => !durations.has(v.id));
+  const lines = unknown.length
+    ? await ytDlp(["--ignore-errors", "-j", ...unknown.map((v) => v.url)])
+    : "";
+  for (const line of lines.split("\n").filter(Boolean)) {
+    const info = JSON.parse(line) as { id: string; duration?: number };
+    if (info.duration) durations.set(info.id, Math.round(info.duration));
+  }
+  return durations;
+}
+
+async function nptelPage(url: string): Promise<string> {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url}: ${response.status}`);
+  return response.text();
+}
+
+// An NPTEL course has no YouTube playlist of its own. Its page lists the lessons in order, and
+// the page of each lesson names its video.
+async function nptel(list: string, course: string): Promise<Data> {
+  const root = `https://nptel.ac.in/courses/${course}`;
+  const links = [
+    ...(await nptelPage(root)).matchAll(
+      /<a class="lec" href="[^"]*\/lesson\/(\d+)">.*?<span>([^<]+)<\/span>/g,
+    ),
+  ];
+  if (!links.length) throw new Error(`${root} lists no lessons`);
+  const video = async ([, lesson, name]: RegExpExecArray) => {
+    const html = await nptelPage(`${root}/lesson/${lesson}`);
+    const id = /\/vi\/([\w-]{11})\//.exec(html)?.[1];
+    if (!id) throw new Error(`lesson ${lesson} has no video`);
+    return {
+      id,
+      title: tidy(decode(name!).replace(/^Lecture\s*-?\s*\d+\s*:\s*/, "")),
+      url: `https://www.youtube.com/watch?v=${id}`,
+    };
+  };
+  const videos: Awaited<ReturnType<typeof video>>[] = [];
+  for (let i = 0; i < links.length; i += 8)
+    videos.push(...(await Promise.all(links.slice(i, i + 8).map(video))));
+  const durations = await durationsOf(list, videos);
+  return {
+    host: "nptel",
+    channel: "NPTEL",
+    lessons: videos
+      .filter((v) => durations.has(v.id))
+      .map(({ id, title }) => ({ id, title, duration: durations.get(id)! })),
+  };
 }
 
 async function drive(folder: string, sections: string[]): Promise<Data> {
@@ -250,20 +310,13 @@ async function drive(folder: string, sections: string[]): Promise<Data> {
     }
     return x.length - y.length;
   });
-  // A file Drive cannot play yet, or one removed since the listing, has no duration.
-  const durations = await knownDurations(folder);
-  const unknown = files.filter((f) => !durations.has(f.id));
-  const lines = unknown.length
-    ? await ytDlp([
-        "--ignore-errors",
-        "-j",
-        ...unknown.map((f) => `https://drive.google.com/file/d/${f.id}/view`),
-      ])
-    : "";
-  for (const line of lines.split("\n").filter(Boolean)) {
-    const info = JSON.parse(line) as { id: string; duration?: number };
-    if (info.duration) durations.set(info.id, Math.round(info.duration));
-  }
+  const durations = await durationsOf(
+    folder,
+    files.map(({ id }) => ({
+      id,
+      url: `https://drive.google.com/file/d/${id}/view`,
+    })),
+  );
   return {
     host: "drive",
     lessons: files
@@ -286,11 +339,14 @@ await mkdir(DATA_DIR, { recursive: true });
 for (const { url, sections, skip } of await listed()) {
   const list = YOUTUBE_LIST(url);
   const folder = DRIVE_FOLDER(url);
-  const id = list ?? folder;
+  const course = NPTEL_COURSE(url);
+  const id = list ?? folder ?? (course && `nptel-${course}`);
   if (!id || (only.size > 0 && !only.has(id))) continue;
   let data: Data;
   try {
-    data = list ? await youtube(list) : await drive(folder!, sections);
+    if (list) data = await youtube(list);
+    else if (course) data = await nptel(id, course);
+    else data = await drive(id, sections);
   } catch (error) {
     console.error(`${id}: ${String(error)}`);
     continue;
