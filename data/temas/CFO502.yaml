@@ -10,8 +10,12 @@ topics:
     title: "Derivación e integración numérica"
   - id: ecuaciones-diferenciales
     title: "Ecuaciones diferenciales"
+    about: "Euler, Verlet, Runge-Kutta y movimiento planetario."
+  - id: dinamica-molecular
+    title: "Dinámica molecular"
   - id: monte-carlo
     title: "Método de Monte Carlo"
+    about: "Incluye el modelo de Ising."
   - id: programacion
     title: "Programación"
 exams:

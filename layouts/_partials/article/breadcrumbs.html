@@ -8,6 +8,10 @@ The header names home and the first section, and the title follows, so all three
 	{{- range .Ancestors.Reverse }}
 		{{- if and .RelPermalink (not (in $skip .)) }}{{ $trail = $trail | append . }}{{ end }}
 	{{- end }}
+	{{- /* An exam or a syllabus sits in the course's folder, but the reader finds it in the course's list. */}}
+	{{- with index (dict "exam" "examenes" "offering" "silabos") (.Layout | default "") }}
+		{{- with $.Parent.GetPage . }}{{ $trail = $trail | append . }}{{ end }}
+	{{- end }}
 	{{- with $trail }}
 		<nav class="breadcrumbs" aria-label="Ruta" data-pagefind-ignore="all">
 			<ol>

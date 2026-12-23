@@ -1,0 +1,10 @@
+{{- /* The body of a course page: its facts, a short introduction and its topics. What grows every year (exams, books, videos, syllabi) has its own page, linked by docs/course-tabs.html. Context: the course page. */ -}}
+{{ partial "docs/course-info.html" . }}
+{{- if .Params.working }}{{ partial "docs/working-notice.html" . }}{{ end }}
+{{- with .Content }}<div class="markdown">{{ . }}</div>{{ end }}
+{{ partial "docs/temario.html" . }}
+{{- $authors := slice }}
+{{- range .Params.contributors }}
+	{{- with partial "data/person.html" . }}{{ $authors = $authors | append (printf `<a href="%s">%s</a>` .RelPermalink .Title) }}{{ end }}
+{{- end }}
+{{- with $authors }}<p class="mt-8 text-sm text-muted" data-pagefind-ignore>Guía escrita por {{ delimit . ", " " y " | safeHTML }}.</p>{{ end -}}

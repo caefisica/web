@@ -1,0 +1,29 @@
+{{- /* The topics of a course in teaching order, each with its notes and how many exam problems it has. A topic without problems has no page, so its row has no link. Context: the course page. */ -}}
+{{- with partialCached "data/topics.html" . .Path }}
+	<h2 class="sr-only">Temario</h2>
+	<ol class="rows temario">
+		{{- range . }}
+			{{- $topic := . }}
+			<li>
+				<div class="row-main">
+					{{- if .problems }}
+						<a class="card-link" href="{{ ($.GetPage (printf "tema-%s" .id)).RelPermalink }}">{{ .title }}</a>
+					{{- else }}
+						<span>{{ .title }}</span>
+					{{- end }}
+					{{- with .about }}<p>{{ . }}</p>{{ end }}
+					{{- with .notes }}
+						<p>
+							Apuntes:
+							{{ range $i, $path := . -}}
+								{{- if $i }}, {{ end -}}
+								{{- with site.GetPage $path }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ errorf "%s: the notes %q of %q have no page" $.File.Path $path $topic.id }}{{ end -}}
+							{{- end }}
+						</p>
+					{{- end }}
+				</div>
+				{{- with .problems }}<span class="row-meta">{{ partial "docs/problem-count.html" . }}</span>{{ end }}
+			</li>
+		{{- end }}
+	</ol>
+{{- end -}}

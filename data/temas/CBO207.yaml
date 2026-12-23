@@ -1,0 +1,14 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: elasticidad
+    title: "Elasticidad"
+  - id: oscilaciones
+    title: "Movimientos periódicos"
+  - id: ondas
+    title: "Ondas mecánicas"
+  - id: fluidos
+    title: "Fluidos"
+  - id: gases
+    title: "Gases"
+  - id: termodinamica
+    title: "Termodinámica"

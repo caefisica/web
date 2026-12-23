@@ -16,17 +16,3 @@ draft: false
 weight: 604
 date: 2022-02-01T16:00:00
 ---
-
-El curso estudia las variables, relaciones y leyes de la termodinámica como
-parte de la física clásica.
-
-{{< details "Acerca de los libros" >}} Muchos de los libros de Termodinámica
-suelen contener temas sobre física estadística. {{< /details >}}
-
-## Libros
-
-{{< resource-table resource="books.yaml" type="book" >}}
-
-## Listas de reproducción
-
-{{< resource-table resource="playlists.yaml" type="playlist" >}}

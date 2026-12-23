@@ -8,10 +8,14 @@ topics:
     title: "Osciladores, circuitos y otras aplicaciones"
   - id: series
     title: "Soluciones en series"
+    about: "Series de potencias, Frobenius, Bessel y Legendre."
   - id: laplace
     title: "Transformada de Laplace"
+  - id: fourier
+    title: "Series y transformadas de Fourier"
   - id: sistemas
     title: "Sistemas de ecuaciones"
+    about: "Sistemas lineales y no lineales, y ecuaciones matriciales."
   - id: vectores-y-complejos
     title: "Vectores, estructuras algebraicas y variable compleja"
 exams:

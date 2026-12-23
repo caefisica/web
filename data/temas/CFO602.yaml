@@ -2,16 +2,19 @@
 topics:
   - id: redes
     title: "Análisis de redes"
+    about: "Ley de Ohm, leyes de Kirchhoff y teoremas eléctricos."
   - id: transitorios
     title: "Transitorios"
   - id: alterna
     title: "Corriente alterna"
   - id: transferencia
     title: "Función de transferencia"
+    about: "Análisis en el dominio de la frecuencia."
   - id: diodos
     title: "Diodos"
   - id: amplificadores
     title: "Amplificadores"
+    about: "Transistores y amplificadores operacionales."
 exams:
   examen-final-2021-II: transferencia diodos amplificadores*2
   examen-final-2022-II: diodos transferencia diodos alterna

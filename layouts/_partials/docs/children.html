@@ -1,7 +1,8 @@
 {{- /*
-The pages under a docs node, by weight, without offerings, exams or topics. Context: a section page.
-An offering (layout "offering") is one semester of a course, an exam (layout "exam") one of its past papers and a topic (layout "topic") the exam problems about one subject. The course page links all three, so trees, pagers and indexes leave them out.
+The pages under a docs node, by weight, without the pages of a course. Context: a section page.
+A course holds its lists (layouts "exams", "resources" and "syllabi") and their items: an offering is one semester, an exam one past paper and a topic the exam problems about one subject. The course page and its tabs link them, so trees, pagers and indexes leave them out.
 */ -}}
 {{- $children := slice -}}
-{{- range .Pages.ByWeight }}{{ if not (in (slice "offering" "exam" "topic") .Layout) }}{{ $children = $children | append . }}{{ end }}{{ end -}}
+{{- $parts := slice "exams" "resources" "syllabi" "offering" "exam" "topic" -}}
+{{- range .Pages.ByWeight }}{{ if not (in $parts .Layout) }}{{ $children = $children | append . }}{{ end }}{{ end -}}
 {{- return $children -}}

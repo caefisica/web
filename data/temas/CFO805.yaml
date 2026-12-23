@@ -6,6 +6,12 @@ topics:
     title: "Coordenadas celestes"
   - id: tiempo
     title: "Medida del tiempo"
+  - id: sistema-solar
+    title: "Sistema solar"
+  - id: estrellas
+    title: "Estrellas y evolución estelar"
+  - id: galaxias
+    title: "Galaxias y cosmología"
 exams:
   practica-1-guevara-2022-II: esfera*5
   practica-2-guevara-2022-II: coordenadas*13

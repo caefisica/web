@@ -1,0 +1,27 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: metrologia
+    title: "Variables físicas y metrología"
+    about: "Resolución, sensibilidad y exactitud."
+  - id: sensores
+    title: "Sensores"
+    about: "Temperatura, posición, campo magnético, vacío y radiación."
+  - id: instrumentos
+    title: "Instrumentos de investigación"
+    about:
+      "Nanovoltímetro, fuentes de corriente estable, amplificador lock-in y
+      controladores de temperatura."
+  - id: adquisicion
+    title: "Adquisición de datos"
+    about: "Tarjetas DAQ e interfaces GPIB, RS-232 y USB."
+  - id: programacion
+    title: "LabVIEW, Arduino y microcontroladores"
+  - id: simulacion
+    title: "Simulación de circuitos"
+    about: "Proteus y Multisim."
+  - id: equipos
+    title: "Equipos de laboratorio"
+    about: "Criostatos, hornos, alto vacío y magnetos."
+  - id: proyecto
+    title: "Proyecto final"
+    about: "Un instrumento propio o la automatización de un equipo."

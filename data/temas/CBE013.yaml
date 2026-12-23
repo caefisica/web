@@ -1,0 +1,21 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: calculo
+    title: "Fundamentos de cálculo"
+    about: "Funciones escalares y vectoriales, límites, derivadas e integrales."
+  - id: vectores
+    title: "Vectores y sistemas de coordenadas"
+    about: "Coordenadas cartesianas, polares, cilíndricas y esféricas."
+  - id: dinamica
+    title: "Cinemática y dinámica"
+    about: "Posición, velocidad, aceleración y leyes de Newton."
+  - id: energia
+    title: "Trabajo y energía"
+    about:
+      "Potencia, energía cinética y potencial, y conservación de la energía."
+  - id: rotacion
+    title: "Rotación y equilibrio"
+    about: "Centro de masa, torque, momento angular y equilibrio."
+  - id: ondas
+    title: "Ondas y acústica"
+    about: "Ondas, sonido y luz: reflexión, refracción y dispersión."

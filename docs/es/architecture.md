@@ -21,8 +21,8 @@ minúsculas).
 
 **El contenido.** La guía es un branch bundle: `_index.md` lleva el front matter
 (`id`, `credits`, `prerequisites`, `semester`, `contributors`) y el cuerpo en
-Markdown; los YAML `books-*.yaml` y `playlists.yaml` y las carpetas de semestre
-(`2022-I/…`) son sus recursos y sus páginas hijas. Cómo se organiza `content/`:
+Markdown; `libros/`, `videos/`, los exámenes y las carpetas de semestre
+(`2022-I/…`) son sus páginas hijas. Cómo se organiza `content/`:
 [contenido](contenido.md).
 
 **La plantilla.** [`content/unmsm/_index.md`](../../content/unmsm/_index.md)
@@ -64,10 +64,13 @@ sus páginas. `single.html` llama a
 - [`article/byline.html`](../../layouts/_partials/article/byline.html) resuelve
   cada slug de `contributors` a su página `/personas/<slug>/` con
   `data/person.html` y dibuja fecha, autores y tiempo de lectura.
-- [`docs/course-info.html`](../../layouts/_partials/docs/course-info.html)
-  dibuja los datos del curso (código, créditos, prerrequisitos, docentes y
-  semestres con `silabo*.pdf`) en las páginas con `showInformationBox` e `id`.
-  Cada slug de `professor` se resuelve con `data/person.html`.
+- [`docs/course.html`](../../layouts/_partials/docs/course.html) es el cuerpo de
+  una guía: sus datos (`docs/course-info.html`), su introducción y su temario
+  (`docs/temario.html`, de `data/temas/`).
+- [`docs/course-tabs.html`](../../layouts/_partials/docs/course-tabs.html)
+  dibuja las pestañas de un curso. Cada pestaña es una página con su layout:
+  `exams` y `syllabi`, que crea `plan-2018/_content.gotmpl`, y `resources`, para
+  los libros y los videos.
 - [`article/page-footer.html`](../../layouts/_partials/article/page-footer.html)
   pone la fecha del último commit y el enlace «Edita esta página».
 - El sílabo `2022-I/index.md` usa `layout: "offering"`:
@@ -78,12 +81,12 @@ sus páginas. `single.html` llama a
 - El examen `examen-parcial-2022-II/index.md` usa `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) pasa el cuerpo de
   `docs/exam.html`, que muestra los datos, el enunciado y el aviso de autoría.
-  `docs/exams.html` lista los exámenes en la guía del curso, antes del texto, y
-  `docs/children.html` los deja fuera de las demás listas. `/unmsm/examenes/`
+  `docs/exams-list.html` lista los exámenes en la página `examenes/` del curso,
+  y `docs/children.html` los deja fuera de las demás listas. `/unmsm/examenes/`
   ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) reúne los
   cursos que tienen exámenes.
 
-**Los shortcodes.** El cuerpo usa `infobox-alert` y `resource-table`
+**Los shortcodes.** Las páginas de libros y videos usan `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), ver
 [shortcodes](shortcodes.md)). `resource-table` llama a
 `docs/resource-table.html`, que hace `Get` del YAML dentro del bundle y lo
@@ -265,7 +268,7 @@ una más por empleador con convocatorias de física (ver
 | Término                | Significado                                                                                               |
 | ---------------------- | --------------------------------------------------------------------------------------------------------- |
 | bundle                 | Carpeta con un `index.md` y sus recursos (YAML, PDF, imágenes). Un branch bundle usa `_index.md`.         |
-| guía                   | El `_index.md` de un curso: sus datos, su texto y sus recursos.                                           |
+| guía                   | El `_index.md` de un curso: sus datos, su introducción y su temario.                                      |
 | sílabo (`offering`)    | Un semestre de un curso: carpeta `2022-I/` con `layout: "offering"` y sus `silabo*.pdf`.                  |
 | examen (`exam`)        | Un examen pasado transcrito: carpeta `examen-parcial-2022-II/` con `layout: "exam"`.                      |
 | parcial                | Plantilla reutilizable de `layouts/_partials/`, llamada con `partial`.                                    |

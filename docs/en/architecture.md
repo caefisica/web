@@ -20,9 +20,8 @@ published at `/unmsm/pregrado/plan-2018/cbe013/` (Hugo lowercases addresses).
 
 **The content.** The guide is a branch bundle: `_index.md` carries the front
 matter (`id`, `credits`, `prerequisites`, `semester`, `contributors`) and the
-Markdown body; the `books-*.yaml` and `playlists.yaml` files and the term
-folders (`2022-I/…`) are its resources and child pages. How `content/` is
-organised: [content](contenido.md).
+Markdown body; `libros/`, `videos/`, the exams and the term folders (`2022-I/…`)
+are its child pages. How `content/` is organised: [content](contenido.md).
 
 **The template.** [`content/unmsm/_index.md`](../../content/unmsm/_index.md)
 sets `type: docs` and `showInformationBox: true` in `cascade` for the whole
@@ -63,10 +62,13 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
 - [`article/byline.html`](../../layouts/_partials/article/byline.html) resolves
   each slug of `contributors` to its page `/personas/<slug>/` with
   `data/person.html` and draws date, authors and reading time.
-- [`docs/course-info.html`](../../layouts/_partials/docs/course-info.html) draws
-  the course data (code, credits, prerequisites, lecturers and terms with
-  `silabo*.pdf`) on pages with `showInformationBox` and `id`. Each `professor`
-  slug resolves with `data/person.html`.
+- [`docs/course.html`](../../layouts/_partials/docs/course.html) is the body of
+  a guide: its facts (`docs/course-info.html`), its introduction and its topics
+  (`docs/temario.html`, from `data/temas/`).
+- [`docs/course-tabs.html`](../../layouts/_partials/docs/course-tabs.html) draws
+  the tabs of a course. Each tab is a page with its own layout: `exams` and
+  `syllabi`, which `plan-2018/_content.gotmpl` creates, and `resources`, for
+  books and videos.
 - [`article/page-footer.html`](../../layouts/_partials/article/page-footer.html)
   puts the date of the last commit and the "Edita esta página" link.
 - The syllabus `2022-I/index.md` uses `layout: "offering"`:
@@ -77,13 +79,13 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
 - The exam `examen-parcial-2022-II/index.md` uses `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) passes the body of
   `docs/exam.html`, which shows the facts, the statement and the authorship
-  notice. `docs/exams.html` lists the exams on the course guide, before the
-  text, and `docs/children.html` leaves them out of the other lists.
+  notice. `docs/exams-list.html` lists the exams on the course's `examenes/`
+  page, and `docs/children.html` leaves them out of the other lists.
   `/unmsm/examenes/`
   ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) gathers the
   courses that have exams.
 
-**The shortcodes.** The body uses `infobox-alert` and `resource-table`
+**The shortcodes.** The books and videos pages use `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), see
 [shortcodes](shortcodes.md)). `resource-table` calls `docs/resource-table.html`,
 which does `Get` on the YAML inside the bundle and unmarshals it with
@@ -274,7 +276,7 @@ plus, through its adapter, one per employer with physics calls (see
 | Term                | Meaning                                                                                               |
 | ------------------- | ----------------------------------------------------------------------------------------------------- |
 | bundle              | A folder with an `index.md` and its resources (YAML, PDFs, images). A branch bundle uses `_index.md`. |
-| guide               | The `_index.md` of a course: its data, its text and its resources.                                    |
+| guide               | The `_index.md` of a course: its facts, its introduction and its topics.                              |
 | syllabus (offering) | One term of a course: a `2022-I/` folder with `layout: "offering"` and its `silabo*.pdf`.             |
 | exam (`exam`)       | A transcribed past exam: an `examen-parcial-2022-II/` folder with `layout: "exam"`.                   |
 | partial             | A reusable template in `layouts/_partials/`, called with `partial`.                                   |

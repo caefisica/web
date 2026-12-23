@@ -1,12 +1,55 @@
-{{- /* One page per topic of a course, from data/temas/<course code>.yaml. See docs/es/cursos.md. */ -}}
-{{- range $code, $course := hugo.Data.temas -}}
-	{{- range $i, $topic := $course.topics -}}
-		{{- $.AddPage (dict
-			"path" (printf "%s/tema-%s" $code .id)
-			"title" .title
-			"layout" "topic"
-			"weight" (add $i 1)
-			"params" (dict "topic" .id "notes" .notes "math" true "toc" false)
-		) -}}
+{{- /*
+The pages of a course that are lists: one per topic with exam problems, from data/temas/<course code>.yaml, one for its past exams and one for its syllabi. See docs/es/cursos.md.
+This runs before the pages exist, so it reads the front matter of the folders.
+*/ -}}
+{{- $root := "content/unmsm/pregrado/plan-2018" -}}
+{{- range os.ReadDir $root -}}
+	{{- $code := .Name -}}
+	{{- $guide := path.Join $root $code "_index.md" -}}
+	{{- if and .IsDir (os.FileExists $guide) -}}
+		{{- $title := index (index (findRESubmatch `(?m)^title: *"?(.+?)"?$` (os.ReadFile $guide) 1) 0) 1 -}}
+		{{- $layouts := slice -}}
+		{{- range os.ReadDir (path.Join $root $code) -}}
+			{{- $file := path.Join $root $code .Name "index.md" -}}
+			{{- if and .IsDir (os.FileExists $file) -}}
+				{{- range findRESubmatch `(?m)^layout: *"?(\w+)` (os.ReadFile $file) 1 }}{{ $layouts = $layouts | append (index . 1) }}{{ end -}}
+			{{- end -}}
+		{{- end -}}
+		{{- if in $layouts "exam" -}}
+			{{- $.AddPage (dict
+				"path" (printf "%s/examenes" $code)
+				"title" (printf "Exámenes de %s" $title)
+				"linkTitle" "Exámenes"
+				"layout" "exams"
+				"weight" 1
+				"params" (dict "description" (printf "Exámenes y prácticas pasadas de %s, por semestre, con soluciones." $title) "toc" false)
+			) -}}
+		{{- end -}}
+		{{- if in $layouts "offering" -}}
+			{{- $.AddPage (dict
+				"path" (printf "%s/silabos" $code)
+				"title" (printf "Sílabos de %s" $title)
+				"linkTitle" "Sílabos"
+				"layout" "syllabi"
+				"weight" 4
+				"params" (dict "description" (printf "Sílabos de %s, por semestre y docente." $title) "toc" false)
+			) -}}
+		{{- end -}}
+		{{- with index hugo.Data.temas $code -}}
+			{{- $used := "" -}}
+			{{- range .exams }}{{ $used = printf "%s %s" $used . }}{{ end -}}
+			{{- $used = split (replaceRE `[\s+]+|\*\d+` " " $used) " " -}}
+			{{- range $i, $topic := .topics -}}
+				{{- if in $used .id -}}
+					{{- $.AddPage (dict
+						"path" (printf "%s/tema-%s" $code .id)
+						"title" .title
+						"layout" "topic"
+						"weight" (add $i 1)
+						"params" (dict "topic" .id "notes" .notes "math" true "toc" false)
+					) -}}
+				{{- end -}}
+			{{- end -}}
+		{{- end -}}
 	{{- end -}}
 {{- end -}}

@@ -1,0 +1,16 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: muestreo
+    title: "Muestreo de una señal"
+  - id: fourier
+    title: "Transformada de Fourier discreta y espectro de potencias"
+  - id: filtros
+    title: "Filtros"
+    about: "Pasabajo, pasaalto y mediano."
+  - id: correlacion
+    title: "Correlación entre señales"
+  - id: series
+    title: "Series de tiempo"
+    about: "Interpolación, tendencia y pronóstico."
+  - id: aplicaciones
+    title: "Aplicaciones a sismos, mareas y voz"
