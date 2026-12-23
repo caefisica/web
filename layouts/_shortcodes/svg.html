@@ -8,8 +8,13 @@
 	{{- $file = .Page.Resources.Get $src -}}
 {{- end -}}
 {{- with $file -}}
-	<figure class="chart-figure{{ if $typst }} typst-figure{{ end }}">
-		<div role="img" aria-label="{{ $.Get "alt" }}">{{ .Content | safeHTML }}</div>
+	{{- $floor := 0 -}}
+	{{- if $typst -}}
+		{{- $floor = mul 0.75 (float (index (findRESubmatch `<svg[^>]*? width="([0-9.]+)"` .Content 1) 0 1)) -}}
+	{{- end -}}
+	<figure class="chart-figure{{ if $typst }} typst-figure{{ end }}"{{ if $typst }} style="--floor: {{ $floor }}px"{{ end }}>
+		{{- /* 343px is the text column of a 390px phone. A wider floor scrolls there, so the box takes the keyboard. */ -}}
+		<div role="img" aria-label="{{ $.Get "alt" }}"{{ if gt $floor 343 }} tabindex="0"{{ end }}>{{ .Content | safeHTML }}</div>
 		{{- /* Without a caption no blank line may stay: Markdown would end the figure there. */ -}}
 		{{- with $.Get "caption" }}<figcaption>{{ partial "math/text.html" (dict "page" $.Page "text" .) }}</figcaption>{{ end }}
 	</figure>
