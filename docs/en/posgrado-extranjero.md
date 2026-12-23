@@ -49,7 +49,10 @@ each one works on before choosing.
 | `works` | What they research, by their page or the institution's. Left out without a source. |
 
 Emeriti, adjuncts from another institution and people who say they no longer
-take students are left out. No email addresses or phone numbers are stored.
+take students are left out. No email addresses or phone numbers are stored. If
+the check cannot read the pages that name them (behind a bot check, for
+example), the page links the official list from `study` and names nobody. The
+check does not get around that control.
 
 ## Requirements that change
 
