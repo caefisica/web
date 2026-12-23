@@ -18,3 +18,7 @@ weight: 2
 ## Prácticos
 
 {{< resource-table resource="books-practical.yaml" >}}
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

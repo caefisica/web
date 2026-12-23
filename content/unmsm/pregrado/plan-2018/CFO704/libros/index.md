@@ -34,3 +34,4 @@ weight: 2
 | Statistical Physics                               | David Tong             | University of Cambridge        | [Web](https://davidtong.org/teaching/statistical-physics/)                                                        |
 | Statistical Mechanics                             | Leo Radzihovsky        | University of Colorado Boulder | [Web](https://spot.colorado.edu/~radzihov/Courses/StatMech7230.html)                                              |
 | Essential Graduate Physics: Statistical Mechanics | Konstantin K. Likharev | Stony Brook University         | [Web](https://commons.library.stonybrook.edu/egp/5/)                                                              |
+| Statistical Mechanics                             | Andrew Cumming         | McGill University              | [2010](http://www.physics.mcgill.ca/~cumming/teaching/362/phys362_all_notes_2010.pdf)                             |

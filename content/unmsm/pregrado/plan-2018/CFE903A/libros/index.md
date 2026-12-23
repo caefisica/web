@@ -16,4 +16,7 @@ con las
 [Lecture Notes on General Relativity](https://arxiv.org/abs/gr-qc/9712019) de
 Sean Carroll, la base de su libro _Spacetime and Geometry_, y con las
 [notas de Ph236](http://www.tapir.caltech.edu/~chirata/ph236/2011-12/) de
-Christopher Hirata, en Caltech.
+Christopher Hirata, en Caltech. Si buscas una explicación informal de la
+ecuación de Einstein, lee
+[The General Relativity Tutorial](https://math.ucr.edu/home/baez/gr/gr.html) de
+John Baez.

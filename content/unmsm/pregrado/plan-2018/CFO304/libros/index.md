@@ -26,3 +26,7 @@ conceptos, continúa con **Axler**.
 | Stanley Grossman                  | Instructor's Solutions Manual for Elementary Linear Algebra | Brooks/Cole | [1994, 5ta ed.](https://drive.google.com/file/d/1siixe5YH5yjt7nfjYlh2eZuju2N3D1Tb/view?usp=share_link) |
 | S. Friedberg, A. Insel, L. Spense | Linear Algebra - Exercises and Selected Answers             | Pearson     | [2018](https://drive.google.com/file/d/1ccKY4GxVL-RBUeZ5K7GAiGgcMlTp8Lap/view?usp=share_link)          |
 | Sheldon Axler                     | Linear Algebra Done Right Solutions Manual                  | Springer    | [1997, 1ra ed.](https://drive.google.com/file/d/1BwkjrxyHBnOGE-i62xqxtyxQuY5UB97F/view?usp=share_link) |
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

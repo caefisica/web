@@ -12,3 +12,7 @@ Empieza con
 Andrew Fraknoi, David Morrison y Sidney Wolff, porque cubre desde la observación
 y el sistema solar hasta las estrellas, las galaxias y la cosmología en acceso
 abierto.
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

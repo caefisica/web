@@ -37,3 +37,4 @@ weight: 2
 | ------------------------------------------------------- | --------------------------- | ----------------------------------------------------------------------- |
 | Complex Analysis: a visual and interactive introduction | Juan Carlos Ponce Campuzano | [Web](https://complex-analysis.com/)                                    |
 | Notas para um Curso de Física-Matemática                | João C. A. Barata           | [por](https://denebola.if.usp.br/~jbarata/Notas_de_aula/capitulos.html) |
+| Análisis real y complejo: problemas resueltos           | Fernando Revilla            | [spa](https://fernandorevilla.es/analisis-real-y-complejo/)             |

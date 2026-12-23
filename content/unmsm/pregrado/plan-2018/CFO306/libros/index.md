@@ -52,3 +52,4 @@ y practicar:
 | Learning Fortran                         | Alvaro Siesquen                  | [spa](https://sites.google.com/unmsm.edu.pe/learningfortran/inicio)                         |
 | Análisis Numérico y Programación         | Universidad Nacional de La Plata | [spa](http://anyp.fcaglp.unlp.edu.ar/)                                                      |
 | Holistic Numerical Methods               | Autar Kaw                        | [eng](https://nm.mathforcollege.com/)                                                       |
+| Think Python                             | Allen B. Downey                  | [eng](https://allendowney.github.io/ThinkPython/)                                           |
