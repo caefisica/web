@@ -216,11 +216,16 @@ $$
 \kappa=\left| \frac{d\mathbf{T}}{ds} \right|=\frac{|\mathbf{T}'(t)|}{|\mathbf{r}'(t)|}
 $$
 
-**Teorema.** La curvatura de la curva dada por $\mathbf{r}$ es:
+**Teorema.** La curvatura de la curva dada por $\mathbf{r}$, donde
+$\mathbf{r}'(t)\neq \mathbf{0}$, es:
 
 $$
 \kappa=\frac{|\mathbf{r}'(t)\times \mathbf{r}''(t)|}{|\mathbf{r}'(t)|^3}
 $$
+
+El teorema tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Calculus/Curvature.lean),
+revisada por computadora.
 
 ## Funciones reales de variable vectorial
 
@@ -341,8 +346,13 @@ $$
 ### Plano tangente y recta normal
 
 **Teorema.** Si una superficie $S$ tiene ecuación $f(x,y,z)=0$, con $f_x$, $f_y$
-y $f_z$ continuas, y $P_0(x_0,y_0,z_0)$ es un punto de $S$, entonces
-$\vec{N}=\nabla f(x_0,y_0,z_0)$ es un vector normal a $S$ en $P_0$.
+y $f_z$ continuas, y $P_0(x_0,y_0,z_0)$ es un punto de $S$ donde $\nabla f$ no
+es cero, entonces $\vec{N}=\nabla f(x_0,y_0,z_0)$ es un vector normal a $S$ en
+$P_0$.
+
+Este teorema y el de la derivada direccional tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Calculus/Gradient.lean),
+revisada por computadora.
 
 El plano tangente a $S$ en $P_0$ es el plano con vector normal $\vec{N}$:
 
