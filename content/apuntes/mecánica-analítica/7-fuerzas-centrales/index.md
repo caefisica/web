@@ -87,7 +87,9 @@ $$
 
 Por definición, $\vec J$ es perpendicular a $\vec r$ y a $\vec v$. Si $\vec J$
 no cambia, el movimiento se queda para siempre en el plano perpendicular a él.
-Ese plano lo fijan las condiciones iniciales.
+Ese plano lo fijan las condiciones iniciales. Hay una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/AnalyticalMechanics/CentralForce.lean),
+revisada por computadora, que vale para cualquier fuerza central.
 
 {{< svg
   src="plano.typ"

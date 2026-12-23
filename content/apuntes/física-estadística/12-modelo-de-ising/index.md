@@ -801,7 +801,12 @@ exagera el orden, y el error es menor cuantos más vecinos hay.
 
 Por debajo de $T_c$ hay tres soluciones. Más adelante veremos que $m = 0$ es
 inestable. Las otras dos tienen el mismo tamaño y signos opuestos, porque arriba
-y abajo son equivalentes. Cerca de $T_c$, la ecuación (3.45) da
+y abajo son equivalentes. La ecuación (3.45) es aproximada, pero que sean
+exactamente tres no depende de ella: tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/StatisticalPhysics/MeanFieldMagnet.lean),
+revisada por computadora.
+
+Cerca de $T_c$, la ecuación (3.45) da
 
 $$
 m^2 = \frac{3T^2}{T_c^3}\,(T_c - T) \qquad (T < T_c). \tag{3.47}

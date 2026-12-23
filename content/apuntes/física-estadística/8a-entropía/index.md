@@ -337,7 +337,10 @@ $$
 
 Es un mínimo, porque la segunda derivada de $F'$ con respecto a $P_n$ es $k_B
 T/P_n$, que siempre es positiva. La conclusión es que **el equilibrio térmico es
-la configuración que minimiza la energía libre**.
+la configuración que minimiza la energía libre**. Ninguna otra distribución
+alcanza ese mínimo, como muestra esta
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/StatisticalPhysics/GibbsDistribution.lean),
+revisada por computadora.
 
 Por ejemplo, tomemos dos niveles, con energías $0$ y $\varepsilon$, a la
 temperatura en que $k_B T = \varepsilon$. Si $p$ es la probabilidad del nivel de
