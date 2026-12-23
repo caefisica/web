@@ -254,7 +254,7 @@ function modes(): Entry[] {
       length(30) / 259.5,
       length(30) / 151.3,
     ),
-    n(t`unas [[59]] h`, 1 / 0.0047e-3 / 3600),
+    n(t`unas [[60]] h`, 1 / 0.0046e-3 / 3600),
     n(t`la amplitud, el [[4.3]] %`, exp(-PI) * 100),
     n(t`tarda [[19]] días`, days(510, 53.9)),
     n(t`tarda [[75]] días`, days(5300, 20.5)),

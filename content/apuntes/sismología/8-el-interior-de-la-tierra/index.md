@@ -181,8 +181,8 @@ promedio. La más usada es **PREM**, de 1981.
 
 {{< svg src="prem.typ" alt="Velocidades P y S y densidad contra la profundidad. La P sube de 8 a 13.7 en el manto y cae a 8 en el núcleo. La S sube de 4.5 a 7.3, es cero en el núcleo externo y vale 3.6 en el interno. La densidad salta de 5.6 a 9.9 en el borde del núcleo." caption="Velocidades y densidad del modelo PREM, sin su capa de agua. La curva $\beta$ es cero en el núcleo externo. PREM pone los saltos del manto a 400 y 670 km. Hoy se miden a 410 y 660." >}}
 
-- **Corteza.** De unos 7 km bajo el océano y 35 km en promedio bajo los
-  continentes. Bajo los Andes pasa de 60 km.
+- **Corteza.** De unos 7 km bajo el océano y entre 35 y 40 km en promedio bajo
+  los continentes. Bajo los Andes pasa de 60 km.
 - **Tapa rápida.** Es la litosfera vista con ondas: casi cero en las dorsales y
   hasta unos 200 km bajo los cratones.
 - **Zona de baja velocidad.** Coincide más o menos con la astenosfera, caliente

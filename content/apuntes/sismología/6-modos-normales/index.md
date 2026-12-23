@@ -135,7 +135,9 @@ diferencias entre un lugar y otro las separan más.
 
 ¿Cuánto registro hace falta para verlo? Dos tonos separados por $\Delta f$ se
 desfasan un ciclo entero en un tiempo $1/\Delta f$. Con menos tiempo parecen uno
-solo. Los picos de ${}_0S_2$ están a unos 0.0047 mHz: hacen falta unas 59 h.
+solo. Los picos de ${}_0S_2$ están a unos 0.0046 mHz
+([Häfner y Widmer-Schnidrig, 2013](https://academic.oup.com/gji/article/192/1/285/594606)):
+hacen falta unas 60 h.
 
 ## Cuánto dura
 
