@@ -143,6 +143,11 @@ En 1937 Simon agregó:
   anterior y se requiere un número infinito de pasos. Si la tercera ley no se
   cumpliera, sería posible llegar al cero absoluto en un número finito de pasos.
 
+  Esta consecuencia y la de la capacidad calorífica tienen una
+  [demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Thermodynamics/ThirdLaw.lean),
+  revisada por computadora. Para la capacidad calorífica, la demostración supone
+  que $C$ tiene un límite cuando $T\to 0$.
+
 - **La ley de Curie no se cumple.** La ley establece que la susceptibilidad
   $\chi$ es proporcional a $1/T$:
 

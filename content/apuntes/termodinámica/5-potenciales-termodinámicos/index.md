@@ -531,3 +531,8 @@ $$
 $$
 
 La cual se conoce como **cuarta relación de Maxwell**.
+
+Las cuatro salen de lo mismo: las segundas derivadas de un potencial no dependen
+del orden en que se deriva. Tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Thermodynamics/MaxwellRelations.lean),
+revisada por computadora.
