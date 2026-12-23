@@ -1,38 +1,44 @@
 # El formato está en docs/es/cursos.md, sección "Temas".
 topics:
-  - id: ondas-elasticas
-    title: "Esfuerzo, deformación y ondas elásticas"
-    notes: ["/apuntes/sismología/1-ondas-elásticas"]
+  - id: cuerda
+    title: "Ondas en una cuerda"
+    notes: ["/apuntes/sismología/1-ondas-en-una-cuerda"]
+  - id: esfuerzo
+    title: "Esfuerzo y deformación"
+    notes: ["/apuntes/sismología/2-esfuerzo-y-deformación"]
+  - id: ondas-p-y-s
+    title: "Ondas P y S"
+    notes: ["/apuntes/sismología/3-ondas-p-y-s"]
   - id: interfaces
     title: "Ondas en una interfaz"
-    notes: ["/apuntes/sismología/2-ondas-en-una-interfaz"]
+    notes: ["/apuntes/sismología/4-ondas-en-una-interfaz"]
   - id: ondas-superficiales
     title: "Ondas superficiales y dispersión"
-    notes: ["/apuntes/sismología/3-ondas-superficiales"]
+    notes: ["/apuntes/sismología/5-ondas-superficiales"]
   - id: modos-normales
     title: "Modos normales de la Tierra"
-    notes: ["/apuntes/sismología/4-modos-normales"]
+    notes: ["/apuntes/sismología/6-modos-normales"]
   - id: exploracion
     title: "Refracción y reflexión sísmica"
-    notes: ["/apuntes/sismología/5-refracción-y-reflexión"]
+    notes: ["/apuntes/sismología/7-refracción-y-reflexión"]
   - id: interior
     title: "El interior de la Tierra"
-    notes: ["/apuntes/sismología/6-el-interior-de-la-tierra"]
+    notes: ["/apuntes/sismología/8-el-interior-de-la-tierra"]
   - id: composicion
     title: "Composición del interior"
-    notes: ["/apuntes/sismología/7-composición-del-interior"]
+    notes: ["/apuntes/sismología/9-composición-del-interior"]
   - id: atenuacion
     title: "Anisotropía y atenuación"
-    notes: ["/apuntes/sismología/8-anisotropía-y-atenuación"]
+    notes: ["/apuntes/sismología/10-anisotropía-y-atenuación"]
   - id: mecanismos
     title: "Mecanismos focales y tensor de momento"
-    notes: ["/apuntes/sismología/9-mecanismos-focales"]
+    notes: ["/apuntes/sismología/11-mecanismos-focales"]
   - id: geodesia
     title: "Geodesia de terremotos"
-    notes: ["/apuntes/sismología/10-geodesia-de-terremotos"]
+    notes: ["/apuntes/sismología/12-geodesia-de-terremotos"]
   - id: magnitud
     title: "Fuente, magnitud y estadística"
-    notes: ["/apuntes/sismología/11-magnitud-y-estadística"]
+    notes: ["/apuntes/sismología/13-magnitud-y-estadística"]
   - id: tectonica
     title: "Sismos y tectónica de placas"
-    notes: ["/apuntes/sismología/12-sismos-y-placas"]
+    notes: ["/apuntes/sismología/14-sismos-y-placas"]
