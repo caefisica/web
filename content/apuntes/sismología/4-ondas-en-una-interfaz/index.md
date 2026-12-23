@@ -101,6 +101,10 @@ $\text{sen}\,i_1$ y $\text{sen}\,i_2$. Vuelve a salir (3). Este es el
 **principio de Fermat**. Como un salvavidas que corre más de lo que nada, la
 onda alarga el tramo rápido y acorta el lento.
 
+Que el camino más rápido es el que cumple (3), y ningún otro, tiene una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/SnellLaw.lean),
+revisada por computadora.
+
 ## Una onda entra y salen cuatro
 
 Una P inclinada aprieta el contacto y también lo arrastra de lado. Ese arrastre
@@ -257,6 +261,10 @@ vuelve toda la energía. Pero la onda reflejada sale con un adelanto de fase
 $2\varepsilon$, que depende del ángulo. El pulso cambia de forma. Este adelanto
 volverá en las [ondas de
 Love]({{< relref "/apuntes/sismología/5-ondas-superficiales" >}}).
+
+La energía de (5) y la reflexión total tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/WaveReflection.lean),
+revisada por computadora.
 
 No confundas la onda evanescente con la **onda de cabeza**. Esta nace en el
 ángulo crítico, viaja por el medio rápido y vuelve a la superficie. Es la base

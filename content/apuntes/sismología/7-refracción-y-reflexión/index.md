@@ -110,6 +110,10 @@ $$
 La razón entre las dos es $x_d/x_c = 1 + v_1/v_0$, siempre mayor que 2. Entre
 $x_c$ y $x_d$ la onda de cabeza existe, pero llega después de la directa.
 
+Las fórmulas (2) y (3) tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/HeadWave.lean),
+revisada por computadora.
+
 {{< svg src="tiempos.typ" alt="Tiempo contra distancia. La directa sale del origen. La reflejada es una hipérbola que empieza en 11.7 segundos. La onda de cabeza toca la hipérbola en 79 kilómetros y cruza a la directa en 185 kilómetros." caption="Tiempos de llegada para una corteza de 35 km con 6 km/s sobre un manto con 8 km/s." >}}
 
 **Ejemplo.** Para la corteza de la figura, $i_c = 48.6°$, $x_c = 79.4$ km,

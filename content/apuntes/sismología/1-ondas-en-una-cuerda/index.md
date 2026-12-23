@@ -284,6 +284,10 @@ $$
 transmitida es más alta, pero mueve una cuerda más ligera. La amplitud no se
 conserva. La energía, sí.
 
+Los coeficientes de (5) y la conservación de (7) tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/Seismology/WaveReflection.lean),
+revisada por computadora.
+
 Por lo mismo, una onda sísmica crece al pasar de roca dura a suelo blando, que
 tiene poca impedancia. Ahí se cae más lo que se construye.
 
