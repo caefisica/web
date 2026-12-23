@@ -45,8 +45,10 @@ y practicar:
 
 ## Páginas web
 
-| Nombre                                   | Autor                       | Enlace                                                                                      |
-| ---------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------- |
-| Numerical Methods for Scientists         | H. M. Anthia                | [eng](https://web.archive.org/web/20230609023514/https://www.tifr.res.in/~antia/nmse3.html) |
-| Fortran 90 for the Fortran 77 Programmer | Bo Einarsson & Yurij Shokin | [eng](https://ergodic.ugr.es/cphys/index.php?id=lec_fortran_html2)                          |
-| Learning Fortran                         | Alvaro Siesquen             | [spa](https://sites.google.com/unmsm.edu.pe/learningfortran/inicio)                         |
+| Nombre                                   | Autor                            | Enlace                                                                                      |
+| ---------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------- |
+| Numerical Methods for Scientists         | H. M. Anthia                     | [eng](https://web.archive.org/web/20230609023514/https://www.tifr.res.in/~antia/nmse3.html) |
+| Fortran 90 for the Fortran 77 Programmer | Bo Einarsson & Yurij Shokin      | [eng](https://ergodic.ugr.es/cphys/index.php?id=lec_fortran_html2)                          |
+| Learning Fortran                         | Alvaro Siesquen                  | [spa](https://sites.google.com/unmsm.edu.pe/learningfortran/inicio)                         |
+| Análisis Numérico y Programación         | Universidad Nacional de La Plata | [spa](http://anyp.fcaglp.unlp.edu.ar/)                                                      |
+| Holistic Numerical Methods               | Autar Kaw                        | [eng](https://nm.mathforcollege.com/)                                                       |

@@ -33,6 +33,7 @@ weight: 2
 
 ## Páginas web
 
-| Nombre                                                  | Autor                       | Enlace                               |
-| ------------------------------------------------------- | --------------------------- | ------------------------------------ |
-| Complex Analysis: a visual and interactive introduction | Juan Carlos Ponce Campuzano | [Web](https://complex-analysis.com/) |
+| Nombre                                                  | Autor                       | Enlace                                                                  |
+| ------------------------------------------------------- | --------------------------- | ----------------------------------------------------------------------- |
+| Complex Analysis: a visual and interactive introduction | Juan Carlos Ponce Campuzano | [Web](https://complex-analysis.com/)                                    |
+| Notas para um Curso de Física-Matemática                | João C. A. Barata           | [por](https://denebola.if.usp.br/~jbarata/Notas_de_aula/capitulos.html) |
