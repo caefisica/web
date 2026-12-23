@@ -14,9 +14,9 @@ official list keeps naming them.
 {{- end -}}
 {{- with $people -}}
 	<ul class="roster">
-		{{- range . }}
+		{{- range $person := . }}
 			<li>
-				<a href="{{ .url }}">{{ .name }}</a>
+				{{ with .url }}<a href="{{ . }}">{{ $person.name }}</a>{{ else }}<b>{{ .name }}</b>{{ end }}
 				{{- with .works }}<span>{{ . }}</span>{{ end -}}
 			</li>
 		{{- end }}

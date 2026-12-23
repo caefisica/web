@@ -1,0 +1,289 @@
+- list: https://portal.ifi.unicamp.br/pessoas/corpo-docente?limit=0
+  people:
+    - name: Fanny Béron
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/257-profa-dra-fanny-beron
+      works: Nanoestructuras magnéticas y espintrónica
+    - name: Alexandre Fontes da Fonseca
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/258-prof-dr-alexandre-fontes-da-fonseca
+      works: Simulación atomística de nanoestructuras
+    - name: Alessandra Tomal
+      areas: [medica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/260-profa-dra-alessandra-tomal
+      works: Radiodiagnóstico, mamografía y dosimetría
+    - name: Francisco das Chagas Marques
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/262-prof-dr-francisco-das-chagas-marques
+      works: Semiconductores y celdas solares
+    - name: Gabriela Castellano
+      areas: [medica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/263-profa-dra-gabriela-castellano
+      works: Resonancia magnética funcional e interfaces cerebro-computador
+    - name: Donato Giorgio Torrieri
+      areas: [nuclear, particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/266-prof-dr-donato-giorgio-torrieri
+      works: Colisiones de iones pesados e hidrodinámica relativista
+    - name: Luiz Fernando Zagonel
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/267-luiz-fernando-zagonel
+      works: Microscopía de efecto túnel y materiales 2D
+    - name: Lázaro Aurélio Padilha Junior
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/268-lazaro-aurelio-padilha-junior
+      works: Óptica no lineal y puntos cuánticos
+    - name: Marcus Vinicius Segantini Bonança
+      areas: [complejos]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/270-marcus-vinicius-segantini-bonanca
+      works: Física estadística fuera del equilibrio y caos
+    - name: Antonio Riul Junior
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/271-prof-dr-antonio-riul-junior
+      works: Películas ultrafinas y sensores
+    - name: Ernesto Kemp
+      areas: [particulas, astrofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/273-prof-dr-ernesto-kemp
+      works: Neutrinos, rayos cósmicos y detectores
+    - name: Flavio Caldas da Cruz
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/277-prof-dr-flavio-caldas-da-cruz
+      works: Espectroscopía láser, átomos fríos y terahertz
+    - name: Arlene Cristina Aguilar
+      areas: [particulas, nuclear]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/278-profa-dra-arlene-cristina-aguilar
+      works: Cromodinámica cuántica no perturbativa
+    - name: Ricardo Rodrigues Urbano
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/279-prof-dr-ricardo-rodrigues-urbano
+      works:
+        Resonancia magnética nuclear en superconductores y electrones
+        correlacionados
+    - name: Odilon Divino Damasceno Couto Junior
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/280-prof-dr-odilon-divino-damasceno-couto-junior
+      works: Interacción de luz y materia en nanoestructuras
+    - name: Rickson Coelho Mesquita
+      areas: [medica, biofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/281-prof-dr-rickson-coelho-mesquita
+      works: Óptica difusa para uso clínico
+    - name: Thiago Pedro Mayer Alegre
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/282-prof-dr-thiago-pedro-mayer-alegre
+      works: Luz y ondas acústicas en micro y nanoestructuras
+    - name: Arnaldo Naves de Brito
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/283-prof-dr-arnaldo-naves-de-brito
+      works: Espectroscopía electrónica con luz de sincrotrón
+    - name: Gustavo Silva Wiederhecker
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/284-prof-dr-gustavo-silva-wiederhecker
+      works: Óptica no lineal en microfotónica
+    - name: Mario Antonio Bernal Rodriguez
+      areas: [medica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/285-prof-dr-mario-antonio-bernal-rodriguez
+      works: Simulación Monte Carlo del transporte de radiación
+    - name: Varlei Rodrigues
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/286-prof-dr-varlei-rodrigues
+      works: Nanopartículas y sensores poliméricos
+    - name: Sandro Guedes de Oliveira
+      areas: [nuclear]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/288-prof-dr-sandro-guedes-de-oliveira
+      works: Datación por trazas de fisión y medición de radón
+    - name: Ricardo Luis Doretto
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/291-prof-dr-ricardo-luis-doretto
+      works: Teoría de electrones fuertemente correlacionados
+    - name: Pedro Cunha de Holanda
+      areas: [particulas, astrofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/292-prof-dr-pedro-cunha-de-holanda
+      works: Oscilación de neutrinos
+    - name: Pascoal José Giglio Pagliuso
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/293-prof-dr-pascoal-jose-giglio-pagliuso
+      works: Superconductividad y magnetismo
+    - name: Orlando Luis Goulart Peres
+      areas: [particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/295-prof-dr-orlando-luis-goulart-peres
+      works: Neutrinos
+    - name: Newton Cesário Frateschi
+      areas: [cuantica, materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/296-prof-dr-newton-cesario-frateschi
+      works: Optoelectrónica y fotónica
+    - name: Mônica Alonso Cotta
+      areas: [materia, biofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/297-profa-dra-monica-alonso-cotta
+    - name: Mário Noboru Tamashiro
+      areas: [complejos]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/299-prof-dr-mario-noboru-tamashiro
+      works: Física estadística de la materia blanda
+    - name: Maurice de Koning
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/300-prof-dr-maurice-de-koning
+      works: Simulación atomística, dislocaciones y fases del agua
+    - name: Marcos Cesar de Oliveira
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/302-prof-dr-marcos-cesar-de-oliveira
+      works: Información y computación cuántica
+    - name: Marcus Aloizio Martinez de Aguiar
+      areas: [complejos]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/303-prof-dr-marcus-aloizio-martinez-de-aguiar
+      works: Sincronización y dinámica de poblaciones
+    - name: Marcelo Knobel
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/307-prof-dr-marcelo-knobel
+      works: Magnetismo de sistemas nanométricos
+    - name: Luis Eduardo Evangelista de Araujo
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/308-prof-dr-luis-eduardo-evangelista-de-araujo
+      works: Pulsos ultracortos y control coherente
+    - name: Leandro Russovski Tessler
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/311-prof-dr-leandro-russovski-tessler
+      works: Luminiscencia de tierras raras y semiconductores amorfos
+    - name: Jun Takahashi
+      areas: [nuclear, particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/312-prof-dr-jun-takahashi
+      works: Plasma de quarks y gluones en ALICE
+    - name: Kleber Roberto Pirota
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/313-prof-dr-kleber-roberto-pirota
+      works: Nanomagnetismo
+    - name: José Antônio Brum
+      areas: [materia, complejos]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/316-prof-dr-jose-antonio-brum
+      works: Nanoestructuras semiconductoras y redes complejas
+    - name: Iakov Veniaminovitch Kopelevitch
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/321-prof-dr-iakov-veniaminovitch-kopelevitch
+      works: Superconductividad, efecto Hall cuántico y materiales de carbono
+    - name: Eduardo Miranda
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/322-prof-dr-eduardo-miranda
+      works: Teoría de sistemas correlacionados y desordenados
+    - name: Eduardo Granado Monteiro da Silva
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/323-prof-dr-eduardo-granado-monteiro-da-silva
+      works: Materiales cuánticos con rayos X, neutrones y espectroscopía Raman
+    - name: Carola Dobrigkeit Chinellato
+      areas: [astrofisica, particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/325-profa-dra-carola-dobrigkeit-chinellato
+      works: Rayos cósmicos en el observatorio Pierre Auger
+    - name: Cristiano Monteiro de Barros Cordeiro
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/326-prof-dr-cristiano-monteiro-de-barros-cordeiro
+      works: Fibras ópticas especiales y sensores
+    - name: Edison Zacarias da Silva
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/327-prof-dr-edison-zacarias-da-silva
+      works: Simulación de la estructura electrónica
+    - name: Daniel Mário Ugarte
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/328-prof-dr-daniel-mario-ugarte
+    - name: Douglas Soares Galvão
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/331-prof-dr-douglas-soares-galvao
+      works: Simulación de nanomateriales y polímeros
+    - name: David Mendez Soares
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/333-prof-dr-david-mendez-soares
+      works: Fisicoquímica de interfaces
+    - name: Antonio Vidiella Barranco
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/336-prof-dr-antonio-vidiella-barranco
+      works: Óptica cuántica y criptografía cuántica
+    - name: Anderson Campos Fauth
+      areas: [astrofisica, particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/337-prof-dr-anderson-campos-fauth
+      works: Rayos cósmicos y detectores en el observatorio Pierre Auger
+    - name: Abner de Siervo
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/338-prof-dr-abner-de-siervo
+      works: Física de superficies y grafeno
+    - name: Alex Antonelli
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/339-prof-dr-alex-antonelli
+      works: Transiciones de fase y defectos, por simulación
+    - name: Ettore Segreto
+      areas: [particulas, astrofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/340-prof-dr-ettore-segreto
+      works: Neutrinos y materia oscura con argón líquido
+    - name: André Alexandre de Thomaz
+      areas: [biofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/341-prof-dr-andre-alexandre-de-thomaz
+      works: Microscopía multifotónica y pinzas ópticas
+    - name: Francisco Paulo Marques Rouxinol
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/342-prof-dr-francisco-paulo-marques-rouxinol
+      works: Circuitos superconductores y qubits
+    - name: Felippe Alexandre Silva Barbosa
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/500-prof-dr-felippe-alexandre-silva-barbosa
+      works: Fotónica cuántica integrada
+    - name: Pierre-Louis de Assis
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/514-prof-dr-pierre-louis-de-assis
+      works: Fuentes de fotones únicos
+    - name: Rafael Luiz da Silva Rabelo
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/515-prof-dr-rafael-luiz-da-silva-rabelo
+      works: Entrelazamiento y no localidad
+    - name: Flávia Sobreira
+      areas: [astrofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/516-profa-dra-flavia-sobreira
+      works: Energía oscura y estructura del universo a gran escala
+    - name: Christoph Friedrich Deneke
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/517-prof-dr-christoph-friedrich-deneke
+      works: Nanomembranas semiconductoras y materiales 2D
+    - name: Diego Muraca
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/519-prof-dr-diego-muraca
+    - name: Jonathas de Paula Siqueira
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/534-prof-dr-jonathas-de-paula-siqueira
+      works: Pulsos ultracortos y terahertz
+    - name: Guilherme Stecca Marcom
+      areas: [ensenanza]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/546-prof-dr-guilherme-stecca-marcom
+      works: Evaluación del aprendizaje
+    - name: André Monteiro Paschoal
+      areas: [medica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/559-prof-dr-andre-monteiro-paschoal
+      works: Resonancia magnética para neuroimagen
+    - name: Patricia Camargo Magalhães
+      areas: [particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/562-profa-dra-patricia-camargo-magalhaes
+      works: Física hadrónica en LHCb
+    - name: Luiz Filipe Campos Faria
+      areas: [ensenanza]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/565-prof-dr-luiz-filipe-campos-faria
+      works: Autoeficacia de estudiantes de ciencias e ingeniería
+    - name: Willian Massashi Hisano Natori
+      areas: [materia]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/566-prof-dr-willian-massashi-hisano-natori
+      works: Líquidos de espín cuánticos
+    - name: Cristiane Jahnke Fiorini da Silva
+      areas: [nuclear, particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/569-profa-dra-cristiane-jahnke-fiorini-da-silva
+      works: Plasma de quarks y gluones en ALICE
+    - name: Ricardo Antonio Mosna
+      areas: [complejos, astrofisica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/595-prof-dr-ricardo-antonio-mosna
+      works: Modelos análogos de gravedad y dinámica no lineal
+    - name: Thiago Vasconcelos Ribeiro
+      areas: [ensenanza]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/596-prof-dr-thiago-vasconcelos-ribeiro
+      works: Enseñanza de la física
+    - name: Ana Amelia Bergamini Machado
+      areas: [particulas]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/599-profa-dra-ana-amelia-bergamini-machado
+      works: Neutrinos con detectores de argón líquido
+    - name: Gisell Ruiz Boiset
+      areas: [medica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/638-profa-dra-gisell-ruiz-boiset
+      works: Dosimetría e imágenes por rayos X
+    - name: Hans Marin Florez
+      areas: [cuantica]
+      url: https://portal.ifi.unicamp.br/pessoas/corpo-docente/643-prof-dr-hans-marin-florez
+      works: Óptica cuántica y sensores cuánticos

@@ -10,57 +10,23 @@ accept_timeouts = true
 # A connection reset on one request should not fail the weekly scan.
 retry_wait_time = 5
 
-# Sites that block bots answer 401, 403 and 429, and a server down for the day
-# answers 503, or 522 behind Cloudflare. Those statuses do not mean a dead page.
-accept = ["100..=103", "200..=299", "401", "403", "429", "503", "522"]
+# Sites that block bots answer 401, 403, 409 and 429, and a server down for the
+# day answers 503, or 522 behind Cloudflare. Those statuses do not mean a dead
+# page.
+accept = ["100..=103", "200..=299", "401", "403", "409", "429", "503", "522"]
 
 exclude = [
   # Accepting 401 above would pass a Drive file that turned private.
   # scripts/drive.ts checks those links without a login.
   '^https://drive\.google\.com/',
-
-  # Sci-Hub domains are often blocked.
-  '^https://sci-hub\.(se|st|ru)/',
-
-  # Time-out problems (ETIMEDOUT).
-  '^https://libgen\.li/',
-
-  '^https://b-ok\.cc/',
-
-  # Many VRIP research groups fail with connection errors.
-  '^https://vrip\.unmsm\.edu\.pe/',
-
-  # Answers 468, a status no standard defines.
-  '^https://revistasinvestigacion\.unmsm\.edu\.pe/',
-
-  '^https://www\.ilectureonline\.com/',
-
-  # UNABLE_TO_VERIFY_LEAF_SIGNATURE
-  '^http://www\.bne\.es/',
-  '^https://hemerotecadigital\.bne\.es/',
-  '^https://(fisica|propg)\.ufabc\.edu\.br/',
-
-  '^https://www\.doitpoms\.ac\.uk/',
-  '^https://([a-z]+\.)?annas-archive\.gd/',
-
-  # Answers 405 to a client without a browser session.
-  '^https://ui\.adsabs\.harvard\.edu/',
-  '^https://www\.fuw\.edu\.pl/faculty-of-physics-home\.html',
-  '^https://physics\.dfa\.unipd\.it/index\.php\?id=143',
-
-  # Redirects to itself for a client that keeps no cookies.
-  '^https://www\.sbs\.gob\.pe/',
-
-  # ECONNRESET
-  '^https://phys\.washington\.edu/',
-  '^https://www\.chompchomp\.com/',
-  '^https://dictionary\.cambridge\.org/es/diccionario/espanol-ingles/',
-
-  # CERT_HAS_EXPIRED
-  '^https://www\.fis\.puc-rio\.br/en/',
 ]
 
 # A burst from a CI runner's address sends YouTube links to Google's bot wall.
 [hosts."www.youtube.com"]
 concurrency = 1
 request_interval = "1s"
+
+# Stops answering a client that opens many pages at once.
+[hosts."fisica.uc.cl"]
+concurrency = 2
+request_interval = "500ms"

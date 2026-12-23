@@ -1,0 +1,75 @@
+- list: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/
+  read: https://www.ift.unesp.br/?xajax=exibeCorpo&xajaxargs%5B%5D=86
+  people:
+    - name: Alexandre Reily Rocha
+      areas: [materia]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/alexandre-reily-rocha/
+      works: Materia condensada
+    - name: Andrey Mikhaylov
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/andrey-mikhaylov/
+      works: Teoría de cuerdas
+    - name: Dario Rosa
+      areas: [cuantica]
+      url: https://sites.google.com/view/qcmbs
+      works: Información cuántica y sistemas de muchos cuerpos
+    - name: Gastão Krein
+      areas: [nuclear, particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/gastao-inacio-krein/
+      works: Física nuclear y hadrónica
+    - name: George Emanuel Avraam Matsas
+      areas: [astrofisica]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/george-emanuel-avraam-matsas/
+      works: Campos cuánticos en espacios curvos y gravitación semiclásica
+    - name: Horatiu Nastase
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/horatiu-nastase/
+      works: Teoría de cuerdas
+    - name: José Francisco Gomes
+      areas: [matematica]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/jose-francisco-gomes/
+      works: Física matemática
+    - name: Juan Carlos Montero Garcia
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/juan-carlos-montero-garcia/
+      works: Fenomenología de partículas
+    - name: Marcelo Takeshi Yamashita
+      areas: [cuantica, nuclear]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/marcelo-takeshi-yamashita/
+      works: Física atómica y sistemas de pocos cuerpos
+    - name: Nathan Jacob Berkovits
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/nathan-jacob-berkovits/
+      works: Teoría de cuerdas
+    - name: Ricardo D'Elia Matheus
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/ricardo-d-elia-matheus/
+      works: Fenomenología de partículas
+    - name: Ricardo Martínez García
+      areas: [biofisica, complejos]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/ricardo-martinez-garcia/
+      works: Física estadística de sistemas vivos y ecología
+    - name: Riccardo Sturani
+      areas: [astrofisica]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/riccardo-sturani/
+      works: Gravitación y ondas gravitacionales
+    - name: Roberto André Kraenkel
+      areas: [complejos, biofisica]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/roberto-andre-kraenkel/
+      works: Física no lineal y biología matemática
+    - name: Rogério Rosenfeld
+      areas: [particulas, astrofisica]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/rogerio-rosenfeld/
+      works: Fenomenología de partículas y cosmología
+    - name: Sandra dos Santos Padula
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/sandra-dos-santos-padula/
+      works: Altas energías experimental
+    - name: Sérgio Ferraz Novaes
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/sergio-ferraz-novaes/
+      works: Altas energías experimental
+    - name: Sylvain Pierre Joseph Fichet
+      areas: [particulas]
+      url: https://www.ift.unesp.br/#!/sobre-o-ift/pessoal85/docentes/sylvain-pierre-joseph-fichet/
+      works: Teoría cuántica de campos y física más allá del modelo estándar

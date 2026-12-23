@@ -20,7 +20,7 @@
       areas: [particulas]
       url: https://orcid.org/0000-0001-5538-1398
     - name: David Cerdeño
-      areas: [astrofisica]
+      areas: [particulas, astrofisica]
       url: https://orcid.org/0000-0002-7649-1956
     - name: Pilar Coloma
       areas: [particulas]
@@ -131,10 +131,10 @@
       url: https://orcid.org/0000-0003-0132-5723
       works: Física experimental de altas energías
     - name: Álvaro M. Alhambra
-      areas: [materia]
+      areas: [cuantica]
       url: https://orcid.org/0000-0002-5889-4022
     - name: Alejandro Bermúdez Carballo
-      areas: [materia]
+      areas: [cuantica, materia]
       url: https://orcid.org/0000-0002-7331-1139
     - name: Margarita García
       areas: [particulas]
@@ -148,11 +148,10 @@
       url: https://orcid.org/0000-0002-8187-5671
       works: Teoría de campos en la red
     - name: Esperanza López
-      areas: [materia]
+      areas: [cuantica]
       url: https://orcid.org/0000-0002-6017-9458
     - name: Belén Paredes
-      areas: [materia]
-      url: https://orcid.org/0000-0002-8013-2884
+      areas: [cuantica, materia]
     - name: Carlos Roberto Pena Ruano
       areas: [particulas]
       url: https://orcid.org/0000-0003-4830-9245
@@ -161,7 +160,7 @@
       areas: [nuclear]
       url: https://orcid.org/0000-0002-6061-1319
     - name: Carlos Sabín
-      areas: [materia]
+      areas: [cuantica]
       url: https://orcid.org/0000-0001-7099-597X
     - name: Germán Sierra
-      areas: [materia]
+      areas: [cuantica, materia]

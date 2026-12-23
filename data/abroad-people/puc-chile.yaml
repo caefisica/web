@@ -1,0 +1,166 @@
+- list: https://fisica.uc.cl/planta-academica/cuerpo-docente/
+  read: https://fisica.uc.cl/wp-json/wp/v2/academico?per_page=100
+  people:
+    - name: Alberto Faraggi
+      areas: [particulas]
+      url: https://fisica.uc.cl/academico/alberto-faraggi/
+      works: Holografía y teoría de cuerdas
+    - name: Andrea Russomando
+      areas: [medica]
+      url: https://fisica.uc.cl/academico/andrea-russomando/
+      works: Simulación Monte Carlo en radioterapia
+    - name: Beatriz Sánchez
+      areas: [medica]
+      url: https://fisica.uc.cl/academico/beatriz-sanchez/
+      works: Radiobiología y riesgo de un segundo cáncer
+    - name: Benjamin Loewe
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/benjamin-loewe/
+      works: Materia blanda y activa
+    - name: Birger Seifert
+      areas: [cuantica]
+      url: https://fisica.uc.cl/academico/birger-seifert/
+      works: Pulsos de luz ultracortos
+    - name: Claudio González
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/claudio-gonzalez/
+    - name: Cristóbal Lledó
+      areas: [cuantica]
+      url: https://fisica.uc.cl/academico/cristobal-lledo/
+      works: Circuitos superconductores e información cuántica
+    - name: Dardo Goyeneche
+      areas: [cuantica]
+      url: https://fisica.uc.cl/academico/dardo-goyeneche/
+      works: Óptica cuántica
+    - name: Donovan Díaz
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/donovan-diaz/
+      works: Óxido de grafeno, sensores e hidrógeno
+    - name: Edgardo Stockmeyer
+      areas: [matematica]
+      url: https://fisica.uc.cl/academico/edgardo-stockmeyer/
+      works: Sistemas de Dirac
+    - name: Edward Arévalo
+      areas: [matematica]
+      url: https://fisica.uc.cl/academico/edward-arevalo/
+      works: Física no lineal y materia sintética
+    - name: Enrique Muñoz
+      areas: [particulas, materia]
+      url: https://fisica.uc.cl/academico/enrique-munoz/
+      works: Teoría cuántica de campos en sistemas de muchos cuerpos
+    - name: Esteban Ramos
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/esteban-ramos/
+      works: Películas delgadas y superficies
+    - name: Felipe Veloso
+      areas: [plasmas]
+      url: https://fisica.uc.cl/academico/felipe-veloso/
+      works: Descargas Z-pinch
+    - name: Francisca Garay
+      areas: [particulas]
+      url: https://fisica.uc.cl/academico/francisca-garay/
+      works: Bosón de Higgs en ATLAS
+    - name: Francisco Molina
+      areas: [particulas]
+      url: https://fisica.uc.cl/academico/francisco-molina/
+      works: Física nuclear y de partículas experimental, detectores
+    - name: German Vogel
+      areas: [plasmas]
+      url: https://fisica.uc.cl/academico/german-vogel/
+      works: Impurezas en los plasmas de un tokamak
+    - name: Giovanna Cottin
+      areas: [particulas]
+      url: https://fisica.uc.cl/academico/giovanna-cottin/
+      works: Búsqueda de partículas nuevas en el LHC
+    - name: Giuseppe De Nittis
+      areas: [matematica]
+      url: https://fisica.uc.cl/academico/giuseppe-de-nittis/
+      works: Aislantes topológicos
+    - name: Griselda García
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/griselda-garcia/
+      works: Simulación de materiales
+    - name: Gustavo Düring
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/gustavo-during/
+      works: Sistemas desordenados fuera del equilibrio
+    - name: Heman Bhuyan
+      areas: [plasmas]
+      url: https://fisica.uc.cl/academico/heman-bhuyan/
+      works: Plasmas y láseres pulsados
+    - name: Hilde Harb Buzzá
+      areas: [medica]
+      url: https://fisica.uc.cl/academico/hilde-buzza/
+      works: Biofotónica y terapia fotodinámica
+    - name: Ignacio Espinoza
+      areas: [medica]
+      url: https://fisica.uc.cl/academico/ignacio-espinoza/
+      works: Radioterapia personalizada
+    - name: Jerónimo Maze
+      areas: [cuantica, materia]
+      url: https://fisica.uc.cl/academico/jeronimo-maze/
+      works: Espines para metrología e información cuántica
+    - name: José Mejía López
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/jose-mejia-lopez/
+      works: Materiales 2D y nanoestructuras
+    - name: Julio Valenzuela
+      areas: [plasmas]
+      url: https://fisica.uc.cl/academico/julio-valenzuela/
+      works: Alta densidad de energía y fusión
+    - name: Luis Morales
+      areas: [cuantica, matematica]
+      url: https://fisica.uc.cl/academico/luis-morales/
+      works: Átomos fríos en redes ópticas
+    - name: Macarena Domínguez
+      areas: [ensenanza]
+      url: https://fisica.uc.cl/academico/macarena-dominguez/
+      works: Enseñanza de la física
+    - name: María Daniela Cornejo
+      areas: [medica]
+      url: https://fisica.uc.cl/academico/maria-daniela-cornejo/
+      works: Resonancia magnética para neurociencia
+    - name: Máximo Bañados
+      areas: [particulas]
+      url: https://fisica.uc.cl/academico/maximo-banados/
+      works: Gravedad y correspondencia AdS/CFT
+    - name: Melissa Maldonado
+      areas: [cuantica]
+      url: https://fisica.uc.cl/academico/melissa-maldonado/
+      works: Óptica no lineal y nanofotónica
+    - name: Nicolás Neill
+      areas: [particulas]
+      url: https://fisica.uc.cl/academico/nicolas-neill/
+      works: Física más allá del modelo estándar
+    - name: Paola Caprile
+      areas: [medica]
+      url: https://fisica.uc.cl/academico/paola-caprile/
+      works: Dosimetría
+    - name: Roberto Rodríguez
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/roberto-rodriguez/
+      works: Corrientes de espín
+    - name: Rodrigo Soto
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/rodrigo-soto/
+      works: Electrones correlacionados y superconductividad
+    - name: Samuel Hevia
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/samuel-hevia/
+      works: Nanomateriales y fotocatálisis
+    - name: Sascha Wallentowitz
+      areas: [cuantica]
+      url: https://fisica.uc.cl/academico/sascha-wallentowitz/
+      works: Óptica cuántica e iones atrapados
+    - name: Sebastian Reyes
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/sebastian-reyes/
+      works: Teoría de la materia condensada
+    - name: Sergio Rica
+      areas: [matematica]
+      url: https://fisica.uc.cl/academico/sergio-rica/
+      works: Física no lineal y turbulencia de ondas
+    - name: Ulrich Volkmann
+      areas: [materia]
+      url: https://fisica.uc.cl/academico/ulrich-volkmann/
+      works: Superficies y películas delgadas

@@ -31,6 +31,10 @@
       }
     }
 
+    & b {
+      font-weight: inherit;
+    }
+
     & span {
       color: var(--muted);
     }

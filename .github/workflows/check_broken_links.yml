@@ -1,6 +1,6 @@
 name: url health
 
-# A pull request checks only the pages it changes, so a university site that is
+# A pull request checks only the files it changes, so a university site that is
 # down for a day does not fail unrelated work. The weekly run checks every page.
 on:
   workflow_dispatch:
@@ -8,7 +8,10 @@ on:
     paths:
       - "content/**"
       - data/abroad.yaml
+      - data/abroad-people/**
       - lychee.toml
+      - scripts/intermediates.pem
+      - scripts/links.ts
   schedule:
     - cron: "0 0 * * 1"
 

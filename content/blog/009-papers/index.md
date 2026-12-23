@@ -27,8 +27,8 @@ términos.
    artículo científico, imagen, libro, noticia, entre otros. Este código es
    permanente.
 2. Sci-Hub: Sitio web fundado por Alexandra Elbakyan en 2011. Los enlaces
-   oficiales son [Sci-Hub.se](https://sci-hub.se/),
-   [Sci-Hub.st](https://sci-hub.st/) y [Sci-Hub.ru](https://sci-hub.ru/).
+   oficiales son [Sci-Hub.st](https://sci-hub.st/) y
+   [Sci-Hub.ru](https://sci-hub.ru/).
 
 ### Formas de acceder
 

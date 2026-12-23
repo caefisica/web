@@ -70,7 +70,7 @@
 			{{- end }}
 		</ul>
 		<p class="person-note text-muted">
-			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Cada semana revisamos que sigan diciendo lo mismo y quitamos lo que ya no coincide, pero confirma ahí las fechas y los requisitos antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa.{{ with $lists }} Los profesores vienen de {{ range $n, $list := . }}{{ if $n }}, y de {{ end }}<a href="{{ .list }}">{{ cond (eq $n 0) "la lista oficial" "otra lista oficial" }}</a>{{ end }}. Pregúntales si reciben estudiantes el próximo año.{{ end }} Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Cada semana revisamos que sigan diciendo lo mismo y quitamos lo que ya no coincide, pero confirma ahí las fechas y los requisitos antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa.{{ with $lists }} Los profesores vienen de {{ if eq (len .) 1 }}<a href="{{ (index . 0).list }}">la lista oficial</a>{{ else }}listas oficiales ({{ range $n, $list := . }}{{ if $n }}, {{ end }}<a href="{{ .list }}">{{ add $n 1 }}</a>{{ end }}){{ end }}. Pregúntales si reciben estudiantes el próximo año.{{ end }} Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 		{{ partial "article/page-footer.html" . }}
 	</div>

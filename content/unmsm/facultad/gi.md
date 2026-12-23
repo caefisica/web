@@ -32,7 +32,6 @@ groups:
       - Arqueometría
   - acronym: GIA
     name: Grupo de Investigación en Astronomía
-    url: https://vrip.unmsm.edu.pe/gia
     head: { name: Rafael Edgardo Carlos Reyes, email: raedcare@yahoo.com }
     lines: [Clima espacial]
   - acronym: INFISA
@@ -117,7 +116,6 @@ groups:
     name:
       Calibraciones Instrumentación Microsatélite para Preservar el Medio
       Ambiente
-    url: https://vrip.unmsm.edu.pe/caimma
     head:
       { person: gilberto-yactayo-yactayo, email: gilberto.yactayo@unmsm.edu.pe }
     lines:
@@ -158,7 +156,6 @@ groups:
     name:
       Grupo de Espectroscopía Lineal y No Lineal para el Uso Tecnológico de
       Materiales Ópticos
-    url: https://vrip.unmsm.edu.pe/gelynol
     head:
       { person: whualkuer-enrique-lozano-bartra, email: wlozanob@unmsm.edu.pe }
     lines:
