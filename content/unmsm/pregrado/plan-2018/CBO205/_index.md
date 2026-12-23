@@ -15,21 +15,3 @@ pdf: false
 weight: 205
 date: 2022-02-01T16:00:00
 ---
-
-{{< infobox-alert text="El curso retoma la química del examen de admisión y la lleva más lejos." />}}
-
-- Estructura atómica y tabla periódica
-- Enlace químico y geometría molecular
-- Estequiometría y reacciones químicas
-- Gases, soluciones y equilibrio químico
-- Ácidos, bases y reacciones redox
-- Química del carbono: hidrocarburos y grupos funcionales
-
-## Libros recomendados
-
-Empieza con [Química 2ed](https://openstax.org/details/books/química-2ed), de
-Paul Flowers, Klaus Theopold, Richard Langley y William R. Robinson, porque
-cubre toda la parte inorgánica en español y en acceso abierto. Para la química
-del carbono, sigue con
-[Organic Chemistry](https://openstax.org/details/books/organic-chemistry), de
-John McMurry, también libre.

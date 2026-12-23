@@ -1,15 +1,29 @@
-{{- /* The body of a topic page: its notes, then every exam problem about it, newest exam first. Search skips the problems, which it finds on their exam. Context: dict with page and topic, an entry of data/topics.html. */ -}}
+{{- /* The body of a topic page: its notes, then a row for every exam problem about it, newest exam first. A row shows the start of the statement and opens to the rest and the solution. Search skips the problems, which it finds on their exam. Context: dict with page and topic, an entry of data/topics.html. */ -}}
 {{- with .page.Params.notes }}
 	<section class="facts print:hidden" aria-label="Información del tema">
 		<dl>{{ partial "docs/notes-row.html" $.page }}</dl>
 	</section>
 {{- end }}
 {{ partial "docs/print.html" (dict "page" .page "solutions" true) }}
-<div class="markdown print-exam" data-pagefind-ignore="all">
+<div class="markdown print-exam problems" data-pagefind-ignore="all">
 	{{- range .topic.problems }}
 		{{- $problem := index (partialCached "docs/exam-problems.html" .exam .exam.Path) .index }}
-		<h2><a href="{{ .exam.RelPermalink }}#{{ $problem.anchor }}">{{ .exam.Params.exam }}, {{ .exam.Params.semester }}: {{ lower $problem.title }}</a></h2>
-		{{ $problem.body | safeHTML }}
+		{{- $source := printf "%s %s" .exam.Params.exam .exam.Params.semester }}
+		{{- $body := strings.TrimSpace $problem.body }}
+		{{- $statement := $problem.title }}
+		{{- /* The first paragraph is the row; a problem that opens with a list or a table shows its number. */}}
+		{{- with findRESubmatch `(?s)^<p>(.*?)</p>` $body 1 }}
+			{{- $statement = index (index . 0) 1 }}
+			{{- $body = strings.TrimPrefix (index (index . 0) 0) $body }}
+		{{- end }}
+		<details class="problem">
+			<summary>
+				<span class="problem-source">{{ $source }} · {{ lower $problem.title }}{{ if in $body "<details" }} · con solución{{ end }}</span>
+				<span class="problem-statement">{{ $statement | safeHTML }}</span>
+			</summary>
+			{{ $body | safeHTML }}
+			<p class="print:hidden"><a href="{{ .exam.RelPermalink }}#{{ $problem.anchor }}">Ver en el {{ cond (hasPrefix (lower .exam.Params.exam) "examen") "examen" "documento" }} completo</a></p>
+		</details>
 	{{- end }}
 </div>
 <p class="mt-8 text-muted">

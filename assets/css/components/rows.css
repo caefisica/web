@@ -71,6 +71,16 @@
       opacity: 1;
     }
 
+    /* A list that belongs to the heading or the tabs right above it. */
+    &.rows-tight {
+      margin-block: 0.25rem 2rem;
+    }
+
+    /* Each topic shows all its notes: a clamped line would hide a link. */
+    &.temario p {
+      display: block;
+    }
+
     /* Columns keep alphabetical order reading down. */
     &.rows-2 {
       @media (width >= 62rem) {

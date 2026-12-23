@@ -11,6 +11,8 @@ topics:
     title: "Espín"
   - id: hidrogeno
     title: "Átomo de hidrógeno"
+  - id: integrales-de-camino
+    title: "Integrales de camino de Feynman"
 exams:
   examen-final-2015-I: hidrogeno operadores hidrogeno operadores+espin
   examen-final-2018-II: oscilador pozos*2 oscilador

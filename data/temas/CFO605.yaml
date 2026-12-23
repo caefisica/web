@@ -10,6 +10,11 @@ topics:
     title: "Física estadística"
   - id: cristales
     title: "Cristales"
+  - id: nucleo
+    title: "Núcleo atómico"
+    about: "Estructura nuclear y aplicaciones."
+  - id: particulas
+    title: "Partículas elementales"
 exams:
   examen-final-2022-II: estadistica cristales cuantica*3
   examen-parcial-2022-II: cuantica*2 atomo moleculas*2

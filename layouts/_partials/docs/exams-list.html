@@ -1,0 +1,21 @@
+{{- /* The past exams of a course by semester, newest first, each with its teacher and how many problems it has. Context: the page that lists them, a child of the course page. */ -}}
+{{- range partial "docs/exam-order.html" .Parent }}
+	<h2 class="list-term">{{ .semester }}</h2>
+	<ul class="rows rows-tight">
+		{{- range .exams }}
+			{{- $problems := partialCached "docs/exam-problems.html" . .Path }}
+			{{- $solved := 0 }}
+			{{- range $problems }}{{ if in .body "<details" }}{{ $solved = add $solved 1 }}{{ end }}{{ end }}
+			{{- $meta := slice }}
+			{{- with .Params.author }}{{ with partial "data/person.html" . }}{{ $meta = $meta | append .Title }}{{ end }}{{ end }}
+			{{- with $problems }}{{ $meta = $meta | append (partial "docs/problem-count.html" .) }}{{ end }}
+			{{- if $solved }}{{ $meta = $meta | append (cond (eq $solved (len $problems)) "con solución" (printf "%d con solución" $solved)) }}{{ end }}
+			<li>
+				<div class="row-main">
+					<a class="card-link" href="{{ .RelPermalink }}">{{ .Params.exam }}<span class="sr-only"> {{ .Params.semester }}</span></a>
+					{{- with $meta }}<p>{{ delimit . " · " }}</p>{{ end }}
+				</div>
+			</li>
+		{{- end }}
+	</ul>
+{{- end -}}

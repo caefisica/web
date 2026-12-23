@@ -16,18 +16,3 @@ pdf: true
 weight: 105
 date: 2022-10-12T15:15:48+02:00
 ---
-
-{{< infobox-alert text="Repasa estos temas para reconocer el alcance del curso." />}}
-
-- Método científico
-- Microscopía
-- Biomoléculas
-- Células procariotas y eucariotas
-- Funciones celulares
-- Ciclo celular
-- ADN
-- Genes y genomas
-- Biotecnología
-- Teorías del origen de la vida
-- Ecología
-- Biodiversidad

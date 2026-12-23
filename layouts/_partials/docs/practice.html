@@ -10,7 +10,7 @@
 	{{- $courses := index $byNotes .Path | default slice -}}
 	{{- with .Parent }}{{ $courses = $courses | append (index $byNotes .Path | default slice) }}{{ end -}}
 	{{- range $courses -}}
-		{{- $links = $links | append (dict "url" (printf "%s#exams" .RelPermalink) "title" .Title) -}}
+		{{- $links = $links | append (dict "url" (.GetPage "examenes").RelPermalink "title" .Title) -}}
 	{{- end -}}
 {{- end -}}
 {{- with $links }}

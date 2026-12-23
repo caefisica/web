@@ -4,6 +4,8 @@ topics:
     title: "Estructura de la Tierra y sismos"
   - id: gravedad
     title: "Gravedad y forma de la Tierra"
+  - id: magnetismo
+    title: "Campo magnético terrestre"
   - id: atmosfera
     title: "Atmósfera"
   - id: oceano

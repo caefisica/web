@@ -1,0 +1,14 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: redaccion
+    title: "Redacción académica"
+  - id: busqueda
+    title: "Búsqueda y organización de información"
+  - id: metodologia
+    title: "Metodología científica"
+  - id: estructura
+    title: "Estructura de un trabajo de investigación"
+  - id: citas
+    title: "Citas y referencias"
+  - id: comunicacion
+    title: "Comunicación de resultados"

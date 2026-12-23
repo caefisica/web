@@ -1,0 +1,18 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: metodo
+    title: "Método científico y microscopía"
+  - id: biomoleculas
+    title: "Biomoléculas"
+  - id: celulas
+    title: "Células"
+    about: "Células procariotas y eucariotas, sus funciones y el ciclo celular."
+  - id: genetica
+    title: "Genética"
+    about: "ADN, genes y genomas."
+  - id: biotecnologia
+    title: "Biotecnología"
+  - id: origen
+    title: "Origen de la vida"
+  - id: ecologia
+    title: "Ecología y biodiversidad"

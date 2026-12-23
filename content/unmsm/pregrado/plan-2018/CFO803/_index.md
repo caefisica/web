@@ -17,15 +17,5 @@ notes: ["/apuntes/física-nuclear"]
 date: 2022-09-09T16:00:00
 ---
 
-{{< infobox-alert text="La guía se elaboró con apoyo del curso de Física Nuclear dictado por Eduardo Villareyes en la UNAC." />}}
-
-- Introducción a los núcleos atómicos
-- Estadística nuclear
-- Modelos nucleares
-- Radiaciones nucleares
-
-## Libros recomendados
-
-### Teóricos
-
-{{< resource-table resource="books-theoretical.yaml" type="book" >}}
+Esta guía se apoya en el curso de Física Nuclear que Eduardo Villareyes dictó en
+la UNAC.

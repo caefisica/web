@@ -14,18 +14,7 @@ pdf: false
 draft: false
 weight: 402
 date: 2026-12-22
-math: true
 ---
 
-{{< infobox-alert text="El curso combina 2 horas de teoría y 4 horas de práctica por semana." />}}
-
-Los exámenes publicados abajo tratan estos temas:
-
-- Medición de la carga del electrón
-- Movimiento de electrones en un campo magnético
-- Efecto fotoeléctrico
-- Experimento de Franck-Hertz
-- Resonancia magnética nuclear
-- Tomografía por emisión de positrones
-- Efecto Hall
-- Análisis de video con Tracker
+Son 2 horas de teoría y 4 horas de práctica por semana. Los temas salen de los
+exámenes publicados.

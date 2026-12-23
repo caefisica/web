@@ -7,18 +7,26 @@ hugo new content --kind pregrado unmsm/pregrado/plan-2018/CFO601/_index.md
 ```
 
 Una guía de curso es una carpeta de `content/unmsm/pregrado/plan-2018/` con el
-código del curso. Contiene la guía, los YAML de recursos y una carpeta por
-semestre con el sílabo:
+código del curso. La guía muestra los datos del curso y su temario. Lo que crece
+cada año tiene su propia página, y las pestañas bajo el título las enlazan:
 
 ```text
 content/unmsm/pregrado/plan-2018/CFO601/
-├── _index.md                           guía del curso
-├── books-theoretical-practical.yaml    libros
-├── books-documents.yaml                libros
+├── _index.md                    guía del curso (pestaña «Temario»)
+├── libros/
+│   ├── index.md                 pestaña «Libros»
+│   └── books-theoretical.yaml
+├── videos/
+│   ├── index.md                 pestaña «Videos»
+│   └── playlists.yaml
+├── examen-parcial-2022-II/      un examen
 └── 2022-II/
-    ├── index.md                        sílabo del semestre
+    ├── index.md                 sílabo del semestre
     └── silabo.pdf
 ```
+
+`plan-2018/_content.gotmpl` crea `examenes/` («Exámenes») y `silabos/`
+(«Sílabos») en cada curso que tiene alguno. Una pestaña sin página no aparece.
 
 ## La guía
 
@@ -29,9 +37,9 @@ Campos del front matter que usan las plantillas:
 | `title`         | Nombre del curso.                                                                           |
 | `lead`          | Texto de apertura bajo el título.                                                           |
 | `description`   | Resumen para buscadores y redes sociales.                                                   |
-| `id`            | Código del curso. Sin `id` no aparece la caja de información.                               |
-| `credits`       | Créditos, en la caja de información.                                                        |
-| `prerequisites` | Lista de textos; se unen con « y » en la caja de información.                               |
+| `id`            | Código del curso. Sin `id` la página no es una guía: no lleva datos ni pestañas.            |
+| `credits`       | Créditos.                                                                                   |
+| `prerequisites` | Títulos de los cursos que requiere. Un título igual al de otra guía la enlaza.              |
 | `semester`      | Número de ciclo. El menú lateral agrupa los cursos por este valor.                          |
 | `notes`         | Rutas de `/apuntes/`: un tema o un capítulo. Ver abajo.                                     |
 | `contributors`  | Slugs de personas. Ver [personas](contenido.md#personas).                                   |
@@ -41,31 +49,34 @@ Campos del front matter que usan las plantillas:
 | `weight`        | Orden de la página; Hugo ordena de menor a mayor.                                           |
 | `draft`         | Con `true`, la página no se publica. `bun run dev` la muestra.                              |
 
-La caja de información (código, créditos, prerrequisitos, docentes y sílabos)
-aparece en las páginas de `content/unmsm/` que tienen `id`:
-`content/unmsm/_index.md` activa `showInformationBox` para sus descendientes. La
-fila «Profesores» reúne el `professor` de los sílabos de la guía, sin
-repetirlos. La fila «Sílabos» enlaza, del semestre más reciente al más antiguo,
-cada sílabo que tiene un `silabo*.pdf`. Una fila sin datos no se dibuja.
+Los datos van en una línea: código, créditos, ciclo, los cursos que requiere y
+los apuntes. Un dato que falta no se dibuja.
 
 `notes` une el curso, sus exámenes y sus apuntes. La guía y cada examen enlazan
-esos apuntes en la fila «Apuntes», y los apuntes enlazan los exámenes del curso.
-Escribe la ruta solo en la guía. Una ruta que no existe detiene la compilación.
+esos apuntes, y los apuntes enlazan los exámenes del curso. Escribe la ruta solo
+en la guía. Una ruta que no existe detiene la compilación.
 
-El cuerpo es Markdown. Los libros y las listas de reproducción se insertan con
-el shortcode `resource-table`:
+El cuerpo es una introducción corta, y puede faltar. No pongas ahí la lista de
+temas, los prerrequisitos ni los libros: los temas van en
+[`data/temas/`](#temas), que dibuja el temario.
+
+Los libros y los videos van en `libros/index.md` y `videos/index.md`, con el
+shortcode `resource-table`:
 
 ```markdown
-## Libros recomendados
+---
+title: "Libros de Electromagnetismo I"
+linkTitle: "Libros"
+layout: "resources"
+weight: 2
+---
 
 {{< resource-table resource="books-theoretical.yaml" type="book" >}}
-
-## Listas de reproducción
-
-{{< resource-table resource="playlists.yaml" type="playlist" >}}
 ```
 
-`resource` es el nombre de un archivo YAML en la carpeta del curso.
+`resource` es el nombre de un archivo YAML en esa carpeta. `videos/` lleva
+`linkTitle: "Videos"`, `weight: 3` y `type="playlist"`. Si hay varias listas de
+libros, separa cada una con un título `##`.
 
 ## Libros
 
@@ -208,8 +219,8 @@ layout: "exam"
 ```
 
 `author` es el slug del docente que lo tomó. No uses `professor`: ese campo
-marca un sílabo. `original` enlaza el archivo del que se transcribió. La guía
-del curso lista sus exámenes por semestre, del más reciente al más antiguo, y
+marca un sílabo. `original` enlaza el archivo del que se transcribió. La pestaña
+«Exámenes» los lista por semestre, del más reciente al más antiguo, y
 `/unmsm/examenes/` lista los cursos que tienen alguno. En un semestre van
 primero el parcial y el final, y después las prácticas por número. Los enlaces
 «Anterior» y «Siguiente» de un examen siguen ese orden.
@@ -230,9 +241,9 @@ en papel lleva la utilidad `print:hidden`.
 
 ## Temas
 
-`data/temas/<código>.yaml` reparte los problemas de los exámenes de un curso por
-tema. La guía muestra entonces «Practica por tema» y cada tema tiene una página
-con sus problemas y soluciones, `/unmsm/pregrado/plan-2018/<código>/tema-<id>/`:
+`data/temas/<código>.yaml` es el temario de un curso y reparte por tema los
+problemas de sus exámenes. Un tema con problemas tiene una página que los reúne
+con sus soluciones, `/unmsm/pregrado/plan-2018/<código>/tema-<id>/`:
 
 ```yaml
 topics:
@@ -241,17 +252,20 @@ topics:
     notes: ["/apuntes/mecánica-clásica/ecuaciones-de-lagrange"]
   - id: oscilaciones
     title: "Oscilaciones pequeñas"
+    about: "Modos normales de sistemas acoplados."
 exams:
   examen-parcial-2022-II: lagrange*2 oscilaciones
   examen-final-2022-II: oscilaciones lagrange+oscilaciones
 ```
 
-- `topics` va en el orden del curso. `notes` es opcional: esos apuntes enlazan
-  el tema en vez de la lista de exámenes.
-- `exams` tiene una línea por carpeta de examen, con una palabra por problema en
-  el orden de la página. `lagrange*2` son dos problemas seguidos del mismo tema
-  y `lagrange+oscilaciones`, un problema de dos temas.
+- `topics` va en el orden del curso. `about` y `notes` son opcionales. Los
+  apuntes de `notes` enlazan el tema en vez de la lista de exámenes. Un tema sin
+  problemas aparece en el temario, sin página.
+- `exams` falta si el curso no tiene exámenes. Si los tiene, lleva una línea por
+  carpeta de examen, con una palabra por problema en el orden de la página.
+  `lagrange*2` son dos problemas seguidos del mismo tema y
+  `lagrange+oscilaciones`, un problema de dos temas.
 - La compilación se detiene si falta un examen, si el número de problemas no
-  coincide, si un tema no está en la lista o si un tema queda sin problemas. Al
-  agregar un examen a un curso con temas, agrega su línea.
+  coincide o si un tema no está en la lista. Al agregar un examen a un curso con
+  temas, agrega su línea.
 - `_content.gotmpl` crea las páginas. El texto se corrige en el examen.

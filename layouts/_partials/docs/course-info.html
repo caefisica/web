@@ -1,54 +1,34 @@
-{{- /*
-The facts of a course: code, credits, prerequisites, who taught it, its syllabi and its notes. Context: the course page.
-Professors and syllabi come from the course's offerings, newest semester first.
-*/ -}}
-{{- $professors := slice -}}
-{{- $syllabi := slice -}}
-{{- range .Pages -}}
-	{{- with .Params.professor }}{{ $professors = $professors | append . }}{{ end -}}
-	{{- if .Resources.Match "silabo*.pdf" }}{{ $syllabi = $syllabi | append . }}{{ end -}}
-{{- end -}}
-<section class="facts" aria-labelledby="course-info">
-	<h2 id="course-info">Información del curso</h2>
-	<dl>
+{{- /* The facts of a course on one line: code, credits, cycle, the courses it needs and its notes. Context: the course page. */ -}}
+{{- $course := . -}}
+<dl class="course-facts">
+	<div>
+		<dt data-pagefind-ignore>Código</dt>
+		<dd>{{ .Params.id }}</dd>
+	</div>
+	{{- with .Params.credits }}
 		<div>
-			<dt data-pagefind-ignore>Código</dt>
-			<dd>{{ .Params.id }}</dd>
+			<dt data-pagefind-ignore>Créditos</dt>
+			<dd>{{ . }}</dd>
 		</div>
-		{{- with .Params.credits }}
-			<div>
-				<dt data-pagefind-ignore>Créditos</dt>
-				<dd>{{ . }}</dd>
-			</div>
-		{{- end }}
-		{{- with .Params.prerequisites }}
-			<div>
-				<dt data-pagefind-ignore>Prerrequisitos</dt>
-				<dd>{{ delimit . ", " " y " }}</dd>
-			</div>
-		{{- end }}
-		{{- with uniq $professors }}
-			<div>
-				<dt data-pagefind-ignore>Profesores</dt>
-				<dd>
-					{{- range $i, $slug := . -}}
-						{{- if $i }}, {{ end -}}
-						{{- with partial "data/person.html" $slug }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end -}}
+	{{- end }}
+	<div>
+		<dt data-pagefind-ignore>Ciclo</dt>
+		<dd>{{ .Params.semester }}</dd>
+	</div>
+	{{- with complement (slice "No aplica") .Params.prerequisites }}
+		<div>
+			<dt data-pagefind-ignore>Requiere</dt>
+			<dd>
+				{{- range $i, $title := . -}}
+					{{- if $i }}, {{ end -}}
+					{{- with where $course.Parent.Sections "Title" $title -}}
+						<a href="{{ (index . 0).RelPermalink }}">{{ $title }}</a>
+					{{- else -}}
+						{{ $title }}
 					{{- end -}}
-				</dd>
-			</div>
-		{{- end }}
-		{{- with sort $syllabi "Params.semester" "desc" }}
-			<div>
-				<dt data-pagefind-ignore>Sílabos</dt>
-				<dd>
-					{{- range $i, $o := . -}}
-						{{- if $i }}, {{ end -}}
-						<a href="{{ $o.RelPermalink }}">{{ $o.Params.semester }}</a>
-					{{- end -}}
-				</dd>
-			</div>
-		{{- end }}
-		{{- partial "docs/notes-row.html" . }}
-	</dl>
-</section>
+				{{- end -}}
+			</dd>
+		</div>
+	{{- end }}
+	{{- partial "docs/notes-row.html" . }}
+</dl>

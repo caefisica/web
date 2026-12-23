@@ -7,7 +7,7 @@ A YouTube playlist or shared Drive folder with data from bun run playlists gets 
 {{- $root := "content/unmsm/pregrado/plan-2018" -}}
 {{- $lists := dict -}}
 {{- range os.ReadDir $root -}}
-	{{- $file := path.Join $root .Name "playlists.yaml" -}}
+	{{- $file := path.Join $root .Name "videos/playlists.yaml" -}}
 	{{- if and .IsDir (os.FileExists $file) -}}
 		{{- $course := printf "/unmsm/pregrado/plan-2018/%s" (lower .Name) -}}
 		{{- range os.ReadFile $file | transform.Unmarshal -}}

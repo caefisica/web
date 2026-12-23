@@ -1,0 +1,14 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: aprendizaje
+    title: "Aprendizaje de la física"
+  - id: planificacion
+    title: "Planificación de clases"
+  - id: estrategias
+    title: "Estrategias de enseñanza"
+  - id: experimentacion
+    title: "Experimentación y recursos didácticos"
+  - id: evaluacion
+    title: "Evaluación del aprendizaje"
+  - id: aplicaciones
+    title: "Aplicaciones de la enseñanza de la física"

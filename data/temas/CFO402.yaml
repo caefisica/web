@@ -1,0 +1,18 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: carga
+    title: "Medición de la carga del electrón"
+  - id: campo
+    title: "Movimiento de electrones en un campo magnético"
+  - id: fotoelectrico
+    title: "Efecto fotoeléctrico"
+  - id: franck-hertz
+    title: "Experimento de Franck-Hertz"
+  - id: resonancia
+    title: "Resonancia magnética nuclear"
+  - id: tomografia
+    title: "Tomografía por emisión de positrones"
+  - id: hall
+    title: "Efecto Hall"
+  - id: video
+    title: "Análisis de video con Tracker"

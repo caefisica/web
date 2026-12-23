@@ -1,0 +1,15 @@
+# El formato está en docs/es/cursos.md, sección "Temas".
+topics:
+  - id: atomo
+    title: "Estructura atómica y tabla periódica"
+  - id: enlace
+    title: "Enlace químico y geometría molecular"
+  - id: reacciones
+    title: "Estequiometría y reacciones químicas"
+  - id: gases
+    title: "Gases, soluciones y equilibrio químico"
+  - id: acidos
+    title: "Ácidos, bases y reacciones redox"
+  - id: carbono
+    title: "Química del carbono"
+    about: "Hidrocarburos y grupos funcionales."

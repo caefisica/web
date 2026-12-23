@@ -12,6 +12,9 @@ topics:
     title: "Polinomios"
   - id: matrices
     title: "Matrices, determinantes y sistemas"
+  - id: estadistica
+    title: "Estadística y probabilidad"
+    about: "Distribuciones de frecuencias y medidas de dispersión."
 exams:
   examen-final-rodriguez-2020-II: matrices*3 polinomios matrices polinomios
   examen-parcial-2020-I: logica numeros numeros+complejos complejos numeros

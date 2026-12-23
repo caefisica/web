@@ -2,12 +2,16 @@
 topics:
   - id: funciones
     title: "Funciones"
+    about: "Dominio, rango, inversas, exponenciales y logaritmos."
   - id: limites
     title: "Límites y continuidad"
+    about: "Límites laterales y al infinito, y asíntotas."
   - id: derivadas
     title: "Derivadas"
+    about: "Interpretación geométrica y reglas de derivación."
   - id: aplicaciones
     title: "Aplicaciones de la derivada"
+    about: "Máximos, mínimos, puntos de inflexión, velocidad y aceleración."
 exams:
   examen-final-2020-I:
     derivadas limites+derivadas aplicaciones derivadas aplicaciones

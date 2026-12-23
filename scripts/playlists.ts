@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const COURSES = "content/unmsm/pregrado/plan-2018/*/playlists.yaml";
+const COURSES = "content/unmsm/pregrado/plan-2018/*/videos/playlists.yaml";
 const DATA_DIR = "data/playlists";
 
 // The same keys as layouts/_partials/videos/list-id.html, which finds the data a list's page

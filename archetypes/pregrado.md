@@ -4,13 +4,11 @@ lead: ""
 description: ""
 id: ""
 credits:
-prerequisites: [""]
+prerequisites: []
 semester:
+notes: []
 contributors: []
-math: false
 draft: true
 weight: 999
-toc: true
-images: []
 date: {{ .Date }}
 ---

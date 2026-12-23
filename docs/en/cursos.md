@@ -7,18 +7,26 @@ hugo new content --kind pregrado unmsm/pregrado/plan-2018/CFO601/_index.md
 ```
 
 A course guide is a folder in `content/unmsm/pregrado/plan-2018/` named with the
-course code. It holds the guide, the resource YAML files and one folder per term
-with the syllabus:
+course code. The guide shows the course's facts and its topics. What grows every
+year has its own page, and the tabs under the title link them:
 
 ```text
 content/unmsm/pregrado/plan-2018/CFO601/
-├── _index.md                           course guide
-├── books-theoretical-practical.yaml    books
-├── books-documents.yaml                books
+├── _index.md                    course guide (the "Temario" tab)
+├── libros/
+│   ├── index.md                 the "Libros" tab
+│   └── books-theoretical.yaml
+├── videos/
+│   ├── index.md                 the "Videos" tab
+│   └── playlists.yaml
+├── examen-parcial-2022-II/      an exam
 └── 2022-II/
-    ├── index.md                        syllabus of the term
+    ├── index.md                 syllabus of the term
     └── silabo.pdf
 ```
+
+`plan-2018/_content.gotmpl` creates `examenes/` ("Exámenes") and `silabos/`
+("Sílabos") in each course that has any. A tab without a page does not appear.
 
 ## The guide
 
@@ -29,9 +37,9 @@ Front matter fields the templates use:
 | `title`         | Course name.                                                                                      |
 | `lead`          | Opening text under the title.                                                                     |
 | `description`   | Summary for search engines and social networks.                                                   |
-| `id`            | Course code. Without `id` the information box does not appear.                                    |
-| `credits`       | Credits, in the information box.                                                                  |
-| `prerequisites` | List of texts; joined with " y " in the information box.                                          |
+| `id`            | Course code. Without `id` the page is not a guide: it has no facts and no tabs.                   |
+| `credits`       | Credits.                                                                                          |
+| `prerequisites` | Titles of the courses it needs. A title equal to another guide's links to it.                     |
 | `semester`      | Term number. The side menu groups courses by this value.                                          |
 | `notes`         | Paths under `/apuntes/`: a subject or one chapter. See below.                                     |
 | `contributors`  | Slugs of people. See [people](contenido.md#people).                                               |
@@ -41,31 +49,34 @@ Front matter fields the templates use:
 | `weight`        | Page order; Hugo sorts from lowest to highest.                                                    |
 | `draft`         | With `true`, the page is not published. `bun run dev` shows it.                                   |
 
-The information box (code, credits, prerequisites, lecturers and syllabi)
-appears on the pages of `content/unmsm/` that have an `id`:
-`content/unmsm/_index.md` turns on `showInformationBox` for its descendants. The
-"Profesores" row gathers the `professor` of the guide's syllabi, without
-repeats. The "Sílabos" row links, newest term first, each syllabus that has a
-`silabo*.pdf`. A row without data is not drawn.
+The facts go on one line: code, credits, term, the courses it needs and the
+notes. A missing fact is not drawn.
 
 `notes` joins the course, its exams and its notes. The guide and each exam link
-those notes in the "Apuntes" row, and the notes link the course's exams. Write
-the path only in the guide. A path that does not exist stops the build.
+those notes, and the notes link the course's exams. Write the path only in the
+guide. A path that does not exist stops the build.
 
-The body is Markdown. Books and playlists are inserted with the `resource-table`
-shortcode:
+The body is a short introduction, and may be missing. Do not put the list of
+topics, the prerequisites or the books there: topics go in
+[`data/temas/`](#topics), which draws the "Temario".
+
+Books and videos go in `libros/index.md` and `videos/index.md`, with the
+`resource-table` shortcode:
 
 ```markdown
-## Libros recomendados
+---
+title: "Libros de Electromagnetismo I"
+linkTitle: "Libros"
+layout: "resources"
+weight: 2
+---
 
 {{< resource-table resource="books-theoretical.yaml" type="book" >}}
-
-## Listas de reproducción
-
-{{< resource-table resource="playlists.yaml" type="playlist" >}}
 ```
 
-`resource` is the name of a YAML file in the course folder.
+`resource` is the name of a YAML file in that folder. `videos/` takes
+`linkTitle: "Videos"`, `weight: 3` and `type="playlist"`. With several lists of
+books, separate each one with a `##` heading.
 
 ## Books
 
@@ -206,7 +217,7 @@ layout: "exam"
 
 `author` is the slug of the lecturer who set it. Do not use `professor`: that
 field marks a syllabus. `original` links the file it was transcribed from. The
-course guide lists its exams by term, newest first, and `/unmsm/examenes/` lists
+"Exámenes" tab lists them by term, newest first, and `/unmsm/examenes/` lists
 the courses that have any. In a term the midterm and the final go first, then
 the practices by number. The "Anterior" and "Siguiente" links of an exam follow
 that order.
@@ -228,9 +239,9 @@ use on paper takes the `print:hidden` utility.
 
 ## Topics
 
-`data/temas/<code>.yaml` sorts the problems of a course's exams by topic. The
-guide then shows "Practica por tema" and each topic has a page with its problems
-and solutions, `/unmsm/pregrado/plan-2018/<code>/tema-<id>/`:
+`data/temas/<code>.yaml` holds the topics of a course and sorts the problems of
+its exams by topic. A topic with problems has a page that gathers them with
+their solutions, `/unmsm/pregrado/plan-2018/<code>/tema-<id>/`:
 
 ```yaml
 topics:
@@ -239,17 +250,20 @@ topics:
     notes: ["/apuntes/mecánica-clásica/ecuaciones-de-lagrange"]
   - id: oscilaciones
     title: "Oscilaciones pequeñas"
+    about: "Modos normales de sistemas acoplados."
 exams:
   examen-parcial-2022-II: lagrange*2 oscilaciones
   examen-final-2022-II: oscilaciones lagrange+oscilaciones
 ```
 
-- `topics` follows the order of the course. `notes` is optional: those notes
-  link the topic instead of the list of exams.
-- `exams` has one line per exam folder, with one word per problem in page order.
-  `lagrange*2` is two problems in a row on the same topic and
-  `lagrange+oscilaciones` one problem on two topics.
-- The build stops if an exam is missing, the number of problems does not match,
-  a topic is not in the list or a topic has no problems. When you add an exam to
-  a course with topics, add its line.
+- `topics` follows the order of the course. `about` and `notes` are optional.
+  The notes in `notes` link the topic instead of the list of exams. A topic
+  without problems appears in the list, without a page.
+- `exams` is left out when the course has no exams. Otherwise it has one line
+  per exam folder, with one word per problem in page order. `lagrange*2` is two
+  problems in a row on the same topic and `lagrange+oscilaciones` one problem on
+  two topics.
+- The build stops if an exam is missing, the number of problems does not match
+  or a topic is not in the list. When you add an exam to a course with topics,
+  add its line.
 - `_content.gotmpl` creates the pages. Text is corrected on the exam.

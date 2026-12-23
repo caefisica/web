@@ -1,0 +1,14 @@
+{{- /* The syllabi of a course, newest first, each with its teacher. Context: the page that lists them, a child of the course page. */ -}}
+<ul class="rows rows-tight">
+	{{- range sort (where .Parent.Pages "Layout" "offering") "Params.semester" "desc" }}
+		<li>
+			<div class="row-main">
+				<a class="card-link" href="{{ .RelPermalink }}">{{ .Params.semester }}</a>
+				{{- $meta := slice }}
+				{{- with .Params.professor }}{{ with partial "data/person.html" . }}{{ $meta = $meta | append .Title }}{{ end }}{{ end }}
+				{{- if not (.Resources.Match "silabo*.pdf") }}{{ $meta = $meta | append "sin archivo" }}{{ end }}
+				{{- with $meta }}<p>{{ delimit . " · " }}</p>{{ end }}
+			</div>
+		</li>
+	{{- end }}
+</ul>
