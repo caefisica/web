@@ -217,6 +217,10 @@ $$
 \left[\hat{x}_{i}, \hat{p}_{j}\right]=i \hbar \delta_{i j}
 $$
 
+Esta relación, y que las componentes del momento conmutan entre sí, tienen una
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/QuantumMechanics/CanonicalCommutation.lean),
+revisada por computadora.
+
 ## El operador de momento lineal 3D
 
 El operador de momento lineal es otro operador de espectro continuo que se
@@ -287,6 +291,11 @@ $$
 & \left\langle z \mid p_{z}\right\rangle=\frac{1}{\sqrt{2 \pi \hbar}} \exp \left[\frac{i}{\hbar} p_{z} z\right] \Longrightarrow\langle\boldsymbol{r} \mid \boldsymbol{p}\rangle=\frac{1}{(2 \pi \hbar)^{3 / 2}} \exp \left[\frac{i}{\hbar} \boldsymbol{p} \cdot \boldsymbol{r}\right] .
 \end{aligned}
 $$
+
+Salvo una constante que las multiplica, estas ondas planas son las únicas
+funciones con un momento definido, como muestra esta
+[demostración en Lean](https://github.com/caefisica/lean/blob/master/Caefisica/QuantumMechanics/PlaneWaves.lean),
+revisada por computadora.
 
 Relación entre las funciones de onda en el espacio de posición y de momento:
 
