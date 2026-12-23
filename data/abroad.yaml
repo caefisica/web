@@ -465,6 +465,121 @@ institutions:
       atmosfera:
         Radiocarbono y radioecología: https://portal.if.uff.br/pesquisa/
 
+  - id: cicese
+    short: CICESE
+    name: Posgrado en Óptica del CICESE
+    place: cicese
+    city: Ensenada
+    country: MX
+    research: https://www.cicese.edu.mx/investigacion/optica/1
+    checked: 2026-12-23
+    study:
+      - name: Maestría y doctorado en Óptica
+        url: https://posgrados.cicese.mx/optica/
+        note:
+          Admite egresados de cualquier rama de las ciencias físicas, las
+          ingenierías, las matemáticas y la química.
+        proof:
+          - egresados de licenciaturas y maestrías en cualquier rama de las
+            ciencias físicas
+      - name: Convocatorias
+        url: https://posgrados.cicese.mx/aspirantes/convocatorias
+    funding:
+      url: https://posgrados.cicese.mx/aspirantes/becas
+      note:
+        Sus maestrías y doctorados permiten postular a una beca de manutención
+        de la SECIHTI de México, también si eres extranjero.
+      proof:
+        - se encuentran acreditados en el SNP
+        - Si eres un estudiante extranjero, también tienes la posibilidad de ser
+          postulado
+    groups:
+      cuantica:
+        Óptica no lineal, láseres y óptica cuántica:
+          https://www.cicese.edu.mx/investigacion/optica/1
+        Fibras y guías ópticas: https://www.cicese.edu.mx/investigacion/optica/1
+        Biofotónica: https://www.cicese.edu.mx/investigacion/optica/1
+      materia:
+        Esparcimiento de luz y plasmónica:
+          https://www.cicese.edu.mx/investigacion/optica/1
+      atmosfera:
+        Oceanografía física:
+          https://www.cicese.edu.mx/investigacion/oceanografia_fisica/1
+
+  - id: ific
+    short: IFIC
+    name: Instituto de Física Corpuscular (CSIC y Universitat de València)
+    place: valencia
+    city: Valencia
+    country: ES
+    research: https://webific.ific.uv.es/web/
+    checked: 2026-12-23
+    study:
+      - name: Máster en Física Avanzada
+        url: https://www.uv.es/fisicaavanzada
+      - name: Doctorado en Física
+        url: https://www.uv.es/uvweb/doctorat-fisica/es/programa-doctorado-fisica-1285904115869.html
+    groups:
+      particulas:
+        Física de altas energías en aceleradores:
+          https://webific.ific.uv.es/web/altasenergias
+        Física de neutrinos: https://webific.ific.uv.es/web/neutrinos
+        Física teórica: https://webific.ific.uv.es/web/teorica
+      astrofisica:
+        Física de astropartículas:
+          https://webific.ific.uv.es/web/astroparticulas
+        Astropartículas y cosmología: https://webific.ific.uv.es/web/cosmologia
+      nuclear:
+        Física nuclear: https://webific.ific.uv.es/web/nuclear
+        Teoría hadrónica y nuclear: https://webific.ific.uv.es/web/cuerpos
+      medica:
+        Física médica: https://webific.ific.uv.es/web/medica
+      matematica:
+        Altas energías y física matemática:
+          https://webific.ific.uv.es/web/matematica
+      cuantica:
+        Física teórica: https://webific.ific.uv.es/web/teorica
+
+  - id: ifimac
+    short: IFIMAC
+    name: Centro de Física de la Materia Condensada de la UAM (IFIMAC)
+    place: uam
+    city: Madrid
+    country: ES
+    research: https://www.ifimac.uam.es/
+    checked: 2026-12-23
+    study:
+      - name: Máster en Física de la Materia Condensada y Sistemas Biológicos
+        url: https://www.uam.es/uam/master-universitario-fisica-materia-condensada-sistemas-biologicos
+      - name: Doctorado en Materia Condensada, Nanociencia y Biofísica
+        url: https://www.uam.es/uam/doctorado-fmcnb
+        note:
+          Es un programa de la UAM con las universidades de Murcia y Oviedo,
+          para graduados en Física y otras ciencias e ingenierías. Ofrece 67
+          plazas nuevas.
+        proof:
+          - Plazas de nuevo ingreso 67
+          - orientado a licenciados o graduados en Física
+    funding:
+      url: https://www.ifimac.uam.es/jobs-opportunities/ifimacs-master-grants-for-2026-2027/
+      note:
+        El IFIMAC da hasta 5 becas para estudiar un máster afín en la UAM. La
+        convocatoria de 2026 cerró en septiembre.
+      until: 2027-08-31
+      proof:
+        - provides up to 5 Master Grants
+    groups:
+      materia:
+        Materiales avanzados: https://www.ifimac.uam.es/advanced-materials/
+        Nanofísica: https://www.ifimac.uam.es/nanophysics/
+        Simulación desde primeros principios:
+          https://www.ifimac.uam.es/first-principles-simulations-and-modeling/
+      cuantica:
+        Óptica cuántica y nanoóptica:
+          https://www.ifimac.uam.es/nano-and-quantum-optics/
+      biofisica:
+        Materia blanda y biofísica: https://www.ifimac.uam.es/members/
+
   - id: ufsc
     short: UFSC
     name: Programa de Posgrado en Física de la UFSC

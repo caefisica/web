@@ -75,8 +75,9 @@ un correo. El registro nombra el instituto, la página y la frase.
 
 Algunos servidores no envían su certificado intermedio. Esta revisión y
 `bun run links` lo toman de `scripts/intermediates.pem`: el de GlobalSign para
-la UFABC, hasta el 21 de noviembre de 2028, y el de SSL.com para la Universidad
-de Texas, hasta el 18 de octubre de 2032.
+la UFABC, hasta el 21 de noviembre de 2028, el de SSL.com para la Universidad de
+Texas, hasta el 18 de octubre de 2032, y el de Sectigo para el CICESE, hasta el
+21 de marzo de 2036.
 
 Para arreglarlo, lee la página, corrige `note`, `proof` y `until`, cambia
 `checked` si releíste todo el instituto, ejecuta `bun run requirements` y sube

@@ -1,0 +1,78 @@
+- list: https://www.cicese.edu.mx/investigacion/optica/1
+  people:
+    - name: Josué Álvarez Borrego
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/5
+      works: Procesado de imágenes y aprendizaje automático
+    - name: Santiago Camacho López
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/2534
+      works: Procesamiento de materiales con láser de pulsos ultracortos
+    - name: Francisco Antonio Domínguez Serna
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/501659
+      works: Procesamiento cuántico en sistemas fotónicos
+    - name: Karina Garay Palmett
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/3425
+      works: Fotónica integrada para tecnologías cuánticas
+    - name: Alfonso García Weidner
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/103
+    - name: Daniel Jáuregui Vázquez
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/3602
+      works: Fibras ópticas
+    - name: Anatoly Khomenko
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/972
+      works: Óptica no lineal en superficies semiconductoras
+    - name: Heriberto Márquez Becerra
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/204
+      works: Óptica integrada
+    - name: Serguei Miridonov
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/1034
+      works: Sensores ópticos
+    - name: Alma Georgina Navarrete Alcalá
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/241
+    - name: Pedro Negrete Regagnon
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/486
+      works: Elementos ópticos difractivos
+    - name: Kevin Arthur O'Donnell
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/1679
+      works: Óptica cuántica y fotones entrelazados
+    - name: Raúl Rangel Rojo
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/1254
+      works: Óptica no lineal de metamateriales
+    - name: Israel Rocha Mendoza
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/1999
+    - name: Víctor Ruiz Cortés
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/834
+      works: Confinamiento óptico y sensores
+    - name: Paulina Segovia Olvera
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/501550
+    - name: Daniel Sheinbaum Frank
+      areas: [materia]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/600009
+      works: Fases topológicas de la materia
+    - name: Mikhail Shlyagin
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/1025
+      works: Sensores de fibra óptica
+    - name: Elena Tchaikina Kolesnikova
+      areas: [materia]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/1330
+      works: Conducción eléctrica y piezoelectricidad en materiales
+    - name: Diana Tentori Santa Cruz
+      areas: [cuantica]
+      url: https://www.cicese.edu.mx/investigacion/personal_academico/338
+      works: Fibras ópticas y polarimetría

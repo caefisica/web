@@ -76,8 +76,8 @@ mail. The log names the institute, the page and the phrase.
 
 Some servers do not send their intermediate certificate. This check and
 `bun run links` read it from `scripts/intermediates.pem`: GlobalSign for the
-UFABC, until 21 November 2028, and SSL.com for the University of Texas, until 18
-October 2032.
+UFABC, until 21 November 2028, SSL.com for the University of Texas, until 18
+October 2032, and Sectigo for CICESE, until 21 March 2036.
 
 To fix it, read the page, correct `note`, `proof` and `until`, change `checked`
 if you reread the whole institute, run `bun run requirements` and commit
