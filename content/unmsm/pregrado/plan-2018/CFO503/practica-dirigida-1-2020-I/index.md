@@ -15,7 +15,7 @@ math: true
 Un péndulo de masa $m$ y longitud $\ell$ se encuentra desviado un ángulo
 $\theta$, como se indica. Hallar su ecuación de movimiento.
 
-{{< img src="pendulo.png" alt="Péndulo de longitud ℓ y masa m que cuelga del techo, desviado un ángulo θ de la vertical, con velocidad v perpendicular al hilo" >}}
+{{< svg src="pendulo.typ" alt="Péndulo de longitud ℓ y masa m que cuelga del techo, desviado un ángulo θ de la vertical, con velocidad v perpendicular al hilo" >}}
 
 {{< details "Solución" >}}
 
@@ -50,7 +50,7 @@ Del techo de un vagón que se mueve con aceleración constante $a$ cuelga un
 péndulo de masa $m$ y longitud $\ell$. Determine las ecuaciones de movimiento
 del péndulo.
 
-{{< img src="vagon.png" alt="Vagón que acelera hacia la derecha con aceleración a; de su techo cuelga un péndulo de longitud ℓ y masa m, desviado un ángulo θ hacia adelante" >}}
+{{< svg src="vagon.typ" alt="Vagón que acelera hacia la derecha con aceleración a; de su techo cuelga un péndulo de longitud ℓ y masa m, desviado un ángulo θ hacia adelante" >}}
 
 {{< details "Solución" >}}
 
@@ -104,7 +104,7 @@ superficies.
 - Determine la lagrangiana del sistema.
 - Halle la ecuación de movimiento para el ángulo $\theta$.
 
-{{< img src="barra.png" alt="Barra de masa m y longitud b apoyada en una pared vertical a la izquierda y en el suelo; forma un ángulo θ con la vertical" >}}
+{{< svg src="barra.typ" alt="Barra de masa m y longitud b apoyada en una pared vertical a la izquierda y en el suelo; forma un ángulo θ con la vertical" >}}
 
 {{< details "Solución" >}}
 
@@ -164,7 +164,7 @@ eje.
    partículas.
 2. Obtenga las ecuaciones de movimiento para $x_1$ y $x_2$.
 
-{{< img src="dos-masas.png" alt="Dos masas m₁ y m₂ sobre un suelo horizontal, unidas por un resorte de constante k y longitud natural ℓ₀; x₁ y x₂ se miden desde la posición inicial de m₁" >}}
+{{< svg src="dos-masas.typ" alt="Dos masas m₁ y m₂ sobre un suelo horizontal, unidas por un resorte de constante k y longitud natural ℓ₀; x₁ y x₂ se miden desde la posición inicial de m₁" >}}
 
 {{< details "Solución" >}}
 

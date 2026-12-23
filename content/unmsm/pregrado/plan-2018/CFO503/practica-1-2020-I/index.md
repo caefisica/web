@@ -18,7 +18,7 @@ En la figura se muestran dos bloques de masas $m_1$ y $m_2$ sobre la superficie
 de un plano inclinado liso. Haciendo uso del método del trabajo virtual,
 determine la aceleración del sistema.
 
-{{< img src="bloques.png" alt="Dos planos inclinados unidos en la cima, donde hay una polea. El bloque m1 está en el plano izquierdo, de ángulo α en la base. El bloque m2 está en el plano derecho, de ángulo β en la base. Una cuerda que pasa por la polea une los bloques." >}}
+{{< svg src="bloques.typ" alt="Dos planos inclinados unidos en la cima, donde hay una polea. El bloque m1 está en el plano izquierdo, de ángulo α en la base. El bloque m2 está en el plano derecho, de ángulo β en la base. Una cuerda que pasa por la polea une los bloques." >}}
 
 {{< details "Solución" >}}
 
@@ -84,7 +84,7 @@ circular que se encuentra en un plano vertical. El aro gira sobre el diámetro
 vertical, como se muestra en la figura, con velocidad angular constante
 $\omega$.
 
-{{< img src="aro.png" alt="Aro circular en un plano vertical con una partícula sobre él. El aro gira con velocidad angular ω alrededor de su diámetro vertical." >}}
+{{< svg src="aro.typ" alt="Aro circular en un plano vertical con una partícula sobre él. El aro gira con velocidad angular ω alrededor de su diámetro vertical." >}}
 
 a) Exprese el lagrangiano de la partícula en las coordenadas apropiadas.
 

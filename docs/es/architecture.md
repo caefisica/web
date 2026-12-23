@@ -192,10 +192,21 @@ el MathML de cada fórmula, con una clave que sale de su tipo y su texto.
 - La salida HTML de Typst es experimental. Al subir la versión de Typst en
   `mise.toml` o la de MiTeX en `scripts/math.ts`, mira una página con fórmulas.
 
+**Las figuras.** [`scripts/figures.ts`](../../scripts/figures.ts) compila cada
+archivo `.typ` de `content/` a un SVG en `assets/figuras/`, con la misma ruta,
+que git ignora. Cambia los colores de
+[`assets/typst/colores.typ`](../../assets/typst/colores.typ) por las variables
+del tema y antepone un prefijo a los ids del SVG, para que dos figuras de una
+página no choquen. Omite una figura cuyo SVG es más nuevo que ella y que los
+archivos de `assets/typst/`. El shortcode `svg` inserta el resultado
+([shortcodes](shortcodes.md#svg)). Una figura que Typst no puede compilar
+detiene la compilación.
+
 **La compilación.** `bun run build` ejecuta `scripts/math.ts`,
-`hugo --gc --minify` y `pagefind --site public`. `bun run dev` deja
-`scripts/math.ts` vigilando `content/` y `transcripts/` junto al servidor de
-Hugo. Hugo escribe las páginas, `_headers`, `_redirects` y `sitemap.xml` en
+`scripts/figures.ts`, `hugo --gc --minify` y `pagefind --site public`.
+`bun run dev` deja `scripts/math.ts` vigilando `content/` y `transcripts/`, y
+`scripts/figures.ts` vigilando `content/` y `assets/typst/`, junto al servidor
+de Hugo. Hugo escribe las páginas, `_headers`, `_redirects` y `sitemap.xml` en
 `public/`; Pagefind indexa `data-pagefind-body` y escribe `public/pagefind/`. El
 menú, las migas de pan, el pie y la paginación llevan
 `data-pagefind-ignore="all"`, así los resultados muestran solo el texto de la

@@ -22,7 +22,7 @@ $\theta = \cos^{-1}\left(g/R\omega^2\right)$. Suponga que no existe fricción y
 ubique el origen del sistema de coordenadas en el centro de la base de la
 semiesfera.
 
-{{< img src="semiesfera.png" alt="Semiesfera hueca de radio R, abierta hacia arriba, que gira alrededor de su eje vertical. La partícula de masa m está en la pared interior. El ángulo θ se mide en el centro, desde la vertical hacia abajo hasta la partícula." >}}
+{{< svg src="semiesfera.typ" alt="Semiesfera hueca de radio R, abierta hacia arriba, que gira alrededor de su eje vertical. La partícula de masa m está en la pared interior. El ángulo θ se mide en el centro, desde la vertical hacia abajo hasta la partícula." >}}
 
 {{< details "Solución" >}}
 
@@ -98,7 +98,7 @@ moverse en una recta vertical, como se muestra en la figura. Si el punto
 superior de soporte del resorte se mueve verticalmente hacia arriba con
 velocidad constante de magnitud $v$:
 
-{{< img src="pendulo-resorte.png" alt="Resorte de constante k que cuelga del techo. De su extremo inferior cuelga un péndulo de longitud l y masa m, que forma un ángulo θ con la vertical. Sobre la masa actúa el peso mg." >}}
+{{< svg src="../examen-parcial-2022-I/pendulo-resorte.typ" alt="Resorte de constante k que cuelga del techo. De su extremo inferior cuelga un péndulo de longitud l y masa m, que forma un ángulo θ con la vertical. Sobre la masa actúa el peso mg." >}}
 
 a) Halle la lagrangiana del sistema.
 

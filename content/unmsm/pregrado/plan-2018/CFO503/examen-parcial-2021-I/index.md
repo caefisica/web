@@ -23,7 +23,7 @@ Un automóvil se libera desde el reposo en un punto $P_0$ en cualquier lugar de
 la pista entre $O$ y el punto más bajo $P$, es decir, $P_0$ tiene un parámetro
 $0 < \theta_0 < \pi$.
 
-{{< img src="cicloide.png" alt="Bucle de una cicloide que sale del origen O, con el eje y hacia abajo. El automóvil parte de P0, de parámetro θ0, y baja hacia el punto más bajo P, donde θ vale π." >}}
+{{< svg src="cicloide.typ" alt="Bucle de una cicloide que sale del origen O, con el eje y hacia abajo. El automóvil parte de P0, de parámetro θ0, y baja hacia el punto más bajo P, donde θ vale π." >}}
 
 a) Demuestre que el tiempo para que el carro se deslice de $P_0$ a $P$ está dado
 por la integral (2 puntos)
@@ -72,7 +72,7 @@ Un bloque de masa $m$ desliza sin fricción sobre una rampa de pendiente
 $\alpha$. La rampa tiene masa $M$ y puede deslizar libremente (sin fricción)
 sobre una superficie plana horizontal.
 
-{{< img src="rampa.png" alt="Rampa de masa M con la pared vertical a la izquierda. Su superficie baja hacia la derecha y forma un ángulo α con el piso. El bloque de masa m está sobre la superficie inclinada." >}}
+{{< svg src="rampa.typ" alt="Rampa de masa M con la pared vertical a la izquierda. Su superficie baja hacia la derecha y forma un ángulo α con el piso. El bloque de masa m está sobre la superficie inclinada." >}}
 
 a) Determine la lagrangiana del problema en términos de coordenadas
 generalizadas apropiadas. (1 punto)
@@ -127,7 +127,7 @@ Ax^2$, donde $A$ es una constante positiva. Despréciense los efectos de
 rozamiento y de fricción del aire. La aceleración de la gravedad apunta hacia
 abajo, como en la figura.
 
-{{< img src="parabola.png" alt="Alambre en forma de parábola abierta hacia arriba, con el vértice en el origen y el eje y hacia arriba. La partícula de masa m está en la rama derecha. Una flecha hacia abajo indica la gravedad g." >}}
+{{< svg src="parabola.typ" alt="Alambre en forma de parábola abierta hacia arriba, con el vértice en el origen y el eje y hacia arriba. La partícula de masa m está en la rama derecha. Una flecha hacia abajo indica la gravedad g." >}}
 
 Usando el método de los multiplicadores de Lagrange:
 
