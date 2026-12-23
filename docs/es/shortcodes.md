@@ -126,6 +126,41 @@ colores sigan el tema claro u oscuro. En el archivo usa las variables del sitio:
 {{< svg src="poisson.svg" alt="Barras de la distribución de Poisson" caption="Distribución de Poisson." >}}
 ```
 
+Una figura dibujada en Typst es un archivo `.typ` en la carpeta de la página, y
+se nombra igual en `src`:
+
+```markdown
+{{< svg src="pendulo.typ" alt="Péndulo de masa m que cuelga del techo" >}}
+```
+
+El archivo empieza con las dos líneas de abajo y dibuja con
+[CeTZ](https://typst.app/universe/package/cetz). Usa los colores de
+[`colores.typ`](../../assets/typst/colores.typ): `tinta`, `tenue`, `acento`,
+`calido` y `fondo`. Se convierten en las variables del tema, así la figura sigue
+el modo claro u oscuro. El texto de 12pt sale del tamaño del texto de la página.
+
+```typst
+#import "/assets/typst/figura.typ": *
+#show: figura
+
+#lienzo({
+  import cetz.draw: *
+  let m = polar(3.6, -56deg)
+  techo((0, 0))
+  line((0, 0), m, stroke: objeto)
+  masa(m, nombre: $m$)
+})
+```
+
+[`dibujo.typ`](../../assets/typst/dibujo.typ) tiene las piezas que las figuras
+comparten: flechas, ángulos, ejes, resortes, bloques, poleas. Úsalas antes de
+dibujar las tuyas. Si dos páginas necesitan la misma figura, guarda un solo
+archivo y nómbralo desde la otra página:
+`src="../examen-final-2021-I/helice.typ"`.
+
+`mise exec -- typst compile --root . --format png ARCHIVO salida.png` dibuja una
+vista previa.
+
 | Parámetro | Valores                                                 |
 | --------- | ------------------------------------------------------- |
 | `src`     | Nombre del archivo. Si no existe, la compilación falla. |

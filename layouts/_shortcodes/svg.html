@@ -1,16 +1,17 @@
-{{- /* A chart from the page's folder, inlined so that its colours follow the theme. Params: src (file name), alt, caption. A .typ source is read from the SVG that scripts/figures.ts compiled. */ -}}
+{{- /* A chart from the page's folder, inlined so that its colours follow the theme. Params: src (file name), alt, caption. A .typ source may be in another page's folder ("../examen-final-2021-I/helice.typ"), and is read from the SVG that scripts/figures.ts compiled. */ -}}
 {{- $src := .Get "src" -}}
 {{- $typst := strings.HasSuffix $src ".typ" -}}
 {{- $file := "" -}}
 {{- if $typst -}}
-	{{- $file = resources.Get (printf "figuras/%s%s.svg" .Page.File.Dir (strings.TrimSuffix ".typ" $src)) -}}
+	{{- $file = resources.Get (printf "figuras/%s.svg" (path.Join .Page.File.Dir (strings.TrimSuffix ".typ" $src))) -}}
 {{- else -}}
 	{{- $file = .Page.Resources.Get $src -}}
 {{- end -}}
 {{- with $file -}}
 	<figure class="chart-figure{{ if $typst }} typst-figure{{ end }}">
 		<div role="img" aria-label="{{ $.Get "alt" }}">{{ .Content | safeHTML }}</div>
-		{{ with $.Get "caption" }}<figcaption>{{ partial "math/text.html" (dict "page" $.Page "text" .) }}</figcaption>{{ end }}
+		{{- /* Without a caption no blank line may stay: Markdown would end the figure there. */ -}}
+		{{- with $.Get "caption" }}<figcaption>{{ partial "math/text.html" (dict "page" $.Page "text" .) }}</figcaption>{{ end }}
 	</figure>
 {{- else -}}
 	{{- errorf "The %q shortcode found no file %q. See %s" .Name $src .Position -}}

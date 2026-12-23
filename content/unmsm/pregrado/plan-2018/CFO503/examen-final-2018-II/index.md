@@ -621,7 +621,7 @@ que está sujeto en $O$.
 - c) Halle las ecuaciones de movimiento.
 - d) Encuentre las de reacción de ligaduras.
 
-{{< img src="varilla.png" alt="Varilla inclinada que cuelga del punto O. Un muelle une O con la cuenta M2, que desliza por la varilla. La masa M1 está en el extremo inferior." >}}
+{{< svg src="varilla.typ" alt="Varilla inclinada que cuelga del punto O. Un muelle une O con la cuenta M2, que desliza por la varilla. La masa M1 está en el extremo inferior." >}}
 
 {{< details "Solución" >}}
 

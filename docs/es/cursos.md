@@ -243,7 +243,9 @@ en papel lleva la utilidad `print:hidden`.
 - Escribe la solución dentro de `{{< details "Solución" >}}`, para que el
   estudiante intente el problema antes de verla. Comprueba el resultado por un
   segundo camino. Un problema sin solución se publica sin ella.
-- Guarda cada figura como imagen en la carpeta y descríbela en `alt`.
+- Dibuja cada figura en Typst, en la carpeta, y descríbela en `alt`. Mira cómo
+  en [`svg`](shortcodes.md#svg). Deja como imagen solo una foto o un gráfico con
+  datos medidos.
 
 ## Temas
 

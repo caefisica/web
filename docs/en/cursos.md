@@ -241,7 +241,9 @@ use on paper takes the `print:hidden` utility.
 - Write the solution inside `{{< details "Solución" >}}`, so the student tries
   the problem before seeing it. Check the result a second way. A problem without
   a solution is published without one.
-- Keep each figure as an image in the folder and describe it in `alt`.
+- Draw each figure in Typst, in the folder, and describe it in `alt`. See
+  [`svg`](shortcodes.md#svg). Keep an image only for a photo or a plot of
+  measured data.
 
 ## Topics
 

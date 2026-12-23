@@ -22,7 +22,7 @@ $$
 - a) Encontrar la función lagrangiana.
 - b) Encontrar la ecuación de movimiento.
 
-{{< img src="cicloide.png" alt="Arco de cicloide con la concavidad hacia arriba, desde el eje y hasta tocar el eje x en el punto más bajo y volver a subir; la masa m está en la rama izquierda" >}}
+{{< svg src="cicloide.typ" alt="Arco de cicloide con la concavidad hacia arriba, desde el eje y hasta tocar el eje x en el punto más bajo y volver a subir; la masa m está en la rama izquierda" >}}
 
 {{< details "Solución" >}}
 
@@ -64,7 +64,7 @@ desde la posición inicial $r_0$, con una velocidad inicial $\dot r_0$, con
 desplazamiento angular inicial $\theta_0$ y con velocidad angular inicial
 $\dot\theta_0$.
 
-{{< img src="pendulo-elastico.png" alt="Resorte de longitud r suspendido del origen, desviado un ángulo θ de la vertical, con una esfera de masa m en su extremo" >}}
+{{< svg src="pendulo-elastico.typ" alt="Resorte de longitud r suspendido del origen, desviado un ángulo θ de la vertical, con una esfera de masa m en su extremo" >}}
 
 {{< details "Solución" >}}
 
@@ -113,7 +113,7 @@ $W_1$, sobre el cual actúa la fuerza $F\cos\omega t$. El movimiento de $W_1$
 está restringido por el resorte de módulo $k$. Calcular las ecuaciones de
 movimiento del sistema.
 
-{{< img src="carro-pendulo.png" alt="Bloque de peso W₁ sobre un suelo horizontal, unido a la pared izquierda por un resorte k y empujado hacia la derecha por F cos ωt; del bloque cuelga un péndulo de longitud L y peso W₂, desviado un ángulo θ" >}}
+{{< svg src="carro-pendulo.typ" alt="Bloque de peso W₁ sobre un suelo horizontal, unido a la pared izquierda por un resorte k y empujado hacia la derecha por F cos ωt; del bloque cuelga un péndulo de longitud L y peso W₂, desviado un ángulo θ" >}}
 
 {{< details "Solución" >}}
 

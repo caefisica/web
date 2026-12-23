@@ -118,7 +118,7 @@ $(x_1,y_1)$ y $(x_2,y_2)$ describe una superficie de revolución al girar
 alrededor del eje $y$. El problema consiste en encontrar la curva para la cual
 es mínima el área de la superficie engendrada.
 
-{{< img src="revolucion.png" alt="Superficie en forma de copa que se obtiene al girar alrededor del eje y la curva que va de (x₁, y₁) a (x₂, y₂); una franja de radio x y ancho ds está resaltada" >}}
+{{< svg src="revolucion.typ" alt="Superficie en forma de copa que se obtiene al girar alrededor del eje y la curva que va de (x₁, y₁) a (x₂, y₂); una franja de radio x y ancho ds está resaltada" >}}
 
 {{< details "Solución" >}}
 
@@ -154,7 +154,7 @@ dados.
 
 Hallar las geodésicas del cilindro de radio $R$.
 
-{{< img src="cilindro.png" alt="Cilindro de radio R con eje en z y una curva sobre su superficie que une dos puntos" >}}
+{{< svg src="cilindro.typ" alt="Cilindro de radio R con eje en z y una curva sobre su superficie que une dos puntos" >}}
 
 {{< details "Solución" >}}
 
@@ -193,6 +193,6 @@ c_2R\,\varphi+c_3$: la curva es una **hélice**.
 Los casos límite son la circunferencia horizontal ($c_2=0$) y la recta vertical
 ($c_1=1$).
 
-{{< img src="helice.png" alt="Hélice que sube alrededor de un cilindro vertical" >}}
+{{< svg src="helice.typ" alt="Hélice que sube alrededor de un cilindro vertical" >}}
 
 {{< /details >}}

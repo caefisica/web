@@ -1,15 +1,11 @@
-// The page and the colours of a figure in content/. A figure starts with
+// What a figure in content/ starts with:
 //   #import "/assets/typst/figura.typ": *
 //   #show: figura
-// scripts/figures.ts swaps each colour below for the theme variable named
-// beside it, so the figure follows light and dark mode. Any other colour stays
-// as written in both modes.
+// It sets the page and brings the colours, the shared parts and cetz.
 
-#let tinta = rgb("#1f2130") // var(--fg): lines, text and black
-#let tenue = rgb("#6b6d7a") // var(--muted): guides, axes and secondary lines
-#let acento = rgb("#5e6ad2") // var(--accent): the object of the figure
-#let calido = rgb("#c2410c") // var(--figure-warm): a second object
-#let fondo = rgb("#ffffff") // var(--bg): white, a fill that hides a line
+#import "@preview/cetz:0.5.3"
+#import "colores.typ": *
+#import "dibujo.typ": *
 
 #let figura(body) = {
   set page(width: auto, height: auto, margin: 2pt, fill: none)
@@ -17,3 +13,6 @@
   set text(font: "New Computer Modern", size: 12pt, fill: tinta, lang: "es")
   body
 }
+
+/// The canvas of a figure. One unit is 1 cm unless `escala` changes it.
+#let lienzo(escala: 1, body) = cetz.canvas(length: escala * 1cm, body)

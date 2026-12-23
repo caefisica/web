@@ -16,7 +16,7 @@ Una partícula de masa $m$ se mueve bajo la influencia de la gravedad a lo largo
 de la espiral $z = k\varphi$, como se muestra en la figura, donde $r$ y $k$ son
 constantes.
 
-{{< img src="helice.png" alt="Hélice de eje vertical z y radio r. La partícula de masa m está sobre la hélice, a una altura z y con un ángulo φ." >}}
+{{< svg src="../examen-final-2021-I/helice.typ" alt="Hélice de eje vertical z y radio r. La partícula de masa m está sobre la hélice, a una altura z y con un ángulo φ." >}}
 
 a) Hallar la hamiltoniana.
 

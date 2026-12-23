@@ -194,10 +194,10 @@ and text.
 **The figures.** [`scripts/figures.ts`](../../scripts/figures.ts) compiles each
 `.typ` file in `content/` to an SVG under `assets/figuras/`, at the same path,
 which git ignores. It swaps the colours of
-[`assets/typst/figura.typ`](../../assets/typst/figura.typ) for the theme's
+[`assets/typst/colores.typ`](../../assets/typst/colores.typ) for the theme's
 variables, prefixes the SVG's ids so two figures on a page do not clash, and
 sizes it in pixels. It skips a figure whose SVG is newer than the figure and
-than `figura.typ`. The `svg` shortcode inlines the result
+than every file in `assets/typst/`. The `svg` shortcode inlines the result
 ([shortcodes](shortcodes.md#svg)). A figure that Typst cannot compile stops the
 build.
 

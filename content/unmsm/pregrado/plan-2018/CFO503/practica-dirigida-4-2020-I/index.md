@@ -20,7 +20,7 @@ origen, $\vec F=-k\vec r$ ($k$ es constante, no existe fuerza de fricción y no
 se considera campo gravitacional). Encuentre las ecuaciones de movimiento de
 Hamilton y el movimiento a lo largo del eje $z$.
 
-{{< img src="cilindro.png" alt="Cilindro de radio R con eje en z y centro en el origen; la partícula m está sobre la superficie, a una altura z, con vector posición r y ángulo φ" >}}
+{{< svg src="cilindro.typ" alt="Cilindro de radio R con eje en z y centro en el origen; la partícula m está sobre la superficie, a una altura z, con vector posición r y ángulo φ" >}}
 
 {{< details "Solución" >}}
 
@@ -79,7 +79,7 @@ Es un movimiento armónico simple.
 
 Resolver la máquina de Atwood.
 
-{{< img src="atwood.png" alt="Polea fija al techo; de un lado cuelga M₁ a una distancia y₁ y del otro M₂ a una distancia y₂" >}}
+{{< svg src="atwood.typ" alt="Polea fija al techo; de un lado cuelga M₁ a una distancia y₁ y del otro M₂ a una distancia y₂" >}}
 
 {{< details "Solución" >}}
 
@@ -130,7 +130,7 @@ un cono liso, como se muestra en la figura, donde $\alpha$ es constante. La
 partícula está sometida a la fuerza gravitacional. Encuentre las ecuaciones de
 movimiento.
 
-{{< img src="cono.png" alt="Cono con vértice en el origen, abierto hacia arriba, de semiángulo α; la partícula está sobre la superficie interna, a una altura z y a una distancia r del eje, con ángulo φ" >}}
+{{< svg src="cono.typ" alt="Cono con vértice en el origen, abierto hacia arriba, de semiángulo α; la partícula está sobre la superficie interna, a una altura z y a una distancia r del eje, con ángulo φ" >}}
 
 {{< details "Solución" >}}
 

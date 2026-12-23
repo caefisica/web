@@ -7,11 +7,11 @@ import { $, Glob } from "bun";
 
 const CONTENT = "content";
 const OUTPUT = "assets/figuras";
-const LIBRARY = "assets/typst/figura.typ";
+const LIBRARY = "assets/typst";
 // Typst starts a process per figure; more at once only queue on the CPU.
 const PARALLEL = navigator.hardwareConcurrency;
 
-// The colours of figura.typ, keyed by hex, and the theme variable each becomes.
+// The colours of colores.typ, keyed by hex, and the theme variable each becomes.
 // cetz draws in black and fills with white unless a figure says otherwise.
 const THEME: Record<string, string> = {
   "000000": "var(--fg)",
@@ -76,14 +76,22 @@ async function compile(source: string): Promise<void> {
   if (result.exitCode !== 0) {
     throw new Error(`${source}: ${result.stderr.toString().trim()}`);
   }
-  const prefix = `f${Bun.hash(source).toString(36)}`;
+  // exam-problems.html knows the ids of a figure by this prefix.
+  const prefix = `figura-${Bun.hash(source).toString(36)}`;
   await Bun.write(output, theme(await Bun.file(raw).text(), prefix));
   await $`rm -f ${raw}`;
 }
 
-// A figure is compiled again when it or figura.typ is newer than its SVG.
+// When the last of the files in a folder changed.
+async function newest(dir: string): Promise<number> {
+  const files = await Array.fromAsync(new Glob("*.typ").scan(dir));
+  const times = files.map((name) => modified(join(dir, name)));
+  return Math.max(...(await Promise.all(times)));
+}
+
+// A figure is compiled again when it or a file of LIBRARY is newer than its SVG.
 async function render(): Promise<void> {
-  const library = await modified(LIBRARY);
+  const library = await newest(LIBRARY);
   const sources = await Array.fromAsync(
     new Glob("**/*.typ").scan({ cwd: CONTENT, absolute: false }),
   );
@@ -118,6 +126,6 @@ if (import.meta.main) {
         );
       }
     };
-    await Promise.all([follow(CONTENT), follow(dirname(LIBRARY))]);
+    await Promise.all([follow(CONTENT), follow(LIBRARY)]);
   }
 }

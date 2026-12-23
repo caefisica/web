@@ -134,7 +134,7 @@ the same way:
 
 The file starts with the two lines below and draws with
 [CeTZ](https://typst.app/universe/package/cetz) or plain Typst. Colour it with
-the names [`figura.typ`](../../assets/typst/figura.typ) defines: `tinta`,
+the names [`colores.typ`](../../assets/typst/colores.typ) defines: `tinta`,
 `tenue`, `acento`, `calido` and `fondo`. They become the theme's variables, so
 the figure follows light and dark mode. Text at the default 12pt prints at the
 size of the page's text.
@@ -142,7 +142,20 @@ size of the page's text.
 ```typst
 #import "/assets/typst/figura.typ": *
 #show: figura
+
+#lienzo({
+  import cetz.draw: *
+  let m = polar(3.6, -56deg)
+  techo((0, 0))
+  line((0, 0), m, stroke: objeto)
+  masa(m, nombre: $m$)
+})
 ```
+
+[`dibujo.typ`](../../assets/typst/dibujo.typ) holds the parts that figures
+share: arrows, angles, axes, springs, blocks, pulleys. Use them before you draw
+your own. When two pages need the same figure, keep one file and name it from
+the other page: `src="../examen-final-2021-I/helice.typ"`.
 
 `mise exec -- typst compile --root . --format png FILE out.png` draws a preview.
 

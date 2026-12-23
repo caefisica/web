@@ -1,14 +1,16 @@
 {{- /*
 The problems of an exam, in page order. Context: the exam page. Call it with partialCached and the page's path.
-Returns a slice of dicts: anchor, title ("Problema 3") and body, the drawn statement and solution without the heading. The body goes on other pages, so its ids are dropped and its links to an anchor point to the exam.
+Returns a slice of dicts: anchor, title ("Problema 3") and body, the drawn statement and solution without the heading. The body goes on other pages, so its ids are dropped and its links to an anchor point to the exam. A Typst figure keeps its ids, which start with "figura-", because it draws its letters from them.
 */ -}}
 {{- $page := . -}}
 {{- $problems := slice -}}
 {{- range split (replaceRE `<h[23] id="` "\x00$0" .Content) "\x00" -}}
 	{{- $chunk := . -}}
 	{{- range findRESubmatch `(?s)^<h[23] id="(problemas?-[^"]*)"[^>]*>(.*?)<a [^>]*>#</a></h[23]>(.*)` $chunk 1 -}}
-		{{- $body := replaceRE ` id="[^"]*"` "" (index . 3) -}}
+		{{- $body := replaceRE `(id|href)="(#?)figura-` "$1=\x00$2" (index . 3) -}}
+		{{- $body = replaceRE ` id="[^"]*"` "" $body -}}
 		{{- $body = replaceRE `href="#` (printf `href="%s#` $page.RelPermalink) $body -}}
+		{{- $body = replaceRE `=\x00(#?)` `="${1}figura-` $body -}}
 		{{- $problems = $problems | append (dict "anchor" (index . 1) "title" (index . 2) "body" $body) -}}
 	{{- end -}}
 {{- end -}}
