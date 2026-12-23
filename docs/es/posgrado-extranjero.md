@@ -49,7 +49,10 @@ vea en qué trabaja cada uno antes de elegir.
 | `works` | Lo que investiga, según su página o la del instituto. Sin fuente, se omite.         |
 
 No entran eméritos, profesores adjuntos de otra institución ni quien dice que ya
-no recibe estudiantes. No se guardan correos ni teléfonos.
+no recibe estudiantes. No se guardan correos ni teléfonos. Si la revisión no
+puede leer las páginas que los nombran (un control contra robots, por ejemplo),
+la ficha enlaza la lista oficial desde `study` y no nombra a nadie. No se
+esquiva ese control.
 
 ## Requisitos que cambian
 

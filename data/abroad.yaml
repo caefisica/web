@@ -422,6 +422,49 @@ institutions:
         Biofísica de nanopartículas:
           https://www.fis.puc-rio.br/biofisica-das-nanoparticulas/
 
+  - id: uff
+    short: UFF
+    name: Instituto de Física de la UFF
+    place: uff
+    city: Niterói
+    country: BR
+    research: https://portal.if.uff.br/pesquisa/
+    checked: 2026-12-23
+    study:
+      - name: UNIPÓSRIO, admisión conjunta de Río
+        url: https://uniposrio-fisica.cbpf.br/
+        note:
+          Con una sola postulación y tu nota del EUF, el examen de posgrado en
+          física de Brasil, postulas a la UFF, el CBPF, la PUC-Rio, la UERJ y la
+          UFRJ.
+        proof:
+          - CBPF, PUC-Rio, UERJ, UFRJ e UFF selecionam juntos
+          - usa a nota do EUF
+      - name: Convocatoria de maestría y doctorado
+        url: https://portal.if.uff.br/posgrad/pos-graduacao/processo-seletivo/
+      - name: Profesores permanentes del programa
+        url: https://portal.if.uff.br/posgrad/corpo-docente/
+    groups:
+      particulas:
+        Interacciones fundamentales y sus aplicaciones:
+          https://portal.if.uff.br/pesquisa/
+      astrofisica:
+        Estructura y reacciones nucleares y astrofísica nuclear:
+          https://portal.if.uff.br/pesquisa/
+      nuclear:
+        Estructura y reacciones nucleares y astrofísica nuclear:
+          https://portal.if.uff.br/pesquisa/
+      materia:
+        Nanomateriales avanzados: https://portal.if.uff.br/pesquisa/
+        Materia condensada teórica: https://portal.if.uff.br/pesquisa/
+      cuantica:
+        Óptica e información cuántica: https://portal.if.uff.br/pesquisa/
+      complejos:
+        Física estadística y sistemas complejos:
+          https://portal.if.uff.br/pesquisa/
+      ensenanza:
+        Enseñanza y divulgación de la física: https://portal.if.uff.br/pesquisa/
+
   - id: ufsc
     short: UFSC
     name: Programa de Posgrado en Física de la UFSC
