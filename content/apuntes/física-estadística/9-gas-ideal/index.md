@@ -544,7 +544,7 @@ Compara con los valores medidos a 300 K. Para los gases monoatómicos:
 | He  |          12.5 |   1.503 |
 | Ar  |          12.5 |   1.503 |
 | Xe  |          12.7 |   1.528 |
-| Kr  |          12.3 |   1.480 |
+| Kr  |          12.3 |   1.479 |
 
 Todos están muy cerca de $3/2$. Pero los gases diatómicos dan valores más altos:
 
@@ -660,12 +660,12 @@ $$
 I = \frac{m_1 m_2}{m_1 + m_2}\, r_0^2. \tag{51}
 $$
 
-En el CO, las masas son 12 y 16 g/mol. La masa reducida es 6.9 g/mol, es decir,
-$1.15 \times 10^{-26}$ kg por molécula. La distancia entre los átomos es $r_0
+En el CO, las masas son 12 y 16 g/mol. La masa reducida es 6.86 g/mol, es decir,
+$1.14 \times 10^{-26}$ kg por molécula. La distancia entre los átomos es $r_0
 \approx 1.13 \times 10^{-10}$ m. Por lo tanto,
 
 $$
-I \approx 1.5 \times 10^{-46}\ \text{kg m}^2.
+I \approx 1.45 \times 10^{-46}\ \text{kg m}^2.
 $$
 
 En mecánica cuántica, los autovalores de $\hat{L}^2$ son $\hbar^2 \ell(\ell +
@@ -678,7 +678,7 @@ $$
 Para el CO,
 
 $$
-\frac{\hbar^2}{2I} \approx 3.7 \times 10^{-23}\ \text{J} \approx 0.00023\
+\frac{\hbar^2}{2I} \approx 3.8 \times 10^{-23}\ \text{J} \approx 0.00024\
 \text{eV}. \tag{52}
 $$
 
@@ -722,7 +722,7 @@ Esta suma no tiene una fórmula sencilla. Pero a 300 K el número que multiplica
 $\ell(\ell + 1)$ es muy pequeño:
 
 $$
-\frac{\beta\hbar^2}{2I} \approx \frac{0.00023}{0.026} \approx 0.0088 \ll 1.
+\frac{\beta\hbar^2}{2I} \approx \frac{0.00024}{0.026} \approx 0.0092 \ll 1.
 \tag{67}
 $$
 
@@ -759,7 +759,7 @@ $$
 \boxed{Z_{\text{rot}} = \frac{2I}{\beta\hbar^2}} \tag{68}
 $$
 
-Para el CO a 300 K, esta fórmula da 113.6 y la suma exacta da 114.0.
+Para el CO a 300 K, esta fórmula da 108.3 y la suma exacta da 108.6.
 
 Como $Z_{\text{rot}}$ es proporcional a $1/\beta$, la energía media de rotación
 es

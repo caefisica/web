@@ -7,6 +7,8 @@ import {
   deg,
   e,
   eps0,
+  fermiE,
+  fermiK,
   h,
   hbar,
   kB,
@@ -30,8 +32,6 @@ const hc = (h * c) / e / A; // eV·Å
 const coulomb = e / (4 * PI * eps0) / A; // e²/4πε₀ in eV·Å
 const kT = (T: number) => (kB * T) / e; // eV
 
-const fermiK = (density: number) => cbrt(3 * PI ** 2 * density);
-const fermiE = (density: number) => (hbar * fermiK(density)) ** 2 / (2 * m) / e;
 const densityOf = (E: number) =>
   sqrt((2 * m * E * e) / hbar ** 2) ** 3 / (3 * PI ** 2);
 const wave = (E: number, mass = 1) => (sqrt(2 * mass * m * E * e) / hbar) * A; // Å⁻¹

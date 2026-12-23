@@ -164,10 +164,11 @@ compilación falla y nombra el archivo y la fórmula. Las ecuaciones no se numer
 solas: escribe `\tag{3}` dentro de un bloque para darle el número 3 y
 `$\eqref{3}$` en el texto para enlazarlo.
 
-Los números de los ejemplos de Estado Sólido, Física Nuclear y Óptica tienen su
-cuenta en `scripts/numbers/`, un archivo por materia. Cada entrada cita la frase
-con el número entre corchetes dobles. Si cambias la frase o el número, cambia la
-entrada, y corre `bun run numbers` para compararlos.
+Los números calculados de los apuntes tienen su cuenta en `scripts/numbers/`, un
+archivo por materia. Cada entrada cita la frase con el número entre corchetes
+dobles. Si cambias la frase o el número, cambia la entrada, y corre
+`bun run numbers` para compararlos. Si agregas un ejemplo con números, agrega su
+entrada.
 
 Un enlace a un archivo o carpeta de Google Drive (`/file/d/…` o
 `/drive/folders/…`) en el texto o en una lista de libros lleva al mismo elemento
