@@ -16,3 +16,7 @@ El libro de John S. Townsend es una referencia para la segunda mitad del curso.
 ## Prácticos
 
 {{< resource-table resource="books-practical.yaml" >}}
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

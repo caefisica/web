@@ -8,3 +8,7 @@ weight: 2
 ---
 
 {{< resource-table resource="books.yaml" >}}
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

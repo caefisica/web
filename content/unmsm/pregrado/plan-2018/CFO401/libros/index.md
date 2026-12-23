@@ -33,3 +33,7 @@ weight: 2
 | Nombre                                              | Autores         | Año                                                                                                                                                                                                                                                                                                                         | Editorial         |
 | --------------------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
 | Instructor’s Solutions Manual of University Physics | Anderson y Ford | [2020, 15a ed.](https://drive.google.com/file/d/1s-T50PyZGRMJfQJrJg07988656U02IQg/view?usp=share_link)<br> [2016, 14a ed.](https://drive.google.com/file/d/16qQ7xbASKirsw_iB7cbarNiIstIEwCi6/view?usp=share_link)<br>[2012, 13a ed.](https://drive.google.com/file/d/1JWEXkm1-hYuYImH_HOGRwuh6pRISrUBM/view?usp=share_link) | Pearson Education |
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

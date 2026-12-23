@@ -22,3 +22,7 @@ weight: 2
 | Problemas de Ecuaciones de la Física Matemática                                                                          | M. M. Smirnov                               | Editorial MIR-Moscú | 1976 |
 | [Problemas de la Física Matemática](https://drive.google.com/file/d/1_YuLtSVDH1qUeDgPd_gveDKWdswNL6bX/view?usp=sharing)  | B. M. Budak, A. A. Samarski & A. N. Tíjonov | Editorial MIR-Moscú | 1980 |
 | [Ecuaciones de la Física Matemática](https://drive.google.com/file/d/1fS4j-XE4K1KkGBvJs5FG4vBmP-qrM4u1/view?usp=sharing) | A. N. Tijonov, A. A. Samarski               | Editorial MIR-Moscú | 1972 |
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}

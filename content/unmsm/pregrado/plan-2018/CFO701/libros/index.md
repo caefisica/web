@@ -17,3 +17,7 @@ antes de sus aplicaciones.
 | ----------------------------------------- | --------------------- | ------------- | ---- |
 | Introduction to Electrodynamics           | David J. Griffiths    | Prentice Hall | 1999 |
 | Fundamentos de la teoría electromagnética | Frederick J. Mildford | Prentice Hall | 1999 |
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}
