@@ -55,13 +55,13 @@
 		</ul>
 		<h2 id="grupos">Qué investiga <span class="count">{{ len $i.groups }}</span></h2>
 		<ul class="rows temario">
-			{{- range $area := $data.areas }}
+			{{- range $area := hugo.Data.areas }}
 				{{- with index $i.groups .id }}
 					{{- $links := slice }}
 					{{- range $name, $url := . }}{{ $links = $links | append (printf "<a href=%q>%s</a>" $url (htmlEscape $name)) }}{{ end }}
 					<li class="group" id="{{ $area.id }}">
 						<div class="row-main">
-							<span>{{ $area.name }}</span>
+							<a href="{{ (site.GetPage (printf "/investigacion/%s" $area.id)).RelPermalink }}">{{ $area.name }}</a>
 							<p>{{ delimit $links " · " | safeHTML }}</p>
 							{{ partial "posgrado-extranjero/roster.html" (dict "lists" $lists "area" $area.id) }}
 						</div>

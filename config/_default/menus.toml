@@ -101,7 +101,7 @@ pageRef = "/revista"
 parent = "investigacion"
 weight = 50
 [main.params]
-description = "Revista de Investigación de Física, número por número"
+description = "Los artículos de la Revista de Investigación de Física"
 
 [[main]]
 name = "Posgrado"

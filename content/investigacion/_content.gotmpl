@@ -1,0 +1,11 @@
+{{- /* One page per research area of data/areas.yaml. */ -}}
+{{- range hugo.Data.areas -}}
+	{{- $.AddPage (dict
+		"path" .id "title" .name "layout" "area"
+		"description" (printf "%s Grupos, asesores, tesis, proyectos y dónde estudiarlo fuera del Perú." .about)
+		"params" (dict "area" .id)
+		"dates" (dict "lastmod" (time.AsTime hugo.Data.physicists.fetched))
+		"content" (dict "mediaType" "text/markdown" "value" "")
+	)
+	-}}
+{{- end -}}

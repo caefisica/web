@@ -1,0 +1,46 @@
+{{- /*
+What the site holds on one research area: a dict with groups, theses, grants,
+articles (each a dict with article and issue) and talks, each newest first, and
+people, those who work in Peru, most cited first. Context: an entry of
+data/areas.yaml. Call it with partialCached and the area's id.
+*/ -}}
+{{- $id := .id -}}
+{{- $of := dict -}}
+{{- range slice "groups" "theses" "grants" "journal" "talks" -}}
+	{{- $of = merge $of (dict . (partialCached "data/areas-of.html" . .)) -}}
+{{- end -}}
+
+{{- $groups := slice -}}
+{{- range sort hugo.Data.groups.groups "name" }}{{ if in (index $of.groups .id) $id }}{{ $groups = $groups | append . }}{{ end }}{{ end -}}
+
+{{- $theses := slice -}}
+{{- range hugo.Data.theses.theses }}{{ if in (index $of.theses .id) $id }}{{ $theses = $theses | append . }}{{ end }}{{ end -}}
+
+{{- $grants := slice -}}
+{{- range sort hugo.Data.grants "start" "desc" }}{{ if in (index $of.grants .id) $id }}{{ $grants = $grants | append . }}{{ end }}{{ end -}}
+
+{{- $articles := slice -}}
+{{- range $issue := hugo.Data.journal.issues -}}
+	{{- range .articles }}{{ if in (index $of.journal (.doi | default .url)) $id }}{{ $articles = $articles | append (dict "article" . "issue" $issue "issueNote" true) }}{{ end }}{{ end -}}
+{{- end -}}
+
+{{- $talks := slice -}}
+{{- range hugo.Data.recordings.recordings }}{{ if in (index $of.talks .id) $id }}{{ $talks = $talks | append . }}{{ end }}{{ end -}}
+
+{{- /* OpenAlex names the people's area, in terms of its own; not every area here has one. */ -}}
+{{- $places := partialCached "fisicos/places.html" . -}}
+{{- $labels := (.sources | default dict).people | default slice -}}
+{{- $people := slice -}}
+{{- range hugo.Data.physicists.people -}}
+	{{- if in $labels .area -}}
+		{{- $person := . -}}
+		{{- range .works -}}
+			{{- $place := index $places .place -}}
+			{{- if eq $place.country "PE" -}}
+				{{- $people = $people | append (dict "person" $person "note" (printf "%s, %s" .role $place.name) "cited" ($person.cited_by | default 0)) -}}
+				{{- break -}}
+			{{- end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+{{- return dict "groups" $groups "theses" $theses "grants" $grants "articles" $articles "talks" $talks "people" (sort $people "cited" "desc") -}}

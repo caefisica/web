@@ -4,7 +4,7 @@ One page per institution in data/abroad.yaml: its groups by area, how to apply a
 {{- $data := hugo.Data.abroad -}}
 {{- range $i := $data.institutions -}}
 	{{- range $area, $_ := $i.groups -}}
-		{{- if not (where $data.areas "id" $area) }}{{ errorf "data/abroad.yaml: %s has the unknown area %q" $i.id $area }}{{ end -}}
+		{{- if not (where hugo.Data.areas "id" $area) }}{{ errorf "data/abroad.yaml: %s has the unknown area %q" $i.id $area }}{{ end -}}
 	{{- end -}}
 	{{- $params := dict "abroad" $i.id -}}
 	{{- with $i.place }}{{ $params = merge $params (dict "organization" .) }}{{ end -}}
