@@ -48,6 +48,10 @@
       areas: [particulas]
       url: https://www.physik.uni-jena.de/en/64/institute-for-theoretical-physics
       works: Teoría cuántica
+    - name: Rainer Heintzmann
+      areas: [biofisica]
+      url: https://www.acp.uni-jena.de/150/biological-nanoimaging
+      works: Microscopía óptica computacional y de superresolución
     - name: Klaus D. Jandt
       areas: [materia]
       url: https://www.osim.uni-jena.de/en
@@ -80,10 +84,22 @@
       areas: [cuantica, materia]
       url: https://www.physik.uni-jena.de/en/19855/institute-of-condensed-matter-theory-and-optics
       works: Óptica del estado sólido
+    - name: Jürgen Reichenbach
+      areas: [medica]
+      url: https://www.uniklinikum-jena.de/idir/en/Medical+Physics+Group-p-20.html
+      works: Física médica, resonancia magnética
     - name: Carsten Ronning
       areas: [materia]
       url: https://www.physik.uni-jena.de/en/16819/institute-of-solid-state-physics
       works: Física del estado sólido
+    - name: Markus Roth
+      areas: [astrofisica]
+      url: https://www.tls-tautenburg.de/
+      works: Astronomía, dirige el observatorio de Tautenburg
+    - name: Markus A. Schmidt
+      areas: [cuantica]
+      url: https://www.acp.uni-jena.de/196/fiber-sensors
+      works: Fibras ópticas y sensores
     - name: Marek Sierka
       areas: [materia]
       url: https://www.osim.uni-jena.de/en

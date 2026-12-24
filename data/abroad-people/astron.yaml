@@ -36,6 +36,10 @@
       areas: [astrofisica]
       url: https://science.astron.nl/people/prof-dr-j-w-t-jason-hessels/
       works: Ráfagas rápidas de radio y púlsares
+    - name: Marco Iacobelli
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-m-marco-iacobelli/
+      works: Magnetismo cósmico y cúmulos de galaxias
     - name: Violette Impellizzeri
       areas: [astrofisica]
       url: https://science.astron.nl/people/dr-v-violette-impellizzeri-head-of-astronomy-operations/
@@ -48,6 +52,10 @@
       areas: [astrofisica]
       url: https://science.astron.nl/people/dr-v-vlad-kondratiev/
       works: Púlsares y observaciones con LOFAR
+    - name: Alexander Kutkin
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-a-alexander-kutkin/
+      works: Núcleos activos de galaxias y púlsares
     - name: Joeri van Leeuwen
       areas: [astrofisica]
       url: https://science.astron.nl/people/dr-a-g-j-joeri-van-leeuwen/
@@ -60,18 +68,34 @@
       areas: [astrofisica]
       url: https://science.astron.nl/people/ddr-a-r-andre-offringa/
       works: Cosmología con la línea de 21 cm
+    - name: Emanuela Orrù
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/emanuela-orru/
+      works: Cúmulos de galaxias y ráfagas rápidas de radio
     - name: Aditya Parthasarathy
       areas: [astrofisica]
       url: https://science.astron.nl/people/aditya-parthasarathy/
       works: Púlsares y ondas gravitacionales de baja frecuencia
+    - name: Roberto Pizzo
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-r-f-roberto-pizzo/
+      works: Magnetismo en cúmulos de galaxias
     - name: Antonia Rowlinson
       areas: [astrofisica]
       url: https://science.astron.nl/people/dr-b-a-antonia-rowlinson/
       works: Astrofísica
+    - name: Tim Shimwell
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-t-w-tim-shimwell/
+      works: Sondeos del cielo con LOFAR, cúmulos de galaxias
     - name: Aleksandar Shulevski
       areas: [astrofisica]
       url: https://science.astron.nl/people/dr-a-aleksandar-shulevski/
       works: Reducción de datos interferométricos y núcleos activos de galaxias
+    - name: Sander ter Veen
+      areas: [astrofisica]
+      url: https://science.astron.nl/people/dr-s-sander-ter-veen/
+      works: Transitorios de radio y rayos cósmicos con LOFAR
     - name: Harish Vedantham
       areas: [astrofisica]
       url: https://science.astron.nl/people/harish-vedantham/
