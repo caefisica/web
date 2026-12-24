@@ -46,6 +46,15 @@ description = "Cursos completos en YouTube, clase por clase"
 suggest = true
 
 [[main]]
+name = "Simulaciones y herramientas"
+pageRef = "/herramientas"
+parent = "estudiar"
+weight = 35
+[main.params]
+description = "Simulaciones, laboratorio y LaTeX"
+suggest = true
+
+[[main]]
 name = "Docentes"
 pageRef = "/unmsm/docentes"
 parent = "estudiar"
