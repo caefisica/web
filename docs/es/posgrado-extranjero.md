@@ -83,8 +83,9 @@ acaba su tráfico, un sitio que calla sigue sin respuesta.
 Algunos servidores no envían su certificado intermedio. Esta revisión y
 `bun run links` lo toman de `scripts/intermediates.pem`: el de GlobalSign para
 la UFABC, hasta el 21 de noviembre de 2028, el de SSL.com para la Universidad de
-Texas, hasta el 18 de octubre de 2032, y el de Sectigo para el CICESE, hasta el
-21 de marzo de 2036.
+Texas, hasta el 18 de octubre de 2032, el de Sectigo para el CICESE, hasta el 21
+de marzo de 2036, y el de HARICA para la Universidad Autónoma de Madrid, hasta
+el 31 de diciembre de 2039.
 
 Para arreglarlo, lee la página, corrige `note`, `proof` y `until`, cambia
 `checked` si releíste todo el instituto, ejecuta `bun run requirements` y sube
