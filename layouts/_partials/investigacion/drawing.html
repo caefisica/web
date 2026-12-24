@@ -1,0 +1,6 @@
+{{- /* The line drawing of a research area, from assets/areas. Its .lit stroke draws itself while the pointer is on the card around it (area-cards.css). Decorative. Context: the area's id. */ -}}
+{{- with resources.Get (printf "areas/%s.svg" .) -}}
+	{{- .Content | replaceRE `^<svg xmlns="[^"]*"` `<svg class="area-drawing" aria-hidden="true" focusable="false"` | safeHTML -}}
+{{- else -}}
+	{{- errorf "no drawing in assets/areas for %q" . -}}
+{{- end -}}

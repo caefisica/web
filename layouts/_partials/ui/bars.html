@@ -1,0 +1,13 @@
+{{- /* A ranked list with a bar for each count, as wide as its share of the first. Context: a slice of dicts with name, n, and optional url and note, highest first. */ -}}
+{{- $most := (index . 0).n -}}
+<ul class="bars">
+	{{- range . }}
+		<li style="--share: {{ printf "%.1f" (mul 100 (div (float .n) $most)) }}%">
+			{{- if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}<span>{{ .name }}</span>{{ end }}
+			<i aria-hidden="true"></i>
+			<b>{{ .n }}</b>
+			{{- with .note }}<small>{{ . }}</small>{{ end }}
+		</li>
+	{{- end }}
+</ul>
+{{- /**/ -}}

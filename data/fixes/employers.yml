@@ -1,0 +1,13 @@
+# How the site writes an employer that its source names in capitals or with its
+# legal form. The key is `employer` in data/opportunities.json.
+Anddes Asociados S.A.C.: Anddes
+Bureau Veritas del Peru SA: Bureau Veritas
+Confidencial: Empresa confidencial
+DEISTER S.A. SUCURSAL DEL PERU: Deister
+EY (Ernst & Young): EY
+LA PONTIFICIA: La Pontificia
+MATEMATH: Matemath
+PROMELSA: Promelsa
+SEGYCO SAC: Segyco
+UNIVERSIDAD CATÓLICA SAN PABLO: Universidad Católica San Pablo
+UNIVERSIDAD TECNOLOGICA DEL PERU: UTP

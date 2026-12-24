@@ -1,27 +1,21 @@
-{{- /* One posting in a list on /oportunidades/: title, kind, careers and pay under it, month on the right. An open call shows its place under the title and its closing day on the right. The title opens the posting's summary on its employer's page, or the ad itself for an employer with no page. A withdrawn ad has no page left to open, so its title is plain text. Context: dict with posting, optional note, which replaces the employer, and optional open. */ -}}
-{{- $p := .posting -}}
-{{- $page := site.GetPage (printf "/oportunidades/%s" (urlize $p.employer)) -}}
-{{- $bits := slice (.note | default $p.employer) $p.kind -}}
-{{- if .open }}{{ with $p.place }}{{ $bits = $bits | append (strings.TrimSuffix ", Peru" .) }}{{ end }}{{ end -}}
-{{- with $p.fields }}{{ $bits = $bits | append (delimit . ", ") }}{{ end -}}
-{{- with $p.stipend }}{{ $bits = $bits | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}
-{{- if eq $p.state "retirado" }}{{ $bits = $bits | append "aviso retirado" }}{{ end -}}
-<li class="group row-stack">
+{{- /* An open call on /oportunidades/, paired with its block in the chart. The title opens the summary on the employer's page, or the ad itself for an employer with no page. Context: the posting. */ -}}
+{{- $page := site.GetPage (printf "/oportunidades/%s" (urlize .employer)) -}}
+{{- $kind := partial "oportunidades/kind.html" . -}}
+{{- $closes := time.AsTime .closes -}}
+{{- $facts := slice (partial "oportunidades/employer-label.html" .employer) -}}
+{{- /* Bumeran writes the city and the region, often the same word. */ -}}
+{{- with .place }}{{ $facts = $facts | append (delimit (split (strings.TrimSuffix ", Peru" .) ", " | uniq) ", ") }}{{ end -}}
+{{- with .stipend }}{{ $facts = $facts | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}
+<li class="group" id="{{ .id }}" data-pair="{{ .id }}" data-kind="{{ $kind }}">
+	<i class="job-mark" data-kind="{{ $kind }}" aria-hidden="true"></i>
 	<div class="row-main">
 		{{- if $page }}
-			<a class="card-link" href="{{ $page.RelPermalink }}#{{ $p.id }}">{{ $p.title }}</a>
-		{{- else if eq $p.state "retirado" }}
-			<span class="font-medium">{{ $p.title }}</span>
+			<a class="card-link" href="{{ $page.RelPermalink }}#{{ .id }}">{{ .title | strings.FirstUpper }}</a>
 		{{- else }}
-			<a class="card-link" href="{{ $p.url }}" target="_blank" rel="noopener">{{ $p.title }}</a>
+			<a class="card-link" href="{{ .url }}" target="_blank" rel="noopener">{{ .title | strings.FirstUpper }}</a>
 		{{- end }}
-		<p>{{ delimit $bits " · " }}</p>
-		{{- with $p.skills }}<p class="opp-skills">{{ delimit . ", " }}</p>{{ end }}
+		<p>{{ delimit $facts " · " }}{{ if eq $kind "practicas" }}<span class="sr-only"> · Prácticas</span>{{ end }}</p>
 	</div>
-	{{- if .open }}
-		<span class="row-meta">Hasta el {{ partial "ui/date.html" (time.AsTime $p.closes) }}</span>
-	{{- else }}
-		{{- with $p.published }}<span class="row-meta">{{ partial "oportunidades/month.html" . }}</span>{{ end }}
-	{{- end }}
+	<time class="row-meta" datetime="{{ .closes }}">{{ $closes.Day }} {{ substr (index hugo.Data.fixes.months (printf "%d" $closes.Month)) 0 3 }}</time>
 </li>
 {{- /**/ -}}

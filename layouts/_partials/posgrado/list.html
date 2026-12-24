@@ -1,0 +1,23 @@
+{{- /* Institutions by country, each paired with its city's dot in posgrado/map.html. Context: dict with institutions and optional area, the id of the area each link opens at. */ -}}
+{{- $hash := "" -}}
+{{- with .area }}{{ $hash = printf "#%s" . }}{{ end -}}
+{{- $byCountry := dict -}}
+{{- range sort .institutions "name" -}}
+	{{- $country := partial "fisicos/country.html" .country -}}
+	{{- $byCountry = merge $byCountry (dict $country (index $byCountry $country | default slice | append .)) -}}
+{{- end -}}
+<div class="place-list">
+	{{- range $country, $here := $byCountry }}
+		<section>
+			<h3>{{ $country }}</h3>
+			<ul>
+				{{- range $here }}
+					{{- $areas := slice }}
+					{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end }}
+					<li data-areas="{{ delimit $areas " " }}" data-pair="{{ urlize .city }}"><a href="{{ (site.GetPage (printf "/posgrado/%s" .id)).RelPermalink }}{{ $hash }}">{{ .name }}</a> <small>{{ .city }}</small></li>
+				{{- end }}
+			</ul>
+		</section>
+	{{- end }}
+</div>
+{{- /**/ -}}

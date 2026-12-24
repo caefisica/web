@@ -1,9 +1,10 @@
 # Research groups abroad and how to do a postgraduate degree in each place, for
-# content/posgrado-extranjero. Every fact comes from the page it links; the
+# content/posgrado. Every fact comes from the page it links; the
 # rules for adding a place are in docs/en/posgrado-extranjero.md.
 #
 # `groups` maps an area id to its groups, each with its own page. `place` is the
-# id of the institution in physicists.json, when it has one.
+# id of the institution in physicists.json, when it has one; without it, `lat`
+# and `lon` put the institution on the map.
 institutions:
   - id: if-usp
     short: IF-USP
@@ -560,6 +561,8 @@ institutions:
     name: Instituto Neerlandés de Radioastronomía (ASTRON)
     city: Dwingeloo
     country: NL
+    lat: 52.812
+    lon: 6.396
     research: https://www.astron.nl/astronomy/
     checked: 2026-12-23
     study:
@@ -586,6 +589,8 @@ institutions:
     name: Centro de Investigación en Nanolitografía (ARCNL)
     city: Ámsterdam
     country: NL
+    lat: 52.356
+    lon: 4.951
     research: https://www.arcnl.nl/research-groups/
     checked: 2026-12-23
     study:
@@ -611,6 +616,8 @@ institutions:
     name: Centro de Matemática e Informática (CWI)
     city: Ámsterdam
     country: NL
+    lat: 52.356
+    lon: 4.951
     research: https://www.cwi.nl/en/research/
     checked: 2026-12-23
     study:
@@ -636,6 +643,8 @@ institutions:
     name: Universidad Friedrich Schiller de Jena
     city: Jena
     country: DE
+    lat: 50.927
+    lon: 11.586
     research: https://www.physik.uni-jena.de/en/20/research
     checked: 2026-12-23
     study:
@@ -679,6 +688,8 @@ institutions:
     name: Universidad Industrial de Santander
     city: Bucaramanga
     country: CO
+    lat: 7.139
+    lon: -73.121
     research: https://fis.uis.edu.co/eisi/Grupos/General/ListaGrupos.jsp?IdMenu=S72
     checked: 2026-12-23
     study:
@@ -1180,6 +1191,8 @@ institutions:
     name: Departamento de Física de la Universidad de Toronto
     city: Toronto
     country: CA
+    lat: 43.66
+    lon: -79.40
     research: https://www.physics.utoronto.ca/research/
     checked: 2026-12-23
     study:
@@ -1532,6 +1545,8 @@ institutions:
     name: AMOLF
     city: Ámsterdam
     country: NL
+    lat: 52.356
+    lon: 4.951
     research: https://www.amolf.nl/research/research-groups/
     checked: 2026-12-23
     study:
@@ -1576,6 +1591,8 @@ institutions:
     name: Nikhef
     city: Ámsterdam
     country: NL
+    lat: 52.356
+    lon: 4.951
     research: https://www.nikhef.nl/en/research/research-themes-nikhef/
     checked: 2026-12-23
     study:

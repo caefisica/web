@@ -1,4 +1,5 @@
-// Writes assets/maps/land.bin. The format is in docs/en/fisicos.md.
+// Writes assets/maps/land.bin, whose format is in docs/en/fisicos.md, and
+// assets/maps/land-dots.svg.
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 
 const LAND = "node_modules/world-atlas/land-10m.json";
@@ -11,6 +12,11 @@ const WORLD_RES = 5;
 const DETAIL_RES = 100;
 const PERU = { south: -18.6, west: -81.6, north: 0.4, east: -68.4 };
 const PAD = 1;
+
+// The institutions of data/abroad.yaml fit this frame, which
+// layouts/_partials/posgrado/coordinates.html repeats.
+const DOTS_OUT = "assets/maps/land-dots.svg";
+const DOTS = { south: -45, west: -128, north: 57, east: 22 };
 
 interface Geometry {
   type: string;
@@ -247,3 +253,36 @@ for (const p of parts) out.set(p, (at += p.length) - p.length);
 await mkdir("assets/maps", { recursive: true });
 await writeFile(OUT, out);
 console.log(`${OUT}: ${masks.length} masks, ${out.length} bytes`);
+
+// The flat map of /posgrado/: a round dot on every cell of land. One unit is
+// one degree, measured from the frame's north-west corner.
+function dottedMap(all: Edge[], box: Box, step: number): string {
+  const width = Math.round((box.east - box.west) / step);
+  const height = Math.round((box.north - box.south) / step);
+  const runs = rasterize(all, box, 1 / step);
+  let next = 0;
+  const readRun = () => {
+    let run = 0;
+    for (let shift = 0; ; shift += 7) {
+      const byte = runs[next++];
+      run |= (byte & 0x7f) << shift;
+      if (byte < 0x80) return run;
+    }
+  };
+
+  const dots: string[] = [];
+  for (let row = 0; row < height; row++) {
+    const y = box.north - box.south - (row + 0.5) * step;
+    let isLand = false;
+    for (let column = 0; column < width; isLand = !isLand) {
+      const end = column + readRun();
+      for (; column < end; column++)
+        if (isLand) dots.push(`M${(column + 0.5) * step} ${y}h0`);
+    }
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg"><path id="land" d="${dots.join("")}"/></svg>\n`;
+}
+
+const dotted = dottedMap(landEdges, DOTS, 1.5);
+await writeFile(DOTS_OUT, dotted);
+console.log(`${DOTS_OUT}: ${dotted.length} bytes`);

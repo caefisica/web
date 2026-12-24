@@ -1,0 +1,31 @@
+{{- /* The open calls by the week they close: one column a week from this Monday, one block a call. The rows under it say the same, so assistive technology skips it. Context: dict with rows (open calls sorted by closing date) and optional url, the page that lists them. */ -}}
+{{- $url := .url | default "" -}}
+{{- $months := hugo.Data.fixes.months -}}
+{{- $daySeconds := 86400 -}}
+{{- $today := div now.Unix $daySeconds -}}
+{{- /* Day 0 of Unix time was a Thursday. */ -}}
+{{- $monday := sub $today (mod (add $today 3) 7) -}}
+{{- $byWeek := dict -}}
+{{- $last := 0 -}}
+{{- range .rows -}}
+	{{- $week := div (sub (div (time.AsTime .closes).Unix $daySeconds) $monday) 7 -}}
+	{{- $key := printf "%d" $week -}}
+	{{- $byWeek = merge $byWeek (dict $key (index $byWeek $key | default slice | append .)) -}}
+	{{- $last = math.Max $last $week | int -}}
+{{- end -}}
+{{- $weeks := add $last 1 -}}
+<ol class="job-chart" aria-hidden="true">
+	{{- $named := 0 }}
+	{{- range $week := seq 0 $last }}
+		{{- $start := time.AsTime (mul (add $monday (mul $week 7)) $daySeconds) }}
+		{{- $side := cond (lt (mul $week 3) $weeks) "mark-tip-start" (cond (ge (mul $week 3) (mul $weeks 2)) "mark-tip-end" "") }}
+		<li>
+			{{- range index $byWeek (printf "%d" $week) }}
+				<a class="job-block" href="{{ $url }}#{{ .id }}" tabindex="-1" data-pair="{{ .id }}" data-kind="{{ partial "oportunidades/kind.html" . }}"><span class="mark-tip {{ $side }}">{{ .title }}<small>{{ partial "oportunidades/employer-label.html" .employer }}</small></span></a>
+			{{- end }}
+			<small>{{ if ne $start.Month $named }}{{ substr (index $months (printf "%d" $start.Month)) 0 3 }}{{ end }}</small>
+		</li>
+		{{- $named = $start.Month }}
+	{{- end }}
+</ol>
+{{- /**/ -}}

@@ -1,0 +1,51 @@
+/* A label over a mark in a chart or a map. The mark is its parent and shows it under the pointer or while it has .is-lit, which pairs.ts sets. */
+@layer components {
+  .mark-tip {
+    position: absolute;
+    z-index: 1;
+    bottom: calc(100% + 0.5rem);
+    left: 50%;
+    width: max-content;
+    max-width: 14rem;
+    padding: 0.375rem 0.625rem;
+    border-radius: 0.5rem;
+    background: var(--fg);
+    color: var(--bg);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.35;
+    text-align: left;
+    opacity: 0;
+    pointer-events: none;
+    translate: -50% 0;
+    transition: opacity 125ms ease-out;
+
+    & small {
+      display: block;
+      color: inherit;
+      font-size: 0.75rem;
+      font-weight: 400;
+      opacity: 0.75;
+    }
+
+    :is(.is-lit, a:hover) > & {
+      opacity: 1;
+    }
+
+    .is-off > & {
+      opacity: 0;
+    }
+  }
+
+  /* Near an edge it grows inward, so it never widens the page. */
+  .mark-tip-start {
+    left: 0;
+    translate: none;
+  }
+
+  .mark-tip-end {
+    right: 0;
+    left: auto;
+    translate: none;
+  }
+}

@@ -1,0 +1,47 @@
+{{- /* In how many years each employer called interns in each month: a row an employer, a column a month, darker the more years. Only employers with calls in two years or more, since one year shows no habit. Context: every posting. */ -}}
+{{- $months := hugo.Data.fixes.months -}}
+{{- $employers := slice -}}
+{{- $byEmployer := dict -}}
+{{- range . -}}
+	{{- if and (eq (partial "oportunidades/kind.html" .) "practicas") (ge (len (.published | default "")) 7) -}}
+		{{- $byEmployer = merge $byEmployer (dict .employer (index $byEmployer .employer | default slice | append (substr .published 0 7) | uniq)) -}}
+	{{- end -}}
+{{- end -}}
+{{- range $name, $dates := $byEmployer -}}
+	{{- $years := slice -}}
+	{{- range $dates }}{{ $years = $years | append (substr . 0 4) }}{{ end -}}
+	{{- $years = len ($years | uniq) -}}
+	{{- if ge $years 2 }}{{ $employers = $employers | append (dict "name" $name "dates" $dates "years" $years) }}{{ end -}}
+{{- end -}}
+<div class="opp-cal-wrap">
+	<table class="opp-cal opp-heat">
+		<thead>
+			<tr>
+				<th scope="col"><span class="sr-only">Entidad</span></th>
+				{{- range $m := seq 12 }}
+					{{- $month := index $months (string $m) }}
+					<th scope="col"{{ if eq $m now.Month }} class="now"{{ end }} title="{{ $month }}">{{ substr $month 0 3 }}</th>
+				{{- end }}
+			</tr>
+		</thead>
+		<tbody>
+			{{- range sort $employers "years" "desc" }}
+				{{- $employer := . }}
+				<tr>
+					<th scope="row">{{ partial "oportunidades/employer-name.html" .name }} <small>{{ .years }} años</small></th>
+					{{- range $m := seq 12 }}
+						{{- $suffix := printf "-%02d" $m }}
+						{{- $n := 0 }}
+						{{- range $employer.dates }}{{ if hasSuffix . $suffix }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+						{{- if $n }}
+							<td class="on" style="--heat: {{ math.Round (mul 100 (div (float $n) $employer.years)) }}%" title="{{ index $months (string $m) }}: {{ $n }} de {{ $employer.years }} años">{{ $n }}</td>
+						{{- else }}
+							<td></td>
+						{{- end }}
+					{{- end }}
+				</tr>
+			{{- end }}
+		</tbody>
+	</table>
+</div>
+{{- /**/ -}}

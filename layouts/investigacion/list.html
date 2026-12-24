@@ -2,21 +2,35 @@
 {{ define "main" }}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
-	<section>
-		<h2>Por área</h2>
-		<ul class="section-links">
-			{{- range hugo.Data.areas }}
-				<li>
-					<a class="card-link" href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">{{ .name }}</a>
-					<p>{{ .about }}</p>
-				</li>
-			{{- end }}
-		</ul>
+
+	<ul class="area-cards">
+		{{- range hugo.Data.areas }}
+			{{- $items := partialCached "investigacion/items.html" . .id }}
+			{{- $facts := slice }}
+			{{- with len $items.theses }}{{ $facts = $facts | append (printf "%d tesis" .) }}{{ end }}
+			{{- with len $items.groups }}{{ $facts = $facts | append (printf "%d %s" . (cond (eq . 1) "grupo" "grupos")) }}{{ end }}
+			{{- with and (not $facts) (len (partial "investigacion/abroad.html" .id)) }}{{ $facts = $facts | append (printf "%d lugares fuera" .) }}{{ end }}
+			<li>
+				{{ partial "investigacion/drawing.html" .id }}
+				<a class="card-link" href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">{{ .name }}</a>
+				<p>{{ delimit $facts " · " }}</p>
+			</li>
+		{{- end }}
+	</ul>
+
+	<section class="mt-20" aria-label="Todo, por tipo">
+		{{- $articles := 0 }}
+		{{- range hugo.Data.journal.issues }}{{ $articles = add $articles (len .articles) }}{{ end }}
+		{{ partial "ui/figures.html" (slice
+			(dict "n" (len hugo.Data.theses.theses) "label" "tesis" "url" (site.GetPage "/tesis").RelPermalink)
+			(dict "n" (len hugo.Data.groups.groups) "label" "grupos" "url" (site.GetPage "/grupos").RelPermalink)
+			(dict "n" (len hugo.Data.grants) "label" "proyectos" "url" (site.GetPage "/proyectos").RelPermalink)
+			(dict "n" (len hugo.Data.recordings.recordings) "label" "charlas" "url" (site.GetPage "/grabaciones").RelPermalink)
+			(dict "n" $articles "label" "artículos" "url" (site.GetPage "/revista").RelPermalink)
+		)
+		}}
 	</section>
-	<section class="mt-12">
-		<h2>Todo, por tipo</h2>
-		{{ partial "ui/section-links.html" .Params.menu_section }}
-	</section>
+
 	{{ partial "ui/link-groups.html" .Params.links }}
 </div>
 {{ end }}

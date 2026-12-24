@@ -24,7 +24,8 @@ Las tesis, la revista, los proyectos, las charlas, los grupos y el
 | `sources` | Por lista, las etiquetas de la fuente original que son esta área.  |
 
 `content/investigacion/_content.gotmpl` crea una página por área, y
-`layouts/_partials/investigacion/items.html` reúne sus entradas.
+`layouts/_partials/investigacion/items.html` reúne sus entradas. Su dibujo es
+`assets/areas/<id>.svg`: un área nueva necesita el suyo, o el build se detiene.
 
 ## Cómo se ordena una entrada
 

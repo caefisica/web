@@ -10,6 +10,15 @@
 @import "./components/menu.css";
 @import "./components/article.css";
 @import "./components/cards.css";
+@import "./components/area-drawing.css";
+@import "./components/area-cards.css";
+@import "./components/figures.css";
+@import "./components/place-map.css";
+@import "./components/place-finder.css";
+@import "./components/mark-tip.css";
+@import "./components/institution.css";
+@import "./components/job-chart.css";
+@import "./components/bars.css";
 @import "./components/timeline.css";
 @import "./components/cite.css";
 @import "./components/map.css";

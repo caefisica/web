@@ -1,0 +1,5 @@
+{{- /* Where an institution of data/abroad.yaml stands on the map, as percentages of its width and height. The frame is DOTS in scripts/landmask.ts: 128° W to 22° E, 57° N to 45° S. An institution without `place` gives its own lat and lon. Context: the institution. */ -}}
+{{- $spot := . -}}
+{{- with .place }}{{ $spot = index (where hugo.Data.physicists.places "id" .) 0 }}{{ end -}}
+{{- if not (and $spot.lat $spot.lon) }}{{ errorf "data/abroad.yaml: %s has no coordinates; give it lat and lon" .id }}{{ end -}}
+{{- return dict "x" (mul 100 (div (add 128.0 $spot.lon) 150.0)) "y" (mul 100 (div (sub 57.0 $spot.lat) 102.0)) -}}

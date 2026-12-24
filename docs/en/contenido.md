@@ -21,7 +21,7 @@ content/
 ├── personas/<slug>/index.md           written text about a person
 ├── fisicos/_index.md                  the map of Peruvian physicists
 ├── videos/_content.gotmpl             one page per playlist in playlists.yaml
-├── posgrado-extranjero/_content.gotmpl  one page per institute in data/abroad.yaml
+├── posgrado/_content.gotmpl           one page per institute in data/abroad.yaml
 ├── tesis/_content.gotmpl              one page per thesis in data/theses.json
 ├── grabaciones/_index.md              list of data/recordings.json
 ├── equipo/_index.md                   the team, from data/team.yaml
@@ -32,9 +32,10 @@ content/
 
 The list of courses is `unmsm/_index.md` (`layout: "courses"`), which takes the
 courses of `plan-2018/` and what each one has. The five entries of
-`config/_default/menus.toml` and their children are the header, the footer, the
-home page and the cards of each section (`ui/section-links.html`): add a new
-page there, with its `description`.
+`config/_default/menus.toml` and their children are the header, the footer and
+the home page: add a new page there. The cards of the course list
+(`ui/section-links.html`) also show its `description`. A new entry needs its
+picture in `home/sections.html`, or the build stops.
 
 ## Names
 

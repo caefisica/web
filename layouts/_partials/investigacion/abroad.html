@@ -1,0 +1,5 @@
+{{- /* The institutions of data/abroad.yaml that research an area. Context: the area's id. */ -}}
+{{- $id := . -}}
+{{- $at := slice -}}
+{{- range hugo.Data.abroad.institutions }}{{ if index .groups $id }}{{ $at = $at | append . }}{{ end }}{{ end -}}
+{{- return $at -}}
