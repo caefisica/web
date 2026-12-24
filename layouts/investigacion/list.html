@@ -1,0 +1,22 @@
+{{- /* The research section: its twelve areas, then the same work by kind. */ -}}
+{{ define "main" }}
+<div class="py-page">
+	{{ partial "ui/index-head.html" (dict "page" .) }}
+	<section>
+		<h2>Por área</h2>
+		<ul class="section-links">
+			{{- range hugo.Data.areas }}
+				<li>
+					<a class="card-link" href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">{{ .name }}</a>
+					<p>{{ .about }}</p>
+				</li>
+			{{- end }}
+		</ul>
+	</section>
+	<section class="mt-12">
+		<h2>Todo, por tipo</h2>
+		{{ partial "ui/section-links.html" .Params.menu_section }}
+	</section>
+	{{ partial "ui/link-groups.html" .Params.links }}
+</div>
+{{ end }}

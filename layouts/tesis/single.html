@@ -24,7 +24,7 @@
 						<dt>{{ cond (gt (len .) 1) "Áreas" "Área" }}</dt>
 						<dd>
 							{{- range $i, $id := . -}}
-								{{ if $i }} · {{ end }}<a href="{{ $section.RelPermalink }}?area={{ $id }}">{{ (index (where hugo.Data.areas "id" $id) 0).name }}</a>
+								{{ if $i }} · {{ end }}<a href="{{ (site.GetPage (printf "/investigacion/%s" $id)).RelPermalink }}">{{ (index (where hugo.Data.areas "id" $id) 0).name }}</a>
 							{{- end -}}
 						</dd>
 					</div>

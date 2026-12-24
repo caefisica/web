@@ -4,32 +4,6 @@
 #
 # `groups` maps an area id to its groups, each with its own page. `place` is the
 # id of the institution in physicists.json, when it has one.
-areas:
-  - id: particulas
-    name: Partículas y campos
-  - id: astrofisica
-    name: Astrofísica, cosmología y gravitación
-  - id: nuclear
-    name: Física nuclear
-  - id: materia
-    name: Materia condensada y materiales
-  - id: cuantica
-    name: Óptica, átomos e información cuántica
-  - id: complejos
-    name: Física estadística y sistemas complejos
-  - id: biofisica
-    name: Biofísica
-  - id: medica
-    name: Física médica
-  - id: plasmas
-    name: Plasmas y fusión
-  - id: atmosfera
-    name: Atmósfera y Tierra
-  - id: matematica
-    name: Física matemática
-  - id: ensenanza
-    name: Enseñanza de la física
-
 institutions:
   - id: if-usp
     short: IF-USP

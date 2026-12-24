@@ -1,0 +1,129 @@
+{{- /* A research area: who works on it in Peru, what they have written, and where to study it abroad. Each list keeps its newest entries and links the section's list, already filtered. */ -}}
+{{ define "main" }}
+{{- $area := index (where hugo.Data.areas "id" .Params.area) 0 -}}
+{{- $id := $area.id -}}
+{{- $items := partialCached "investigacion/items.html" $area $id -}}
+{{- $keep := 5 -}}
+<div class="py-page">
+	{{ partial "ui/page-head.html" (dict "page" . "lead" $area.about) }}
+
+	{{- with $items.groups }}
+		<section class="section-group band" id="grupos">
+			<h2>Grupos <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range . }}{{ partial "grupos/row.html" . }}{{ end }}
+			</ul>
+		</section>
+	{{- end }}
+
+	{{- with $items.people }}
+		<section class="section-group band" id="personas">
+			<h2>Quién trabaja en esto en el Perú</h2>
+			<ul class="rows">
+				{{- range first $keep . }}{{ partial "fisicos/row.html" (dict "person" .person "note" .note) }}{{ end }}
+				{{ partial "investigacion/all.html" (dict
+					"n" (len .) "shown" $keep "text" "Buscar más en Físicos"
+					"url" (printf "%s?q=%s" (site.GetPage "/fisicos").RelPermalink (index . 0).person.area)
+				)
+				}}
+			</ul>
+		</section>
+	{{- end }}
+
+	{{- with $items.theses }}
+		{{- $theses := . }}
+		<section class="section-group band" id="tesis">
+			<h2>Tesis <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range first $keep . }}{{ partial "tesis/row.html" (dict "thesis" . "advisors" true) }}{{ end }}
+				{{ partial "investigacion/all.html" (dict
+					"n" (len .) "shown" $keep "text" (printf "Ver las %d tesis" (len .))
+					"url" (printf "%s?area=%s" (site.GetPage "/tesis").RelPermalink $id)
+				)
+				}}
+			</ul>
+		</section>
+		{{- with where (partial "investigacion/advisors.html" $theses) "n" "ge" 2 }}
+			<section class="section-group band" id="asesores">
+				<h2>Quiénes asesoran más tesis</h2>
+				<ul class="rows">
+					{{- range first $keep . }}
+						<li>
+							<div class="row-main">{{ partial "tesis/name.html" .person }}</div>
+							<span class="row-meta">{{ .n }} tesis</span>
+						</li>
+					{{- end }}
+				</ul>
+			</section>
+		{{- end }}
+	{{- end }}
+
+	{{- with $items.grants }}
+		<section class="section-group band" id="proyectos">
+			<h2>Proyectos <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range first $keep . }}{{ partial "proyectos/row.html" (dict "grant" .) }}{{ end }}
+				{{ partial "investigacion/all.html" (dict
+					"n" (len .) "shown" $keep "text" (printf "Ver los %d proyectos" (len .))
+					"url" (printf "%s?area=%s" (site.GetPage "/proyectos").RelPermalink $id)
+				)
+				}}
+			</ul>
+		</section>
+	{{- end }}
+
+	{{- with $items.articles }}
+		<section class="section-group band" id="articulos">
+			<h2>Artículos <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range first $keep . }}{{ partial "revista/row.html" . }}{{ end }}
+				{{ partial "investigacion/all.html" (dict
+					"n" (len .) "shown" $keep "text" (printf "Ver los %d artículos de la revista" (len .))
+					"url" (printf "%s?area=%s" (site.GetPage "/revista").RelPermalink $id)
+				)
+				}}
+			</ul>
+		</section>
+	{{- end }}
+
+	{{- with $items.talks }}
+		<section class="section-group band" id="charlas">
+			<h2>Charlas <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range first $keep . }}{{ partial "grabaciones/row.html" (dict "recording" .) }}{{ end }}
+				{{ partial "investigacion/all.html" (dict
+					"n" (len .) "shown" $keep "text" (printf "Ver las %d charlas" (len .))
+					"url" (printf "%s?area=%s" (site.GetPage "/grabaciones").RelPermalink $id)
+				)
+				}}
+			</ul>
+		</section>
+	{{- end }}
+
+	{{- $abroad := slice }}
+	{{- range hugo.Data.abroad.institutions }}{{ if index .groups $id }}{{ $abroad = $abroad | append . }}{{ end }}{{ end }}
+	{{- with $abroad }}
+		<section class="section-group band" id="extranjero">
+			<h2>Dónde estudiarlo fuera <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range $place := sort . "name" }}
+					{{- $groups := slice }}
+					{{- range $name, $url := index .groups $id }}{{ $groups = $groups | append $name }}{{ end }}
+					<li class="group">
+						<div class="row-main">
+							<a class="card-link" href="{{ (site.GetPage (printf "/posgrado-extranjero/%s" .id)).RelPermalink }}#{{ $id }}">{{ .name }}</a>
+							<p>{{ delimit $groups " · " }}</p>
+						</div>
+						<span class="row-meta max-md:hidden">{{ partial "fisicos/country.html" .country }}</span>
+					</li>
+				{{- end }}
+			</ul>
+		</section>
+	{{- end }}
+
+	<p class="person-note text-muted">
+		Ordenamos cada trabajo por su título o por el tema que declara, y dejamos fuera los dudosos. Si algo está en el área equivocada, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+	</p>
+</div>
+{{- .Store.Set "more" true -}}
+{{ end }}

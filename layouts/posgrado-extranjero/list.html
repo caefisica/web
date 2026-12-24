@@ -8,14 +8,14 @@
 
 		<div class="view" data-view="area">
 			<section class="section-group band">
-				<h2>Áreas <span class="count">{{ len $data.areas }}</span></h2>
+				<h2>Áreas <span class="count">{{ len hugo.Data.areas }}</span></h2>
 				<ul class="rows temario">
-					{{- range $area := $data.areas }}
+					{{- range $area := hugo.Data.areas }}
 						{{- $at := slice }}
 						{{- range $data.institutions }}{{ if index .groups $area.id }}{{ $at = $at | append . }}{{ end }}{{ end }}
 						<li class="group" id="{{ $area.id }}">
 							<div class="row-main">
-								<span>{{ $area.name }}</span>
+								<a href="{{ (site.GetPage (printf "/investigacion/%s" $area.id)).RelPermalink }}">{{ $area.name }}</a>
 								<p>
 									{{- range $n, $i := $at -}}
 										{{ if $n }} · {{ end }}<a href="{{ (site.GetPage (printf "/posgrado-extranjero/%s" $i.id)).RelPermalink }}#{{ $area.id }}">{{ $i.short }}</a>
@@ -40,7 +40,7 @@
 					<ul class="rows temario">
 						{{- range $i := $rows }}
 							{{- $names := slice }}
-							{{- range $data.areas }}{{ if index $i.groups .id }}{{ $names = $names | append .name }}{{ end }}{{ end }}
+							{{- range hugo.Data.areas }}{{ if index $i.groups .id }}{{ $names = $names | append .name }}{{ end }}{{ end }}
 							<li class="group">
 								<div class="row-main">
 									<a class="card-link" href="{{ (site.GetPage (printf "/posgrado-extranjero/%s" $i.id)).RelPermalink }}">{{ $i.name }}</a>

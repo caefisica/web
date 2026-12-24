@@ -1,11 +1,28 @@
 {{ define "main" }}
 {{- $data := hugo.Data.recordings -}}
-{{- $all := $data.recordings -}}
+{{- $areas := partialCached "data/areas-of.html" "talks" "talks" -}}
+{{- $years := slice -}}
+{{- range $data.recordings }}{{ $years = $years | append (substr .month 0 4) }}{{ end -}}
+{{- .Store.Set "filter" true -}}
 {{- $series := where $data.series "organiser" "ne" nil -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 
 	{{ partial "grabaciones/latest.html" $data }}
+
+	<div class="filtered mt-12" data-keep="10">
+		{{ partial "ui/list-tools.html" (dict "placeholder" "Buscar por título, ponente o institución" "empty" "Ninguna charla coincide." "areas" $areas) }}
+		{{- range $year := uniq $years }}
+			{{- $rows := slice }}
+			{{- range $data.recordings }}{{ if hasPrefix .month $year }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
+			<section class="section-group band" id="{{ $year }}">
+				<h2>{{ $year }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "charla" "many" "charlas") }}</h2>
+				<ul class="rows">
+					{{- range $rows }}{{ partial "grabaciones/row.html" (dict "recording" . "areas" (index $areas .id)) }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
+	</div>
 
 	<section class="section-group band">
 		<h2>Series <span class="count">{{ len $series }}</span></h2>
@@ -21,16 +38,6 @@
 			{{- end }}
 		</ul>
 	</section>
-
-	{{- range where $data.series "organiser" nil }}
-		{{- $rows := where $all "series" .id }}
-		<section class="section-group band" id="{{ .id }}">
-			<h2>{{ .name }} <span class="count">{{ len $rows }}</span></h2>
-			<ul class="rows">
-				{{- range $rows }}{{ partial "grabaciones/row.html" (dict "recording" .) }}{{ end }}
-			</ul>
-		</section>
-	{{- end }}
 
 	{{ partial "grabaciones/sources.html" $data }}
 </div>

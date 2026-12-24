@@ -1,0 +1,5 @@
+{{- /* The last row of a shortened list, linking the whole one. Context: dict with n, shown, one phrase as text ("Ver las 32 tesis") and url. Nothing when the list is already whole. */ -}}
+{{- if gt .n .shown }}
+	<li><a href="{{ .url }}">{{ .text }}</a></li>
+{{- end }}
+{{- /**/ -}}

@@ -1,0 +1,15 @@
+{{- /* Who advised the theses given, most first: a slice of dicts with person (name and slugs) and n. Context: the theses. */ -}}
+{{- $counts := newScratch -}}
+{{- $people := newScratch -}}
+{{- range . -}}
+	{{- range .advisors -}}
+		{{- $key := delimit (.slugs | default (slice .name)) " " -}}
+		{{- $people.SetInMap "all" $key . -}}
+		{{- $counts.Add $key 1 -}}
+	{{- end -}}
+{{- end -}}
+{{- $advisors := slice -}}
+{{- range $key, $person := $people.Get "all" -}}
+	{{- $advisors = $advisors | append (dict "person" $person "name" $person.name "n" ($counts.Get $key)) -}}
+{{- end -}}
+{{- return sort (sort $advisors "name") "n" "desc" -}}
