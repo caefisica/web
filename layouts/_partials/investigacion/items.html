@@ -37,7 +37,7 @@ data/areas.yaml. Call it with partialCached and the area's id.
 		{{- range .works -}}
 			{{- $place := index $places .place -}}
 			{{- if eq $place.country "PE" -}}
-				{{- $people = $people | append (dict "person" $person "note" (printf "%s, %s" .role $place.name) "cited" ($person.cited_by | default 0)) -}}
+				{{- $people = $people | append (dict "person" $person "note" (cond (ne (.role | default "") "") (printf "%s, %s" .role $place.name) $place.name) "cited" ($person.cited_by | default 0)) -}}
 				{{- break -}}
 			{{- end -}}
 		{{- end -}}
