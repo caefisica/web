@@ -2,22 +2,32 @@
 topics:
   - id: raices
     title: "Raíces y mínimos"
+    videos: "root|bisection|newton-?raphson|minimi[sz]|secant"
   - id: interpolacion
     title: "Interpolación"
+    videos: "interpola|spline"
   - id: sistemas-lineales
     title: "Sistemas de ecuaciones lineales"
   - id: derivacion-e-integracion
     title: "Derivación e integración numérica"
+    videos: 'integration|differentiation|derivatives?|simpson|trapezoid|quadrature|integrals?\b'
   - id: ecuaciones-diferenciales
     title: "Ecuaciones diferenciales"
+    videos:
+      'differential|euler|runge|verlet|\bodes?\b|planet|leapfrog|equation of
+      motion'
     about: "Euler, Verlet, Runge-Kutta y movimiento planetario."
   - id: dinamica-molecular
     title: "Dinámica molecular"
+    videos: "molecular dynamics|lennard"
   - id: monte-carlo
     title: "Método de Monte Carlo"
+    videos:
+      "monte.?carlo|ising|metropolis|random (number|walk)|importance sampling"
     about: "Incluye el modelo de Ising."
   - id: programacion
     title: "Programación"
+    videos: "introduction to fortran|fortran 90/95"
 exams:
   examen-final-2019-II:
     monte-carlo+derivacion-e-integracion monte-carlo+derivacion-e-integracion

@@ -1,0 +1,49 @@
+@layer components {
+  /* The lessons of a video course that are about a topic. They sit above the row's link, which covers the row. */
+  .topic-videos details {
+    position: relative;
+    width: fit-content;
+    margin-top: 0.25rem;
+    font-size: var(--text-sm);
+
+    & > summary {
+      display: flex;
+      gap: 0.375rem;
+      align-items: center;
+      padding-block: 0.25rem;
+      color: var(--link);
+      cursor: pointer;
+
+      &::before {
+        width: 0.75rem;
+        height: 0.75rem;
+        background: currentcolor;
+        content: "";
+        mask: var(--icon-chevron) center / contain no-repeat;
+        transition: transform 0.25s var(--ease-snap);
+      }
+    }
+
+    &[open] > summary::before {
+      transform: rotate(90deg);
+    }
+
+    & > ol {
+      margin: 0.25rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    & li {
+      padding-block: 0.25rem;
+    }
+
+    & a {
+      color: var(--fg);
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}

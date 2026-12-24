@@ -2,10 +2,18 @@
 topics:
   - id: logica
     title: "Lógica"
+    videos:
+      '\blogica\b|proposicion|cuantificador|tablas? de verdad|metodos? de
+      demostracion'
   - id: conjuntos
     title: "Conjuntos"
+    lists: ["Teoría de conjuntos"]
+    videos: '\bconjuntos?\b|producto cartesiano|relacion(es)? de equivalencia'
   - id: numeros
     title: "Números reales, inducción y binomio"
+    videos:
+      "numeros reales|induccion|binomio|desigualdad|valor absoluto|axiomas? de
+      (cuerpo|orden|campo)|supremo|inecuacion"
   - id: complejos
     title: "Números complejos"
   - id: polinomios

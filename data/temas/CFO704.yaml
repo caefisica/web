@@ -2,6 +2,10 @@
 topics:
   - id: termodinamica
     title: "Termodinámica"
+    videos:
+      "repaso de termodinamica|introduction to thermo|second
+      law|carnot|potentials|motores|maquinas termicas|tercera ley|lecture12
+      thermo|free energy|heat capacity"
     notes:
       [
         "/apuntes/termodinámica/5-potenciales-termodinámicos",
@@ -9,14 +13,20 @@ topics:
       ]
   - id: microestados
     title: "Probabilidad y conteo de estados"
+    videos:
+      "counting|entropy|entropia|teoria de (la )?probabilidad|state
+      degeneracy|maximizacion"
     notes: ["/apuntes/física-estadística/1-variables-aleatorias"]
   - id: maxwell-boltzmann
     title: "Distribución de Maxwell-Boltzmann"
+    videos: "boltzman|teoria cinetica|kinetic"
   - id: microcanonica
     title: "Colectividad microcanónica"
+    videos: "microcanon"
     notes: ["/apuntes/física-estadística/10-ensamble-microcanónico"]
   - id: canonica
     title: "Colectividad canónica"
+    videos: 'ensemble canonico|partition function|equipartition|\bcanonica\b'
     notes:
       [
         "/apuntes/física-estadística/6-formalismo-de-gibbs",
@@ -24,6 +34,9 @@ topics:
       ]
   - id: gases-cuanticos
     title: "Gases cuánticos y colectividad gran canónica"
+    videos:
+      '\bbos(e|on|ones)|fermi|\bbec\b|planck|debye|gran canonic|estadisticas
+      cuanticas|gibbs$|fonones|cuantic(a|as|o|os) ideal'
     notes:
       [
         "/apuntes/física-estadística/13-ensamble-gran-canónico",

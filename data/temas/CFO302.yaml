@@ -2,10 +2,20 @@
 topics:
   - id: primer-orden
     title: "Ecuaciones de primer orden"
+    videos:
+      "first.order|separable|exact|bernoulli|integrating
+      factor|linear.*first|homogeneous first|euler.?s method|direction field"
   - id: orden-superior
     title: "Ecuaciones lineales de orden superior"
+    videos:
+      "second.order|higher.order|constant
+      coefficients|wronskian|undetermined|variation of parameters|characteristic
+      equation|inhomogeneous"
   - id: aplicaciones
     title: "Osciladores, circuitos y otras aplicaciones"
+    videos:
+      '\brlc?\b|circuit|spring|damp|resonan|population|mixing|cooling|oscillat|pendulum|terminal
+      velocity|compound interest'
   - id: series
     title: "Soluciones en series"
     about: "Series de potencias, Frobenius, Bessel y Legendre."

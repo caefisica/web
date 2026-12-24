@@ -2,21 +2,35 @@
 topics:
   - id: ondas
     title: "Ondas electromagnéticas"
+    videos:
+      "ondas? electromagnetica|maxwell|electromagnetic wave|ecuacion de
+      onda|wave equation|poynting|ondas? plana|energia de (una|la) onda"
     notes: ["/apuntes/óptica/1-ondas-electromagnéticas"]
   - id: geometrica
     title: "Óptica geométrica"
+    lists: ["Curso de Óptica Geométrica"]
+    videos:
+      'optica
+      geometrica|\blentes?\b|espejo|snell|\blens(es)?\b|mirror|refraccion|geometrical|ray
+      tracing|fermat|prisma|thin
+      lens|aberration|dioptr|reflexion|telescop|microscop'
     notes: ["/apuntes/óptica/2-óptica-geométrica"]
   - id: polarizacion
     title: "Polarización"
+    videos: "polariz|birrefring|brewster|malus|birefring"
     notes: ["/apuntes/óptica/3-polarización"]
   - id: interferencia
     title: "Interferencia"
+    videos: "interfer|young|michelson|fabry|peliculas? delgada|thin film"
     notes: ["/apuntes/óptica/4-interferencia"]
   - id: difraccion
     title: "Difracción"
+    videos:
+      "difracc|diffract|fraunhofer|fresnel|rejilla|grating|airy|fourier optics"
     notes: ["/apuntes/óptica/5-difracción"]
   - id: laser
     title: "Láser y coherencia"
+    videos: '\blaser(es|s)?\b|coherenc|holograf|holograph'
     notes: ["/apuntes/óptica/6-láser-y-coherencia"]
 exams:
   examen-final-2022-I:

@@ -2,14 +2,63 @@
 topics:
   - id: espacio-rn
     title: "Vectores en el espacio"
+    lists: ["Cálculo vectorial 1. Superficies"]
+    videos:
+      'dot product|cross product|producto
+      (punto|cruz|vectorial|triple)|equations of planes|ecuacion del
+      plano|interseccion de plano|suma de vectores|1\. superficies'
   - id: funciones-vectoriales
     title: "Funciones vectoriales y curvas"
+    lists: ["Cálculo vectorial 15. Parametrización de curvas"]
+    videos:
+      "parametric equations|parametrizacion de curvas|parametrizar
+      curvas|curves, parameter|velocity, acceleration"
   - id: derivadas
     title: "Derivadas parciales"
+    lists:
+      [
+        "Cálculo vectorial 2. Funciones y límites",
+        "Cálculo vectorial 3. Derivadas",
+        "Cálculo vectorial 4. Derivada direccional y la diferencial",
+        "Cálculo vectorial 5. Regla de la cadena",
+        "Cálculo vectorial 6. Función implícita",
+      ]
+    videos:
+      'derivadas? (parcial|direccional)|partial derivative|gradient|chain
+      rule|regla de la cadena|funcion implicita|differentials|3\.
+      derivadas|limites de (varias|dos|tres)|funciones y limites'
   - id: extremos
     title: "Máximos y mínimos"
+    lists:
+      [
+        "Cálculo vectorial 7. Máximos y mínimos",
+        "Cálculo vectorial 8. Multiplicadores de Lagrange",
+      ]
+    videos:
+      "maximos|minimos|lagrange|max-min|second derivative test|extremos|least
+      squares|puntos criticos|optimiza"
   - id: integrales
     title: "Integrales múltiples y campos vectoriales"
+    lists:
+      [
+        "Cálculo vectorial 9. Integral doble",
+        "Cálculo vectorial 10. Integral triple",
+        "Cálculo vectorial 11. Cambio de variable en polares",
+        "Cálculo vectorial 12. Cambio de variable en triples",
+        "Cálculo vectorial 13. Aplicaciones de las integrales dobles",
+        "Cálculo vectorial 14. Aplicaciones de las integrales triples",
+        "Cálculo vectorial 16. Integral de línea de campos escalares",
+        "Cálculo vectorial 17. Integral de línea de campos vectoriales",
+        "Cálculo vectorial 18. Teorema de Green",
+        "Cálculo vectorial 20. Integral de superficie de campos escalares",
+        "Cálculo vectorial 21. Área de superficie con integrales de superficie",
+        "Cálculo vectorial 22. Integral de superficie de campos vectoriales",
+        "Cálculo vectorial 23. Teorema de la divergencia",
+        "Cálculo vectorial 24. Teorema de Stokes",
+      ]
+    videos:
+      'integral(es)?\b|integrals?\b|green|stokes|divergenc|\bflux\b|\bcurl\b|change
+      of variables|cambio de variables?|vector field|surface area'
     notes: ["/apuntes/cálculo/2-vectorial"]
 exams:
   examen-final-2020-I: extremos*2 integrales*3

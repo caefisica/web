@@ -1,4 +1,4 @@
-{{- /* The topics of a course in teaching order, each with its notes and how many exam problems it has. A topic without problems has no page, so its row has no link. Context: the course page. */ -}}
+{{- /* The topics of a course in teaching order, each with its notes and how many exam problems it has. A topic without problems or videos has no page, so its row has no link. Context: the course page. */ -}}
 {{- with partialCached "data/topics.html" . .Path }}
 	<h2 class="sr-only">Temario</h2>
 	<ol class="rows temario">
@@ -6,7 +6,7 @@
 			{{- $topic := . }}
 			<li>
 				<div class="row-main">
-					{{- if .problems }}
+					{{- if or .problems .videos }}
 						<a class="card-link" href="{{ ($.GetPage (printf "tema-%s" .id)).RelPermalink }}">{{ .title }}</a>
 					{{- else }}
 						<span>{{ .title }}</span>

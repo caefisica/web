@@ -6,10 +6,12 @@ topics:
     title: "Átomo"
   - id: moleculas
     title: "Moléculas"
+    videos: "molecul|born-oppenheimer|orbitales"
   - id: estadistica
     title: "Física estadística"
   - id: cristales
     title: "Cristales"
+    lists: ["Fascination of Crystals and Symmetry - Chapter 2"]
   - id: nucleo
     title: "Núcleo atómico"
     about: "Estructura nuclear y aplicaciones."

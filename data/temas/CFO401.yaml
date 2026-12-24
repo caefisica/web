@@ -2,6 +2,9 @@
 topics:
   - id: campo-electrico
     title: "Carga y campo eléctrico"
+    videos:
+      "carga electrica|campo electrico|coulomb|gauss|electrostatica|flujo
+      electrico"
     notes:
       [
         "/apuntes/electromagnetismo/2-carga-eléctrica",
@@ -9,14 +12,27 @@ topics:
       ]
   - id: potencial
     title: "Potencial eléctrico"
+    videos:
+      'potencial electrico|diferencia de potencial|energia potencial
+      electr|equipotencial|\bpotencial\b'
   - id: capacitores
     title: "Capacitores y dieléctricos"
+    videos: "capacit|condensador|dielectric"
   - id: circuitos
     title: "Corriente y circuitos"
+    videos:
+      'circuito|corriente electrica|\bohm|resistencia|kirchhoff|fuerza
+      electromotriz'
   - id: campo-magnetico
     title: "Campo magnético"
+    videos:
+      "campo magnetico|magnetostatica|biot|ampere|lorentz|fuerza
+      magnetica|magnetismo"
   - id: induccion
     title: "Inducción y ondas electromagnéticas"
+    videos:
+      "induccion|faraday|lenz|inductancia|maxwell|ondas
+      electromagneticas|inductor"
 exams:
   examen-final-2020-II:
     potencial campo-electrico+potencial capacitores*2 circuitos

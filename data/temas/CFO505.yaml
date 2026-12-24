@@ -4,27 +4,34 @@ topics:
     title: "Repaso: colisiones y movimiento relativo"
   - id: espacio-y-tiempo
     title: "Relatividad: espacio, tiempo y velocidades"
+    videos: "relatividad|lorentz|michelson|dilatacion del tiempo|contraccion"
     notes: ["/apuntes/relatividad-especial/1-fundamentos"]
   - id: energia-relativista
     title: "Relatividad: masa, momento y energía"
+    videos: "(energia|momento|masa|dinamica) relativi"
     notes: ["/apuntes/relatividad-especial/1-fundamentos"]
   - id: interferencia
     title: "Interferencia de la luz"
   - id: radiacion-termica
     title: "Radiación térmica"
+    videos: "cuerpo negro|radiacion termica|planck"
     notes: ["/apuntes/física-moderna/2-cuerpo-negro"]
   - id: efecto-fotoelectrico
     title: "Fotones y efecto fotoeléctrico"
+    videos: "fotoelectrico|foton"
     notes: ["/apuntes/física-moderna/3-efecto-fotoeléctrico"]
   - id: rayos-x
     title: "Rayos X"
+    videos: "rayos x"
   - id: efecto-compton
     title: "Efecto Compton"
+    videos: "compton"
     notes: ["/apuntes/física-moderna/4-efecto-compton"]
   - id: pares
     title: "Creación y aniquilación de pares"
   - id: atomo
     title: "Modelos atómicos de Rutherford y Bohr"
+    videos: '\bbohr|rutherford|modelos? atomico|espectros? atomico'
   - id: ondas-de-materia
     title: "Ondas de materia"
   - id: incertidumbre

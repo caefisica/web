@@ -2,43 +2,57 @@
 topics:
   - id: cuerda
     title: "Ondas en una cuerda"
+    videos: "waves on a string"
     notes: ["/apuntes/sismología/1-ondas-en-una-cuerda"]
   - id: esfuerzo
     title: "Esfuerzo y deformación"
+    videos: "^stress|strain|equations of motion"
     notes: ["/apuntes/sismología/2-esfuerzo-y-deformación"]
   - id: ondas-p-y-s
     title: "Ondas P y S"
+    videos: "p-?and s-?wave|spherical waves|plane wave|body waves"
     notes: ["/apuntes/sismología/3-ondas-p-y-s"]
   - id: interfaces
     title: "Ondas en una interfaz"
+    videos: "interface|snell|critical"
     notes: ["/apuntes/sismología/4-ondas-en-una-interfaz"]
   - id: ondas-superficiales
     title: "Ondas superficiales y dispersión"
+    videos: "surface waves|rayleigh|love waves|dispersion"
     notes: ["/apuntes/sismología/5-ondas-superficiales"]
   - id: modos-normales
     title: "Modos normales de la Tierra"
+    videos: "normal mode|spheroidal"
     notes: ["/apuntes/sismología/6-modos-normales"]
   - id: exploracion
     title: "Refracción y reflexión sísmica"
+    videos: "re(fraction|flection) seismology|multi channel"
     notes: ["/apuntes/sismología/7-refracción-y-reflexión"]
   - id: interior
     title: "El interior de la Tierra"
+    videos: "velocity (distribution|structure)|core phases|spherical earth"
     notes: ["/apuntes/sismología/8-el-interior-de-la-tierra"]
   - id: composicion
     title: "Composición del interior"
+    videos: "composition of"
     notes: ["/apuntes/sismología/9-composición-del-interior"]
   - id: atenuacion
     title: "Anisotropía y atenuación"
+    videos: "anisotrop|attenuation"
     notes: ["/apuntes/sismología/10-anisotropía-y-atenuación"]
   - id: mecanismos
     title: "Mecanismos focales y tensor de momento"
+    videos: "focal mechanism"
     notes: ["/apuntes/sismología/11-mecanismos-focales"]
   - id: geodesia
     title: "Geodesia de terremotos"
+    videos: "geodesy"
     notes: ["/apuntes/sismología/12-geodesia-de-terremotos"]
   - id: magnitud
     title: "Fuente, magnitud y estadística"
+    videos: "source parameters|magnitude|statistics"
     notes: ["/apuntes/sismología/13-magnitud-y-estadística"]
   - id: tectonica
     title: "Sismos y tectónica de placas"
+    videos: "tectonic|plate"
     notes: ["/apuntes/sismología/14-sismos-y-placas"]

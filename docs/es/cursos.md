@@ -250,14 +250,17 @@ en papel lleva la utilidad `print:hidden`.
 ## Temas
 
 `data/temas/<código>.yaml` es el temario de un curso y reparte por tema los
-problemas de sus exámenes. Un tema con problemas tiene una página que los reúne
-con sus soluciones, `/unmsm/pregrado/plan-2018/<código>/tema-<id>/`:
+problemas de sus exámenes. Un tema con videos o problemas tiene una página con
+sus apuntes, las clases que lo cubren y sus problemas con solución,
+`/unmsm/pregrado/plan-2018/<código>/tema-<id>/`:
 
 ```yaml
 topics:
   - id: lagrange
     title: "Ecuaciones de Lagrange"
     notes: ["/apuntes/mecánica-clásica/ecuaciones-de-lagrange"]
+    lists: ["Mecánica analítica 2. Lagrange"]
+    videos: "lagrang|coordenadas generalizadas"
   - id: oscilaciones
     title: "Oscilaciones pequeñas"
     about: "Modos normales de sistemas acoplados."
@@ -268,7 +271,12 @@ exams:
 
 - `topics` va en el orden del curso. `about` y `notes` son opcionales. Los
   apuntes de `notes` enlazan el tema en vez de la lista de exámenes. Un tema sin
-  problemas aparece en el temario, sin página.
+  videos ni problemas aparece en el temario, sin página.
+- `lists` lleva los títulos exactos de los cursos en video que tratan solo de
+  ese tema. `videos` es una expresión regular, sin lookahead, que elige clases
+  sueltas de los demás por sección y título, en minúsculas y sin tildes. Es
+  mejor omitir una clase que mostrar una de otro tema. La compilación se detiene
+  si alguno no encuentra nada.
 - `exams` falta si el curso no tiene exámenes. Si los tiene, lleva una línea por
   carpeta de examen, con una palabra por problema en el orden de la página.
   `lagrange*2` son dos problemas seguidos del mismo tema y

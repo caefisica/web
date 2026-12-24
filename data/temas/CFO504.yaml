@@ -2,20 +2,31 @@
 topics:
   - id: ecuaciones-parciales
     title: "Clasificación y método de las características"
+    videos: "caracteristicas|clasificacion de (la|una)|primer orden|canonica"
     notes: ["/apuntes/física-matemática/2-clasificación"]
   - id: contorno
     title: "Problemas de contorno"
+    lists: ["Partial Differential Equations and Separation of Variables"]
+    videos:
+      "contorno|frontera|separacion de variables|separation of
+      variables|ecuacion d(e|el) (la )?(calor|onda|laplace)|heat equation|wave
+      equation|laplace.?s equation|dirichlet|neumann|poisson"
   - id: sturm-liouville
     title: "Problemas de Sturm-Liouville"
+    videos: "sturm"
   - id: funciones-especiales
     title: "Funciones de Bessel y polinomios de Legendre"
+    videos: "bessel|legendre|hermite|laguerre|armonicos esfericos|gamma"
   - id: transformadas
     title: "Transformadas de Laplace y de Fourier"
+    videos: "transformadas?|fourier"
   - id: green
     title: "Funciones de Green"
+    videos: "green"
     notes: ["/apuntes/física-matemática/3-funciones-de-green"]
   - id: variacional
     title: "Cálculo variacional"
+    lists: ["Cálculo Variacional"]
     notes: ["/apuntes/mecánica-clásica/2-principios-variacionales"]
   - id: mecanica
     title: "Ecuaciones de Lagrange y de Hamilton"

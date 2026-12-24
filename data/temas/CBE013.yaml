@@ -5,17 +5,34 @@ topics:
     about: "Funciones escalares y vectoriales, límites, derivadas e integrales."
   - id: vectores
     title: "Vectores y sistemas de coordenadas"
+    videos:
+      '\bvector(es)?\b|coordenadas (polares|cilindricas|esfericas)|sistemas? de
+      coordenadas'
     about: "Coordenadas cartesianas, polares, cilíndricas y esféricas."
   - id: dinamica
     title: "Cinemática y dinámica"
+    videos:
+      'kinematics|circular motion|newton.?s
+      (first|laws)|\b(weight|friction|resistive)|^cinematica ([^y]|$)|clase ?#
+      ?\d+ cinematica|^dinamica|mruv?\b|caida libre|movimiento parabolico|leyes
+      de newton|fuerza de friccion|dinamica de movimiento'
     about: "Posición, velocidad, aceleración y leyes de Newton."
   - id: energia
     title: "Trabajo y energía"
+    videos:
+      'work, energy|trabajo y energia|^trabajo, energia|trabajo\.\(|curva de
+      energia|fuerzas y energia|fuerzas conservativas'
     about:
       "Potencia, energía cinética y potencial, y conservación de la energía."
   - id: rotacion
     title: "Rotación y equilibrio"
+    videos:
+      'rotating rigid|angular momentum|\btorque|rolling motion|static
+      equilibrium|centro de masas?|momento (angular|de inercia|de una fuerza|de
+      torsion)|torca|rotacion|cuerpo rigido|solido rigido|equilibrio
+      (estatico|de cuerpos|rotacional)|center of mass'
     about: "Centro de masa, torque, momento angular y equilibrio."
   - id: ondas
     title: "Ondas y acústica"
+    videos: 'doppler|\bondas?\b|sonido|acustica|\bsound\b|\bwaves?\b|refraccion|reflexion'
     about: "Ondas, sonido y luz: reflexión, refracción y dispersión."

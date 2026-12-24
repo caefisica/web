@@ -1,6 +1,10 @@
 {{ define "main" }}
 {{- $topic := false -}}
 {{- range partialCached "data/topics.html" .Parent .Parent.Path }}{{ if eq .id $.Params.topic }}{{ $topic = . }}{{ end }}{{ end -}}
-{{- $lead := printf "Problemas de exámenes pasados de %s: %s." .Parent.Title (partial "docs/problem-count.html" $topic.problems) -}}
+{{- $holds := slice -}}
+{{- if $topic.notes }}{{ $holds = $holds | append "apuntes" }}{{ end -}}
+{{- if $topic.videos }}{{ $holds = $holds | append "videos" }}{{ end -}}
+{{- with $topic.problems }}{{ $holds = $holds | append (printf "%s de exámenes pasados" (partial "docs/problem-count.html" .)) }}{{ end -}}
+{{- $lead := printf "Un tema de %s, con %s." .Parent.Title (delimit $holds ", " " y ") -}}
 {{ partial "docs/layout.html" (dict "page" . "lead" $lead "body" (partial "docs/topic.html" (dict "page" . "topic" $topic))) }}
 {{ end }}

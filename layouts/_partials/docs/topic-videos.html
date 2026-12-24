@@ -1,0 +1,27 @@
+{{- /*
+The video courses that cover a topic: a row links to each course, and the ones that cover it in part open to the lessons about it. A lesson's link starts it in the player of its course (assets/js/player.ts).
+Context: the topic's videos, from data/topic-videos.html.
+*/ -}}
+<ul class="rows rows-tight playlists topic-videos">
+	{{- range . }}
+		{{- $page := .list }}
+		{{- $by := partial "videos/byline.html" $page }}
+		<li>
+			<span class="playlist-thumb">{{ partial "videos/thumb.html" $page }}</span>
+			<div class="row-main">
+				<a class="card-link" href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
+				<p>{{ with $by }}{{ . }} · {{ end }}{{ partial "videos/length.html" $page }}</p>
+				{{- if not .whole }}
+					<details>
+						<summary>{{ len .lessons }} {{ cond (eq (len .lessons) 1) "clase" "clases" }} sobre este tema</summary>
+						<ol>
+							{{- range .lessons }}
+								<li><a href="{{ $page.RelPermalink }}#clase-{{ .id }}">{{ .title }}</a> <span class="lesson-time">{{ partial "ui/duration.html" (dict "seconds" .duration) }}</span></li>
+							{{- end }}
+						</ol>
+					</details>
+				{{- end }}
+			</div>
+		</li>
+	{{- end }}
+</ul>
