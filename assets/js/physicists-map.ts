@@ -57,6 +57,8 @@ interface Marker {
   side: number;
 }
 
+type Box = [left: number, top: number, right: number, bottom: number];
+
 interface View {
   lon: number;
   lat: number;
@@ -667,17 +669,20 @@ class Globe {
         this.markers.delete(id);
         continue;
       }
+
       const leads = c.places[0].id === id;
       if (this.leads.get(id) !== c.places[0].id) {
         m.dx = m.x - c.x;
         m.dy = m.y - c.y;
       }
+
       m.dx -= m.dx * step;
       m.dy -= m.dy * step;
       m.x = c.x + m.dx;
       m.y = c.y + m.dy;
       m.r += ((leads ? c.r : 3) - m.r) * step;
       m.alpha += ((leads ? 1 : 0) - m.alpha) * step;
+
       const rest = Math.hypot(m.dx, m.dy) + Math.abs(m.r - (leads ? c.r : 3));
       if (!leads && m.alpha < 0.02) this.markers.delete(id);
       else if (rest > 0.1 || (leads && m.alpha < 0.99)) moving = true;
@@ -690,9 +695,10 @@ class Globe {
 
   private paintMarkers(): void {
     const { ctx, colors } = this;
-    const taken: [number, number, number, number][] = [];
+    const taken: Box[] = [];
     const leading = new Map(this.clusters.map((c) => [c.places[0].id, c]));
     ctx.textBaseline = "middle";
+
     // Those on their way into another go under it.
     const order = [...this.markers].sort(
       ([a], [b]) => Number(leading.has(a)) - Number(leading.has(b)),
@@ -703,6 +709,7 @@ class Globe {
         c !== undefined &&
         (c.places[0].id === this.hover?.places[0].id ||
           c.places.some((p) => this.selected.has(p.id)));
+
       ctx.beginPath();
       ctx.arc(m.x, m.y, m.r + (on ? 2 : 0), 0, 2 * Math.PI);
       ctx.fillStyle = colors.accent;
@@ -712,6 +719,7 @@ class Globe {
       ctx.lineWidth = 2;
       ctx.strokeStyle = colors.bg;
       ctx.stroke();
+
       if (!c) continue;
       if (c.places.length > 1) {
         ctx.font = "600 11px Jost, sans-serif";
@@ -722,64 +730,75 @@ class Globe {
       taken.push([c.x - c.r, c.y - c.r, c.x + c.r, c.y + c.r]);
     }
     ctx.globalAlpha = 1;
-    // Single places get a label, biggest first, on the first side (right,
-    // left, above, below) where it overlaps neither a marker nor a label.
+    this.paintLabels(taken);
+  }
+
+  // Single places get a label, biggest first, where it covers nothing taken.
+  private paintLabels(taken: Box[]): void {
+    const { ctx, colors } = this;
     ctx.font = "500 12px Jost, sans-serif";
     ctx.textAlign = "left";
     ctx.lineJoin = "round";
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = colors.bg;
+
     for (const c of this.clusters) {
       const m = this.markers.get(c.places[0].id)!;
-      if (c.places.length > 1) {
+      const text = c.places[0].short;
+      const width = ctx.measureText(text).width;
+      const spot =
+        c.places.length === 1 ? this.labelSpot(c, m, width, taken) : undefined;
+      if (!spot) {
         m.label = 0;
         continue;
       }
-      const text = c.places[0].short;
-      const w = ctx.measureText(text).width;
-      const gap = c.r + 5;
-      const spots: [number, number][] = [
-        [c.x + gap, c.y],
-        [c.x - gap - w, c.y],
-        [c.x - w / 2, c.y - gap - 4],
-        [c.x - w / 2, c.y + gap + 4],
-      ];
-      const sides = [m.side, 0, 1, 2, 3];
-      let placed = false;
-      for (const side of sides) {
-        const [x, y] = spots[side];
-        const box: [number, number, number, number] = [
-          x - 2,
-          y - 8,
-          x + w + 2,
-          y + 8,
-        ];
-        if (box[0] < 0 || box[2] > this.width) continue;
-        if (box[1] < 0 || box[3] > this.height) continue;
-        if (
-          taken.some(
-            (t) =>
-              t[0] < box[2] && box[0] < t[2] && t[1] < box[3] && box[1] < t[3],
-          )
-        )
-          continue;
-        taken.push(box);
-        placed = true;
-        m.side = side;
-        m.label = this.reduced.matches ? 1 : Math.min(1, m.label + 0.12);
-        if (m.label < 1) this.draw();
-        ctx.globalAlpha = m.label;
-        ctx.lineWidth = 3;
-        ctx.strokeStyle = colors.bg;
-        ctx.strokeText(text, x + m.dx, y + m.dy);
-        ctx.fillStyle =
-          c.places[0].id === this.hover?.places[0].id
-            ? colors.accent
-            : colors.fg;
-        ctx.fillText(text, x + m.dx, y + m.dy);
-        break;
-      }
-      if (!placed) m.label = 0;
+
+      m.label = this.reduced.matches ? 1 : Math.min(1, m.label + 0.12);
+      if (m.label < 1) this.draw();
+
+      const hovered = c.places[0].id === this.hover?.places[0].id;
+      ctx.globalAlpha = m.label;
+      ctx.fillStyle = hovered ? colors.accent : colors.fg;
+      ctx.strokeText(text, spot[0] + m.dx, spot[1] + m.dy);
+      ctx.fillText(text, spot[0] + m.dx, spot[1] + m.dy);
     }
     ctx.globalAlpha = 1;
+  }
+
+  // The first free side for a label of this width: the last one it had, then
+  // right, left, above and below. Takes the room it finds.
+  private labelSpot(
+    c: Cluster,
+    m: Marker,
+    w: number,
+    taken: Box[],
+  ): [number, number] | undefined {
+    const gap = c.r + 5;
+    const spots: [number, number][] = [
+      [c.x + gap, c.y],
+      [c.x - gap - w, c.y],
+      [c.x - w / 2, c.y - gap - 4],
+      [c.x - w / 2, c.y + gap + 4],
+    ];
+
+    for (const side of [m.side, 0, 1, 2, 3]) {
+      const [x, y] = spots[side];
+      const box: Box = [x - 2, y - 8, x + w + 2, y + 8];
+      if (box[0] < 0 || box[2] > this.width) continue;
+      if (box[1] < 0 || box[3] > this.height) continue;
+      if (
+        taken.some(
+          (t) =>
+            t[0] < box[2] && box[0] < t[2] && t[1] < box[3] && box[1] < t[3],
+        )
+      )
+        continue;
+
+      taken.push(box);
+      m.side = side;
+      return [x, y];
+    }
+    return undefined;
   }
 
   private hit(x: number, y: number): Cluster | undefined {
