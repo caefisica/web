@@ -121,7 +121,7 @@
 	{{- with $abroad }}
 		<section class="place-near" id="extranjero" data-pairs>
 			<h2>Dónde estudiarlo fuera</h2>
-			{{ partial "posgrado/map.html" (dict "institutions" . "area" $id) }}
+			{{ partial "posgrado/map.html" (dict "institutions" . "area" $id "list" $.RelPermalink) }}
 			{{ partial "posgrado/list.html" (dict "institutions" . "area" $id) }}
 		</section>
 	{{- end }}

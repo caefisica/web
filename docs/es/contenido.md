@@ -34,8 +34,10 @@ La lista de cursos es `unmsm/_index.md` (`layout: "courses"`), que toma los
 cursos de `plan-2018/` y lo que tiene cada uno. Las cinco entradas de
 `config/_default/menus.toml` y sus hijas son la cabecera, el pie y la portada:
 una página nueva se agrega ahí. Las tarjetas de la lista de cursos
-(`ui/section-links.html`) muestran además su `description`. Una entrada nueva
-necesita su dibujo en `home/sections.html`, o el build se detiene.
+(`ui/section-links.html`) muestran además su `description`. Una entrada con
+`quiet` no sale en la portada ni en las tarjetas; la lista de cursos la nombra
+al final. Una sección nueva necesita su atajo en `home/sections.html`, o el
+build se detiene.
 
 ## Nombres
 

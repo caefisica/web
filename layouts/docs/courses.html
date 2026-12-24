@@ -20,5 +20,21 @@
 			</section>
 		{{- end }}
 	</div>
+
+	<section class="section-group band">
+		<h2>También</h2>
+		<ul class="rows">
+			{{- range (index (where site.Menus.main "Identifier" "cursos") 0).Children }}
+				{{- if .Params.quiet }}
+					<li class="group">
+						<div class="row-main">
+							<a class="card-link" href="{{ .URL }}">{{ .Name }}</a>
+							<p>{{ .Params.description }}</p>
+						</div>
+					</li>
+				{{- end }}
+			{{- end }}
+		</ul>
+	</section>
 </div>
 {{ end }}

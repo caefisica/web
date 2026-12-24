@@ -161,8 +161,10 @@ surname.
 
 When the JSON gains an institution outside Peru, run `bun run landmask`. It
 rewrites `assets/maps/land.bin` with the detailed coastline around each
-institution, and `assets/maps/land-dots.svg`, the flat map of `/posgrado/`. The
-globe draws its first dots about 1° apart, so 0.2° keeps the coast smooth there.
+institution. It also writes `assets/maps/land-dots.svg`, the flat map of
+`/posgrado/`, with a path for each country of `data/abroad.yaml`; run it when
+that file gains a country, and add the country to `COUNTRY_NUMBERS`. The globe
+draws its first dots about 1° apart, so 0.2° keeps the coast smooth there.
 Zoomed in, Peru and the box around each place abroad switch to 0.01°, about a
 kilometre.
 

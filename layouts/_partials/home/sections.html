@@ -1,4 +1,4 @@
-{{- /* The sections of the main menu as tiles: the name, a picture made of what the section holds, and its pages. */ -}}
+{{- /* The sections of the main menu as tiles: the name, a shortcut into what the section holds, and its pages, without the quiet ones. */ -}}
 <div class="mx-auto w-full max-w-page px-gutter">
 	<div class="home-tiles enter" style="--i: 3">
 		{{- range site.Menus.main }}
@@ -6,7 +6,7 @@
 				<h2><a href="{{ .URL }}">{{ .Name }}{{ partial "ui/icon.html" "arrow-right" }}</a></h2>
 				<div class="home-picture">
 					{{- if eq .Identifier "cursos" }}
-						{{ partial "home/plan.html" . }}
+						{{ partial "home/cycles.html" . }}
 					{{- else if eq .Identifier "investigacion" }}
 						{{ partial "home/areas.html" . }}
 					{{- else if eq .Identifier "posgrado" }}
@@ -21,7 +21,9 @@
 				</div>
 				<ul class="home-pages">
 					{{- range .Children }}
-						<li><a href="{{ .URL }}">{{ .Name }}</a></li>
+						{{- if not .Params.quiet }}
+							<li><a href="{{ .URL }}">{{ .Name }}</a></li>
+						{{- end }}
 					{{- end }}
 				</ul>
 			</section>

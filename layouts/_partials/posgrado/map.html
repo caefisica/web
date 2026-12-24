@@ -1,20 +1,41 @@
-{{- /* The institutions on a dotted map, one dot per city, larger when the city has more. A dot opens its institution, or the first of several. The list beside the map holds the same links, so assistive technology skips the map. Context: dict with institutions and optional area, the id of the area each link opens at. */ -}}
+{{- /*
+The institutions on a dotted map: their countries tinted, and one dot per city, larger when the city has more. A dot opens its institution, or the list of its country when the city has several. The list beside the map holds the same links, so assistive technology skips the map.
+Context: dict with
+  institutions  the entries of data/abroad.yaml to show
+  area          optional id of the area each institution opens at
+  list          the page that lists them by country, /posgrado/ by default
+*/ -}}
+{{- $land := (resources.Get "maps/land-dots.svg" | fingerprint).RelPermalink -}}
+{{- $list := .list | default "/posgrado/" -}}
 {{- $hash := "" -}}
 {{- with .area }}{{ $hash = printf "#%s" . }}{{ end -}}
 {{- $cities := dict -}}
-{{- range .institutions }}{{ $cities = merge $cities (dict .city (index $cities .city | default slice | append .)) }}{{ end -}}
+{{- $countries := dict -}}
+{{- range .institutions -}}
+	{{- $cities = merge $cities (dict .city (index $cities .city | default slice | append .)) -}}
+	{{- $areas := index $countries .country | default slice -}}
+	{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end -}}
+	{{- $countries = merge $countries (dict .country ($areas | uniq)) -}}
+{{- end -}}
 <div class="place-map" aria-hidden="true">
-	<svg viewBox="0 0 150 102"><use href="{{ (resources.Get "maps/land-dots.svg" | fingerprint).RelPermalink }}#land" /></svg>
+	<svg viewBox="0 0 150 102">
+		<use href="{{ $land }}#land" />
+		{{- range $code, $areas := $countries }}
+			<use class="place-country" href="{{ $land }}#{{ $code }}" data-pair="{{ $code }}" data-areas="{{ delimit $areas " " }}" />
+		{{- end }}
+	</svg>
 	{{- range $city, $here := $cities }}
 		{{- $first := index $here 0 }}
 		{{- $spot := partial "posgrado/coordinates.html" $first }}
+		{{- $url := printf "%s%s" (site.GetPage (printf "/posgrado/%s" $first.id)).RelPermalink $hash }}
+		{{- if gt (len $here) 1 }}{{ $url = printf "%s#pais-%s" $list (lower $first.country) }}{{ end }}
 		{{- $areas := slice }}
 		{{- $names := slice }}
 		{{- range $here }}
 			{{- $names = $names | append .short }}
 			{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end }}
 		{{- end }}
-		<a class="place-dot" href="{{ (site.GetPage (printf "/posgrado/%s" $first.id)).RelPermalink }}{{ $hash }}" tabindex="-1" data-pair="{{ urlize $city }}" data-areas="{{ delimit ($areas | uniq) " " }}" style="left: {{ printf "%.2f" $spot.x }}%; top: {{ printf "%.2f" $spot.y }}%; --size: {{ printf "%.2f" (math.Sqrt (float (len $here))) }}"><span class="mark-tip {{ cond (lt $spot.x 33.0) "mark-tip-start" (cond (gt $spot.x 66.0) "mark-tip-end" "") }}">{{ $city }}{{ with delimit $names ", " }}{{ if ne . $city }}<small>{{ . }}</small>{{ end }}{{ end }}</span></a>
+		<a class="place-dot" href="{{ $url }}" tabindex="-1" data-pair="{{ urlize $city }}" data-areas="{{ delimit ($areas | uniq) " " }}" style="left: {{ printf "%.2f" $spot.x }}%; top: {{ printf "%.2f" $spot.y }}%; --size: {{ printf "%.2f" (math.Sqrt (float (len $here))) }}"><span class="mark-tip {{ cond (lt $spot.x 33.0) "mark-tip-start" (cond (gt $spot.x 66.0) "mark-tip-end" "") }}">{{ $city }}{{ with delimit $names ", " }}{{ if ne . $city }}<small>{{ . }}</small>{{ end }}{{ end }}</span></a>
 	{{- end }}
 </div>
 {{- /**/ -}}

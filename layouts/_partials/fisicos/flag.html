@@ -1,0 +1,5 @@
+{{- /* The round flag of a country, beside its name. Context: the country code, as in fisicos/country.html. */ -}}
+{{- $flag := resources.Get (printf "flags/%s.svg" (lower .)) -}}
+{{- if not $flag }}{{ errorf "fisicos/flag: no flag for the country %q" . }}{{ end -}}
+<img class="flag" src="{{ ($flag | fingerprint).RelPermalink }}" alt="" width="20" height="20" />
+{{- /**/ -}}

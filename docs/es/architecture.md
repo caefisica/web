@@ -143,7 +143,10 @@ vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace
   abierto; sin `open`, «Ver» lo despliega. Marca la página con
   `.Store.Set "pdf"`, y `site/scripts.html` carga entonces
   [`assets/js/pdf-viewer.ts`](../../assets/js/pdf-viewer.ts), que importa pdf.js
-  solo cuando un visor se abre y dibuja una página a la vez en un `<canvas>`. Si
+  solo cuando un visor se abre y dibuja una página a la vez en un `<canvas>`.
+  Encima va el texto de la página, que
+  [`pdf-selection.ts`](../../assets/js/pdf-selection.ts) (textglide) deja
+  seleccionar y copiar. La página conserva su tamaño desde el primer momento. Si
   el PDF no carga, el visor muestra el error y deja el enlace «Abrir en otra
   pestaña».
 - `module.toml` monta `pdfjs-dist` desde `node_modules` en `assets/js/vendor/`,

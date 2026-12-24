@@ -13,7 +13,7 @@
 	<header class="area-head">
 		<div>
 			<h1>{{ .Title }}</h1>
-			<p>{{ $institution.city }}, {{ partial "fisicos/country.html" $institution.country }} · <a href="{{ $institution.research }}">Página oficial</a>
+			<p>{{ partial "fisicos/flag.html" $institution.country }} {{ $institution.city }}, {{ partial "fisicos/country.html" $institution.country }} · <a href="{{ $institution.research }}">Página oficial</a>
 				{{- with $institution.place }}
 					{{- $place := index (where hugo.Data.physicists.places "id" .) 0 }}
 					{{- $n := (partialCached "fisicos/place-groups.html" $place $place.id).n }} · <a href="{{ (site.GetPage (printf "/organizaciones/%s" $place.id)).RelPermalink }}">{{ $n }} {{ cond (eq $n 1) "persona" "personas" }} del Perú</a>
