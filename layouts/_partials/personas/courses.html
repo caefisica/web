@@ -6,7 +6,7 @@
 		{{- range . }}
 			{{- $course := .course }}
 			<li class="doc-head">
-				{{ partial "ui/icon.html" (dict "name" "file" "size" 24 "class" "doc-icon") }}
+				{{ partial "ui/icon.html" (dict "name" "file-text" "size" 24 "class" "doc-icon") }}
 				<span class="doc-name">
 					<a class="doc-title" href="{{ $course.RelPermalink }}">{{ $course.Title }}</a>
 					<span class="doc-meta">{{ delimit (slice $course.Params.id $course.Parent.Title) " · " }}</span>

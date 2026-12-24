@@ -42,6 +42,42 @@ interface Cluster {
   n: number;
 }
 
+// What is drawn for the cluster its first place leads. It leaves the marker it
+// splits from, and slides into the one it joins, instead of jumping.
+interface Marker {
+  // Where it is drawn, and how far that is from where it belongs.
+  x: number;
+  y: number;
+  dx: number;
+  dy: number;
+  r: number;
+  alpha: number;
+  label: number;
+  // The label side last used, tried first so that it does not flip about.
+  side: number;
+}
+
+interface View {
+  lon: number;
+  lat: number;
+  zoom: number;
+}
+
+interface Flight {
+  from: View;
+  to: View;
+  start: number;
+  ms: number;
+}
+
+// A zoom under way: the ground that has to stay under a point of the screen.
+interface Zooming {
+  zoom: number;
+  x: number;
+  y: number;
+  ground: [number, number];
+}
+
 const RAD = Math.PI / 180;
 // Dot rows at level 0 sit 180/190 ≈ 0.95° apart, and each zoom doubling
 // halves the spacing. Level 7 is about 0.0074°, under the 0.01° detail mask.
@@ -53,6 +89,9 @@ const CLUSTER_PX = 26;
 // An arc rises to this share of the radius for every radian it spans.
 const LIFT = 0.12;
 const DRAW_MS = 900;
+// The time in which a chased value covers 63% of what is left of its way.
+const ZOOM_MS = 90;
+const MARKER_MS = 70;
 // Peru runs about 18.5° north to south; the span leaves a margin.
 const PERU = { lon: -75, lat: -9.3, span: 21 };
 
@@ -136,6 +175,11 @@ function wrap(lon: number): number {
   return ((((lon + 180) % 360) + 360) % 360) - 180;
 }
 
+// The share of the way left to cover in dt that a value chasing its target does.
+function chase(dt: number, tau: number): number {
+  return 1 - Math.exp(-dt / tau);
+}
+
 function clamp(v: number, lo: number, hi: number): number {
   return Math.min(hi, Math.max(lo, v));
 }
@@ -172,8 +216,14 @@ class Globe {
   private lat = PERU.lat;
   private zoom = 1;
   private frame = 0;
-  private flight = 0;
+  private painted = 0;
+  private flight?: Flight;
+  private zooming?: Zooming;
   private clusters: Cluster[] = [];
+  // By the id of the place that leads each.
+  private readonly markers = new Map<string, Marker>();
+  // The place that led each place's cluster in the last frame.
+  private readonly leads = new Map<string, string>();
   private hover?: Cluster;
   private selected = new Set<string>();
   private readonly byId: Map<string, Place>;
@@ -223,7 +273,7 @@ class Globe {
     canvas.addEventListener("keydown", (e) => this.key(e));
     canvas.addEventListener("dblclick", (e) => {
       const [x, y] = this.local(e);
-      this.zoomAt(x, y, this.zoom * 2, true);
+      this.zoomTo(x, y, this.goal * 2);
     });
     void document.fonts.ready.then(() => this.draw());
   }
@@ -242,7 +292,7 @@ class Globe {
   }
 
   zoomBy(factor: number): void {
-    this.zoomAt(this.width / 2, this.height / 2, this.zoom * factor, true);
+    this.zoomTo(this.width / 2, this.height / 2, this.goal * factor);
   }
 
   // Mark places and draw the path of everyone who studied or works at one.
@@ -351,13 +401,19 @@ class Globe {
   }
 
   private draw(): void {
-    if (!this.frame) this.frame = requestAnimationFrame(() => this.paint());
+    if (!this.frame)
+      this.frame = requestAnimationFrame((now) => this.paint(now));
   }
 
-  private paint(): void {
+  private paint(now = performance.now()): void {
+    cancelAnimationFrame(this.frame);
     this.frame = 0;
     const { ctx, width, height, dpr, colors } = this;
     if (!width || !height) return;
+    // A first frame after a rest moves by one frame, not by the whole rest.
+    const dt = clamp(now - this.painted, 0, 32);
+    this.painted = now;
+    if (this.advance(now, dt)) this.draw();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
     const R = this.radius;
@@ -373,6 +429,7 @@ class Globe {
     this.paintDots();
     this.paintRoutes();
     this.clusters = this.cluster();
+    if (this.moveMarkers(dt)) this.draw();
     this.paintMarkers();
   }
 
@@ -477,7 +534,8 @@ class Globe {
 
   // The dots of level L sit on rows i·s and, in each row, columns k·360/n.
   // Level L+1 keeps every one of them and adds the odd rows and columns, so
-  // a dot never moves as the zoom grows; the added ones fade in.
+  // a dot never moves as the zoom grows; the added ones fade in. A dot keeps one
+  // size through every level, or all of them would shrink at once at each step.
   private paintDots(): void {
     const { ctx, width, height, colors } = this;
     const R = this.radius;
@@ -502,14 +560,16 @@ class Globe {
             RAD +
             step,
         );
-    const spacing = R * step * RAD;
-    const size = clamp(spacing * 0.32, 0.9, 2.6);
+    const spacing = ((R / Math.max(this.zoom, 1)) * Math.PI) / ROWS;
+    const size = clamp(spacing * 0.36, 0.9, 2.6);
     // Peru's dots draw brighter than its neighbours'. Each tone has a path for
     // the dots kept from the level below and one for those fading in.
     const old = new Path2D();
     const fresh = new Path2D();
     const peruOld = new Path2D();
     const peruFresh = new Path2D();
+    const sinView = Math.sin(this.lat * RAD);
+    const cosView = Math.cos(this.lat * RAD);
     const i0 = Math.ceil((latLo + 90) / step);
     const i1 = Math.floor((latHi + 90) / step);
     for (let i = i0; i <= i1; i++) {
@@ -517,12 +577,20 @@ class Globe {
       const n =
         (1 << level) * Math.max(1, Math.round(2 * ROWS * Math.cos(lat * RAD)));
       const colStep = 360 / n;
+      // What project() works out, with the terms the whole row shares taken out.
+      const cosLat = Math.cos(lat * RAD);
+      const up = Math.sin(lat * RAD);
+      const across = R * cosLat;
       const k0 = Math.floor((this.lon - lonReach + 180) / colStep);
       const k1 = Math.ceil((this.lon + lonReach + 180) / colStep);
       for (let k = k0; k <= k1 && k - k0 < n; k++) {
         const kk = ((k % n) + n) % n;
         const lon = -180 + kk * colStep;
-        const [x, y, cosc] = this.project(lat, lon);
+        const dl = (lon - this.lon) * RAD;
+        const facing = cosLat * Math.cos(dl);
+        const cosc = sinView * up + cosView * facing;
+        const x = width / 2 + across * Math.sin(dl);
+        const y = height / 2 - R * (cosView * up - sinView * facing);
         if (cosc <= 0 || x < -4 || y < -4 || x > width + 4 || y > height + 4)
           continue;
         if (!inside(this.masks.land, lat, lon)) continue;
@@ -568,37 +636,103 @@ class Globe {
     return out;
   }
 
+  // Moves each marker towards its cluster, and a marker whose cluster is gone
+  // into the one that took its places. Returns whether any still moves.
+  private moveMarkers(dt: number): boolean {
+    const step = this.reduced.matches ? 1 : chase(dt, MARKER_MS);
+    const home = new Map<string, Cluster>();
+    for (const c of this.clusters) for (const p of c.places) home.set(p.id, c);
+
+    for (const c of this.clusters) {
+      const id = c.places[0].id;
+      if (this.markers.has(id)) continue;
+      const parent = this.markers.get(this.leads.get(id) ?? "");
+      this.markers.set(id, {
+        x: parent?.x ?? c.x,
+        y: parent?.y ?? c.y,
+        dx: parent ? parent.x - c.x : 0,
+        dy: parent ? parent.y - c.y : 0,
+        r: parent ? 3 : c.r,
+        alpha: parent ? 0 : 1,
+        label: 0,
+        side: 0,
+      });
+    }
+
+    let moving = false;
+    for (const [id, m] of this.markers) {
+      const c = home.get(id);
+      // Its place went behind the globe.
+      if (!c) {
+        this.markers.delete(id);
+        continue;
+      }
+      const leads = c.places[0].id === id;
+      if (this.leads.get(id) !== c.places[0].id) {
+        m.dx = m.x - c.x;
+        m.dy = m.y - c.y;
+      }
+      m.dx -= m.dx * step;
+      m.dy -= m.dy * step;
+      m.x = c.x + m.dx;
+      m.y = c.y + m.dy;
+      m.r += ((leads ? c.r : 3) - m.r) * step;
+      m.alpha += ((leads ? 1 : 0) - m.alpha) * step;
+      const rest = Math.hypot(m.dx, m.dy) + Math.abs(m.r - (leads ? c.r : 3));
+      if (!leads && m.alpha < 0.02) this.markers.delete(id);
+      else if (rest > 0.1 || (leads && m.alpha < 0.99)) moving = true;
+    }
+
+    this.leads.clear();
+    for (const [id, c] of home) this.leads.set(id, c.places[0].id);
+    return moving;
+  }
+
   private paintMarkers(): void {
     const { ctx, colors } = this;
     const taken: [number, number, number, number][] = [];
+    const leading = new Map(this.clusters.map((c) => [c.places[0].id, c]));
     ctx.textBaseline = "middle";
-    for (const c of this.clusters) {
+    // Those on their way into another go under it.
+    const order = [...this.markers].sort(
+      ([a], [b]) => Number(leading.has(a)) - Number(leading.has(b)),
+    );
+    for (const [id, m] of order) {
+      const c = leading.get(id);
       const on =
-        c === this.hover || c.places.some((p) => this.selected.has(p.id));
+        c !== undefined &&
+        (c.places[0].id === this.hover?.places[0].id ||
+          c.places.some((p) => this.selected.has(p.id)));
       ctx.beginPath();
-      ctx.arc(c.x, c.y, c.r + (on ? 2 : 0), 0, 2 * Math.PI);
+      ctx.arc(m.x, m.y, m.r + (on ? 2 : 0), 0, 2 * Math.PI);
       ctx.fillStyle = colors.accent;
-      ctx.globalAlpha = on ? 1 : 0.88;
+      ctx.globalAlpha = (on ? 1 : 0.88) * m.alpha;
       ctx.fill();
-      ctx.globalAlpha = 1;
+      ctx.globalAlpha = m.alpha;
       ctx.lineWidth = 2;
       ctx.strokeStyle = colors.bg;
       ctx.stroke();
+      if (!c) continue;
       if (c.places.length > 1) {
         ctx.font = "600 11px Jost, sans-serif";
         ctx.textAlign = "center";
         ctx.fillStyle = "#fff";
-        ctx.fillText(String(c.places.length), c.x, c.y + 0.5);
+        ctx.fillText(String(c.places.length), m.x, m.y + 0.5);
       }
       taken.push([c.x - c.r, c.y - c.r, c.x + c.r, c.y + c.r]);
     }
+    ctx.globalAlpha = 1;
     // Single places get a label, biggest first, on the first side (right,
     // left, above, below) where it overlaps neither a marker nor a label.
     ctx.font = "500 12px Jost, sans-serif";
     ctx.textAlign = "left";
     ctx.lineJoin = "round";
     for (const c of this.clusters) {
-      if (c.places.length > 1) continue;
+      const m = this.markers.get(c.places[0].id)!;
+      if (c.places.length > 1) {
+        m.label = 0;
+        continue;
+      }
       const text = c.places[0].short;
       const w = ctx.measureText(text).width;
       const gap = c.r + 5;
@@ -608,7 +742,10 @@ class Globe {
         [c.x - w / 2, c.y - gap - 4],
         [c.x - w / 2, c.y + gap + 4],
       ];
-      for (const [x, y] of spots) {
+      const sides = [m.side, 0, 1, 2, 3];
+      let placed = false;
+      for (const side of sides) {
+        const [x, y] = spots[side];
         const box: [number, number, number, number] = [
           x - 2,
           y - 8,
@@ -625,14 +762,24 @@ class Globe {
         )
           continue;
         taken.push(box);
+        placed = true;
+        m.side = side;
+        m.label = this.reduced.matches ? 1 : Math.min(1, m.label + 0.12);
+        if (m.label < 1) this.draw();
+        ctx.globalAlpha = m.label;
         ctx.lineWidth = 3;
         ctx.strokeStyle = colors.bg;
-        ctx.strokeText(text, x, y);
-        ctx.fillStyle = c === this.hover ? colors.accent : colors.fg;
-        ctx.fillText(text, x, y);
+        ctx.strokeText(text, x + m.dx, y + m.dy);
+        ctx.fillStyle =
+          c.places[0].id === this.hover?.places[0].id
+            ? colors.accent
+            : colors.fg;
+        ctx.fillText(text, x + m.dx, y + m.dy);
         break;
       }
+      if (!placed) m.label = 0;
     }
+    ctx.globalAlpha = 1;
   }
 
   private hit(x: number, y: number): Cluster | undefined {
@@ -666,7 +813,8 @@ class Globe {
     this.pointers.set(e.pointerId, { x, y });
     if (this.pointers.size === 1) this.moved = 0;
     if (this.pointers.size === 2) this.pinch = this.spread();
-    cancelAnimationFrame(this.flight);
+    this.flight = undefined;
+    this.zooming = undefined;
   }
 
   private spread(): number {
@@ -691,7 +839,6 @@ class Globe {
           (a.x + b.x) / 2,
           (a.y + b.y) / 2,
           (this.zoom * d) / this.pinch,
-          false,
         );
       this.pinch = d;
       this.moved = Infinity;
@@ -772,23 +919,48 @@ class Globe {
     e.preventDefault();
     const [x, y] = this.local(e);
     const lines = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1;
-    this.zoomAt(x, y, this.zoom * Math.exp((-e.deltaY * lines) / 400), false);
+    this.zoomTo(x, y, this.goal * Math.exp((-e.deltaY * lines) / 400));
+  }
+
+  // Where a zoom under way ends, so that quick notches or presses add up.
+  private get goal(): number {
+    return this.zooming?.zoom ?? this.zoom;
+  }
+
+  // Zoom towards a value over some frames, the ground under (x, y) staying put.
+  private zoomTo(x: number, y: number, zoom: number): void {
+    const ground = this.invert(x, y) ?? [this.lat, this.lon];
+    const onGlobe = this.invert(x, y) !== undefined;
+    this.flight = undefined;
+    this.zooming = {
+      zoom: clamp(zoom, MIN_ZOOM, MAX_ZOOM),
+      x: onGlobe ? x : this.width / 2,
+      y: onGlobe ? y : this.height / 2,
+      ground,
+    };
+    this.draw();
+  }
+
+  // Moves the view one frame along. Returns whether there is more to go.
+  private advance(now: number, dt: number): boolean {
+    if (this.flight) return this.fly(this.flight, now);
+    if (!this.zooming) return false;
+    const { zoom, x, y, ground } = this.zooming;
+    const left = Math.log(zoom / this.zoom);
+    const done = this.reduced.matches || Math.abs(left) < 0.002;
+    const next = done ? zoom : this.zoom * Math.exp(left * chase(dt, ZOOM_MS));
+    this.settleAt(ground, x, y, next);
+    if (done) this.zooming = undefined;
+    return !done;
   }
 
   // Zoom so the ground under (x, y) stays under it. Two passes correct the
   // curvature the first leaves.
-  private zoomAt(x: number, y: number, zoom: number, animate: boolean): void {
+  private zoomAt(x: number, y: number, zoom: number): void {
     zoom = clamp(zoom, MIN_ZOOM, MAX_ZOOM);
-    const target = this.invert(x, y);
-    if (animate || !target) {
-      if (!target) return this.flyTo(this.lon, this.lat, zoom);
-      const keep = { lon: this.lon, lat: this.lat, zoom: this.zoom };
-      this.settleAt(target, x, y, zoom);
-      const end = { lon: this.lon, lat: this.lat };
-      Object.assign(this, keep);
-      return this.flyTo(end.lon, end.lat, zoom);
-    }
-    this.settleAt(target, x, y, zoom);
+    const ground = this.invert(x, y);
+    if (ground) this.settleAt(ground, x, y, zoom);
+    else this.zoom = zoom;
     this.draw();
   }
 
@@ -808,24 +980,33 @@ class Globe {
   }
 
   private flyTo(lon: number, lat: number, zoom: number): void {
-    cancelAnimationFrame(this.flight);
-    const from = { lon: this.lon, lat: this.lat, z: Math.log(this.zoom) };
-    const dl = wrap(lon - from.lon);
-    const dz = Math.log(zoom) - from.z;
-    const ms = this.reduced.matches
-      ? 0
-      : clamp(450 + 90 * Math.abs(dz), 450, 1100);
-    const start = performance.now();
-    const step = (now: number) => {
-      const t = ms ? Math.min(1, (now - start) / ms) : 1;
-      const e = 1 - (1 - t) ** 3;
-      this.lon = wrap(from.lon + dl * e);
-      this.lat = from.lat + (lat - from.lat) * e;
-      this.zoom = Math.exp(from.z + dz * e);
-      this.paint();
-      if (t < 1) this.flight = requestAnimationFrame(step);
+    const from = { lon: this.lon, lat: this.lat, zoom: this.zoom };
+    const change = Math.abs(Math.log(zoom / from.zoom));
+    this.zooming = undefined;
+    this.flight = {
+      from,
+      to: { lon, lat, zoom },
+      start: performance.now(),
+      ms: this.reduced.matches ? 0 : clamp(600 + 110 * change, 600, 1200),
     };
-    this.flight = requestAnimationFrame(step);
+    this.draw();
+  }
+
+  private fly({ from, to, start, ms }: Flight, now: number): boolean {
+    const t = ms ? clamp((now - start) / ms, 0, 1) : 1;
+    const eased = t < 0.5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
+    const ratio = to.zoom / from.zoom;
+    // Close up, a degree covers more of the screen. The turn follows the zoom so
+    // that the ground crosses the screen at an even pace.
+    const turned =
+      Math.abs(ratio - 1) < 0.01
+        ? eased
+        : (1 - ratio ** -eased) / (1 - 1 / ratio);
+    this.lon = wrap(from.lon + wrap(to.lon - from.lon) * turned);
+    this.lat = from.lat + (to.lat - from.lat) * turned;
+    this.zoom = from.zoom * ratio ** eased;
+    if (t === 1) this.flight = undefined;
+    return t < 1;
   }
 
   private key(e: KeyboardEvent): void {

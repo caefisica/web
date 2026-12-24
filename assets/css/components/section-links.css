@@ -40,10 +40,14 @@
 
     /* The site the library lives on is not this one. */
     & a[href^="http"]::after {
+      display: inline-block;
+      width: 0.875em;
+      height: 0.875em;
       margin-left: 0.25rem;
-      color: var(--muted);
-      font-size: 0.8125rem;
-      content: "↗" / "";
+      background: var(--muted);
+      content: "";
+      mask: var(--icon-arrow-up-right) center / contain no-repeat;
+      vertical-align: -0.1em;
     }
 
     & p {

@@ -2,6 +2,6 @@
 {{- $body := or (.Get "text" | safeHTML) (.Page.RenderString .Inner) -}}
 {{- if not $body }}{{ errorf "%s: infobox-alert needs a text param or inner content" .Position }}{{ end -}}
 <aside class="callout">
-	<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "info" }}</span>
+	<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "info-circle" }}</span>
 	<div>{{ $body }}</div>
 </aside>

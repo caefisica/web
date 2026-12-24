@@ -1,9 +1,9 @@
-{{- /* Inline SVG from assets/icons. Context: a name, or a dict with name, size and class. Icons are decorative; the control around them carries the accessible name. */ -}}
+{{- /* An inline Tabler icon, from the ones config/_default/module.toml mounts. Context: its name, or a dict with name, size and class. Icons are decorative; the control around them carries the accessible name. */ -}}
 {{- $o := cond (reflect.IsMap .) . (dict "name" .) -}}
 {{- with resources.Get (printf "icons/%s.svg" $o.name) -}}
 	{{- $attrs := printf `<svg width="%d" height="%d" aria-hidden="true" focusable="false"` ($o.size | default 20) ($o.size | default 20) -}}
 	{{- with $o.class }}{{ $attrs = printf `%s class="%s"` $attrs . }}{{ end -}}
-	{{- .Content | strings.TrimSpace | replaceRE `^<svg` $attrs | safeHTML -}}
+	{{- .Content | replaceRE `\s(xmlns|width|height|class)="[^"]*"` "" | replaceRE `<path stroke="none" d="M0 0h24v24H0z" fill="none" ?/>` "" | strings.TrimSpace | replaceRE `^<svg` $attrs | safeHTML -}}
 {{- else -}}
-	{{- errorf "icon %q not found in assets/icons" $o.name -}}
+	{{- errorf "icon %q is not mounted in config/_default/module.toml" $o.name -}}
 {{- end -}}

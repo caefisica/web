@@ -203,4 +203,11 @@
     font-size: var(--text-sm);
     font-weight: 500;
   }
+
+  /* Between one stage of a selection and the next. */
+  .opp-next {
+    display: inline;
+    color: var(--muted);
+    vertical-align: -0.125em;
+  }
 }

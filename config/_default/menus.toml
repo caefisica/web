@@ -217,21 +217,21 @@ name = "Facebook"
 url = "https://www.facebook.com/caefisica"
 weight = 10
 [social.params]
-icon = "facebook"
+icon = "brand-facebook"
 
 [[social]]
 name = "Instagram"
 url = "https://www.instagram.com/caefisica/"
 weight = 20
 [social.params]
-icon = "instagram"
+icon = "brand-instagram"
 
 [[social]]
 name = "YouTube"
 url = "https://www.youtube.com/@caefisica/playlists"
 weight = 30
 [social.params]
-icon = "youtube"
+icon = "brand-youtube"
 
 # The footer's last group: the project's own pages.
 [[footer]]

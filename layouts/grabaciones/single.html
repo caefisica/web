@@ -20,7 +20,7 @@ One talk of data/recordings.json, found by .Params.recording. A YouTube video, a
 			<a class="player-start" href="{{ $r.url }}"{{ if $embed }} data-video="{{ $id }}"{{ end }}>
 				<img src="https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg" alt="" width="480" height="360"/>
 				<span class="player-label">
-					{{ partial "ui/icon.html" (dict "name" (cond $embed "play" "external") "size" 20) }}
+					{{ partial "ui/icon.html" (dict "name" (cond $embed "filled/player-play" "arrow-up-right") "size" 20) }}
 					<span>{{ cond $embed "Ver" "Ver en YouTube" }}{{ with $r.minutes }} · {{ . }} min{{ end }}</span>
 				</span>
 			</a>
@@ -32,7 +32,7 @@ One talk of data/recordings.json, found by .Params.recording. A YouTube video, a
 			<a class="player-start" href="{{ partial "site/drive-url.html" $r.url }}" data-video="{{ $id }}">
 				{{- partial "ui/drive-thumb.html" $id }}
 				<span class="player-label">
-					{{ partial "ui/icon.html" (dict "name" "play" "size" 20) }}
+					{{ partial "ui/icon.html" (dict "name" "filled/player-play" "size" 20) }}
 					<span>Ver{{ with $r.minutes }} · {{ . }} min{{ end }}</span>
 				</span>
 			</a>
@@ -48,7 +48,7 @@ One talk of data/recordings.json, found by .Params.recording. A YouTube video, a
 	<div class="story-body">
 		{{- if eq $r.host "Invitación" }}
 			<aside class="callout">
-				<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "info" }}</span>
+				<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "info-circle" }}</span>
 				<p>Esta {{ $series.one }} no tiene video. {{ with $invitation }}<a href="{{ . }}">Ver la invitación</a>.{{ end }}{{ with $r.elsewhere }} Hay videos de {{ cond (eq (len $r.speakers) 1) "su ponente" "sus ponentes" }} <a href="#en-otros-eventos">en otros eventos</a>.{{ end }}</p>
 			</aside>
 		{{- end }}

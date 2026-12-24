@@ -22,7 +22,7 @@ The original of a chapter: handwritten notes, in English, transcribed in the fil
 {{- if not $blocks }}{{ errorf "%s: transcripts/%s has no chunks" $page.File.Path $source }}{{ end -}}
 {{- if $pending }}
 	<aside class="callout">
-		<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "edit" }}</span>
+		<span class="callout-icon" aria-hidden="true">{{ partial "ui/icon.html" "pencil" }}</span>
 		<div>
 			<p class="callout-title">Borrador de transcripción</p>
 			<p>La transcripción de estos apuntes manuscritos es automática y puede tener errores. Los fragmentos sin revisar están marcados. <a href="https://review.rising.sh/">Ayúdanos a revisarlos</a>; no necesitas saber de git.</p>

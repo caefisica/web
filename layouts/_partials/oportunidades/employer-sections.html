@@ -80,7 +80,7 @@
 			{{- with .stages }}
 				{{- $parts := slice }}
 				{{- range . }}{{ $parts = $parts | append (printf "%s%s" .name (cond (ne .weight nil) (printf " (%v %%)" .weight) "")) }}{{ end }}
-				<p><span class="opp-label">Etapas</span> {{ delimit $parts " → " }}{{ with $days }} <span class="text-muted">· cronograma de {{ . }} días</span>{{ end }}</p>
+				<p><span class="opp-label">Etapas</span> {{ range $i, $part := $parts }}{{ if $i }} {{ partial "ui/icon.html" (dict "name" "chevron-right" "size" 14 "class" "opp-next") }} {{ end }}{{ $part }}{{ end }}{{ with $days }} <span class="text-muted">· cronograma de {{ . }} días</span>{{ end }}</p>
 			{{- end }}
 			{{- if eq .state "retirado" }}
 				<p class="text-muted">Aviso retirado: ya no recibe postulaciones.{{ with .number }} · {{ . }}{{ end }}</p>
