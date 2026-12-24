@@ -15,6 +15,20 @@
     }
   }
 
+  /* A country with somewhere to study. */
+  .place-country {
+    stroke: color-mix(in oklab, var(--accent) 45%, var(--bg));
+    transition: stroke 150ms ease;
+
+    &.is-lit {
+      stroke: var(--accent);
+    }
+
+    &.is-off {
+      stroke: inherit;
+    }
+  }
+
   .place-dot {
     --dot: calc(0.4375rem + 0.1875rem * var(--size));
 

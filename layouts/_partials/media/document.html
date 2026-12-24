@@ -5,7 +5,7 @@ Context: dict with
   pdf    the PDF resource
   title  the document's name
   open   show the viewer without a click, for a page whose content is the document
-The first /MediaBox in the file gives the stage its shape before pdf.js draws, so a landscape page does not wait in a portrait box. A PDF that keeps its page tree in compressed object streams has no readable /MediaBox; its stage stays A4 until the viewer reads the page.
+The first /MediaBox in the file gives the page its shape before pdf.js draws, so a landscape page does not wait in a portrait box. A PDF that keeps its page tree in compressed object streams has no readable /MediaBox; it stays A4 until the viewer reads the page. The count, hidden until then, holds the room of a real one so that the pager does not wrap later.
 */ -}}
 {{- .page.Store.Set "pdf" true -}}
 {{- $url := .pdf.RelPermalink -}}
@@ -49,13 +49,16 @@ The first /MediaBox in the file gives the stage its shape before pdf.js draws, s
 		<div class="disclosure-body">
 			<div class="doc-stage">
 				<p class="doc-status" role="status">Cargando el documento…</p>
-				<canvas></canvas>
+				<div class="doc-page">
+					<canvas></canvas>
+					<div data-pdf-text-layer></div>
+				</div>
 			</div>
 			<div class="doc-pager">
 				<button class="icon-btn" type="button" data-pdf-prev aria-label="Página anterior" disabled>
 					{{ partial "ui/icon.html" "chevron-left" }}
 				</button>
-				<span class="doc-count" aria-live="polite" data-pdf-count></span>
+				<span class="doc-count" aria-live="polite" data-pdf-count>Página 1 de 10</span>
 				<button class="icon-btn" type="button" data-pdf-next aria-label="Página siguiente" disabled>
 					{{ partial "ui/icon.html" "chevron-right" }}
 				</button>

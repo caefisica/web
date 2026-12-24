@@ -6,22 +6,31 @@ const radios = [
   ...(finder?.querySelectorAll<HTMLInputElement>('input[name="area"]') ?? []),
 ];
 
+function researches(place: HTMLElement | SVGElement, area: string): boolean {
+  return !area || place.dataset.areas!.split(" ").includes(area);
+}
+
 function show(area: string): void {
-  for (const place of finder!.querySelectorAll<HTMLElement>("[data-areas]")) {
-    const has = !area || place.dataset.areas!.split(" ").includes(area);
-    if (place.matches(".place-dot")) place.classList.toggle("is-off", !has);
-    else place.hidden = !has;
-  }
+  for (const mark of finder!.querySelectorAll<HTMLElement | SVGElement>(
+    ".place-map [data-areas]",
+  ))
+    mark.classList.toggle("is-off", !researches(mark, area));
+
+  for (const row of finder!.querySelectorAll<HTMLElement>(
+    ".place-list [data-areas]",
+  ))
+    row.hidden = !researches(row, area);
 
   for (const country of finder!.querySelectorAll<HTMLElement>(
     ".place-list > section",
   ))
     country.hidden = !country.querySelector("li:not([hidden])");
 
+  // A dot of several institutions opens its country in the list and stays so.
   for (const link of finder!.querySelectorAll<HTMLAnchorElement>(
     "[data-areas] a, a[data-areas]",
   ))
-    link.hash = area;
+    if (link.pathname !== location.pathname) link.hash = area;
 }
 
 function saveInAddress(area: string): void {

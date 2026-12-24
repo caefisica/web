@@ -1,6 +1,7 @@
 # The map of the site. The main menu's top-level entries are the header's links; with their children they are the footer, the landing page and the page of each section (ui/section-links.html).
 # Internal entries use pageRef so a moved page fails the build instead of leaving a dead link.
 # params.description says what a page holds, wherever its name is listed.
+# params.quiet leaves the entry out of the landing page and out of the cards of its section, which names it at the end instead.
 # params.suggest puts the entry in the search suggestions.
 
 [[main]]
@@ -37,6 +38,7 @@ parent = "cursos"
 weight = 30
 [main.params]
 description = "Simulaciones, laboratorio y LaTeX"
+quiet = true
 
 [[main]]
 name = "Docentes"

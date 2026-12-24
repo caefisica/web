@@ -1,5 +1,6 @@
 // Writes assets/maps/land.bin, whose format is in docs/en/fisicos.md, and
 // assets/maps/land-dots.svg.
+import { YAML } from "bun";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 
 const LAND = "node_modules/world-atlas/land-10m.json";
@@ -13,10 +14,52 @@ const DETAIL_RES = 100;
 const PERU = { south: -18.6, west: -81.6, north: 0.4, east: -68.4 };
 const PAD = 1;
 
-// The institutions of data/abroad.yaml fit this frame, which
-// layouts/_partials/posgrado/coordinates.html repeats.
+// The flat map of /posgrado/ is 150 by 102 units: the Americas, and Europe
+// enlarged beside them, without the ocean and Africa between. A frame puts the
+// point at `west` and `north` on (x, y) and gives a degree its size in units;
+// away from the equator a degree of latitude is longer than one of longitude.
+// layouts/_partials/posgrado/coordinates.html repeats these numbers.
 const DOTS_OUT = "assets/maps/land-dots.svg";
-const DOTS = { south: -45, west: -128, north: 57, east: 22 };
+const FRAMES: Frame[] = [
+  {
+    west: -128,
+    north: 57,
+    x: 0,
+    y: 0,
+    width: 94.5,
+    height: 102,
+    lon: 1,
+    lat: 1,
+  },
+  {
+    west: -10.5,
+    north: 59.4,
+    x: 97.5,
+    y: 15,
+    width: 52.5,
+    height: 60,
+    lon: 1.75,
+    lat: 2.625,
+  },
+];
+const DOT_STEP = 1.5;
+const ABROAD = "data/abroad.yaml";
+
+// The world atlas names a country by its ISO 3166 number.
+const COUNTRY_NUMBERS: Record<string, string> = {
+  AR: "032",
+  BR: "076",
+  CA: "124",
+  CL: "152",
+  CO: "170",
+  DE: "276",
+  ES: "724",
+  IT: "380",
+  MX: "484",
+  NL: "528",
+  PR: "630",
+  US: "840",
+};
 
 interface Geometry {
   type: string;
@@ -35,6 +78,17 @@ interface Box {
   west: number;
   north: number;
   east: number;
+}
+
+interface Frame {
+  west: number;
+  north: number;
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  lon: number;
+  lat: number;
 }
 
 type Edge = [number, number, number, number];
@@ -254,12 +308,26 @@ await mkdir("assets/maps", { recursive: true });
 await writeFile(OUT, out);
 console.log(`${OUT}: ${masks.length} masks, ${out.length} bytes`);
 
-// The flat map of /posgrado/: a round dot on every cell of land. One unit is
-// one degree, measured from the frame's north-west corner.
-function dottedMap(all: Edge[], box: Box, step: number): string {
-  const width = Math.round((box.east - box.west) / step);
-  const height = Math.round((box.north - box.south) / step);
-  const runs = rasterize(all, box, 1 / step);
+// A round dot on every cell of land in a frame, as path commands. The raster
+// counts upwards and the drawing downwards, so the frame is laid out at -y.
+function frameDots(all: Edge[], frame: Frame): string[] {
+  const toX = (lon: number) => frame.x + (lon - frame.west) * frame.lon;
+  const toUp = (lat: number) => (lat - frame.north) * frame.lat - frame.y;
+  const placed = all.map(([x1, y1, x2, y2]): Edge => [
+    toX(x1),
+    toUp(y1),
+    toX(x2),
+    toUp(y2),
+  ]);
+  const box = {
+    south: -frame.y - frame.height,
+    west: frame.x,
+    north: -frame.y,
+    east: frame.x + frame.width,
+  };
+  const width = Math.round(frame.width / DOT_STEP);
+  const height = Math.round(frame.height / DOT_STEP);
+  const runs = rasterize(placed, box, 1 / DOT_STEP);
   let next = 0;
   const readRun = () => {
     let run = 0;
@@ -272,17 +340,49 @@ function dottedMap(all: Edge[], box: Box, step: number): string {
 
   const dots: string[] = [];
   for (let row = 0; row < height; row++) {
-    const y = box.north - box.south - (row + 0.5) * step;
+    const y = -(box.south + (row + 0.5) * DOT_STEP);
     let isLand = false;
     for (let column = 0; column < width; isLand = !isLand) {
       const end = column + readRun();
       for (; column < end; column++)
-        if (isLand) dots.push(`M${(column + 0.5) * step} ${y}h0`);
+        if (isLand)
+          dots.push(`M${box.west + (column + 0.5) * DOT_STEP} ${y}h0`);
     }
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg"><path id="land" d="${dots.join("")}"/></svg>\n`;
+  return dots;
 }
 
-const dotted = dottedMap(landEdges, DOTS, 1.5);
+function landDots(all: Edge[]): string[] {
+  return FRAMES.flatMap((frame) => frameDots(all, frame));
+}
+
+function countryDots(code: string): string[] {
+  const number = COUNTRY_NUMBERS[code];
+  if (!number)
+    throw new Error(`${ABROAD}: add ${code} to COUNTRY_NUMBERS in landmask.ts`);
+  const shapes = countries.objects.countries.geometries.filter(
+    (g) => g.id === number,
+  );
+  return landDots(edges(countries, shapes));
+}
+
+// The flat map of /posgrado/: one path for each country with an institution,
+// which the page tints, and one for the rest of the land.
+function dottedMap(codes: string[]): string {
+  const byCountry = codes.map((code) => [code, countryDots(code)] as const);
+  const taken = new Set(byCountry.flatMap(([, dots]) => dots));
+  const rest = landDots(landEdges).filter((dot) => !taken.has(dot));
+  const paths = [...byCountry, ["land", rest] as const].map(
+    ([id, dots]) => `<path id="${id}" d="${dots.join("")}"/>`,
+  );
+  return `<svg xmlns="http://www.w3.org/2000/svg">${paths.join("")}</svg>\n`;
+}
+
+const { institutions } = YAML.parse(await readFile(ABROAD, "utf8")) as {
+  institutions: { country: string }[];
+};
+const dotted = dottedMap(
+  [...new Set(institutions.map(({ country }) => country))].sort(),
+);
 await writeFile(DOTS_OUT, dotted);
 console.log(`${DOTS_OUT}: ${dotted.length} bytes`);

@@ -142,8 +142,11 @@ which does `Get` on the YAML inside the bundle and unmarshals it with
   and `site/scripts.html` then loads
   [`assets/js/pdf-viewer.ts`](../../assets/js/pdf-viewer.ts), which imports
   pdf.js only when a viewer opens and draws one page at a time on a `<canvas>`.
-  If the PDF does not load, the viewer shows the error and leaves the "Abrir en
-  otra pestaña" link.
+  Over it goes the text of the page, which
+  [`pdf-selection.ts`](../../assets/js/pdf-selection.ts) (textglide) lets the
+  reader select and copy. The page keeps its size from the first paint. If the
+  PDF does not load, the viewer shows the error and leaves the "Abrir en otra
+  pestaña" link.
 - `module.toml` mounts `pdfjs-dist` from `node_modules` in `assets/js/vendor/`,
   and the Jost fonts (`.woff2` only) in `static/fonts/jost/`.
   `assets/js/vendor/` is not edited. The Jost `@font-face` rules are in

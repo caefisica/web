@@ -5,6 +5,7 @@
 @import "./components/prose.css";
 @import "./components/code.css";
 @import "./components/copy.css";
+@import "textglide/styles.css" layer(components);
 @import "./components/document.css";
 @import "./components/frame.css";
 @import "./components/menu.css";
@@ -16,6 +17,7 @@
 @import "./components/place-map.css";
 @import "./components/place-finder.css";
 @import "./components/mark-tip.css";
+@import "./components/flag.css";
 @import "./components/institution.css";
 @import "./components/job-chart.css";
 @import "./components/bars.css";

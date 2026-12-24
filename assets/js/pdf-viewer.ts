@@ -1,5 +1,7 @@
 import params from "@params";
-import type { PDFDocumentProxy, RenderTask } from "pdfjs-dist";
+import type { PDFDocumentProxy, PDFPageProxy, RenderTask } from "pdfjs-dist";
+import type { TextItem } from "pdfjs-dist/types/src/display/api";
+import type { PdfSelectionController } from "textglide";
 
 type PdfLib = typeof import("pdfjs-dist");
 
@@ -16,12 +18,15 @@ function loadLibrary(): Promise<PdfLib> {
 
 class Viewer {
   private readonly stage: HTMLElement;
-  private readonly canvas: HTMLCanvasElement;
+  private readonly page: HTMLElement;
+  private readonly text: HTMLElement;
   private readonly status: HTMLElement;
   private readonly count: HTMLElement;
   private readonly prev: HTMLButtonElement;
   private readonly next: HTMLButtonElement;
   private loading?: Promise<void>;
+  private lib?: PdfLib;
+  private selection?: PdfSelectionController;
   private document?: PDFDocumentProxy;
   private task?: RenderTask;
   private drawing: Promise<void> = Promise.resolve();
@@ -31,7 +36,8 @@ class Viewer {
 
   constructor(private readonly root: HTMLElement) {
     this.stage = root.querySelector(".doc-stage")!;
-    this.canvas = this.stage.querySelector("canvas")!;
+    this.page = root.querySelector(".doc-page")!;
+    this.text = root.querySelector("[data-pdf-text-layer]")!;
     this.status = root.querySelector(".doc-status")!;
     this.count = root.querySelector("[data-pdf-count]")!;
     this.prev = root.querySelector("[data-pdf-prev]")!;
@@ -53,16 +59,10 @@ class Viewer {
   private async open(): Promise<void> {
     this.root.dataset.state = "loading";
     try {
-      const lib = await loadLibrary();
-      this.document = await lib.getDocument({ url: this.root.dataset.pdf! })
-        .promise;
-      // The template reads the page size from the file's first /MediaBox, which can be absent or
-      // ignore /Rotate; the real first page settles the stage before it draws.
-      const first = (await this.document.getPage(1)).getViewport({ scale: 1 });
-      this.root.style.setProperty(
-        "--page-ratio",
-        `${first.width} / ${first.height}`,
-      );
+      this.lib = await loadLibrary();
+      this.document = await this.lib.getDocument({
+        url: this.root.dataset.pdf!,
+      }).promise;
       await this.render();
       this.root.dataset.state = "ready";
     } catch {
@@ -79,8 +79,7 @@ class Viewer {
     void this.render();
   }
 
-  // pdf.js refuses a second render into a busy canvas, so draws run one at a time and a newer
-  // request cancels the running one and skips the ones queued before it.
+  // Draws run one at a time, so pages reach the screen in order; a newer request cancels the running one and skips the ones queued before it.
   private render(): Promise<void> {
     const generation = ++this.generation;
     this.task?.cancel();
@@ -91,7 +90,8 @@ class Viewer {
     return drawn;
   }
 
-  // The canvas holds the page at the stage's width times the pixel ratio, so text stays sharp.
+  // The page draws on a canvas of its own and replaces the old one when it is done, so turning a
+  // page never shows a blank. The canvas holds the page at the stage's width times the pixel ratio, so text stays sharp.
   private async draw(): Promise<void> {
     const document = this.document!;
     const page = await document.getPage(this.pageNumber);
@@ -100,9 +100,10 @@ class Viewer {
       (this.width / page.getViewport({ scale: 1 }).width) * devicePixelRatio;
     const viewport = page.getViewport({ scale });
 
-    this.canvas.width = Math.floor(viewport.width);
-    this.canvas.height = Math.floor(viewport.height);
-    this.task = page.render({ canvas: this.canvas, viewport });
+    const canvas = window.document.createElement("canvas");
+    canvas.width = Math.floor(viewport.width);
+    canvas.height = Math.floor(viewport.height);
+    this.task = page.render({ canvas, viewport });
 
     const total = document.numPages;
     this.count.textContent = `Página ${this.pageNumber} de ${total}`;
@@ -112,8 +113,55 @@ class Viewer {
     try {
       await this.task.promise;
     } catch (error) {
-      if ((error as Error).name !== "RenderingCancelledException") throw error;
+      if ((error as Error).name === "RenderingCancelledException") return;
+      throw error;
     }
+
+    // The template reads the ratio from the first /MediaBox in the file, which can be absent,
+    // ignore /Rotate or differ from this page's.
+    this.page.style.setProperty(
+      "--page-ratio",
+      `${viewport.width} / ${viewport.height}`,
+    );
+    this.selection?.reset();
+    this.text.replaceChildren();
+    this.page.querySelector("canvas")!.replaceWith(canvas);
+
+    // Without its text the page still reads; only selecting is lost.
+    void this.addText(page, canvas).catch(() => undefined);
+  }
+
+  // Lays the invisible text of the page over its canvas, for selecting and copying.
+  private async addText(
+    page: PDFPageProxy,
+    canvas: HTMLCanvasElement,
+  ): Promise<void> {
+    const [{ createPdfSelection }, content] = await Promise.all([
+      import(params.selection) as Promise<typeof import("textglide")>,
+      page.getTextContent({ disableNormalization: true }),
+    ]);
+    if (!canvas.isConnected || content.items.length === 0) return;
+
+    const scale = this.width / page.getViewport({ scale: 1 }).width;
+    this.page.style.setProperty("--total-scale-factor", String(scale));
+    const layer = new this.lib!.TextLayer({
+      textContentSource: content,
+      container: this.text,
+      viewport: page.getViewport({ scale }),
+    });
+    await layer.render();
+    if (!canvas.isConnected) return;
+
+    this.selection ??= createPdfSelection({ scroller: this.stage });
+    this.selection.registerPage({
+      page: page.pageNumber,
+      pageElement: this.page,
+      textLayer: this.text,
+      canvas,
+      items: content.items as TextItem[],
+      styles: content.styles,
+      textDivs: layer.textDivs,
+    });
   }
 }
 

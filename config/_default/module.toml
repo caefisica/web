@@ -31,5 +31,9 @@ target = "static/fonts/jost"
 files = ["jost-latin*.woff2"]
 
 [[mounts]]
+source = "node_modules/circle-flags/flags"
+target = "assets/flags"
+
+[[mounts]]
 source = "node_modules/pdfjs-dist"
 target = "assets/js/vendor/pdfjs"
