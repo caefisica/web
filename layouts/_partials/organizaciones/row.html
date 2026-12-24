@@ -1,0 +1,12 @@
+{{- /* One institution in a list: its name linking its page, its country and how many people of the map were there. Context: dict with place, n, optional kind (its Spanish name) and optional menu, true where the list has a menu of kinds. */ -}}
+{{- $people := printf "%d %s" .n (cond (eq .n 1) "persona" "personas") -}}
+<li class="group"{{ if .menu }} data-tipo="{{ .place.kind }}"{{ end }}>
+	<div class="row-main">
+		<a class="card-link" href="{{ (site.GetPage (printf "/organizaciones/%s" .place.id)).RelPermalink }}">{{ .place.name }}</a>
+		<p>{{ with .kind }}{{ . }} · {{ end }}{{ partial "fisicos/country.html" .place.country }} · {{ $people }}</p>
+	</div>
+	{{- with .place.research }}
+		<span class="row-meta max-md:hidden">{{ lang.FormatNumber 0 .count }} {{ cond (eq .count 1) "publicación" "publicaciones" }} de física</span>
+	{{- end }}
+</li>
+{{- /**/ -}}

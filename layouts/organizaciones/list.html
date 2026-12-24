@@ -1,37 +1,37 @@
 {{ define "main" }}
 {{- $data := hugo.Data.physicists -}}
-{{- $kinds := partial "organizaciones/kinds.html" -}}
 {{- $from := time.AsTime $data.research_from -}}
+{{- $names := dict -}}
+{{- $options := slice -}}
+{{- range partial "organizaciones/kinds.html" -}}
+	{{- $names = merge $names (dict .id .one) -}}
+	{{- $options = $options | append (dict "id" .id "name" .many "n" (len (where $data.places "kind" .id))) -}}
+{{- end -}}
+{{- /* Peru first, then by people; a name breaks the tie. */ -}}
+{{- $rows := slice -}}
+{{- range $data.places -}}
+	{{- $who := partialCached "fisicos/place-groups.html" . .id -}}
+	{{- $rows = $rows | append (dict "place" . "n" $who.n "peru" (eq .country "PE")) -}}
+{{- end -}}
+{{- $rows = sort (sort (sort $rows "place.name") "n" "desc") "peru" "desc" -}}
+{{- .Store.Set "filter" true -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
-
-	{{- range $kinds }}
-		{{- $rows := slice }}
-		{{- range where $data.places "kind" .id }}
-			{{- $who := partialCached "fisicos/place-groups.html" . .id }}
-			{{- $rows = $rows | append (dict "place" . "n" $who.n "peru" (eq .country "PE")) }}
-		{{- end }}
-		{{- /* Peru first, then by people; a name breaks the tie. */}}
-		{{- $rows = sort (sort (sort $rows "place.name") "n" "desc") "peru" "desc" }}
-		<section class="section-group band" id="{{ .id }}">
-			<h2>{{ .many }} <span class="count">{{ len $rows }}</span></h2>
+	<div class="filtered" data-keep="30">
+		{{ partial "ui/list-tools.html" (dict
+			"placeholder" "Buscar por nombre o país"
+			"empty" "Ninguna organización coincide."
+			"menu" (dict "name" "tipo" "label" "Tipo de organización" "all" "Todos los tipos" "options" $options)
+		)
+		}}
+		<section class="section-group">
 			<ul class="rows">
 				{{- range $rows }}
-					{{- $p := .place }}
-					{{- $note := printf "%s · %d %s" (partial "fisicos/country.html" $p.country) .n (cond (eq .n 1) "persona" "personas") }}
-					<li class="group">
-						<div class="row-main">
-							<a class="card-link" href="{{ (site.GetPage (printf "/organizaciones/%s" $p.id)).RelPermalink }}">{{ $p.name }}</a>
-							<p>{{ $note }}</p>
-						</div>
-						{{- with $p.research }}
-							<span class="row-meta max-md:hidden">{{ lang.FormatNumber 0 .count }} {{ cond (eq .count 1) "publicación" "publicaciones" }} de física</span>
-						{{- end }}
-					</li>
+					{{ partial "organizaciones/row.html" (dict "place" .place "n" .n "kind" (index $names .place.kind) "menu" true) }}
 				{{- end }}
 			</ul>
 		</section>
-	{{- end }}
+	</div>
 
 	<p class="person-note text-muted">
 		Las personas son las del <a href="{{ (site.GetPage "/fisicos").RelPermalink }}">mapa de físicos</a>. Las publicaciones de física desde {{ $from.Year }} vienen de <a href="https://openalex.org/">OpenAlex</a>, al {{ time.AsTime $data.fetched | time.Format ":date_long" }}. Si falta una organización, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.

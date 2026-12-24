@@ -1,17 +1,15 @@
 // Shortens long lists to their first items and a button that shows the rest.
 // Without this script every item shows. A list inside an article keeps five
-// rows, a group on an index keeps fifteen, and a view whose data-more names
-// its groups keeps fifteen of them.
+// rows and a group on an index keeps fifteen. list-filter.ts cuts the lists it filters.
 const cuts = [
   { lists: ".story-body .rows", items: ":scope > li", keep: 5, min: 8 },
   {
-    lists: ".band .rows:not(.story-body .rows)",
+    lists: ".band .rows:not(.story-body .rows, .filtered .rows)",
     items: ":scope > li",
     keep: 15,
     min: 16,
   },
   { lists: ".playlists", items: ":scope > li", keep: 6, min: 8 },
-  { lists: "[data-more]", items: ":scope > .band", keep: 15, min: 16 },
 ];
 
 const reveals: ((target: Element) => void)[] = [];
@@ -24,9 +22,7 @@ function cut(list: HTMLElement, items: string, keep: number, min: number) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "rows-more";
-  button.textContent = ["Mostrar", rest.length, list.dataset.more, "más"]
-    .filter(Boolean)
-    .join(" ");
+  button.textContent = `Mostrar ${rest.length} más`;
   const reveal = () => {
     for (const item of rest) item.hidden = false;
     button.remove();
@@ -38,15 +34,14 @@ function cut(list: HTMLElement, items: string, keep: number, min: number) {
   reveals.push((target) => {
     if (rest.some((item) => item.contains(target))) reveal();
   });
-  (list.matches(".rows") ? list : all[all.length - 1]).after(button);
+  list.after(button);
 }
 
 for (const { lists, items, keep, min } of cuts)
   for (const list of document.querySelectorAll<HTMLElement>(lists))
     cut(list, items, keep, min);
 
-// A link to an item the cut hid, such as an organization's "Ver en el mapa",
-// shows that item, and one to a view, such as /oportunidades/#calendario,
+// A link to an item the cut hid shows that item, and one to a view, such as /oportunidades/#calendario,
 // opens it.
 const follow = () => {
   const id = decodeURIComponent(location.hash.slice(1));

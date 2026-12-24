@@ -1,0 +1,17 @@
+{{- /* Links to other sites under headings. Context: list of dict group and links, each link with title, url and optional note. */ -}}
+{{- range . }}
+	<section class="section-group band">
+		<h2>{{ .group }}</h2>
+		<ul class="rows">
+			{{- range .links }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ .url }}">{{ .title }}</a>
+						{{- with .note }}<p>{{ . }}</p>{{ end }}
+					</div>
+				</li>
+			{{- end }}
+		</ul>
+	</section>
+{{- end }}
+{{- /**/ -}}

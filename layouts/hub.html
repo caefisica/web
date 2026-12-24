@@ -1,8 +1,9 @@
-{{- /* The page of a main menu section: what it holds, then its own text. Front matter `menu_section` is the identifier of its menu entry. */ -}}
+{{- /* The page of a main menu section: what it holds, then its own text and, from `links`, groups of links to other sites. Front matter `menu_section` is the identifier of its menu entry. */ -}}
 {{ define "main" }}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 	{{ partial "ui/section-links.html" .Params.menu_section }}
 	{{- with .Content }}<div class="markdown mt-8">{{ . }}</div>{{ end }}
+	{{ partial "ui/link-groups.html" .Params.links }}
 </div>
 {{ end }}

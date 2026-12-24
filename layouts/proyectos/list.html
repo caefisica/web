@@ -1,64 +1,26 @@
+{{- /* Every grant by the year it starts, newest first, with a search box and the areas. */ -}}
 {{ define "main" }}
-{{- $all := hugo.Data.grants -}}
+{{- .Store.Set "filter" true }}
+{{- $grants := hugo.Data.grants -}}
+{{- $areas := partialCached "data/areas-of.html" "grants" "grants" -}}
 {{- $years := slice -}}
-{{- range $all }}{{ with .start }}{{ $years = $years | append (substr . 0 4) }}{{ end }}{{ end -}}
-{{- $years = sort ($years | uniq) "value" "desc" -}}
-{{- /* An organisation with fewer grants than this joins "Otras organizaciones", where each row names its organisation. */ -}}
-{{- $least := 3 -}}
-{{- $orgs := slice -}}
-{{- $rest := slice -}}
-{{- $names := slice -}}
-{{- range $all }}{{ $names = $names | append (.place | default .organisation) }}{{ end -}}
-{{- range $names | uniq -}}
-	{{- $key := . -}}
-	{{- $rows := slice -}}
-	{{- range $all }}{{ if eq (.place | default .organisation) $key }}{{ $rows = $rows | append . }}{{ end }}{{ end -}}
-	{{- if and $key (ge (len $rows) $least) -}}
-		{{- $name := $key -}}
-		{{- with (index $rows 0).place }}{{ with site.GetPage (printf "/organizaciones/%s" .) }}{{ $name = .Title }}{{ end }}{{ end -}}
-		{{- $orgs = $orgs | append (dict "name" $name "rows" $rows "n" (len $rows)) -}}
-	{{- else }}{{ $rest = $rest | append $rows }}
-	{{ end -}}
+{{- range $grants }}
+	{{- with .start }}{{ $years = $years | append (substr . 0 4) }}{{ end }}
 {{- end -}}
-{{- $orgs = sort (sort $orgs "name") "n" "desc" -}}
 <div class="py-page">
-	<div class="views">
-		{{ partial "ui/index-head.html" (dict "page" .
-			"tabs" (slice (dict "value" "anio" "label" "Año de inicio") (dict "value" "organizacion" "label" "Organización"))
-		)
-		}}
-
-		<div class="view" data-view="anio">
-			{{- range $y := $years }}
-				{{- $rows := slice }}
-				{{- range $all }}{{ if hasPrefix .start $y }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
-				<section class="section-group band" id="{{ $y }}">
-					<h2>{{ $y }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "proyecto" "many" "proyectos") }}</h2>
-					<ul class="rows">
-						{{- range $rows }}{{ partial "proyectos/row.html" (dict "grant" .) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
-		</div>
-
-		<div class="view" data-view="organizacion" data-more="organizaciones">
-			{{- range $orgs }}
-				<section class="section-group band">
-					<h2>{{ .name }} {{ partial "ui/count.html" (dict "n" .n "one" "proyecto" "many" "proyectos") }}</h2>
-					<ul class="rows">
-						{{- range sort .rows "start" "desc" }}{{ partial "proyectos/row.html" (dict "grant" . "grouped" true) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
-			{{- with $rest }}
-				<section class="section-group band">
-					<h2>Otras organizaciones {{ partial "ui/count.html" (dict "n" (len .) "one" "proyecto" "many" "proyectos") }}</h2>
-					<ul class="rows">
-						{{- range sort . "start" "desc" }}{{ partial "proyectos/row.html" (dict "grant" .) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
-		</div>
+	{{ partial "ui/index-head.html" (dict "page" .) }}
+	<div class="filtered" data-keep="30">
+		{{ partial "ui/list-tools.html" (dict "placeholder" "Buscar por título, persona u organización" "empty" "Ningún proyecto coincide." "areas" $areas) }}
+		{{- range $year := sort (uniq $years) "value" "desc" }}
+			{{- $rows := slice }}
+			{{- range $grants }}{{ if hasPrefix .start $year }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
+			<section class="section-group band" id="{{ $year }}">
+				<h2>{{ $year }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "proyecto" "many" "proyectos") }}</h2>
+				<ul class="rows">
+					{{- range $rows }}{{ partial "proyectos/row.html" (dict "grant" . "areas" (index $areas .id)) }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
 	</div>
 
 	<p class="person-note text-muted">

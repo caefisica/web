@@ -1,10 +1,14 @@
 import params from "@params";
+import { avatar, startSearch, type Person as Found } from "./people-search";
 
 // The globe of the physicists map; see docs/en/fisicos.md.
 
 interface Place {
   id: string;
+  name: string;
   short: string;
+  country: string;
+  url: string;
   lat: number;
   lon: number;
   n: number;
@@ -12,19 +16,10 @@ interface Place {
 
 // A person, the mapped places of their path (degrees first, then work) for
 // the globe, and every stop of the path with what they did there for the panel.
-interface Person {
-  slug: string;
-  name: string;
-  initials: string;
-  image: string;
-  role: string;
-  area: string | null;
-  degree: string;
+interface Person extends Found {
   works: number | null;
   cited: number | null;
   path: string[];
-  stops: { name: string; note: string }[];
-  url: string;
 }
 
 interface Mask {
@@ -862,9 +857,37 @@ function el<K extends keyof HTMLElementTagNameMap>(
   return node;
 }
 
+// The people of a place are on its own page, so the panel reads them from there.
+async function peopleOf(place: Place): Promise<Element> {
+  const response = await fetch(place.url);
+  if (!response.ok) throw new Error(`${place.url}: ${response.status}`);
+  const page = new DOMParser().parseFromString(
+    await response.text(),
+    "text/html",
+  );
+  const groups = page.querySelector(".map-groups");
+  if (!groups) throw new Error(`${place.url}: no people`);
+  return document.adoptNode(groups);
+}
+
+function placeSection(place: Place): HTMLElement {
+  const link = el("a", "", place.name);
+  link.href = place.url;
+  const people = el("p", "text-muted", "Cargando…");
+
+  peopleOf(place)
+    .then((groups) => people.replaceWith(groups))
+    .catch((error: unknown) => {
+      console.error(error);
+      people.textContent = "No se pudo cargar la lista. Está en su página.";
+    });
+
+  const heading = el("h2", "", link, el("span", "map-where", place.country));
+  return el("section", "map-place", heading, people);
+}
+
 function panel(
   root: HTMLElement,
-  list: HTMLElement,
   byId: Map<string, Place>,
   people: Map<string, Person>,
   globe: () => Globe | undefined,
@@ -884,7 +907,7 @@ function panel(
     footer.replaceChildren();
     footer.hidden = true;
     globe()?.select([]);
-    if (location.hash.startsWith("#ruta-"))
+    if (/^#(ruta|lugar)-/.test(location.hash))
       history.replaceState(null, "", location.pathname + location.search);
   };
   box.querySelector(".map-panel-close")!.addEventListener("click", close);
@@ -936,18 +959,6 @@ function panel(
       button.addEventListener("click", back.go);
       nodes.push(button);
     }
-    let avatar: HTMLElement;
-    if (person.image) {
-      const img = el("img", "avatar");
-      img.src = person.image;
-      img.width = img.height = 40;
-      img.alt = "";
-      avatar = img;
-    } else {
-      avatar = el("span", "avatar avatar-initial", person.initials);
-      avatar.style.setProperty("--avatar-size", "40px");
-      avatar.setAttribute("aria-hidden", "true");
-    }
     const heading = el("div", "", el("h2", "", person.name));
     if (person.role) heading.append(el("p", "map-where", person.role));
     const facts = el("dl", "map-facts");
@@ -970,7 +981,7 @@ function panel(
       el(
         "section",
         "map-person",
-        el("header", "map-person-head", avatar, heading),
+        el("header", "map-person-head", avatar(person, 40), heading),
         facts,
         el("h3", "map-label", "Ruta"),
         stops,
@@ -989,29 +1000,14 @@ function panel(
 
   const pick = (places: Place[]) => {
     picked = places;
-    const sections = places
-      .map((p) => list.querySelector<HTMLElement>(`#lugar-${CSS.escape(p.id)}`))
-      .filter((s): s is HTMLElement => s !== null)
-      .map((s) => {
-        const copy = s.cloneNode(true) as HTMLElement;
-        copy.removeAttribute("id");
-        copy.className = "map-place";
-        // The panel shows the whole place, whatever the list below has cut.
-        copy.hidden = false;
-        for (const row of copy.querySelectorAll<HTMLElement>("[hidden]"))
-          row.hidden = false;
-        for (const more of copy.querySelectorAll(".rows-more")) more.remove();
-        return copy;
-      });
-    open(sections);
+    open(places.map(placeSection));
     globe()?.select(places.map((p) => p.id));
   };
 
   return { pick, show };
 }
 
-async function start(root: HTMLElement): Promise<void> {
-  const list = document.querySelector<HTMLElement>(".map-list")!;
+async function start(root: HTMLElement, people: Person[]): Promise<void> {
   const canvas = root.querySelector("canvas")!;
   const places = (JSON.parse(params.places) as Place[]).sort(
     (a, b) => b.n - a.n,
@@ -1019,19 +1015,22 @@ async function start(root: HTMLElement): Promise<void> {
   const response = await fetch(params.land);
   if (!response.ok) throw new Error(`land.bin: ${response.status}`);
   const masks = readMasks(await response.arrayBuffer());
-  const people = JSON.parse(params.people) as Person[];
   const bySlug = new Map(people.map((p) => [p.slug, p]));
   const byId = new Map(places.map((p) => [p.id, p]));
   let globe: Globe | undefined;
-  const { pick, show } = panel(root, list, byId, bySlug, () => globe);
+  const { pick, show } = panel(root, byId, bySlug, () => globe);
   root.hidden = false;
   globe = new Globe(canvas, masks, places, people, pick);
-  // A profile's "Ver la ruta en el mapa" lands here with #ruta-<slug>.
+  // A profile links its route here with #ruta-<slug>, and an institution's page
+  // its place with #lugar-<id>.
   const route = () => {
-    const slug = location.hash.match(/^#ruta-(.+)$/)?.[1];
-    const person = slug && bySlug.get(decodeURIComponent(slug));
-    if (!person) return;
-    show(person);
+    const [, kind, id] =
+      decodeURIComponent(location.hash).match(/^#(ruta|lugar)-(.+)$/) ?? [];
+    const person = kind === "ruta" && bySlug.get(id);
+    const place = kind === "lugar" && byId.get(id);
+    if (person) show(person);
+    else if (place) pick([place]);
+    else return;
     root.scrollIntoView({ block: "start" });
   };
   addEventListener("hashchange", route);
@@ -1047,6 +1046,11 @@ async function start(root: HTMLElement): Promise<void> {
   }
 }
 
-const root = document.querySelector<HTMLElement>(".map");
-// Without the land file the page keeps its list, which holds the same data.
-if (root) start(root).catch((error: unknown) => console.error(error));
+const people = JSON.parse(params.people) as Person[];
+
+const search = document.querySelector<HTMLElement>(".people-search");
+if (search) startSearch(search, people);
+
+// Without the land file the page keeps its search and its institutions.
+const map = document.querySelector<HTMLElement>(".map");
+if (map) start(map, people).catch((error: unknown) => console.error(error));

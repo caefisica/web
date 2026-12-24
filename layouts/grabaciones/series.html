@@ -8,7 +8,7 @@
 {{- .Store.Set "filter" true -}}
 <div class="py-page">
 	{{ partial "ui/page-head.html" (dict "page" . "lead" (printf "%s. %s, desde %s." $series.organiser (partial "grabaciones/count.html" $series) $series.first)) }}
-	<div class="filtered">
+	<div class="filtered" data-keep="30">
 		<div class="list-tools">
 			<input class="list-filter" type="search" placeholder="Filtrar por título o ponente" aria-label="Filtrar por título o ponente" hidden />
 			<nav class="list-jump" aria-label="Años">

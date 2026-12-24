@@ -1,83 +1,30 @@
+{{- /* Every thesis by year, newest first, with a search box and the areas; then the defences the faculty announced. */ -}}
 {{ define "main" }}
-{{- $data := hugo.Data.theses -}}
-{{- $theses := $data.theses -}}
-{{- /* An área with fewer theses than this joins "Otras áreas", where each row names its área. */ -}}
-{{- $least := 8 -}}
-{{- $areas := slice -}}
-{{- $rest := slice -}}
-{{- range $code, $name := $data.areas -}}
-	{{- $rows := where $theses "area" $code -}}
-	{{- if ge (len $rows) $least }}{{ $areas = $areas | append (dict "code" $code "name" $name "rows" $rows "n" (len $rows)) }}{{ else }}{{ $rest = $rest | append $rows }}{{ end -}}
-{{- end -}}
-{{- $areas = sort (sort $areas "name") "n" "desc" -}}
-{{- $rest = $rest | append (where $theses "area" nil) -}}
+{{- .Store.Set "filter" true }}
+{{- $theses := hugo.Data.theses.theses -}}
+{{- $areas := partialCached "data/areas-of.html" "theses" "theses" -}}
 {{- $years := slice -}}
-{{- range $theses }}{{ $years = $years | append .year }}{{ end -}}
-{{- $years = $years | uniq -}}
-{{- /* Advisors keyed by name, with three or more theses, most first. */ -}}
-{{- $counts := dict -}}
-{{- range $theses }}{{ range .advisors }}{{ $counts = merge $counts (dict .name (add 1 (index $counts .name | default 0))) }}{{ end }}{{ end -}}
-{{- $advisors := slice -}}
-{{- range $name, $n := $counts -}}
-	{{- if ge $n 3 -}}
-		{{- $rows := slice -}}
-		{{- $person := dict -}}
-		{{- range $t := $theses }}{{ range .advisors }}{{ if eq .name $name }}{{ $person = . }}{{ $rows = $rows | append $t }}{{ end }}{{ end }}{{ end -}}
-		{{- $advisors = $advisors | append (dict "person" $person "rows" $rows "n" $n) -}}
-	{{- end -}}
+{{- range $theses }}
+	{{- $years = $years | append .year }}
 {{- end -}}
-{{- $advisors = sort (sort $advisors "person.name") "n" "desc" -}}
 <div class="py-page">
 	<div class="views">
 		{{ partial "ui/index-head.html" (dict "page" .
-			"tabs" (slice (dict "value" "area" "label" "Área") (dict "value" "anio" "label" "Año") (dict "value" "asesor" "label" "Asesor") (dict "value" "sustentacion" "label" "Sustentaciones"))
+			"tabs" (slice (dict "value" "anio" "label" "Todas") (dict "value" "sustentacion" "label" "Sustentaciones"))
 		)
 		}}
 
-		<div class="view" data-view="area">
-			{{- range $areas }}
-				<section class="section-group band" id="area-{{ replace .code "." "-" }}">
-					<h2>{{ .name }} <span class="count">{{ .n }}</span></h2>
-					<ul class="rows">
-						{{- range .rows }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
-			{{- with $rest }}
-				<section class="section-group band">
-					<h2>Otras áreas <span class="count">{{ len . }}</span></h2>
-					<ul class="rows">
-						{{- range sort . "year" "desc" }}
-							{{- $note := "Sin área" }}{{ with .area }}{{ $note = index $data.areas . }}{{ end }}
-							{{- partial "tesis/row.html" (dict "thesis" . "note" $note) }}
-						{{- end }}
-					</ul>
-				</section>
-			{{- end }}
-		</div>
-
-		<div class="view" data-view="anio" data-more="años">
-			{{- range $years }}
+		<div class="view filtered" data-view="anio" data-keep="30">
+			{{ partial "ui/list-tools.html" (dict "placeholder" "Buscar por título, autor o asesor" "empty" "Ninguna tesis coincide." "areas" $areas) }}
+			{{- range uniq $years }}
 				{{- $rows := where $theses "year" . }}
-				<section class="section-group band">
+				<section class="section-group band" id="{{ . }}">
 					<h2>{{ . }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "trabajo" "many" "trabajos") }}</h2>
 					<ul class="rows">
-						{{- range $rows }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
+						{{- range $rows }}{{ partial "tesis/row.html" (dict "thesis" . "advisors" true "areas" (index $areas .id)) }}{{ end }}
 					</ul>
 				</section>
 			{{- end }}
-		</div>
-
-		<div class="view" data-view="asesor" data-more="asesores">
-			{{- range $advisors }}
-				<section class="section-group band">
-					<h2>{{ partial "tesis/name.html" .person }} <span class="count">{{ .n }}</span></h2>
-					<ul class="rows">
-						{{- range .rows }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
-			<p class="text-muted">Asesores con tres trabajos o más. Los demás están en la página de cada tesis.</p>
 		</div>
 
 		<div class="view" data-view="sustentacion">

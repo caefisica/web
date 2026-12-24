@@ -1,12 +1,6 @@
 {{- /* Context: dict place, who (from fisicos/place-groups.html) and from (the start of the research count). */ -}}
 {{- $p := .place -}}
 {{- $from := .from -}}
-{{- with .who }}
-	{{- if .n }}
-		<h2 id="personas">Personas <span class="count">{{ .n }}</span></h2>
-		{{ partial "fisicos/place-people.html" .groups }}
-	{{- end }}
-{{- end }}
 {{- with sort (where hugo.Data.groups.groups "institution" $p.id) "name" }}
 	<h2 id="grupos">Grupos de investigación <span class="count">{{ len . }}</span></h2>
 	<ul class="rows">
@@ -36,5 +30,12 @@
 		<h2 id="publicaciones">Publicaciones recientes <span class="count">{{ len . }}</span></h2>
 		<p class="text-muted">Las más recientes de física con un autor de la organización. Datos de OpenAlex al {{ partial "ui/date.html" (time.AsTime hugo.Data.physicists.fetched) }}.</p>
 		{{ partial "research/works.html" . }}
+	{{- end }}
+{{- end }}
+{{- /* The only full list of its people: /fisicos/ opens this one in the map panel. */}}
+{{- with .who }}
+	{{- if .n }}
+		<h2 id="personas">Personas <span class="count">{{ .n }}</span></h2>
+		{{ partial "fisicos/place-people.html" .groups }}
 	{{- end }}
 {{- end }}
