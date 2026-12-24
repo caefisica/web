@@ -1,8 +1,8 @@
 {{- /*
 The pages under a docs node, by weight, without the pages of a course. Context: a section page.
-A course holds its lists (layouts "exams", "resources", "playlists" and "syllabi") and their items: an offering is one semester, an exam one past paper and a topic the exam problems about one subject. The course page and its tabs link them, so trees, pagers and indexes leave them out.
+A course holds its lists (layouts "exams", "material" and "syllabi") and their items: an offering is one semester, an exam one past paper and a topic the notes, videos and exam problems about one subject. The course page, its tabs and its menu link them, so trees, pagers and indexes leave them out.
 */ -}}
 {{- $children := slice -}}
-{{- $parts := slice "exams" "resources" "playlists" "syllabi" "offering" "exam" "topic" -}}
+{{- $parts := slice "exams" "material" "syllabi" "offering" "exam" "topic" -}}
 {{- range .Pages.ByWeight }}{{ if not (in $parts .Layout) }}{{ $children = $children | append . }}{{ end }}{{ end -}}
 {{- return $children -}}

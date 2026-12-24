@@ -1,0 +1,12 @@
+{{- /* The sections of the main menu, each beside the pages it holds. */ -}}
+<div class="home-sections mx-auto w-full max-w-page px-gutter">
+	{{- range $i, $section := site.Menus.main }}
+		<section class="home-section enter" style="--i: {{ add $i 3 }}" aria-labelledby="seccion-{{ .Identifier }}">
+			<div class="home-section-head">
+				<h2 id="seccion-{{ .Identifier }}"><a href="{{ .URL }}">{{ .Name }}</a></h2>
+				<p>{{ .Params.description }}</p>
+			</div>
+			{{ partial "ui/section-links.html" .Identifier }}
+		</section>
+	{{- end }}
+</div>

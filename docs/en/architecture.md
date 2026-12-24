@@ -20,8 +20,8 @@ published at `/unmsm/pregrado/plan-2018/cbe013/` (Hugo lowercases addresses).
 
 **The content.** The guide is a branch bundle: `_index.md` carries the front
 matter (`id`, `credits`, `prerequisites`, `semester`, `contributors`) and the
-Markdown body; `libros/`, `videos/`, the exams and the term folders (`2022-I/…`)
-are its child pages. How `content/` is organised: [content](contenido.md).
+Markdown body; `material/`, the exams and the term folders (`2022-I/…`) are its
+child pages. How `content/` is organised: [content](contenido.md).
 
 **The template.** [`content/unmsm/_index.md`](../../content/unmsm/_index.md)
 sets `type: docs` and `showInformationBox: true` in `cascade` for the whole
@@ -43,10 +43,10 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
 [`docs/layout.html`](../../layouts/_partials/docs/layout.html) with the body of
 [`docs/guide.html`](../../layouts/_partials/docs/guide.html):
 
-- `docs/layout.html` builds the frame: the section menu, whose title links to
-  the first section; breadcrumbs from below that section (one line; on narrow
-  screens, only the link to the parent), title, body, footer, previous/next
-  pagination, comments and, from `xl`, the table of contents
+- `docs/layout.html` builds the frame: the section menu, whose title links its
+  first page (`docs/menu-root.html`); breadcrumbs from below that section (one
+  line; on narrow screens, only the link to the parent), title, body, footer,
+  previous/next pagination, comments and, from `xl`, the table of contents
   (`article/toc.html`), which `toc: false` hides. The menu and the table of
   contents sit at the edges of the window. The contents column is reserved even
   when the page has no table of contents, so the text starts at the same point
@@ -55,10 +55,10 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
 - [`docs/sidebar.html`](../../layouts/_partials/docs/sidebar.html) draws the
   menu with [`docs/tree.html`](../../layouts/_partials/docs/tree.html), which
   walks the section with
-  [`docs/nav-node.html`](../../layouts/_partials/docs/nav-node.html). A section
-  whose courses have `semester` is a curriculum: its courses group into one
-  "Ciclo N" branch per term, with
-  [`docs/semesters.html`](../../layouts/_partials/docs/semesters.html).
+  [`docs/nav-node.html`](../../layouts/_partials/docs/nav-node.html). On the
+  pages of a course,
+  [`docs/course-menu.html`](../../layouts/_partials/docs/course-menu.html) shows
+  that course only: its topics and its exams.
 - [`article/byline.html`](../../layouts/_partials/article/byline.html) resolves
   each slug of `contributors` to its page `/personas/<slug>/` with
   `data/person.html` and draws date, authors and reading time.
@@ -67,8 +67,8 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   (`docs/temario.html`, from `data/temas/`).
 - [`docs/course-tabs.html`](../../layouts/_partials/docs/course-tabs.html) draws
   the tabs of a course. Each tab is a page with its own layout: `exams` and
-  `syllabi`, which `plan-2018/_content.gotmpl` creates, and `resources`, for
-  books and videos.
+  `syllabi`, which `plan-2018/_content.gotmpl` creates, and `material`, for
+  notes, videos and books.
 - [`article/page-footer.html`](../../layouts/_partials/article/page-footer.html)
   puts the date of the last commit and the "Edita esta página" link.
 - The syllabus `2022-I/index.md` uses `layout: "offering"`:
@@ -80,17 +80,16 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) passes the body of
   `docs/exam.html`, which shows the facts, the statement and the authorship
   notice. `docs/exams-list.html` lists the exams on the course's `examenes/`
-  page, and `docs/children.html` leaves them out of the other lists.
-  `/unmsm/examenes/`
-  ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) gathers the
-  courses that have exams.
+  page, and `docs/children.html` leaves them out of the other lists. The list of
+  courses ([`layouts/docs/courses.html`](../../layouts/docs/courses.html)) says
+  how many each one has.
 
-- `videos/index.md` uses `layout: "playlists"`: `docs/playlists.html` reads the
-  `playlists.yaml` and finds each list's page in `/videos/`. Several lists are
-  drawn as rows; a single one, as the player (`videos/watch.html`, the same as
-  on the list's own page).
+- `material/index.md` uses `layout: "material"`: `docs/material.html` gathers
+  the notes, the videos and the books. `docs/playlists.html` reads the
+  `playlists.yaml` and draws one row per list, which links its page in
+  `/videos/`.
 
-**The shortcodes.** The books pages use `resource-table`
+**The shortcodes.** The material pages use `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), see
 [shortcodes](shortcodes.md)). `resource-table` calls `docs/resource-table.html`,
 which does `Get` on the YAML inside the bundle and unmarshals it with
@@ -129,10 +128,10 @@ which does `Get` on the YAML inside the bundle and unmarshals it with
   (`scroll-focus.ts`), instant.page according to `params.toml`, and clipboard
   only if the content has a `<pre>`; highlight.js and `math.ts` (copying
   formulas) load only where they are used, and the video player (`player.ts`)
-  only on the pages of `/videos/`, on the videos page of a course with a single
-  playlist and on YouTube or Facebook talks, and the mp4 one (`video.ts`) only
-  on Educast ones. The search (`assets/js/search.ts`, over the Pagefind API)
-  loads on every page, with its Ctrl/⌘ K and `/` shortcuts; its dialog is in
+  only on the pages of `/videos/` and on YouTube or Facebook talks, and the mp4
+  one (`video.ts`) only on Educast ones. The search (`assets/js/search.ts`, over
+  the Pagefind API) loads on every page, with its Ctrl/⌘ K and `/` shortcuts;
+  its dialog is in
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). The base
   bundle and the search are requested after `load` and the first paint
   (`site/load-after.html`).

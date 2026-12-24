@@ -1,0 +1,24 @@
+{{- /* Every course by cycle, each with links to what it has. The pages that belong to no course are listed above, from the main menu. */ -}}
+{{ define "main" }}
+{{- .Store.Set "filter" true }}
+{{- $courses := partial "docs/children.html" (site.GetPage "/unmsm/pregrado/plan-2018") }}
+<div class="py-page">
+	{{ partial "ui/index-head.html" (dict "page" .) }}
+	{{ partial "ui/section-links.html" "cursos" }}
+
+	<div class="filtered mt-8">
+		<div class="list-tools">
+			<input class="list-filter" type="search" placeholder="Filtrar por curso o código" aria-label="Filtrar por curso o código" hidden />
+		</div>
+		<p class="list-empty text-muted" hidden>Ningún curso coincide.</p>
+		{{- range partial "docs/semesters.html" $courses }}
+			<section class="section-group band" id="ciclo-{{ . }}">
+				<h2>Ciclo {{ . }}</h2>
+				<ul class="rows">
+					{{- range where $courses "Params.semester" . }}{{ partial "docs/course-row.html" . }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
+	</div>
+</div>
+{{ end }}

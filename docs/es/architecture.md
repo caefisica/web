@@ -21,9 +21,8 @@ minúsculas).
 
 **El contenido.** La guía es un branch bundle: `_index.md` lleva el front matter
 (`id`, `credits`, `prerequisites`, `semester`, `contributors`) y el cuerpo en
-Markdown; `libros/`, `videos/`, los exámenes y las carpetas de semestre
-(`2022-I/…`) son sus páginas hijas. Cómo se organiza `content/`:
-[contenido](contenido.md).
+Markdown; `material/`, los exámenes y las carpetas de semestre (`2022-I/…`) son
+sus páginas hijas. Cómo se organiza `content/`: [contenido](contenido.md).
 
 **La plantilla.** [`content/unmsm/_index.md`](../../content/unmsm/_index.md)
 fija `type: docs` y `showInformationBox: true` en `cascade` para toda la
@@ -45,22 +44,22 @@ sus páginas. `single.html` llama a
 [`docs/layout.html`](../../layouts/_partials/docs/layout.html) con el cuerpo de
 [`docs/guide.html`](../../layouts/_partials/docs/guide.html):
 
-- `docs/layout.html` arma el marco: menú de la sección, cuyo título enlaza a la
-  primera sección; migas de pan desde debajo de esa sección (una línea; en
-  pantallas angostas, solo el enlace al padre), título, cuerpo, pie, paginación
-  anterior/siguiente, comentarios y, desde `xl`, el índice (`article/toc.html`),
-  que `toc: false` oculta. El menú y el índice van pegados a los bordes de la
-  ventana. La columna del índice se reserva aunque la página no tenga índice,
-  para que el texto empiece en el mismo punto en todas. El texto mide 48rem como
-  máximo. Una fórmula más ancha se desplaza en su caja; en `content/`, pártela
-  en líneas con `aligned`.
+- `docs/layout.html` arma el marco: menú de la sección, cuyo título enlaza su
+  primera página (`docs/menu-root.html`); migas de pan desde debajo de esa
+  sección (una línea; en pantallas angostas, solo el enlace al padre), título,
+  cuerpo, pie, paginación anterior/siguiente, comentarios y, desde `xl`, el
+  índice (`article/toc.html`), que `toc: false` oculta. El menú y el índice van
+  pegados a los bordes de la ventana. La columna del índice se reserva aunque la
+  página no tenga índice, para que el texto empiece en el mismo punto en todas.
+  El texto mide 48rem como máximo. Una fórmula más ancha se desplaza en su caja;
+  en `content/`, pártela en líneas con `aligned`.
 - [`docs/sidebar.html`](../../layouts/_partials/docs/sidebar.html) dibuja el
   menú con [`docs/tree.html`](../../layouts/_partials/docs/tree.html), que
   recorre la sección con
-  [`docs/nav-node.html`](../../layouts/_partials/docs/nav-node.html). Una
-  sección cuyos cursos tienen `semester` es una malla: sus cursos se agrupan en
-  una rama «Ciclo N» por semestre, con
-  [`docs/semesters.html`](../../layouts/_partials/docs/semesters.html).
+  [`docs/nav-node.html`](../../layouts/_partials/docs/nav-node.html). En las
+  páginas de un curso,
+  [`docs/course-menu.html`](../../layouts/_partials/docs/course-menu.html)
+  muestra solo ese curso: sus temas y sus exámenes.
 - [`article/byline.html`](../../layouts/_partials/article/byline.html) resuelve
   cada slug de `contributors` a su página `/personas/<slug>/` con
   `data/person.html` y dibuja fecha, autores y tiempo de lectura.
@@ -69,8 +68,8 @@ sus páginas. `single.html` llama a
   (`docs/temario.html`, de `data/temas/`).
 - [`docs/course-tabs.html`](../../layouts/_partials/docs/course-tabs.html)
   dibuja las pestañas de un curso. Cada pestaña es una página con su layout:
-  `exams` y `syllabi`, que crea `plan-2018/_content.gotmpl`, y `resources`, para
-  los libros y los videos.
+  `exams` y `syllabi`, que crea `plan-2018/_content.gotmpl`, y `material`, para
+  los apuntes, los videos y los libros.
 - [`article/page-footer.html`](../../layouts/_partials/article/page-footer.html)
   pone la fecha del último commit y el enlace «Edita esta página».
 - El sílabo `2022-I/index.md` usa `layout: "offering"`:
@@ -82,16 +81,16 @@ sus páginas. `single.html` llama a
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) pasa el cuerpo de
   `docs/exam.html`, que muestra los datos, el enunciado y el aviso de autoría.
   `docs/exams-list.html` lista los exámenes en la página `examenes/` del curso,
-  y `docs/children.html` los deja fuera de las demás listas. `/unmsm/examenes/`
-  ([`layouts/examenes/list.html`](../../layouts/examenes/list.html)) reúne los
-  cursos que tienen exámenes.
+  y `docs/children.html` los deja fuera de las demás listas. La lista de cursos
+  ([`layouts/docs/courses.html`](../../layouts/docs/courses.html)) dice cuántos
+  tiene cada uno.
 
-- `videos/index.md` usa `layout: "playlists"`: `docs/playlists.html` lee el
-  `playlists.yaml` y busca la página de cada lista en `/videos/`. Con varias
-  listas dibuja filas; con una sola, el reproductor (`videos/watch.html`, el
-  mismo de la página de la lista).
+- `material/index.md` usa `layout: "material"`: `docs/material.html` reúne los
+  apuntes, los videos y los libros. `docs/playlists.html` lee el
+  `playlists.yaml` y dibuja una fila por lista, que enlaza su página en
+  `/videos/`.
 
-**Los shortcodes.** Las páginas de libros usan `resource-table`
+**Los shortcodes.** Las páginas de material usan `resource-table`
 ([`layouts/_shortcodes/`](../../layouts/_shortcodes), ver
 [shortcodes](shortcodes.md)). `resource-table` llama a
 `docs/resource-table.html`, que hace `Get` del YAML dentro del bundle y lo
@@ -131,10 +130,10 @@ vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace
   instant.page según `params.toml`, y clipboard solo si el contenido tiene un
   `<pre>`; highlight.js y `math.ts` (la copia de fórmulas) se cargan solo donde
   se usan, y el reproductor de video (`player.ts`) solo en las páginas de
-  `/videos/`, en la de videos de un curso con una sola lista y en las charlas de
-  YouTube o Facebook, y el de mp4 (`video.ts`) solo en las de Educast. El
-  buscador (`assets/js/search.ts`, sobre la API de Pagefind) se carga en todas
-  las páginas, con sus atajos Ctrl/⌘ K y `/`; su diálogo está en
+  `/videos/` y en las charlas de YouTube o Facebook, y el de mp4 (`video.ts`)
+  solo en las de Educast. El buscador (`assets/js/search.ts`, sobre la API de
+  Pagefind) se carga en todas las páginas, con sus atajos Ctrl/⌘ K y `/`; su
+  diálogo está en
   [`search/dialog.html`](../../layouts/_partials/search/dialog.html). El paquete
   base y el buscador se piden después de `load` y del primer pintado
   (`site/load-after.html`).

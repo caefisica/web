@@ -1,192 +1,214 @@
-# One menu feeds the header, the footer and the search suggestions, so the three cannot drift.
+# The map of the site. The main menu's top-level entries are the header's links; with their children they are the footer, the landing page and the page of each section (ui/section-links.html).
 # Internal entries use pageRef so a moved page fails the build instead of leaving a dead link.
-# A parent entry has only an identifier: it opens a dropdown and is a footer column.
-# params.description is the line under the name in the dropdown and the search suggestions.
+# params.description says what a page holds, wherever its name is listed.
 # params.suggest puts the entry in the search suggestions.
 
 [[main]]
-name = "Estudiar"
-identifier = "estudiar"
-weight = 10
-
-[[main]]
-name = "Plan de estudios"
+name = "Cursos"
+identifier = "cursos"
 pageRef = "/unmsm"
-parent = "estudiar"
 weight = 10
 [main.params]
-description = "Una guía por curso, por plan y ciclo"
-suggest = true
-
-[[main]]
-name = "Exámenes"
-pageRef = "/unmsm/examenes"
-parent = "estudiar"
-weight = 15
-[main.params]
-description = "Prácticas, parciales y finales, con soluciones"
+description = "Los cursos de Física en San Marcos, con exámenes, apuntes, videos y libros"
 suggest = true
 
 [[main]]
 name = "Apuntes"
 pageRef = "/apuntes"
-parent = "estudiar"
-weight = 20
+parent = "cursos"
+weight = 10
 [main.params]
 description = "Notas de clase escritas por estudiantes"
 suggest = true
 
 [[main]]
-name = "Clases en video"
-pageRef = "/videos"
-parent = "estudiar"
-weight = 30
-[main.params]
-description = "Cursos completos en YouTube, clase por clase"
-suggest = true
-
-[[main]]
-name = "Simulaciones y herramientas"
-pageRef = "/herramientas"
-parent = "estudiar"
-weight = 35
-[main.params]
-description = "Simulaciones, laboratorio y LaTeX"
-suggest = true
-
-[[main]]
-name = "Docentes"
-pageRef = "/unmsm/docentes"
-parent = "estudiar"
-weight = 40
-[main.params]
-description = "Quién dicta cada curso"
-
-[[main]]
-name = "Facultad"
-pageRef = "/unmsm/facultad"
-parent = "estudiar"
-weight = 50
-[main.params]
-description = "Trámites, horarios, formatos y directorio"
-
-[[main]]
 name = "Biblioteca"
 url = "https://216.empirical.workers.dev/"
-parent = "estudiar"
-weight = 60
+parent = "cursos"
+weight = 20
 [main.params]
 description = "Libros y documentos en el drive de la escuela"
 suggest = true
 
 [[main]]
-name = "Comunidad"
-identifier = "comunidad"
-weight = 20
-
-[[main]]
-name = "Físicos"
-pageRef = "/fisicos"
-parent = "comunidad"
-weight = 10
-[main.params]
-description = "Dónde estudiaron y trabajan los físicos del Perú"
-suggest = true
-
-[[main]]
-name = "Organizaciones"
-pageRef = "/organizaciones"
-parent = "comunidad"
-weight = 20
-[main.params]
-description = "Universidades, institutos y quiénes están ahí"
-
-[[main]]
-name = "Oportunidades"
-pageRef = "/oportunidades"
-parent = "comunidad"
-weight = 25
-[main.params]
-description = "Quién contrata físicos, qué pide y cuándo convoca"
-suggest = true
-
-[[main]]
-name = "Escuelas y estancias"
-pageRef = "/programas"
-parent = "comunidad"
-weight = 27
-[main.params]
-description = "Escuelas y estancias a las que fueron físicos del Perú"
-
-[[main]]
-name = "Posgrado en el extranjero"
-pageRef = "/posgrado-extranjero"
-parent = "comunidad"
-weight = 28
-[main.params]
-description = "Qué se investiga fuera y cómo postular"
-
-[[main]]
-name = "Grupos de investigación"
-pageRef = "/grupos"
-parent = "comunidad"
+name = "Simulaciones y herramientas"
+pageRef = "/herramientas"
+parent = "cursos"
 weight = 30
 [main.params]
-description = "Quiénes los integran y qué líneas trabajan"
+description = "Simulaciones, laboratorio y LaTeX"
 
 [[main]]
-name = "Equipo"
-pageRef = "/equipo"
-parent = "comunidad"
+name = "Docentes"
+pageRef = "/unmsm/docentes"
+parent = "cursos"
 weight = 40
 [main.params]
-description = "Los estudiantes que escriben este sitio"
+description = "Quién dicta cada curso"
+
+[[main]]
+name = "Trámites"
+pageRef = "/unmsm/tramites"
+parent = "cursos"
+weight = 50
+[main.params]
+description = "Matrícula, plan de estudios, formatos y directorio"
 
 [[main]]
 name = "Investigación"
 identifier = "investigacion"
-weight = 30
+pageRef = "/investigacion"
+weight = 20
+[main.params]
+description = "Qué se investiga en física en el Perú y quién lo hace"
+
+[[main]]
+name = "Grupos de investigación"
+pageRef = "/grupos"
+parent = "investigacion"
+weight = 10
+[main.params]
+description = "Quiénes los integran y qué líneas trabajan"
 
 [[main]]
 name = "Tesis"
 pageRef = "/tesis"
 parent = "investigacion"
-weight = 10
+weight = 20
 [main.params]
 description = "Tesis de física de San Marcos, por área y año"
 suggest = true
 
 [[main]]
-name = "Revista"
-pageRef = "/revista"
+name = "Proyectos"
+pageRef = "/proyectos"
 parent = "investigacion"
-weight = 20
+weight = 30
 [main.params]
-description = "Revista de Investigación de Física, número por número"
+description = "Proyectos de física con fondos de PROCIENCIA"
 
 [[main]]
 name = "Charlas"
 pageRef = "/grabaciones"
 parent = "investigacion"
-weight = 30
+weight = 40
 [main.params]
 description = "Seminarios, coloquios y sustentaciones grabados"
 
 [[main]]
-name = "Proyectos"
-pageRef = "/proyectos"
+name = "Revista"
+pageRef = "/revista"
 parent = "investigacion"
-weight = 40
+weight = 50
 [main.params]
-description = "Proyectos de física con fondos de PROCIENCIA"
+description = "Revista de Investigación de Física, número por número"
 
 [[main]]
-name = "Blog"
-pageRef = "/blog"
+name = "Posgrado"
+identifier = "posgrado"
+pageRef = "/posgrado"
+weight = 30
+[main.params]
+description = "Dónde seguir estudiando física, en San Marcos y fuera del país"
+
+[[main]]
+name = "En el extranjero"
+pageRef = "/posgrado-extranjero"
+parent = "posgrado"
+weight = 10
+[main.params]
+description = "Qué se investiga en cada universidad y cómo postular"
+
+[[main]]
+name = "Escuelas y estancias"
+pageRef = "/programas"
+parent = "posgrado"
+weight = 20
+[main.params]
+description = "Programas cortos a los que fueron físicos del Perú"
+
+[[main]]
+name = "Maestría en San Marcos"
+pageRef = "/posgrado/maestria"
+parent = "posgrado"
+weight = 30
+[main.params]
+description = "Las cinco menciones y sus planes de estudio"
+
+[[main]]
+name = "Doctorado en San Marcos"
+pageRef = "/posgrado/doctorado"
+parent = "posgrado"
 weight = 40
 [main.params]
-description = "Becas, consejos y noticias de la escuela"
+description = "Tres años, con cursos comunes y electivos"
+
+[[main]]
+name = "Trabajo"
+identifier = "trabajo"
+pageRef = "/oportunidades"
+weight = 40
+[main.params]
+description = "Quién contrata físicos en el Perú, qué pide y cuándo convoca"
 suggest = true
+
+# The views of /oportunidades/. rows-more.ts opens the one the hash names.
+[[main]]
+name = "Convocatorias abiertas"
+url = "/oportunidades/#abiertas"
+parent = "trabajo"
+weight = 10
+[main.params]
+description = "Los puestos a los que puedes postular hoy"
+
+[[main]]
+name = "Calendario de prácticas"
+url = "/oportunidades/#calendario"
+parent = "trabajo"
+weight = 20
+[main.params]
+description = "En qué meses convoca cada entidad"
+
+[[main]]
+name = "Habilidades"
+url = "/oportunidades/#habilidad"
+parent = "trabajo"
+weight = 30
+[main.params]
+description = "Qué piden las convocatorias"
+
+[[main]]
+name = "Empleadores"
+url = "/oportunidades/#empleador"
+parent = "trabajo"
+weight = 40
+[main.params]
+description = "Las entidades que buscan físicos"
+
+[[main]]
+name = "Físicos"
+identifier = "fisicos"
+pageRef = "/fisicos"
+weight = 50
+[main.params]
+description = "Dónde estudiaron y trabajan los físicos del Perú"
+suggest = true
+
+[[main]]
+name = "Mapa de físicos"
+pageRef = "/fisicos"
+parent = "fisicos"
+weight = 10
+[main.params]
+description = "Por dónde pasó cada persona y a qué se dedica"
+
+[[main]]
+name = "Organizaciones"
+pageRef = "/organizaciones"
+parent = "fisicos"
+weight = 20
+[main.params]
+description = "Universidades, institutos y empresas, con su gente"
 
 [[social]]
 name = "Facebook"
@@ -202,28 +224,40 @@ weight = 20
 [social.params]
 icon = "instagram"
 
-# The footer's last column: the project's own pages. The main menu's top-level links lead it.
+[[social]]
+name = "YouTube"
+url = "https://www.youtube.com/@caefisica/playlists"
+weight = 30
+[social.params]
+icon = "youtube"
+
+# The footer's last group: the project's own pages.
+[[footer]]
+name = "Equipo"
+pageRef = "/equipo"
+weight = 10
+
+[[footer]]
+name = "Blog"
+pageRef = "/blog"
+weight = 20
+
 [[footer]]
 name = "Contacto"
 pageRef = "/contacto"
-weight = 10
+weight = 30
 
 [[footer]]
 name = "Para docentes"
 pageRef = "/para-docentes"
-weight = 15
-
-[[footer]]
-name = "YouTube"
-url = "https://www.youtube.com/@caefisica/playlists"
-weight = 20
+weight = 40
 
 [[footer]]
 name = "GitHub"
 url = "https://github.com/caefisica/web"
-weight = 30
+weight = 50
 
 [[footer]]
 name = "Privacidad"
 pageRef = "/privacidad"
-weight = 40
+weight = 60

@@ -19,36 +19,6 @@ campos del YAML están en [cursos](cursos.md#libros).
 | ---------- | --------------------------------------------------------------- |
 | `resource` | Nombre del YAML dentro de la carpeta de la página. Obligatorio. |
 
-## `research-groups`
-
-Grupos de investigación desde el campo `groups` del front matter de la página:
-primero un índice por línea de investigación, después una fila por grupo
-ordenada por sigla. Sin `groups` la compilación falla. Lo usa
-`content/unmsm/facultad/gi.md`.
-
-```yaml
-groups:
-  - acronym: GISICOF
-    name: Grupo de Investigación de Sistemas Complejos Funcionalizados
-    url: https://vrip.unmsm.edu.pe/gisicof
-    head:
-      { person: carlos-vladimir-landauro-saenz, email: clandauros@unmsm.edu.pe }
-    lines:
-      - Propiedades estructurales de las nanopartículas
-```
-
-| Campo     | Valores                                                                                                               |
-| --------- | --------------------------------------------------------------------------------------------------------------------- |
-| `acronym` | Sigla. Su versión en minúsculas es el ancla de la fila (`#gisicof`).                                                  |
-| `name`    | Nombre del grupo. Si es igual a la sigla, se muestra una vez.                                                         |
-| `url`     | Página del grupo. Opcional; con ella la fila muestra el botón «VRIP».                                                 |
-| `head`    | `email` y, o bien `name`, o bien `person`: el slug de una persona, que enlaza su página. Un slug que no existe falla. |
-| `lines`   | Líneas de investigación. Opcional. Escribe la misma línea con el mismo texto en cada grupo, o el índice la separa.    |
-
-```markdown
-{{< research-groups >}}
-```
-
 ## `alert`
 
 Aviso con un icono. El texto va en `text` o entre las etiquetas.

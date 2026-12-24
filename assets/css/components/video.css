@@ -18,25 +18,6 @@
     }
   }
 
-  /* In a column too narrow for both, the lessons go under the player. */
-  .course.course-stacked {
-    grid-template-columns: minmax(0, 1fr);
-    margin: 1rem 0 1.5rem;
-
-    & .lessons {
-      max-height: 24rem;
-      contain: none;
-    }
-  }
-
-  .playlist-title {
-    margin: 0.5rem 0 0.25rem;
-
-    & a {
-      color: inherit;
-    }
-  }
-
   /* The whole description shows: it ends with the language, and it is what the reader chooses by. */
   .playlists .row-main > .row-summary {
     display: block;

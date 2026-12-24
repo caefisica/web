@@ -1,0 +1,22 @@
+{{- /*
+The pages of notes a course uses: the ones its front matter names, then the ones its topics name. A chapter whose whole subject is already in the list is left out. Context: the course page.
+Returns a slice of pages.
+*/ -}}
+{{- $course := . -}}
+
+{{- $paths := .Params.notes | default slice -}}
+{{- with index hugo.Data.temas (.Params.id | default "") -}}
+	{{- range .topics }}{{ $paths = $paths | append (.notes | default slice) }}{{ end -}}
+{{- end -}}
+
+{{- $notes := slice -}}
+{{- range uniq $paths -}}
+	{{- $path := . -}}
+	{{- with site.GetPage . -}}
+		{{- if not (in $paths .Parent.Path) }}{{ $notes = $notes | append . }}{{ end -}}
+	{{- else -}}
+		{{- errorf "%s: notes %q has no page" $course.File.Path $path -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return $notes -}}

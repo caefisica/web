@@ -1,4 +1,4 @@
-{{- /* The body of a course page: its facts, a short introduction and its topics. What grows every year (exams, books, videos, syllabi) has its own page, linked by docs/course-tabs.html. Context: the course page. */ -}}
+{{- /* The body of a course page: its facts, a short introduction and its topics. What grows every year (exams, study material, syllabi) has its own page, linked by docs/course-tabs.html. Context: the course page. */ -}}
 {{ partial "docs/course-info.html" . }}
 {{- if .Params.working }}{{ partial "docs/working-notice.html" . }}{{ end }}
 {{- with .Content }}<div class="markdown">{{ . }}</div>{{ end }}

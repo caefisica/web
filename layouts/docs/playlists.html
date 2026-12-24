@@ -1,5 +1,0 @@
-{{ define "main" }}
-{{- $intro := "" }}
-{{- with .Content }}{{ $intro = printf `<div class="markdown">%s</div>` . }}{{ end }}
-{{ partial "docs/layout.html" (dict "page" . "body" (printf "%s%s" $intro (partial "docs/playlists.html" .) | safeHTML)) }}
-{{ end }}

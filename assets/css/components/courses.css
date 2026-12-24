@@ -1,0 +1,39 @@
+@layer components {
+  .rows > .course-row {
+    @media (width < 48rem) {
+      flex-wrap: wrap;
+      row-gap: 0;
+
+      & > .row-main {
+        flex-basis: calc(100% - 2rem);
+      }
+    }
+  }
+
+  /* What a course has. The links sit above the link that covers the row. */
+  .course-has {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -0.625rem;
+    padding: 0;
+    list-style: none;
+    font-size: var(--text-sm);
+
+    @media (width < 48rem) {
+      order: 2;
+      flex-basis: 100%;
+    }
+
+    & a {
+      position: relative;
+      display: block;
+      padding: 0.25rem 0.625rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+
+      &:hover {
+        color: var(--link);
+      }
+    }
+  }
+}

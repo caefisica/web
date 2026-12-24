@@ -46,9 +46,7 @@ No emails, phones or offices are kept: only public professional data.
 ## People
 
 `layouts/_partials/grupos/person-groups.html` shows a person's groups on their
-profile, and each university's page in `/organizaciones/` lists its groups. The
-old page `/unmsm/facultad/gi/` keeps the VRIP list from 2022 and links this
-section.
+profile, and each university's page in `/organizaciones/` lists its groups.
 
 ## Update
 

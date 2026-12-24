@@ -1,0 +1,31 @@
+{{- /*
+What there is to study a course with: its notes, its video courses and the books and pages of the file's own text. Context: the material page of a course.
+Front matter `videos` is a sentence or two on where to start with the video courses.
+*/ -}}
+{{- $course := .Parent -}}
+
+{{- with partial "data/course-notes.html" $course }}
+	<h2 id="apuntes">Apuntes</h2>
+	<ul class="rows rows-tight">
+		{{- range . }}
+			<li>
+				<div class="row-main">
+					<a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+					{{- with .Description }}<p>{{ . }}</p>{{ end }}
+				</div>
+			</li>
+		{{- end }}
+	</ul>
+{{- end }}
+
+{{- if .Resources.Get "playlists.yaml" }}
+	{{- .Store.Set "more" true }}
+	<h2 id="videos">Videos</h2>
+	{{- with .Params.videos }}<div class="markdown">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}
+	{{ partial "docs/playlists.html" . }}
+{{- end }}
+
+{{- with .Content }}
+	<h2 id="libros">Libros y documentos</h2>
+	<div class="markdown">{{ . | replaceRE `<(/?)h3` "<${1}h4" | replaceRE `<(/?)h2` "<${1}h3" | safeHTML }}</div>
+{{- end -}}

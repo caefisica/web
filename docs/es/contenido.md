@@ -10,12 +10,12 @@ Dónde va cada archivo de `content/` y cómo se nombra.
 content/
 ├── unmsm/
 │   ├── pregrado/plan-2018/<CÓDIGO>/   guías de curso
-│   ├── posgrado/                      maestría y doctorado
-│   └── facultad/                      información de la facultad
+│   └── tramites/                      matrícula, plan de estudios y formatos
+├── investigacion/_index.md            lo que hay en Investigación
+├── posgrado/                          maestría y doctorado de San Marcos
 ├── apuntes/<tema>/                    apuntes por tema
 ├── blog/<NNN-nombre>/index.md         entradas del blog
 ├── unmsm/docentes/_index.md           lista de quienes dictan los sílabos
-├── unmsm/examenes/_index.md           lista de los cursos con exámenes
 ├── personas/_content.gotmpl           una página por persona de los registros
 ├── personas/<slug>/index.md           texto escrito sobre una persona
 ├── fisicos/_index.md                  el mapa de los físicos peruanos
@@ -28,6 +28,12 @@ content/
 ├── redes.md
 └── _index.md                          portada
 ```
+
+La lista de cursos es `unmsm/_index.md` (`layout: "courses"`), que toma los
+cursos de `plan-2018/` y lo que tiene cada uno. Las cinco entradas de
+`config/_default/menus.toml` y sus hijas son la cabecera, el pie, la portada y
+las tarjetas de cada sección (`ui/section-links.html`): una página nueva se
+agrega ahí, con su `description`.
 
 ## Nombres
 

@@ -1,7 +1,8 @@
 ---
 title: "Apuntes"
 description:
-  "Notas de clase de doce cursos de física, de cálculo a relatividad general."
+  "Notas de clase de dieciséis cursos de física, de cálculo a relatividad
+  general."
 cascade:
   type: docs
 headline: "Notas de clase, por tema"

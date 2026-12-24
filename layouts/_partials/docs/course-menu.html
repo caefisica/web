@@ -1,0 +1,28 @@
+{{- /* The sidebar of a course: its topics and its past exams. The branch of the page being read is open, and the topics are open on every page but an exam. Context: the page. */ -}}
+{{- $page := . -}}
+{{- $course := partial "docs/course-of.html" . -}}
+
+{{- define "_partials/docs/course-menu-link.html" -}}
+<li>
+	<a class="docs-link" href="{{ .url }}"{{ if .current }} data-active aria-current="page"{{ end }}>{{ .title }}</a>
+</li>
+{{- end -}}
+
+{{- $topics := "" -}}
+{{- range (where $course.Pages "Layout" "topic").ByWeight -}}
+	{{- $topics = printf "%s%s" $topics (partial "docs/course-menu-link.html" (dict "url" .RelPermalink "title" .Title "current" ($page.Eq .))) -}}
+{{- end -}}
+
+{{- $exams := "" -}}
+{{- range partial "docs/exam-order.html" $course -}}
+	{{- range .exams -}}
+		{{- $title := printf "%s, %s" .Params.exam .Params.semester -}}
+		{{- $exams = printf "%s%s" $exams (partial "docs/course-menu-link.html" (dict "url" .RelPermalink "title" $title "current" ($page.Eq .))) -}}
+	{{- end -}}
+{{- end -}}
+
+{{- $onExams := in (slice "exam" "exams") $page.Layout -}}
+<ul class="nav-tree">
+	{{- with $topics }}{{ partial "docs/nav-branch.html" (dict "id" "nav-temas" "title" "Temas" "open" (not $onExams) "items" .) }}{{ end -}}
+	{{- with $exams }}{{ partial "docs/nav-branch.html" (dict "id" "nav-examenes" "title" "Exámenes" "open" $onExams "items" .) }}{{ end -}}
+</ul>

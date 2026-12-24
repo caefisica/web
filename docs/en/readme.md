@@ -6,11 +6,10 @@
   Worker, and the code map.
 - [Content](contenido.md): where each file in `content/` goes, how it is named
   and how to create it.
-- [Add a course](cursos.md): guide, books, playlists and their pages under
-  `/videos/`, syllabi and lecturers.
+- [Add a course](cursos.md): guide, material (books and playlists), syllabi,
+  exams and topics.
 - [Add a blog post](blog.md): front matter, images and publishing.
-- [Shortcodes](shortcodes.md): books, research groups, notices, images, PDFs and
-  diagrams.
+- [Shortcodes](shortcodes.md): books, notices, images, PDFs and diagrams.
 - [Physicists](fisicos.md): written profiles, sources, timeline, photo, OpenAlex
   publications and the physicists map.
 - [Organisations](organizaciones.md): one page per institution or company, with

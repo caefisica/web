@@ -21,7 +21,7 @@
 		<p class="search-label" id="search-label">Sugerencias</p>
 		<div id="search-results" role="listbox" aria-labelledby="search-label">
 			{{- range site.Menus.main }}
-				{{- range cond .HasChildren .Children (slice .) }}
+				{{- range slice . | append .Children }}
 					{{- if .Params.suggest }}
 						<a class="search-option" role="option" href="{{ .URL }}" aria-selected="false">
 							<span class="search-title">{{ .Name }}</span>

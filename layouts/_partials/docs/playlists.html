@@ -1,44 +1,22 @@
 {{- /*
-The video courses of a course, read from the playlists.yaml of its videos/ folder. Each one has a page under /videos/, made from the same file.
-A single list plays here, so the reader starts without another click. Several are rows that say what each one covers, to choose from.
+The video courses of a course, read from the playlists.yaml of its material/ folder: one row each, with what it covers. Each has a page under /videos/, made from the same file, and a list without lessons opens where it lives.
 Context: the page.
 */ -}}
-{{- $page := . -}}
-{{- $file := .Resources.Get "playlists.yaml" -}}
-{{- if not $file }}{{ errorf "%s has no playlists.yaml" .File.Path }}{{ end -}}
-{{- $all := (site.GetPage "/videos").Pages -}}
-{{- $lists := slice -}}
-{{- range $file | transform.Unmarshal -}}
-	{{- $id := partial "videos/list-id.html" .url -}}
-	{{- $match := where $all "Params.url" .url -}}
-	{{- with $id }}{{ with where $all "Params.playlist" . }}{{ $match = . }}{{ end }}{{ end -}}
-	{{- if not $match }}{{ errorf "No page under /videos/ for %q in %s" .url $page.File.Path }}{{ end -}}
-	{{- $lists = $lists | append (first 1 $match) -}}
-{{- end -}}
-{{- $only := and (eq (len $lists) 1) (index $lists 0) -}}
-{{- if and $only $only.Params.lessons -}}
-	{{- .Store.Set "player" true -}}
-	<h2 class="playlist-title" id="lista"><a href="{{ $only.RelPermalink }}">{{ $only.Title }}</a></h2>
-	<p class="text-muted text-sm">{{ partial "videos/byline.html" $only }} · {{ partial "videos/length.html" $only }}</p>
-	{{ partial "videos/watch.html" (dict "list" $only "class" "course-stacked") }}
-	{{ with $only.RawContent }}<div class="markdown"><p>{{ . | markdownify }}</p></div>{{ end }}
-{{- else -}}
-	<ul class="rows rows-tight playlists">
-		{{- range $lists }}
-			{{- $lessons := .Params.lessons | default slice }}
-			{{- $meta := slice }}
-			{{- with partial "videos/byline.html" . }}{{ $meta = $meta | append . }}{{ end }}
-			{{- if $lessons }}{{ $meta = $meta | append (partial "videos/length.html" .) }}{{ else }}{{ $meta = $meta | append (strings.TrimPrefix "www." (urls.Parse .Params.url).Host) }}{{ end }}
-			<li>
-				<span class="playlist-thumb">
-					{{- if $lessons }}{{ partial "videos/thumb.html" . }}{{ else }}{{ partial "ui/icon.html" (dict "name" "play" "size" 24) }}{{ end -}}
-				</span>
-				<div class="row-main">
-					<a class="card-link" href="{{ cond (gt (len $lessons) 0) .RelPermalink .Params.url }}">{{ .Title }}</a>
-					<p>{{ delimit $meta " · " | safeHTML }}</p>
-					{{- with .Plain }}<p class="row-summary">{{ . }}</p>{{ end }}
-				</div>
-			</li>
-		{{- end }}
-	</ul>
-{{- end -}}
+<ul class="rows rows-tight playlists">
+	{{- range partial "data/course-playlists.html" . }}
+		{{- $lessons := .Params.lessons | default slice }}
+		{{- $meta := slice }}
+		{{- with partial "videos/byline.html" . }}{{ $meta = $meta | append . }}{{ end }}
+		{{- if $lessons }}{{ $meta = $meta | append (partial "videos/length.html" .) }}{{ else }}{{ $meta = $meta | append (strings.TrimPrefix "www." (urls.Parse .Params.url).Host) }}{{ end }}
+		<li>
+			<span class="playlist-thumb">
+				{{- if $lessons }}{{ partial "videos/thumb.html" . }}{{ else }}{{ partial "ui/icon.html" (dict "name" "play" "size" 24) }}{{ end -}}
+			</span>
+			<div class="row-main">
+				<a class="card-link" href="{{ cond (gt (len $lessons) 0) .RelPermalink .Params.url }}">{{ .Title }}</a>
+				<p>{{ delimit $meta " · " | safeHTML }}</p>
+				{{- with .Plain }}<p class="row-summary">{{ . }}</p>{{ end }}
+			</div>
+		</li>
+	{{- end }}
+</ul>
