@@ -37,6 +37,17 @@ function play(id: string): void {
   }
 }
 
+// A topic page links to the lesson it needs, as #clase-<video>.
+function playLinked(): void {
+  const linked = lessons.find((link) => `#${link.id}` === location.hash);
+  if (!linked?.id || !linked.dataset.video || !player) return;
+  play(linked.dataset.video);
+  player.scrollIntoView({ block: "center" });
+}
+
+addEventListener("load", playLinked);
+addEventListener("hashchange", playLinked);
+
 document.addEventListener("click", (event) => {
   if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey)
     return;

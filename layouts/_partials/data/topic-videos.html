@@ -1,0 +1,37 @@
+{{- /*
+The video courses that cover a topic, in the order of the course's playlists.yaml. Context: dict with course, the course page, and topic, an entry of data/temas/<course code>.yaml.
+The topic's `lists` names the video courses that are about it from start to end. Its `videos` is a regular expression that picks single lessons by section and title, in lowercase and without accents.
+Returns a slice of dicts: list, its page under /videos/, whole, and lessons, the ones about the topic. A name or an expression that finds nothing stops the build.
+*/ -}}
+{{- $topic := .topic -}}
+{{- $names := $topic.lists | default slice -}}
+{{- $source := printf "data/temas/%s.yaml: %s" .course.Params.id $topic.id -}}
+{{- $found := slice -}}
+{{- $wholes := 0 -}}
+
+{{- if or $topic.lists $topic.videos -}}
+	{{- range partial "data/course-playlists.html" (.course.GetPage "material") -}}
+		{{- $lessons := .Params.lessons | default slice -}}
+		{{- $whole := in $names .Title -}}
+
+		{{- if $whole -}}
+			{{- $wholes = add $wholes 1 -}}
+		{{- else if $topic.videos -}}
+			{{- $about := slice -}}
+			{{- range $lessons -}}
+				{{- $text := partial "search/fold.html" (printf "%s %s" (.section | default "") .title) | strings.TrimSpace -}}
+				{{- if findRE $topic.videos (replace $text "_" " ") 1 }}{{ $about = $about | append . }}{{ end -}}
+			{{- end -}}
+			{{- $lessons = $about -}}
+		{{- else -}}
+			{{- $lessons = slice -}}
+		{{- end -}}
+
+		{{- if $lessons }}{{ $found = $found | append (dict "list" . "whole" $whole "lessons" $lessons) }}{{ end -}}
+	{{- end -}}
+
+	{{- if ne $wholes (len $names) }}{{ errorf "%s: `lists` names a video course the material page lacks" $source }}{{ end -}}
+	{{- if and $topic.videos (not (where $found "whole" false)) }}{{ errorf "%s: `videos` finds no lesson" $source }}{{ end -}}
+{{- end -}}
+
+{{- return $found -}}

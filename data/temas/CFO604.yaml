@@ -2,6 +2,12 @@
 topics:
   - id: leyes
     title: "Leyes de la termodinámica"
+    videos:
+      '(ley|principio) (cero|de la
+      termo)|(primera|segunda|tercera|first|second|third|zeroth)
+      (ley|law|principio)|entrop|carnot|calor\b|\bheat\b|engine|adiabat|isotermic|trabajo
+      realizado|energia interna|procesos?
+      termodinamico|ciclo|temperature|trabajo (mecanico|electrico|de rotacion)'
     notes:
       [
         "/apuntes/termodinámica/3-primera-ley",
@@ -9,12 +15,20 @@ topics:
       ]
   - id: potenciales
     title: "Potenciales termodinámicos"
+    videos:
+      "potential|potencial(es)? termo|enthalpy|entalpia|free energy|energia
+      libre|maxwell relation|gibbs (free|function)|thermodynamic identit"
     notes: ["/apuntes/termodinámica/5-potenciales-termodinámicos"]
   - id: equilibrio
     title: "Equilibrio y cambios de fase"
+    videos: 'phase|equilibrium|equilibrio|fases?\b|calor latente|latent'
     notes: ["/apuntes/termodinámica/7-equilibrio-de-fases"]
   - id: estadistica
     title: "Física estadística"
+    videos:
+      "statistical
+      physics|partition|boltzman|fermi|bos(e|on)|multiplicity|microstate|einstein|equiparti|maxwell
+      speed|distribution|estadistica|gibbs factor"
     notes: ["/apuntes/física-estadística/6-formalismo-de-gibbs"]
   - id: investigacion
     title: "Trabajos de investigación"

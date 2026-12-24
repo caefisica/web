@@ -2,13 +2,22 @@
 topics:
   - id: elasticidad
     title: "Elasticidad"
+    videos: "elastic(idad|ity)|young|esfuerzo|deformacion"
   - id: oscilaciones
     title: "Movimientos periódicos"
+    videos:
+      'harmonic|pendul|oscila|movimiento
+      armonico|\bm\.?a\.?s\b|resorte|resonan|hooke'
   - id: ondas
     title: "Ondas mecánicas"
+    videos: '\bondas?\b|doppler|sonido|\bwaves?\b|cuerda vibrante'
   - id: fluidos
     title: "Fluidos"
+    videos: "fluid|hydrostatic|hidrost|arquimedes|archimedes"
   - id: gases
     title: "Gases"
+    videos:
+      'gas(es)?\b.*ideal|ideal gas|gases|teoria cinetica|velocidad molecular'
   - id: termodinamica
     title: "Termodinámica"
+    videos: "termodinamica|calor|temperatura|entropia|carnot|adiabatic|isotermic|thermal|dilatacion"

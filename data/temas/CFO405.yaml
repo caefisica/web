@@ -2,26 +2,46 @@
 topics:
   - id: cinematica
     title: "Cinemática y coordenadas curvilíneas"
+    videos:
+      "cinematica|coordenadas
+      (polares|cilindricas|esfericas|curvilineas)|velocidad y aceleracion"
   - id: dinamica
     title: "Dinámica de una partícula"
+    videos:
+      "leyes? de newton|dinamica de (una|la) particula|fuerzas? de
+      (friccion|arrastre|rozamiento)|proyectil|friccion|momento lineal"
     notes: ["/apuntes/mecánica-clásica/1-principios-fundamentales"]
   - id: potencial
     title: "Energía potencial y movimiento en una dimensión"
+    videos:
+      "energia potencial|potencial|conservacion de la energia|fuerzas?
+      conservativa|trabajo y energia|trabajo"
     notes: ["/apuntes/mecánica-analítica/5-movimiento-en-una-dimensión"]
   - id: oscilaciones
     title: "Oscilaciones"
+    videos: "oscila|armonico|resonancia|pendulo|amortigua|fourier"
     notes: ["/apuntes/mecánica-analítica/5-movimiento-en-una-dimensión"]
   - id: fuerzas-centrales
     title: "Fuerzas centrales"
+    videos:
+      "fuerzas? central|orbita|kepler|problema de dos cuerpos|potencial efectivo"
     notes: ["/apuntes/mecánica-analítica/7-fuerzas-centrales"]
   - id: gravitacion
     title: "Gravitación"
+    videos: "gravita|mareas"
   - id: colisiones
     title: "Colisiones"
+    videos: "colision|dispersion|seccion eficaz|rutherford|choque"
   - id: solido-rigido
     title: "Centro de masa y sólido rígido"
+    videos:
+      "solido rigido|cuerpo rigido|centro de masa|inercia|angulos de
+      euler|ecuaciones de euler$|trompo"
   - id: lagrange
     title: "Ecuaciones de Lagrange"
+    videos:
+      "lagrang|coordenadas generalizadas|principio de
+      hamilton|d.?alembert|ligadura"
     notes: ["/apuntes/mecánica-analítica/3-coordenadas-generalizadas"]
 exams:
   examen-final-2021-II: lagrange fuerzas-centrales potencial lagrange

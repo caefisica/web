@@ -2,18 +2,28 @@
 topics:
   - id: sustitucion-y-partes
     title: "Integrales inmediatas, sustitución e integración por partes"
+    videos: "por partes|metodo de sustitucion|cambio de variable"
   - id: trigonometricas
     title: "Integrales trigonométricas y sustitución trigonométrica"
+    videos: 'trigonometric|\btrig\b'
   - id: racionales
     title: "Integrales de funciones racionales e irracionales"
+    videos: "fracciones parciales|partial fractions|racional|irracional"
   - id: ecuaciones-diferenciales
     title: "Ecuaciones diferenciales y modelos"
   - id: integral-definida
     title: "Sumas de Riemann e integral definida"
+    videos: "riemann|integral(es)? definidas?|definite integral|sigma|sumatoria"
   - id: teorema-fundamental
     title: "Teorema fundamental del cálculo y valor medio"
+    videos:
+      "teorema fundamental|fundamental theorem|valor medio|valor
+      promedio|average value"
   - id: areas-y-volumenes
     title: "Áreas y volúmenes de revolución"
+    videos:
+      '\bareas?\b|volumen(es)?|volumes?|arandelas|disks|shells|solidos? de
+      revolucion'
   - id: longitud-y-superficie
     title: "Longitud de arco y superficies de revolución"
   - id: centro-de-masa
@@ -22,8 +32,10 @@ topics:
     title: "Integración numérica"
   - id: impropias
     title: "Integrales impropias"
+    videos: "impropias?|improper"
   - id: gamma-y-beta
     title: "Funciones gamma y beta"
+    videos: '\b(gamma|beta)\b'
 exams:
   examen-de-aplazados-2021-I:
     sustitucion-y-partes integral-definida+sustitucion-y-partes impropias

@@ -2,21 +2,54 @@
 topics:
   - id: sistemas
     title: "Sistemas de ecuaciones lineales"
+    lists: ["Álgebra lineal 3. Sistemas de ecuaciones lineales"]
+    videos:
+      'sistemas? de ecuaciones lineales|sistemas? (de ecuaciones )?\d|metodo de
+      gauss|gauss jordan|solving ax|\bax ?= ?0|elimination|cramer'
     notes: ["/apuntes/álgebra-lineal/1-sistemas-lineales"]
   - id: matrices
     title: "Matrices y determinantes"
+    lists: ["Álgebra lineal 1. Matrices", "Álgebra lineal 2. Determinantes"]
+    videos:
+      '\d\. (matrices|determinantes)$|(operaciones con|multiplicacion
+      de|inversion de) (las )?matrices|determinante\b|matriz inversa|matrix
+      multiplication|inverse matri|determinant'
     notes: ["/apuntes/álgebra-lineal/2-matrices-y-determinantes"]
   - id: espacios
     title: "Espacios vectoriales"
+    lists:
+      [
+        "Álgebra lineal 7. Espacios vectoriales I",
+        "Álgebra lineal 7. Espacios vectoriales II",
+      ]
+    videos:
+      'espacios?
+      vectorial|subespacio|\bbases?\b|\bdimension\b|(dependencia|independencia|combinacion|combinaciones)
+      lineal|linear combinations|vector space|column space|\bindependence|change
+      of basis'
     notes: ["/apuntes/álgebra-lineal/3-espacios-vectoriales"]
   - id: transformaciones
     title: "Transformaciones lineales"
+    lists: ["Álgebra lineal 8. Transformaciones lineales"]
+    videos:
+      'transformacion(es)? lineal|linear
+      transformation|nucleo|\bkernel\b|operador(es)? lineal|isomorfismo'
     notes: ["/apuntes/álgebra-lineal/4-transformaciones-lineales"]
   - id: producto-interno
     title: "Producto interno y espacio dual"
+    videos:
+      'producto (interno|interior|escalar|punto)|espacio
+      dual|ortogonal|orthogonal|projection|proyeccion|dot
+      product|bilineal|gram\b'
     notes: ["/apuntes/álgebra-lineal/5-producto-interno"]
   - id: autovalores
     title: "Autovalores y formas canónicas"
+    lists: ["Álgebra lineal 9. Diagonalización de matrices"]
+    videos:
+      "autovalor|autovector|valor(es)? propio|vector(es)?
+      propio|eigen|diagonaliza|jordan (form|canonical)|forma(s)? (canonica|de
+      jordan)|polinomio (caracteristico|minimo)|similar
+      matrices|espectral|positive definite"
     notes: ["/apuntes/álgebra-lineal/6-autovalores-y-formas-canónicas"]
 exams:
   examen-final-2020-I: autovalores*5

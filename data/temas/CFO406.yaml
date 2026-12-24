@@ -9,8 +9,30 @@ topics:
       ]
   - id: variable-compleja
     title: "Funciones de variable compleja"
+    lists:
+      [
+        "Variable compleja 1. Introducción",
+        "Variable compleja 2. Forma polar, raíces y conjuntos en complejos",
+        "Variable compleja 3. Funciones",
+        "Variable compleja 4. Límites de funciones",
+        "Variable compleja 5. Derivadas de funciones complejas",
+      ]
+    videos:
+      'variable compleja [1-5]\.|cauchy-riemann|analytic function|complex
+      (number|differentiab)|holomor|conformal|harmonic function|branch'
   - id: integrales-complejas
     title: "Integrales complejas y residuos"
+    lists:
+      [
+        "Integrales de variable compleja",
+        "Variable compleja 6. Integración en funciones complejas",
+        "Variable compleja 9. Serie de Laurent",
+        "Variable compleja 10. Teorema del residuo para integrales complejas",
+      ]
+    videos:
+      'variable compleja
+      (6|10)\.|integral|residu|contour|cauchy.?s|laurent|variable compleja
+      9\.|singularit|\bpol(os|es)\b'
   - id: frobenius
     title: "Método de Frobenius"
   - id: fourier

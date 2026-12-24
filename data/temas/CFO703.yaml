@@ -2,22 +2,38 @@
 topics:
   - id: momento-angular
     title: "Momento angular"
+    videos:
+      "angular mom|momento angular|spherical harmonic|central
+      force|rotation|clebsch|suma de momentos|wigner-eckart"
     about: "Simetría rotacional, dos cuerpos y potenciales centrales."
   - id: perturbaciones
     title: "Teoría de perturbaciones"
+    videos:
+      "perturba|fine.structure|estructura
+      fina|stark|zeeman|degenera|darwin|energy corrections|relativistic
+      correction|pauli equation|good basis|golden rule|regla de oro"
   - id: identicas
     title: "Partículas idénticas y segunda cuantización"
+    videos:
+      "identic|fermionic|permutation|symmetri[zs]|hubbard|segunda
+      cuantizacion|creation and annih|jellium|exchange|n particles"
   - id: ensembles
     title: "Ensembles y matriz densidad"
   - id: tight-binding
     title: "Método tight binding"
   - id: dispersion
     title: "Teoría de la dispersión"
+    videos:
+      "scattering|scattered|teoria de la dispersion|phase shift|born series|born
+      approx|cross section|optical theorem|partial wave|impact parameter"
   - id: radiacion
     title: "Radiación"
+    videos: "photon|photoproduction|emision|emission|radiation|atom-light|einstein|ionization|fotoelectrico|dipol"
     about: "Fotones y átomos."
   - id: informacion
     title: "Información cuántica"
+    videos:
+      'quantum comput|informacion cuantica|entangle|entrelaza|bell\b|teleport'
 exams:
   examen-final-2015-II: identicas*2 radiacion dispersion*3
   examen-final-2019-I: radiacion tight-binding dispersion ensembles

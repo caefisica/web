@@ -1,5 +1,5 @@
 {{- /*
-The pages of a course that are lists: one per topic with exam problems, from data/temas/<course code>.yaml, one for its past exams and one for its syllabi. See docs/es/cursos.md.
+The pages of a course that are lists: one per topic with exam problems or videos, from data/temas/<course code>.yaml, one for its past exams and one for its syllabi. See docs/es/cursos.md.
 This runs before the pages exist, so it reads the front matter of the folders.
 */ -}}
 {{- $root := "content/unmsm/pregrado/plan-2018" -}}
@@ -40,7 +40,7 @@ This runs before the pages exist, so it reads the front matter of the folders.
 			{{- range .exams }}{{ $used = printf "%s %s" $used . }}{{ end -}}
 			{{- $used = split (replaceRE `[\s+]+|\*\d+` " " $used) " " -}}
 			{{- range $i, $topic := .topics -}}
-				{{- if in $used .id -}}
+				{{- if or (in $used .id) .lists .videos -}}
 					{{- $.AddPage (dict
 						"path" (printf "%s/tema-%s" $code .id)
 						"title" .title

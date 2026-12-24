@@ -249,14 +249,17 @@ use on paper takes the `print:hidden` utility.
 ## Topics
 
 `data/temas/<code>.yaml` holds the topics of a course and sorts the problems of
-its exams by topic. A topic with problems has a page that gathers them with
-their solutions, `/unmsm/pregrado/plan-2018/<code>/tema-<id>/`:
+its exams by topic. A topic with videos or problems has a page with its notes,
+the lessons that cover it and its problems with their solutions,
+`/unmsm/pregrado/plan-2018/<code>/tema-<id>/`:
 
 ```yaml
 topics:
   - id: lagrange
     title: "Ecuaciones de Lagrange"
     notes: ["/apuntes/mecánica-clásica/ecuaciones-de-lagrange"]
+    lists: ["Mecánica analítica 2. Lagrange"]
+    videos: "lagrang|coordenadas generalizadas"
   - id: oscilaciones
     title: "Oscilaciones pequeñas"
     about: "Modos normales de sistemas acoplados."
@@ -267,7 +270,12 @@ exams:
 
 - `topics` follows the order of the course. `about` and `notes` are optional.
   The notes in `notes` link the topic instead of the list of exams. A topic
-  without problems appears in the list, without a page.
+  without videos or problems appears in the list, without a page.
+- `lists` holds the exact titles of the video courses that are about the topic
+  from start to end. `videos` is a regular expression, without lookahead, that
+  picks single lessons of the other ones by section and title, in lowercase and
+  without accents. Prefer missing a lesson to showing one about something else.
+  The build stops if either finds nothing.
 - `exams` is left out when the course has no exams. Otherwise it has one line
   per exam folder, with one word per problem in page order. `lagrange*2` is two
   problems in a row on the same topic and `lagrange+oscilaciones` one problem on

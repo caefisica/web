@@ -2,18 +2,26 @@
 topics:
   - id: redes
     title: "Análisis de redes"
+    videos:
+      'kirchhoff|\bohm|thevenin|norton|superposicion|mallas|nodos|divisor
+      de|circuitos? (en )?(serie|paralelo|resistivo)|network'
     about: "Ley de Ohm, leyes de Kirchhoff y teoremas eléctricos."
   - id: transitorios
     title: "Transitorios"
   - id: alterna
     title: "Corriente alterna"
+    videos: "en alterna|fasor|impedancia"
   - id: transferencia
     title: "Función de transferencia"
+    videos:
+      'transferencia|transfer function|\bbode\b|filtros?\b|filters?\b|laplace'
     about: "Análisis en el dominio de la frecuencia."
   - id: diodos
     title: "Diodos"
+    videos: "diod|rectificador|rectifier|zener"
   - id: amplificadores
     title: "Amplificadores"
+    videos: 'amplif|transistor|op.?amp|operacional|\bbjt\b|mosfet|\bjfet\b'
     about: "Transistores y amplificadores operacionales."
 exams:
   examen-final-2021-II: transferencia diodos amplificadores*2

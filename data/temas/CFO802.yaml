@@ -2,24 +2,33 @@
 topics:
   - id: enlace
     title: "Enlace cristalino"
+    videos: "cohesion|enlace|van der waals"
     notes: ["/apuntes/estado-sólido/6-enlace-químico"]
   - id: estructura
     title: "Estructura cristalina"
+    videos: "cristalografia|red cristalina|bravais|wigner"
     notes: ["/apuntes/estado-sólido/2-cristales"]
   - id: simetria
     title: "Simetría y grupos"
+    videos: "simetria"
     notes: ["/apuntes/estado-sólido/7-simetría"]
   - id: red-reciproca
     title: "Red recíproca y difracción"
+    videos: "difraccion|reciproca|laue|estructura|dispersion atomico"
     notes: ["/apuntes/estado-sólido/2-cristales"]
   - id: electrones-libres
     title: "Electrones libres"
+    videos: "gas de fermi|sommerfeld|drude"
     notes: ["/apuntes/estado-sólido/1-electrones-libres"]
   - id: bandas
     title: "Bandas de energía"
+    videos:
+      "potencial periodico|fuertemente
+      ligados|wannier|cuasilibres|bandas|superficies de fermi|semiconductor"
     notes: ["/apuntes/estado-sólido/3-bandas-de-energía"]
   - id: fonones
     title: "Fonones"
+    videos: "fonon|vibracion|cadena lineal|potencial armonico"
     notes: ["/apuntes/estado-sólido/4-vibraciones-de-la-red"]
 exams:
   examen-final-vento-2019-II:

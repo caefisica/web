@@ -2,12 +2,23 @@
 topics:
   - id: programacion
     title: "Programación en Fortran"
+    lists:
+      [
+        "Curso de programación científica usando Fortran",
+        "Fortran Video Tutorials",
+        "Fortran ejercicios",
+        "Física computacional con Fortran",
+      ]
+    videos: "fortran|programacion"
   - id: interpolacion
     title: "Interpolación"
+    videos: "interpola|lagrange|splines?"
   - id: raices
     title: "Raíces de ecuaciones"
+    videos: "raices|raiz|bisec|newton.?raphson|secante|punto fijo"
   - id: integracion
     title: "Integración numérica"
+    videos: "integracion|integral|trapecio|simpson|cuadratura|romberg"
   - id: ecuaciones-diferenciales
     title: "Ecuaciones diferenciales"
 exams:

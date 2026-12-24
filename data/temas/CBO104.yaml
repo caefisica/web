@@ -2,15 +2,23 @@
 topics:
   - id: funciones
     title: "Funciones"
+    lists: ["Funciones"]
+    videos: "^funciones$|exponential function|natural logarithm"
     about: "Dominio, rango, inversas, exponenciales y logaritmos."
   - id: limites
     title: "Límites y continuidad"
+    lists: ["Límites"]
     about: "Límites laterales y al infinito, y asíntotas."
   - id: derivadas
     title: "Derivadas"
+    lists: ["Curso completo de derivadas"]
+    videos:
+      '\bderivadas?\b|derivatives?\b|derivacion|regla de la cadena|chain
+      rule|implicit differentiation'
     about: "Interpretación geométrica y reglas de derivación."
   - id: aplicaciones
     title: "Aplicaciones de la derivada"
+    videos: 'maximos?\b|minimos?\b|optimizacion|razon de cambio|recta tangente'
     about: "Máximos, mínimos, puntos de inflexión, velocidad y aceleración."
 exams:
   examen-final-2020-I:

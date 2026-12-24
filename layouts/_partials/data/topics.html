@@ -1,7 +1,7 @@
 {{- /*
 The topics of a course and the exam problems of each, from data/temas/<course code>.yaml. Context: the course page. Call it with partialCached and the page's path.
 An exam's entry is one word per problem: `lagrange`, `lagrange+oscilaciones` for a problem with two topics, or `lagrange*3` for three problems in a row.
-Returns a slice of dicts in the order of the file: id, title, about, notes and problems, each problem a dict with exam (page) and index. A topic no exam has touched gets no problems, and a course without a file an empty slice.
+Returns a slice of dicts in the order of the file: id, title, about, notes, videos (data/topic-videos.html) and problems, each problem a dict with exam (page) and index. A topic no exam has touched gets no problems, and a course without a file an empty slice.
 With `exams`, an exam the file leaves out, a wrong number of problems or a topic outside the list stops the build.
 */ -}}
 {{- $course := . -}}
@@ -42,7 +42,7 @@ With `exams`, an exam the file leaves out, a wrong number of problems or a topic
 		{{- end -}}
 	{{- end -}}
 	{{- range .topics -}}
-		{{- $topics = $topics | append (dict "id" .id "title" .title "about" .about "notes" .notes "problems" (index $byTopic .id | default slice)) -}}
+		{{- $topics = $topics | append (dict "id" .id "title" .title "about" .about "notes" .notes "videos" (partial "data/topic-videos.html" (dict "course" $course "topic" .)) "problems" (index $byTopic .id | default slice)) -}}
 	{{- end -}}
 {{- end -}}
 {{- return $topics -}}

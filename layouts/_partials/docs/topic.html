@@ -1,31 +1,48 @@
-{{- /* The body of a topic page: its notes, then a row for every exam problem about it, newest exam first. A row shows the start of the statement and opens to the rest and the solution. Search skips the problems, which it finds on their exam. Context: dict with page and topic, an entry of data/topics.html. */ -}}
-{{- with .page.Params.notes }}
-	<section class="facts print:hidden" aria-label="Información del tema">
-		<dl>{{ partial "docs/notes-row.html" $.page }}</dl>
+{{- /* The body of a topic page, in the order a student needs it: the notes, the videos, then a row for every exam problem about it, newest exam first. A row shows the start of the statement and opens to the rest and the solution. Search skips the problems, which it finds on their exam. Context: dict with page and topic, an entry of data/topics.html. */ -}}
+{{- with .topic.notes }}
+	<section class="print:hidden">
+		<h2 id="apuntes">Apuntes</h2>
+		<ul class="rows rows-tight">
+			{{- range . }}
+				{{- with site.GetPage . }}
+					<li><div class="row-main"><a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a></div></li>
+				{{- end }}
+			{{- end }}
+		</ul>
 	</section>
 {{- end }}
-{{ partial "docs/print.html" (dict "page" .page "solutions" true) }}
-<div class="markdown print-exam problems" data-pagefind-ignore="all">
-	{{- range .topic.problems }}
-		{{- $problem := index (partialCached "docs/exam-problems.html" .exam .exam.Path) .index }}
-		{{- $source := printf "%s %s" .exam.Params.exam .exam.Params.semester }}
-		{{- $body := strings.TrimSpace $problem.body }}
-		{{- $statement := $problem.title }}
-		{{- /* The first paragraph is the row; a problem that opens with a list or a table shows its number. */}}
-		{{- with findRESubmatch `(?s)^<p>(.*?)</p>` $body 1 }}
-			{{- $statement = index (index . 0) 1 }}
-			{{- $body = strings.TrimPrefix (index (index . 0) 0) $body }}
+{{- with .topic.videos }}
+	{{- $.page.Store.Set "more" true }}
+	<section class="print:hidden">
+		<h2 id="videos">Videos</h2>
+		{{ partial "docs/topic-videos.html" . }}
+	</section>
+{{- end }}
+{{- with .topic.problems }}
+	<h2 id="problemas">Problemas de exámenes</h2>
+	{{ partial "docs/print.html" (dict "page" $.page "solutions" true) }}
+	<div class="markdown print-exam problems" data-pagefind-ignore="all">
+		{{- range . }}
+			{{- $problem := index (partialCached "docs/exam-problems.html" .exam .exam.Path) .index }}
+			{{- $source := printf "%s %s" .exam.Params.exam .exam.Params.semester }}
+			{{- $body := strings.TrimSpace $problem.body }}
+			{{- $statement := $problem.title }}
+			{{- /* The first paragraph is the row; a problem that opens with a list or a table shows its number. */}}
+			{{- with findRESubmatch `(?s)^<p>(.*?)</p>` $body 1 }}
+				{{- $statement = index (index . 0) 1 }}
+				{{- $body = strings.TrimPrefix (index (index . 0) 0) $body }}
+			{{- end }}
+			<details class="problem">
+				<summary>
+					<span class="problem-source">{{ $source }} · {{ lower $problem.title }}{{ if in $body "<details" }} · con solución{{ end }}</span>
+					<span class="problem-statement">{{ $statement | safeHTML }}</span>
+				</summary>
+				{{ $body | safeHTML }}
+				<p class="print:hidden"><a href="{{ .exam.RelPermalink }}#{{ $problem.anchor }}">Ver en el {{ cond (hasPrefix (lower .exam.Params.exam) "examen") "examen" "documento" }} completo</a></p>
+			</details>
 		{{- end }}
-		<details class="problem">
-			<summary>
-				<span class="problem-source">{{ $source }} · {{ lower $problem.title }}{{ if in $body "<details" }} · con solución{{ end }}</span>
-				<span class="problem-statement">{{ $statement | safeHTML }}</span>
-			</summary>
-			{{ $body | safeHTML }}
-			<p class="print:hidden"><a href="{{ .exam.RelPermalink }}#{{ $problem.anchor }}">Ver en el {{ cond (hasPrefix (lower .exam.Params.exam) "examen") "examen" "documento" }} completo</a></p>
-		</details>
-	{{- end }}
-</div>
-<p class="mt-8 text-muted">
-	Los enunciados son de los docentes del curso y no están bajo la licencia de este sitio. Las soluciones son nuestras: si encuentras un error, ábrelas en su examen y edita la página.
-</p>
+	</div>
+	<p class="mt-8 text-muted">
+		Los enunciados son de los docentes del curso y no están bajo la licencia de este sitio. Las soluciones son nuestras: si encuentras un error, ábrelas en su examen y edita la página.
+	</p>
+{{- end }}

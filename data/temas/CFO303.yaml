@@ -2,18 +2,27 @@
 topics:
   - id: elasticidad
     title: "Elasticidad"
+    videos: "elastic|young"
   - id: oscilaciones
     title: "Oscilaciones"
+    videos: "oscilla|harmonic|pendul|resorte|armonico|resonan"
   - id: ondas
     title: "Ondas"
+    videos: '\bwaves?\b|\bondas?\b|sound|doppler|cuerda|interference|standing'
   - id: fluidos
     title: "Fluidos"
+    videos: "fluid|pressure|buoyan|archimedes|bernoulli|viscos|hidrost|stokes|continuity"
   - id: tension-superficial
     title: "Tensión superficial y capilaridad"
   - id: temperatura-y-calor
     title: "Temperatura y calor"
+    videos:
+      'temperature|\bheat\b|calor\b|calorimet|dilatacion|thermal expansion'
   - id: termodinamica
     title: "Gases y termodinámica"
+    videos:
+      'thermodynamic|termodinamica|\bgas(es)?\b|kinetic
+      theory|entropy|entropia|carnot|heat engine|adiabatic|first law|second law'
     notes:
       [
         "/apuntes/termodinámica/1-ecuaciones-de-estado",
