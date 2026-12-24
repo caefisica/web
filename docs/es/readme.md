@@ -6,11 +6,10 @@
   hasta el Worker, y el mapa del código.
 - [Contenido](contenido.md): dónde va cada archivo de `content/`, cómo se nombra
   y cómo crearlo.
-- [Agregar un curso](cursos.md): guía, libros, listas de reproducción y sus
-  páginas en `/videos/`, sílabos y docentes.
+- [Agregar un curso](cursos.md): guía, material (libros y listas de
+  reproducción), sílabos, exámenes y temas.
 - [Agregar una entrada de blog](blog.md): front matter, imágenes y publicación.
-- [Shortcodes](shortcodes.md): libros, grupos de investigación, avisos,
-  imágenes, PDF y diagramas.
+- [Shortcodes](shortcodes.md): libros, avisos, imágenes, PDF y diagramas.
 - [Físicos](fisicos.md): perfiles escritos, fuentes, cronología, foto,
   publicaciones de OpenAlex y el mapa de físicos.
 - [Organizaciones](organizaciones.md): una página por institución o empresa, con

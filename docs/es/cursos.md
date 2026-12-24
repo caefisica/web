@@ -13,11 +13,9 @@ cada año tiene su propia página, y las pestañas bajo el título las enlazan:
 ```text
 content/unmsm/pregrado/plan-2018/CFO601/
 ├── _index.md                    guía del curso (pestaña «Temario»)
-├── libros/
-│   ├── index.md                 pestaña «Libros»
-│   └── books-theoretical.yaml
-├── videos/
-│   ├── index.md                 pestaña «Videos»
+├── material/
+│   ├── index.md                 pestaña «Material»
+│   ├── books-theoretical.yaml
 │   └── playlists.yaml
 ├── examen-parcial-2022-II/      un examen
 └── 2022-II/
@@ -32,22 +30,22 @@ content/unmsm/pregrado/plan-2018/CFO601/
 
 Campos del front matter que usan las plantillas:
 
-| Campo           | Uso                                                                                         |
-| --------------- | ------------------------------------------------------------------------------------------- |
-| `title`         | Nombre del curso.                                                                           |
-| `lead`          | Texto de apertura bajo el título.                                                           |
-| `description`   | Resumen para buscadores y redes sociales.                                                   |
-| `id`            | Código del curso. Sin `id` la página no es una guía: no lleva datos ni pestañas.            |
-| `credits`       | Créditos.                                                                                   |
-| `prerequisites` | Títulos de los cursos que requiere. Un título igual al de otra guía la enlaza.              |
-| `semester`      | Número de ciclo. El menú lateral agrupa los cursos por este valor.                          |
-| `notes`         | Rutas de `/apuntes/`: un tema o un capítulo. Ver abajo.                                     |
-| `contributors`  | Slugs de personas. Ver [personas](contenido.md#personas).                                   |
-| `working`       | Con `true`, muestra el aviso «Estamos trabajando en este curso».                            |
-| `organization`  | Id de una organización en `/organizaciones/`; la guía la enlaza y esa página lista la guía. |
-| `math`          | Con `true`, dibuja las fórmulas LaTeX.                                                      |
-| `weight`        | Orden de la página; Hugo ordena de menor a mayor.                                           |
-| `draft`         | Con `true`, la página no se publica. `bun run dev` la muestra.                              |
+| Campo           | Uso                                                                              |
+| --------------- | -------------------------------------------------------------------------------- |
+| `title`         | Nombre del curso.                                                                |
+| `lead`          | Texto de apertura bajo el título.                                                |
+| `description`   | Resumen para buscadores y redes sociales.                                        |
+| `id`            | Código del curso. Sin `id` la página no es una guía: no lleva datos ni pestañas. |
+| `credits`       | Créditos.                                                                        |
+| `prerequisites` | Títulos de los cursos que requiere. Un título igual al de otra guía la enlaza.   |
+| `semester`      | Número de ciclo. La lista de cursos los agrupa por este valor.                   |
+| `notes`         | Rutas de `/apuntes/`: un tema o un capítulo. Ver abajo.                          |
+| `contributors`  | Slugs de personas. Ver [personas](contenido.md#personas).                        |
+| `working`       | Con `true`, muestra el aviso «Estamos trabajando en este curso».                 |
+| `organization`  | Id de una organización en `/organizaciones/`, cuya página enlaza esta.           |
+| `math`          | Con `true`, dibuja las fórmulas LaTeX.                                           |
+| `weight`        | Orden de la página; Hugo ordena de menor a mayor.                                |
+| `draft`         | Con `true`, la página no se publica. `bun run dev` la muestra.                   |
 
 Los datos van en una línea: código, créditos, ciclo, los cursos que requiere y
 los apuntes. Un dato que falta no se dibuja.
@@ -60,13 +58,16 @@ El cuerpo es una introducción corta, y puede faltar. No pongas ahí la lista de
 temas, los prerrequisitos ni los libros: los temas van en
 [`data/temas/`](#temas), que dibuja el temario.
 
-Los libros van en `libros/index.md`, con el shortcode `resource-table`:
+El material va en `material/index.md`. La página dibuja, en este orden, los
+apuntes de `notes`, las listas de `playlists.yaml` y el cuerpo, que son los
+libros y documentos, con el shortcode `resource-table`:
 
 ```markdown
 ---
-title: "Libros de Electromagnetismo I"
-linkTitle: "Libros"
-layout: "resources"
+title: "Material de Electromagnetismo I"
+linkTitle: "Material"
+description: "Videos y libros para estudiar Electromagnetismo I."
+layout: "material"
 weight: 2
 ---
 
@@ -76,9 +77,8 @@ weight: 2
 `resource` es el nombre de un archivo YAML en esa carpeta. Si hay varias listas
 de libros, separa cada una con un título `##`.
 
-Los videos van en `videos/index.md`, con `linkTitle: "Videos"`,
-`layout: "playlists"` y `weight: 3`. La página dibuja las listas de su
-`playlists.yaml`; el cuerpo es una introducción, y puede faltar.
+El campo `videos` es opcional: una o dos frases en Markdown sobre con qué lista
+empezar.
 
 ## Libros
 
@@ -111,7 +111,7 @@ lista `links`; cada enlace lleva `url`, `edition` y `year`:
 
 ## Listas de reproducción
 
-Cada elemento de `videos/playlists.yaml` es una lista:
+Cada elemento de `material/playlists.yaml` es una lista:
 
 ```yaml
 - title: "Physics I: Classical Mechanics (1999)"
@@ -123,21 +123,20 @@ Cada elemento de `videos/playlists.yaml` es una lista:
     Las clases de 8.01 que Walter Lewin dictó en el MIT en 1999…
 ```
 
-La página del curso muestra cada lista con la imagen de su primera clase, su
-`description` y su duración. Si el curso tiene una sola lista, la reproduce ahí
-mismo. Escribe siempre `description`: es lo que ayuda a elegir.
+La página de material muestra cada lista con la imagen de su primera clase, su
+`description` y su duración. Escribe siempre `description`: es lo que ayuda a
+elegir.
 
-Cada entrada aparece también en `/videos/`, agrupada por curso. Una lista de
-YouTube (una `url` con `list=`), una carpeta compartida de Google Drive (una
-`url` con `/drive/folders/`) o un curso de NPTEL (`https://nptel.ac.in/courses/`
-y su número) tiene allí su propia página: un reproductor, sus clases con su
-duración y `description`, que se escribe en Markdown y dice qué cubre la lista,
-a qué nivel y en qué idioma. `person`, el slug de quien dicta (ver
-[personas](contenido.md#personas)), reemplaza a `lecturer`: la página enlaza a
-la persona y la página de la persona lista la clase. Las subcarpetas de una
-carpeta de Drive son secciones de la lista, en el orden de los números con que
-empiezan sus nombres. Si las carpetas de primer nivel no llevan número,
-`sections` las lista en el orden de la clase:
+Una lista de YouTube (una `url` con `list=`), una carpeta compartida de Google
+Drive (una `url` con `/drive/folders/`) o un curso de NPTEL
+(`https://nptel.ac.in/courses/` y su número) tiene su propia página bajo
+`/videos/`: un reproductor, sus clases con su duración y `description`, que se
+escribe en Markdown y dice qué cubre la lista, a qué nivel y en qué idioma.
+`person`, el slug de quien dicta (ver [personas](contenido.md#personas)),
+reemplaza a `lecturer`: la página enlaza a la persona y la página de la persona
+lista la clase. Las subcarpetas de una carpeta de Drive son secciones de la
+lista, en el orden de los números con que empiezan sus nombres. Si las carpetas
+de primer nivel no llevan número, `sections` las lista en el orden de la clase:
 
 ```yaml
 - title: Mecánica
@@ -227,10 +226,10 @@ layout: "exam"
 
 `author` es el slug del docente que lo tomó. No uses `professor`: ese campo
 marca un sílabo. `original` enlaza el archivo del que se transcribió. La pestaña
-«Exámenes» los lista por semestre, del más reciente al más antiguo, y
-`/unmsm/examenes/` lista los cursos que tienen alguno. En un semestre van
-primero el parcial y el final, y después las prácticas por número. Los enlaces
-«Anterior» y «Siguiente» de un examen siguen ese orden.
+«Exámenes» los lista por semestre, del más reciente al más antiguo, y la lista
+de cursos dice cuántos tiene cada uno. En un semestre van primero el parcial y
+el final, y después las prácticas por número. Los enlaces «Anterior» y
+«Siguiente» de un examen siguen ese orden.
 
 Un examen y un tema se imprimen con sus soluciones o sin ellas.
 `assets/js/print.ts` las abre o las cierra mientras imprime, y

@@ -1,21 +1,21 @@
-{{- /* The name in the first column, one column per main menu group, then a column with the main menu's top-level links and the footer menu. */ -}}
-{{- $links := slice -}}
-{{- range site.Menus.main }}{{ if not .HasChildren }}{{ $links = $links | append . }}{{ end }}{{ end -}}
-{{- $links = $links | append site.Menus.footer -}}
+{{- /* The map of the site: the name and the social networks, then a group per main menu section and one for the project's own pages. */ -}}
 <footer class="border-t border-edge pt-14 pb-14 text-sm">
-	<div class="mx-auto grid w-full max-w-page grid-cols-2 gap-x-6 gap-y-10 px-gutter md:grid-cols-5">
-		<div class="col-span-2 md:col-span-1">
-			<a class="inline-flex items-center gap-2 font-semibold text-fg" href="{{ "/" | relURL }}">
-				{{- partial "ui/logo.html" (dict "class" "size-5 shrink-0") }}
-				{{- site.Params.title -}}
-			</a>
-			<p class="mt-3 mb-0 max-w-[24ch] text-muted">{{ site.Params.footer }}</p>
+	<div class="mx-auto w-full max-w-page px-gutter">
+		<div class="mb-12 flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
+			<div>
+				<a class="inline-flex items-center gap-2 font-semibold text-fg" href="{{ "/" | relURL }}">
+					{{- partial "ui/logo.html" (dict "class" "size-5 shrink-0") }}
+					{{- site.Params.title -}}
+				</a>
+				<p class="mt-2 mb-0 text-muted">{{ site.Params.footer }}</p>
+			</div>
+			{{ partial "site/socials.html" }}
 		</div>
-		{{- range site.Menus.main }}
-			{{- if .HasChildren }}
-				{{ partial "site/footer-column.html" (dict "id" .Identifier "name" .Name "entries" .Children) }}
+		<div class="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3 lg:grid-cols-6">
+			{{- range site.Menus.main }}
+				{{ partial "site/footer-column.html" (dict "id" .Identifier "name" .Name "url" .URL "entries" .Children) }}
 			{{- end }}
-		{{- end }}
-		{{ partial "site/footer-column.html" (dict "id" "proyecto" "name" "Proyecto" "entries" $links) }}
+			{{ partial "site/footer-column.html" (dict "id" "proyecto" "name" "Proyecto" "entries" site.Menus.footer) }}
+		</div>
 	</div>
 </footer>

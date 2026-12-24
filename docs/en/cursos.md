@@ -13,11 +13,9 @@ year has its own page, and the tabs under the title link them:
 ```text
 content/unmsm/pregrado/plan-2018/CFO601/
 ├── _index.md                    course guide (the "Temario" tab)
-├── libros/
-│   ├── index.md                 the "Libros" tab
-│   └── books-theoretical.yaml
-├── videos/
-│   ├── index.md                 the "Videos" tab
+├── material/
+│   ├── index.md                 the "Material" tab
+│   ├── books-theoretical.yaml
 │   └── playlists.yaml
 ├── examen-parcial-2022-II/      an exam
 └── 2022-II/
@@ -32,22 +30,22 @@ content/unmsm/pregrado/plan-2018/CFO601/
 
 Front matter fields the templates use:
 
-| Field           | Use                                                                                               |
-| --------------- | ------------------------------------------------------------------------------------------------- |
-| `title`         | Course name.                                                                                      |
-| `lead`          | Opening text under the title.                                                                     |
-| `description`   | Summary for search engines and social networks.                                                   |
-| `id`            | Course code. Without `id` the page is not a guide: it has no facts and no tabs.                   |
-| `credits`       | Credits.                                                                                          |
-| `prerequisites` | Titles of the courses it needs. A title equal to another guide's links to it.                     |
-| `semester`      | Term number. The side menu groups courses by this value.                                          |
-| `notes`         | Paths under `/apuntes/`: a subject or one chapter. See below.                                     |
-| `contributors`  | Slugs of people. See [people](contenido.md#people).                                               |
-| `working`       | With `true`, shows the notice "Estamos trabajando en este curso".                                 |
-| `organization`  | Id of an organization under `/organizaciones/`; the guide links it and that page lists the guide. |
-| `math`          | With `true`, draws the LaTeX formulas.                                                            |
-| `weight`        | Page order; Hugo sorts from lowest to highest.                                                    |
-| `draft`         | With `true`, the page is not published. `bun run dev` shows it.                                   |
+| Field           | Use                                                                             |
+| --------------- | ------------------------------------------------------------------------------- |
+| `title`         | Course name.                                                                    |
+| `lead`          | Opening text under the title.                                                   |
+| `description`   | Summary for search engines and social networks.                                 |
+| `id`            | Course code. Without `id` the page is not a guide: it has no facts and no tabs. |
+| `credits`       | Credits.                                                                        |
+| `prerequisites` | Titles of the courses it needs. A title equal to another guide's links to it.   |
+| `semester`      | Term number. The list of courses groups them by this value.                     |
+| `notes`         | Paths under `/apuntes/`: a subject or one chapter. See below.                   |
+| `contributors`  | Slugs of people. See [people](contenido.md#people).                             |
+| `working`       | With `true`, shows the notice "Estamos trabajando en este curso".               |
+| `organization`  | Id of an organization under `/organizaciones/`, whose page links this one.      |
+| `math`          | With `true`, draws the LaTeX formulas.                                          |
+| `weight`        | Page order; Hugo sorts from lowest to highest.                                  |
+| `draft`         | With `true`, the page is not published. `bun run dev` shows it.                 |
 
 The facts go on one line: code, credits, term, the courses it needs and the
 notes. A missing fact is not drawn.
@@ -60,13 +58,16 @@ The body is a short introduction, and may be missing. Do not put the list of
 topics, the prerequisites or the books there: topics go in
 [`data/temas/`](#topics), which draws the "Temario".
 
-Books go in `libros/index.md`, with the `resource-table` shortcode:
+The material goes in `material/index.md`. The page draws, in this order, the
+notes of `notes`, the lists of `playlists.yaml` and the body, which holds the
+books and documents, with the `resource-table` shortcode:
 
 ```markdown
 ---
-title: "Libros de Electromagnetismo I"
-linkTitle: "Libros"
-layout: "resources"
+title: "Material de Electromagnetismo I"
+linkTitle: "Material"
+description: "Videos y libros para estudiar Electromagnetismo I."
+layout: "material"
 weight: 2
 ---
 
@@ -76,9 +77,8 @@ weight: 2
 `resource` is the name of a YAML file in that folder. With several lists of
 books, separate each one with a `##` heading.
 
-Videos go in `videos/index.md`, with `linkTitle: "Videos"`,
-`layout: "playlists"` and `weight: 3`. The page draws the lists of its
-`playlists.yaml`; the body is an introduction, and may be missing.
+The `videos` field is optional: a sentence or two in Markdown on which list to
+start with.
 
 ## Books
 
@@ -111,7 +111,7 @@ If a book has several editions, replace `url`, `edition` and `year` with a
 
 ## Playlists
 
-Each item of `videos/playlists.yaml` is a playlist:
+Each item of `material/playlists.yaml` is a playlist:
 
 ```yaml
 - title: "Physics I: Classical Mechanics (1999)"
@@ -123,20 +123,19 @@ Each item of `videos/playlists.yaml` is a playlist:
     Las clases de 8.01 que Walter Lewin dictó en el MIT en 1999…
 ```
 
-The course page shows each list with the picture of its first lesson, its
-`description` and its length. A course with a single list plays it right there.
-Always write `description`: it is what helps the reader choose.
+The material page shows each list with the picture of its first lesson, its
+`description` and its length. Always write `description`: it is what helps the
+reader choose.
 
-Each entry also appears in `/videos/`, grouped by course. A YouTube playlist (a
-`url` with `list=`), a shared Google Drive folder (a `url` with
-`/drive/folders/`) or an NPTEL course (`https://nptel.ac.in/courses/` and its
-number) has its own page there: a player, its lessons with their duration and
-`description`, which is written in Markdown and says what the list covers, at
-what level and in what language. `person`, the slug of who teaches it (see
-[people](contenido.md#people)), replaces `lecturer`: the page links the person
-and the person's page lists the lesson. The subfolders of a Drive folder are
-sections of the list, in the order of the numbers their names start with. If the
-top-level folders carry no number, `sections` lists them in lesson order:
+A YouTube playlist (a `url` with `list=`), a shared Google Drive folder (a `url`
+with `/drive/folders/`) or an NPTEL course (`https://nptel.ac.in/courses/` and
+its number) has its own page under `/videos/`: a player, its lessons with their
+duration and `description`, which is written in Markdown and says what the list
+covers, at what level and in what language. `person`, the slug of who teaches it
+(see [people](contenido.md#people)), replaces `lecturer`: the page links the
+person and the person's page lists the lesson. The subfolders of a Drive folder
+are sections of the list, in the order of the numbers their names start with. If
+the top-level folders carry no number, `sections` lists them in lesson order:
 
 ```yaml
 - title: Mecánica
@@ -225,10 +224,10 @@ layout: "exam"
 
 `author` is the slug of the lecturer who set it. Do not use `professor`: that
 field marks a syllabus. `original` links the file it was transcribed from. The
-"Exámenes" tab lists them by term, newest first, and `/unmsm/examenes/` lists
-the courses that have any. In a term the midterm and the final go first, then
-the practices by number. The "Anterior" and "Siguiente" links of an exam follow
-that order.
+"Exámenes" tab lists them by term, newest first, and the list of courses says
+how many each one has. In a term the midterm and the final go first, then the
+practices by number. The "Anterior" and "Siguiente" links of an exam follow that
+order.
 
 An exam and a topic print with their solutions or without them.
 `assets/js/print.ts` opens or closes them while it prints, and

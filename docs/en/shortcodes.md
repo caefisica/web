@@ -19,35 +19,6 @@ fields are in [courses](cursos.md#books).
 | ---------- | ------------------------------------------------ |
 | `resource` | Name of the YAML in the page's folder. Required. |
 
-## `research-groups`
-
-Research groups from the `groups` field of the page's front matter: first an
-index by research line, then one row per group sorted by acronym. Without
-`groups` the build fails. `content/unmsm/facultad/gi.md` uses it.
-
-```yaml
-groups:
-  - acronym: GISICOF
-    name: Grupo de Investigación de Sistemas Complejos Funcionalizados
-    url: https://vrip.unmsm.edu.pe/gisicof
-    head:
-      { person: carlos-vladimir-landauro-saenz, email: clandauros@unmsm.edu.pe }
-    lines:
-      - Propiedades estructurales de las nanopartículas
-```
-
-| Field     | Values                                                                                                                 |
-| --------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `acronym` | Acronym. Its lowercase form is the row's anchor (`#gisicof`).                                                          |
-| `name`    | Group name. If equal to the acronym, it is shown once.                                                                 |
-| `url`     | The group's page. Optional; with it the row shows a "VRIP" button.                                                     |
-| `head`    | `email` and either `name` or `person`: the slug of a person, which links their page. A slug that does not exist fails. |
-| `lines`   | Research lines. Optional. Write the same line with the same text in every group, or the index splits it.               |
-
-```markdown
-{{< research-groups >}}
-```
-
 ## `alert`
 
 A notice with an icon. The text goes in `text` or between the tags.

@@ -18,6 +18,7 @@
   }
 
   .mono-label {
+    user-select: none;
     color: var(--muted);
     font-family: var(--font-mono);
     font-size: 0.75rem;
@@ -26,104 +27,51 @@
     text-transform: uppercase;
   }
 
-  .needs {
-    display: grid;
-    gap: 3rem;
+  .home-sections {
     padding-bottom: 3rem;
 
-    @media (width >= 62rem) {
-      grid-template-columns: 1fr 1fr;
-      gap: 6rem;
-      padding-bottom: 4rem;
+    @media (width >= 48rem) {
+      padding-bottom: 5rem;
     }
   }
 
-  /* A need over its section, split by hairlines. The whole row is the link, and the hairlines around a hovered row give way to its fill. */
-  .need-rows {
-    isolation: isolate;
-    margin: 1rem 0 0;
-    padding: 0;
+  /* A section beside its pages, split from the next by a hairline. */
+  .home-section {
+    display: grid;
+    gap: 0.75rem 3rem;
+    padding-block: 1.5rem;
     border-top: 1px solid var(--edge);
-    list-style: none;
 
-    & > li {
-      position: relative;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 1rem;
-      align-items: center;
-      gap: 0 1rem;
-      padding-block: 0.75rem;
-      border-bottom: 1px solid var(--line);
+    @media (width >= 62rem) {
+      grid-template-columns: 16rem minmax(0, 1fr);
+    }
+  }
 
-      &::after {
-        position: absolute;
-        z-index: -1;
-        inset: -1px -1rem;
-        border-radius: 0.75rem;
-        background: var(--hover);
-        content: "";
-        opacity: 0;
-        transition: opacity 100ms;
-      }
+  .home-section-head {
+    padding-block: 0.75rem;
+    user-select: none;
 
-      /* → leads to a page here, ↗ out of the site. */
-      &::before {
-        grid-area: 1 / 2 / 3;
-        color: var(--muted);
-        font-size: 0.8125rem;
-        content: "→" / "";
-        opacity: 0.6;
-        transition: opacity 100ms;
-      }
-
-      &:has(a[href^="http"])::before {
-        content: "↗" / "";
-      }
-
-      &:is(:hover, :focus-within) {
-        border-color: transparent;
-
-        &::before,
-        &::after {
-          opacity: 1;
-        }
-      }
-
-      &:has(+ li:is(:hover, :focus-within)) {
-        border-color: transparent;
-      }
-
-      &:has(a:focus-visible)::after {
-        outline: 2px solid var(--link);
-      }
+    & h2 {
+      margin: 0;
+      font-size: var(--text-xl);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      line-height: 1.2;
     }
 
     & a {
       color: var(--fg);
-      font-weight: 500;
 
-      &::before {
-        position: absolute;
-        inset: 0;
-        content: "";
-      }
-
-      &:focus-visible {
-        outline: none;
+      &:hover {
+        color: var(--link);
       }
     }
 
     & p {
-      overflow: hidden;
-      margin: 0.125rem 0 0;
+      margin: 0.375rem 0 0;
       color: var(--muted);
       font-size: var(--text-sm);
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    & p > span {
-      color: var(--fg);
+      text-wrap: pretty;
     }
   }
 

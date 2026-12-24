@@ -1,6 +1,6 @@
 @layer components {
   /* Small label over a group: menu sections, the contents column. */
-  :where(.docs-links h3, .toc h2, .section-group-term) {
+  :where(.docs-links h3, .toc h2) {
     margin: 0 0 0.5rem;
     color: var(--muted);
     font-size: 0.8125rem;

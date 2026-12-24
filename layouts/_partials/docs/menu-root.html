@@ -1,0 +1,17 @@
+{{- /*
+The page whose tree the sidebar shows: the course of a course page, the section under Cursos for any other page there (Trámites), and the first section elsewhere. Context: the page.
+*/ -}}
+{{- $page := . -}}
+{{- $root := .FirstSection -}}
+
+{{- with partial "docs/course-of.html" . -}}
+	{{- $root = . -}}
+{{- else -}}
+	{{- if eq $root.Path "/unmsm" -}}
+		{{- range $root.Sections -}}
+			{{- if or ($page.Eq .) ($page.IsDescendant .) }}{{ $root = . }}{{ end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return $root -}}

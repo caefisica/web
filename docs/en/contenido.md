@@ -10,12 +10,12 @@ Where each file in `content/` goes and how it is named.
 content/
 ├── unmsm/
 │   ├── pregrado/plan-2018/<CODE>/     course guides
-│   ├── posgrado/                      master's and doctorate
-│   └── facultad/                      faculty information
+│   └── tramites/                      enrolment, study plan and forms
+├── investigacion/_index.md            what Investigación holds
+├── posgrado/                          San Marcos master's and doctorate
 ├── apuntes/<topic>/                   notes by topic
 ├── blog/<NNN-name>/index.md           blog posts
 ├── unmsm/docentes/_index.md           list of who teaches the syllabi
-├── unmsm/examenes/_index.md           list of the courses with exams
 ├── personas/_content.gotmpl           one page per person in the registries
 ├── personas/<slug>/index.md           written text about a person
 ├── fisicos/_index.md                  the map of Peruvian physicists
@@ -28,6 +28,12 @@ content/
 ├── redes.md
 └── _index.md                          home page
 ```
+
+The list of courses is `unmsm/_index.md` (`layout: "courses"`), which takes the
+courses of `plan-2018/` and what each one has. The five entries of
+`config/_default/menus.toml` and their children are the header, the footer, the
+home page and the cards of each section (`ui/section-links.html`): add a new
+page there, with its `description`.
 
 ## Names
 

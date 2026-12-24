@@ -1,3 +1,0 @@
-{{ define "main" }}
-{{ partial "docs/layout.html" (dict "page" . "body" (printf `<div class="markdown">%s</div>` .Content | safeHTML)) }}
-{{ end }}

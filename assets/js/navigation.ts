@@ -12,49 +12,6 @@ for (const button of document.querySelectorAll<HTMLButtonElement>(
   });
 }
 
-// Dropdowns are <details>. Escape or leaving one closes it.
-const dropdowns = document.querySelectorAll<HTMLDetailsElement>(
-  "details[data-dropdown]",
-);
-
-// `is-closing` plays the exit animation before the <details> closes. With
-// reduced motion there is no animation and it closes at once.
-async function closeDropdown(dropdown: HTMLDetailsElement): Promise<void> {
-  if (!dropdown.open || dropdown.classList.contains("is-closing")) return;
-  dropdown.classList.add("is-closing");
-  const animations = dropdown.querySelector("ul")?.getAnimations() ?? [];
-  await Promise.all(animations.map((a) => a.finished.catch(() => undefined)));
-  dropdown.open = false;
-  dropdown.classList.remove("is-closing");
-}
-
-document.addEventListener("click", (event) => {
-  for (const dropdown of dropdowns) {
-    if (!dropdown.contains(event.target as Node)) void closeDropdown(dropdown);
-  }
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key !== "Escape") return;
-  for (const dropdown of dropdowns) {
-    if (!dropdown.open) continue;
-    void closeDropdown(dropdown);
-    dropdown.querySelector("summary")?.focus();
-  }
-});
-
-for (const dropdown of dropdowns) {
-  dropdown.addEventListener("focusout", (event) => {
-    const next = event.relatedTarget as Node | null;
-    if (next && !dropdown.contains(next)) void closeDropdown(dropdown);
-  });
-  dropdown.querySelector("summary")?.addEventListener("click", (event) => {
-    if (!dropdown.open) return;
-    event.preventDefault();
-    void closeDropdown(dropdown);
-  });
-}
-
 // The main menu is a drawer on narrow screens only.
 const menu = document.getElementById("main-menu");
 window.matchMedia("(width >= 48rem)").addEventListener("change", (event) => {

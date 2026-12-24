@@ -1,10 +1,16 @@
 {{- /*
 Cloudflare matches a rule's path exactly as the browser sends it. Hugo drops an alias's trailing slash,
 so a page alias also gets a line with the slash, and an alias with an accent also gets its percent-encoded form.
+A course's books and videos had a page each before /material/ joined them.
 */ -}}
 {{- $lines := slice -}}
 {{- range $p := .Site.Pages -}}
-	{{- range $alias := .Aliases -}}
+	{{- $old := $p.Aliases -}}
+	{{- if eq $p.Layout "material" -}}
+		{{- $course := strings.TrimSuffix "/" $p.Parent.RelPermalink -}}
+		{{- $old = $old | append (printf "%s/libros" $course) (printf "%s/videos" $course) -}}
+	{{- end -}}
+	{{- range $alias := $old -}}
 		{{- $paths := slice $alias -}}
 		{{- if not (path.Ext $alias) -}}
 			{{- $paths = $paths | append (printf "%s/" $alias) -}}

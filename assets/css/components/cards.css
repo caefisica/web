@@ -121,11 +121,6 @@
         margin: 0.125rem 0 0;
       }
     }
-
-    /* The term is an h2 when the group has no title, so it must outrank the rule above. */
-    & > .section-group-term {
-      margin-top: 1.5rem;
-    }
   }
 
   .band {

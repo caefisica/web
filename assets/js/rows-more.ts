@@ -10,6 +10,7 @@ const cuts = [
     keep: 15,
     min: 16,
   },
+  { lists: ".playlists", items: ":scope > li", keep: 6, min: 8 },
   { lists: "[data-more]", items: ":scope > .band", keep: 15, min: 16 },
 ];
 
@@ -45,9 +46,14 @@ for (const { lists, items, keep, min } of cuts)
     cut(list, items, keep, min);
 
 // A link to an item the cut hid, such as an organization's "Ver en el mapa",
-// shows that item.
+// shows that item, and one to a view, such as /oportunidades/#calendario,
+// opens it.
 const follow = () => {
   const id = decodeURIComponent(location.hash.slice(1));
+  for (const tab of document.querySelectorAll<HTMLInputElement>(
+    ".index-tabs input",
+  ))
+    if (tab.value === id) tab.checked = true;
   const target = id && document.getElementById(id);
   if (!target) return;
   for (const reveal of reveals) reveal(target);

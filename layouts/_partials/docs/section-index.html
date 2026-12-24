@@ -1,11 +1,4 @@
-{{- /* Cards for what a docs section holds, so a section page is never only its intro: its pages and courses, then one group per other subsection. Context: the section page. */ -}}
-{{- $children := partial "docs/children.html" . -}}
-{{- $direct := slice -}}
-{{- $groups := slice -}}
-{{- range $children -}}
-	{{- if and .IsSection (not .Params.semester) }}{{ $groups = $groups | append . }}{{ else }}{{ $direct = $direct | append . }}{{ end -}}
-{{- end -}}
-{{- with $direct }}{{ partial "docs/section-group.html" (dict "pages" .) }}{{ end -}}
-{{- range $groups -}}
-	{{ partial "docs/section-group.html" (dict "title" .Title "link" .RelPermalink "pages" (partial "docs/children.html" .)) }}
+{{- /* Cards for what a docs section holds, so a section page is never only its intro. What a subsection holds is on its own page. Context: the section page. */ -}}
+{{- with partial "docs/children.html" . }}
+	<section class="section-group">{{ partial "docs/section-cards.html" . }}</section>
 {{- end -}}

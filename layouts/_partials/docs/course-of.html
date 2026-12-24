@@ -1,0 +1,8 @@
+{{- /* The course a page belongs to: the page itself or the one that holds it, or false. Context: the page. */ -}}
+{{- $course := false -}}
+{{- if partial "docs/is-course.html" . -}}
+	{{- $course = . -}}
+{{- else -}}
+	{{- with .Parent }}{{ if partial "docs/is-course.html" . }}{{ $course = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $course -}}

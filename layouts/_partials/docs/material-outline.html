@@ -1,0 +1,15 @@
+{{- /* The contents column of a course's material page: the parts docs/material.html adds, with the headings of the file's own text under the books. Context: the page. */ -}}
+{{- $books := .TableOfContents | replaceRE `</?nav[^>]*>` "" | safeHTML -}}
+<nav id="TableOfContents">
+	<ul>
+		{{- if partial "data/course-notes.html" .Parent }}
+			<li><a href="#apuntes">Apuntes</a></li>
+		{{- end }}
+		{{- if .Resources.Get "playlists.yaml" }}
+			<li><a href="#videos">Videos</a></li>
+		{{- end }}
+		{{- if .Content }}
+			<li><a href="#libros">Libros y documentos</a>{{ $books }}</li>
+		{{- end }}
+	</ul>
+</nav>

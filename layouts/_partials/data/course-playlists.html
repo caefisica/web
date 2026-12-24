@@ -1,0 +1,18 @@
+{{- /*
+The /videos/ page of each video course in a playlists.yaml, in the order of the file. Context: the material page that holds the file.
+Returns a slice of pages, empty without the file.
+*/ -}}
+{{- $page := . -}}
+{{- $lists := slice -}}
+
+{{- with .Resources.Get "playlists.yaml" -}}
+	{{- $all := (site.GetPage "/videos").Pages -}}
+	{{- range . | transform.Unmarshal -}}
+		{{- $match := where $all "Params.url" .url -}}
+		{{- with partial "videos/list-id.html" .url }}{{ with where $all "Params.playlist" . }}{{ $match = . }}{{ end }}{{ end -}}
+		{{- if not $match }}{{ errorf "No page under /videos/ for %q in %s" .url $page.File.Path }}{{ end -}}
+		{{- $lists = $lists | append (first 1 $match) -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return $lists -}}

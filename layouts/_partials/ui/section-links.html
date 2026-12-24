@@ -1,0 +1,14 @@
+{{- /* The pages of a main menu section as cards: name and description. Context: the identifier of the menu entry. */ -}}
+{{- $id := . -}}
+{{- with index (where site.Menus.main "Identifier" $id) 0 -}}
+	<ul class="section-links">
+		{{- range .Children }}
+			<li>
+				<a class="card-link" href="{{ .URL }}">{{ .Name }}</a>
+				<p>{{ .Params.description }}</p>
+			</li>
+		{{- end }}
+	</ul>
+{{- else -}}
+	{{- errorf "ui/section-links: the main menu has no entry %q" $id -}}
+{{- end -}}

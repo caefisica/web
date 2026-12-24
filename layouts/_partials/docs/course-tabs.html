@@ -1,5 +1,5 @@
-{{- /* The pages of a course that list what it has: its topics, exams, books, videos and syllabi. Nothing on a page that is not one of them. Context: the page. */ -}}
-{{- $lists := slice "exams" "resources" "playlists" "syllabi" -}}
+{{- /* The pages of a course that list what it has: its topics, exams, study material and syllabi. Nothing on a page that is not one of them. Context: the page. */ -}}
+{{- $lists := slice "exams" "material" "syllabi" -}}
 {{- $course := false -}}
 {{- if partial "docs/is-course.html" . }}{{ $course = . }}{{ else if in $lists .Layout }}{{ $course = .Parent }}{{ end -}}
 {{- with $course -}}

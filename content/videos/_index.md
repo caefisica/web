@@ -1,9 +1,10 @@
 ---
 title: "Videos"
-headline: "Cursos completos, clase por clase"
-description:
-  "Cursos completos en YouTube para cada curso de Física de San Marcos, con sus
-  clases, su duración y una descripción."
 date: 2026-11-01T00:00:00
 draft: false
+# Each video course has its page here; the material page of a course lists them.
+menu_section: cursos
+build:
+  render: never
+  list: always
 ---

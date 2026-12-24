@@ -47,8 +47,7 @@ No se guardan correos, teléfonos ni oficinas: solo datos profesionales público
 
 `layouts/_partials/grupos/person-groups.html` muestra los grupos de una persona
 en su perfil, y la página de cada universidad en `/organizaciones/` lista sus
-grupos. La página antigua `/unmsm/facultad/gi/` conserva la lista del VRIP de
-2022 y enlaza esta sección.
+grupos.
 
 ## Actualizar
 

@@ -1,8 +1,11 @@
-{{- /* Returns true when the page sits at or below the menu entry's page, or below one of its children. Context: dict with page and entry. */ -}}
+{{- /* Returns true when the page sits at or below the menu entry's page, or below one of its children, or when its first section names the entry in front matter `menu_section`. Context: dict with page and entry. */ -}}
 {{- $page := .page -}}
 {{- $active := false -}}
+{{- with .entry.Identifier -}}
+	{{- $active = eq . $page.FirstSection.Params.menu_section -}}
+{{- end -}}
 {{- with .entry.Page -}}
-	{{- $active = or ($page.Eq .) ($page.IsDescendant .) -}}
+	{{- $active = or $active ($page.Eq .) ($page.IsDescendant .) -}}
 {{- end -}}
 {{- range .entry.Children -}}
 	{{- $active = or $active (partial "site/menu-active.html" (dict "page" $page "entry" .)) -}}
