@@ -23,7 +23,9 @@
     - name: Fermin F. Herrera Aragón
       areas: [materia]
       url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-fermin-herrera-aragon
-      works: Películas delgadas, nanopartículas dopadas y sensores de gas
+      works:
+        Películas delgadas, nanopartículas dopadas y sensores de gas. Desde 2024
+        trabaja en la PUCP
     - name: Fernando A. de Oliveira
       areas: [complejos]
       url: https://ppgfis.unb.br/areas-de-pesquisa/#pesquisador-fernando-oliveira
