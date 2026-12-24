@@ -13,7 +13,6 @@ label: "8a"
 toc: true
 types: ["física"]
 source: landi-08a
-aliases: ["/apuntes/física-estadística/landi/landi-08a"]
 ---
 
 Este texto complementa el [capítulo

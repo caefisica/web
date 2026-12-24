@@ -9,7 +9,6 @@ lead:
 date: 2022-02-01T02:00:00
 draft: false
 weight: 40
-aliases: ["/apuntes/termodinámica/4-primera_ley"]
 contributors: ["richard-avalos"]
 types: ["física"]
 ---

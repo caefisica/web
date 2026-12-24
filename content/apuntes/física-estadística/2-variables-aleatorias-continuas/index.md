@@ -14,7 +14,6 @@ weight: 20
 toc: true
 types: ["física"]
 source: landi-02
-aliases: ["/apuntes/física-estadística/landi/landi-02"]
 ---
 
 Para acompañar la lectura, Landi recomienda el capítulo 5 de Ross y el capítulo

@@ -9,7 +9,6 @@ lead:
 date: 2022-02-01T02:00:00
 draft: false
 weight: 100
-aliases: ["/apuntes/termodinámica/1-recursos-termo"]
 contributors: ["richard-avalos"]
 types: ["física"]
 ---

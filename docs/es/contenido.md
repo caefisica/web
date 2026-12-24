@@ -62,8 +62,8 @@ sección, así que `headline` es el h1: una frase corta sobre lo que muestra la
 sección, como «Quién contrata físicos en el Perú». Sin ella, el título queda
 solo para lectores de pantalla y la página abre con su contenido.
 
-`unmsm/pregrado/_index.md` no se publica (`build.render: never`):
-`/unmsm/pregrado/` redirige a `plan-2018/`, el único plan.
+`unmsm/pregrado/_index.md` no se publica (`build.render: never`): `/unmsm/`
+lista los cursos de `plan-2018/`, el único plan.
 
 ## Personas
 
@@ -107,8 +107,7 @@ videos sin `person` muestra el texto de `lecturer` sin enlace.
 `data/team.yaml`, después a los demás autores con su número de publicaciones, y
 cómo colaborar. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lista a
 cada `professor` de los sílabos y cada `author` de los exámenes con sus cursos.
-[`/fisicos/`](fisicos.md#mapa-de-físicos) encuentra a todos por nombre;
-`/personas/` redirige ahí.
+[`/fisicos/`](fisicos.md#mapa-de-físicos) encuentra a todos por nombre.
 
 ## Crear un archivo
 

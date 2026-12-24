@@ -13,11 +13,5 @@ keywords: ["malla curricular", "plan de estudios"]
 date: 2020-10-06T08:48:23+00:00
 draft: false
 images: []
-aliases:
-  - /cursos/introduccion
-  - /unmsm/pregrado/
-  - /unmsm/pregrado/plan-2018/
-  - /unmsm/examenes/
-  - /videos/
 math: false
 ---

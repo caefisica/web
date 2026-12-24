@@ -12,7 +12,6 @@ weight: 40
 toc: true
 types: ["física"]
 source: landi-04
-aliases: ["/apuntes/física-estadística/landi/landi-04"]
 ---
 
 Para acompañar la lectura, Landi recomienda el capítulo 1 de Tomé y de Oliveira,

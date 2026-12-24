@@ -12,7 +12,6 @@ weight: 50
 toc: true
 types: ["física"]
 source: landi-05
-aliases: ["/apuntes/física-estadística/landi/landi-05"]
 ---
 
 Para acompañar la lectura, Landi recomienda la sección 9.2 de Ross, las

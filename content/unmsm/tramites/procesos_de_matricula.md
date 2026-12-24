@@ -11,9 +11,6 @@ draft: false
 images: []
 weight: 1010
 contributors: ["nelson-noa"]
-aliases:
-  - /unmsm/facultad/procesos_de_matricula/
-  - /unmsm/pregrado/Reglamento-General-de-Matrícula.pdf
 ---
 
 {{< pdf file="Reglamento-General-de-Matrícula.pdf" title="Resolución que modifica el Reglamento General de Matrícula" >}}

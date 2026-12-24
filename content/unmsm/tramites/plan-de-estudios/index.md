@@ -8,11 +8,6 @@ lead:
 date: 2020-10-06T00:00:45+00:00
 draft: false
 weight: 1000
-aliases:
-  - /unmsm/pregrado/EAP_10-02-2020.pdf
-  - /unmsm/pregrado/plan2018.pdf
-  - /unmsm/pregrado/plan-2018/EAP_10-02-2020.pdf
-  - /unmsm/pregrado/plan-2018/plan2018.pdf
 ---
 
 {{< pdf file="plan2018.pdf" title="Malla curricular 2018" >}}

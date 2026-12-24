@@ -14,7 +14,6 @@ weight: 130
 toc: true
 types: ["física"]
 source: landi-13
-aliases: ["/apuntes/física-estadística/landi/landi-13"]
 ---
 
 En el [capítulo 9]({{< relref "/apuntes/física-estadística/9-gas-ideal" >}})

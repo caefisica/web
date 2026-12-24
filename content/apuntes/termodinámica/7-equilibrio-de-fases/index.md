@@ -9,7 +9,6 @@ lead:
 date: 2022-02-01T02:00:00
 draft: false
 weight: 80
-aliases: ["/apuntes/termodinámica/8-equilibrio_de_fases"]
 contributors: ["david-duran"]
 types: ["física"]
 ---
