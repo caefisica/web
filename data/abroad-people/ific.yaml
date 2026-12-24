@@ -11,7 +11,9 @@
     - name: Francisco Javier Albiol Colomer
       areas: [medica]
       url: https://inspirehep.net/authors/1018734
-      works: Aplicaciones médicas de la física de partículas y nuclear, inteligencia artificial en salud
+      works:
+        Aplicaciones médicas de la física de partículas y nuclear, inteligencia
+        artificial en salud
     - name: Alejandro Algora
       areas: [nuclear]
       url: https://inspirehep.net/authors/1060218
@@ -39,7 +41,8 @@
     - name: Luis Caballero Ontanaya
       areas: [nuclear, medica]
       url: https://webific.ific.uv.es/web/content/caballero-ontanaya-luis
-      works: Imagen gamma de residuos radiactivos, medidas de nucleosíntesis estelar
+      works:
+        Imagen gamma de residuos radiactivos, medidas de nucleosíntesis estelar
     - name: Francisco Campanario Pallás
       areas: [particulas]
       url: https://inspirehep.net/authors/1042133
@@ -227,7 +230,9 @@
     - name: Enrique Nácher González
       areas: [nuclear, medica]
       url: https://webific.ific.uv.es/web/content/n%C3%A1cher-gonz%C3%A1lez-enrique
-      works: Desintegración beta de núcleos exóticos, instrumentación para protonterapia
+      works:
+        Desintegración beta de núcleos exóticos, instrumentación para
+        protonterapia
     - name: José Navarro Salas
       areas: [astrofisica, particulas]
       url: https://inspirehep.net/authors/995983
@@ -408,7 +413,8 @@
     - name: Giuseppe Vitagliano
       areas: [cuantica]
       url: https://webific.ific.uv.es/web/content/vitagliano-giuseppe
-      works: Información cuántica, sistemas de muchos cuerpos, fundamentos cuánticos
+      works:
+        Información cuántica, sistemas de muchos cuerpos, fundamentos cuánticos
     - name: Oscar Vives García
       areas: [particulas]
       url: https://inspirehep.net/authors/984553

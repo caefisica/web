@@ -534,12 +534,11 @@ institutions:
         Teoría hadrónica y nuclear: https://webific.ific.uv.es/web/cuerpos
       medica:
         Física médica: https://webific.ific.uv.es/web/medica
-      cuantica:
-        Información cuántica: https://sites.google.com/view/qinfo
       matematica:
         Altas energías y física matemática:
           https://webific.ific.uv.es/web/matematica
       cuantica:
+        Información cuántica: https://sites.google.com/view/qinfo
         Física teórica: https://webific.ific.uv.es/web/teorica
 
   - id: ifimac
