@@ -74,6 +74,12 @@ page.
 note came down or nobody has reread an institute in a year, so GitHub sends a
 mail. The log names the institute, the page and the phrase.
 
+Several universities never answer a GitHub runner. This check and
+`bun run links` then ask again through a proxy in Brazil, only for the addresses
+that stayed silent. The repository secret `FETCH_PROXY` holds its address, a
+Geonode rotating datacenter proxy (`http://user-country-br:password@host:port`).
+Without the secret, or when its traffic runs out, a silent site stays silent.
+
 Some servers do not send their intermediate certificate. This check and
 `bun run links` read it from `scripts/intermediates.pem`: GlobalSign for the
 UFABC, until 21 November 2028, SSL.com for the University of Texas, until 18
