@@ -86,20 +86,17 @@ hay una señal de carrera, como «bachiller», «egresado», «carrera», «doce
 - **Abiertas**: las convocatorias que piden física y siguen abiertas el día de
   la publicación del sitio, en trabajo y prácticas. `open.html` las elige por su
   fecha de cierre y su estado, y cuenta una vez el aviso que un empleador repite
-  con el mismo título. La portada muestra las tres más recientes. Una
-  convocatoria sin `closes` no aparece aquí.
-- **Piden física**: las convocatorias que piden física, por empleador. Un
-  empleador con menos de tres entra en «Otros empleadores», donde cada fila dice
-  su empleador.
-- **Calendario de prácticas**: por empleador, una tabla de años por meses con
-  cuántas convocatorias de prácticas publicó, pidan o no física. Debajo nombra
-  los meses con convocatorias en más años, si hay alguno en dos años o más.
-- **Habilidades**: cada habilidad, cuántas convocatorias que piden física la
-  nombran y qué empleadores.
-- **Empleadores**: el Estado y las universidades por un lado y las empresas por
-  otro, con su número de convocatorias, el año de la primera y la fecha de la
-  última. Un empleador enlaza su propia página, abajo, o si no su página de
-  organización cuando un lugar de `data/physicists.json` tiene ese nombre corto.
+  con el mismo título. Un gráfico por semanas (`timeline.html`, también en la
+  portada) marca cada fecha de cierre, y las filas de abajo van por el mes en
+  que cierran. Trabajo y Prácticas filtran los dos. Una convocatoria sin
+  `closes` no aparece aquí.
+- **Calendario**: una tabla de empleadores por meses (`year-round.html`) con en
+  cuántos años publicó cada uno convocatorias de prácticas, pidan o no física.
+- **Habilidades**: una barra por habilidad con cuántas convocatorias que piden
+  física la nombran. Las de menos de cinco no salen.
+- **Empleadores**: una barra por empleador con su número de convocatorias que
+  piden física y la fecha de la última. Un empleador enlaza su propia página,
+  abajo.
 
 ## Páginas de empleador
 
@@ -122,5 +119,4 @@ dibuja:
 
 Las secciones están en `layouts/_partials/oportunidades/employer-sections.html`.
 `tally.html` cuenta una lista de nombres, `calendar.html` dibuja la tabla de
-años por meses para la lista y para la página de empleador, y
-`employer-name.html` enlaza un nombre corto con su página.
+años por meses, y `employer-name.html` enlaza un nombre corto con su página.

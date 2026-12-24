@@ -1,0 +1,2 @@
+{{- /* Returns "practicas" or "trabajo", the two kinds /oportunidades/ tells apart. Context: a posting. */ -}}
+{{- return cond (hasPrefix .kind "Prácticas") "practicas" "trabajo" -}}

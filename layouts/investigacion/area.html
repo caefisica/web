@@ -3,9 +3,27 @@
 {{- $area := index (where hugo.Data.areas "id" .Params.area) 0 -}}
 {{- $id := $area.id -}}
 {{- $items := partialCached "investigacion/items.html" $area $id -}}
-{{- $keep := 5 -}}
+{{- $abroad := partial "investigacion/abroad.html" $id -}}
+{{- $keep := 3 -}}
+{{- .Store.Set "pairs" true -}}
 <div class="py-page">
-	{{ partial "ui/page-head.html" (dict "page" . "lead" $area.about) }}
+	<header class="area-head">
+		<div>
+			<h1>{{ .Title }}</h1>
+			<p>{{ $area.about }}</p>
+		</div>
+		{{ partial "investigacion/drawing.html" $id }}
+	</header>
+
+	{{ partial "ui/figures.html" (slice
+		(dict "n" (len $items.groups) "label" (cond (eq (len $items.groups) 1) "grupo" "grupos") "url" "#grupos")
+		(dict "n" (len $items.theses) "label" "tesis" "url" "#tesis")
+		(dict "n" (len $items.grants) "label" (cond (eq (len $items.grants) 1) "proyecto" "proyectos") "url" "#proyectos")
+		(dict "n" (len $items.articles) "label" (cond (eq (len $items.articles) 1) "artículo" "artículos") "url" "#articulos")
+		(dict "n" (len $items.talks) "label" (cond (eq (len $items.talks) 1) "charla" "charlas") "url" "#charlas")
+		(dict "n" (len $abroad) "label" (cond (eq (len $abroad) 1) "lugar fuera" "lugares fuera") "url" "#extranjero")
+	)
+	}}
 
 	{{- with $items.groups }}
 		<section class="section-group band" id="grupos">
@@ -100,29 +118,16 @@
 		</section>
 	{{- end }}
 
-	{{- $abroad := slice }}
-	{{- range hugo.Data.abroad.institutions }}{{ if index .groups $id }}{{ $abroad = $abroad | append . }}{{ end }}{{ end }}
 	{{- with $abroad }}
-		<section class="section-group band" id="extranjero">
-			<h2>Dónde estudiarlo fuera <span class="count">{{ len . }}</span></h2>
-			<ul class="rows">
-				{{- range $place := sort . "name" }}
-					{{- $groups := slice }}
-					{{- range $name, $url := index .groups $id }}{{ $groups = $groups | append $name }}{{ end }}
-					<li class="group">
-						<div class="row-main">
-							<a class="card-link" href="{{ (site.GetPage (printf "/posgrado-extranjero/%s" .id)).RelPermalink }}#{{ $id }}">{{ .name }}</a>
-							<p>{{ delimit $groups " · " }}</p>
-						</div>
-						<span class="row-meta max-md:hidden">{{ partial "fisicos/country.html" .country }}</span>
-					</li>
-				{{- end }}
-			</ul>
+		<section class="place-near" id="extranjero" data-pairs>
+			<h2>Dónde estudiarlo fuera</h2>
+			{{ partial "posgrado/map.html" (dict "institutions" . "area" $id) }}
+			{{ partial "posgrado/list.html" (dict "institutions" . "area" $id) }}
 		</section>
 	{{- end }}
 
 	<p class="person-note text-muted">
-		Ordenamos cada trabajo por su título o por el tema que declara, y dejamos fuera los dudosos. Si algo está en el área equivocada, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+		¿Algo está en el área equivocada? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.
 	</p>
 </div>
 {{- .Store.Set "more" true -}}

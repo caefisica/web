@@ -27,54 +27,6 @@
     text-transform: uppercase;
   }
 
-  .home-sections {
-    padding-bottom: 3rem;
-
-    @media (width >= 48rem) {
-      padding-bottom: 5rem;
-    }
-  }
-
-  /* A section beside its pages, split from the next by a hairline. */
-  .home-section {
-    display: grid;
-    gap: 0.75rem 3rem;
-    padding-block: 1.5rem;
-    border-top: 1px solid var(--edge);
-
-    @media (width >= 62rem) {
-      grid-template-columns: 16rem minmax(0, 1fr);
-    }
-  }
-
-  .home-section-head {
-    padding-block: 0.75rem;
-    user-select: none;
-
-    & h2 {
-      margin: 0;
-      font-size: var(--text-xl);
-      font-weight: 500;
-      letter-spacing: -0.015em;
-      line-height: 1.2;
-    }
-
-    & a {
-      color: var(--fg);
-
-      &:hover {
-        color: var(--link);
-      }
-    }
-
-    & p {
-      margin: 0.375rem 0 0;
-      color: var(--muted);
-      font-size: var(--text-sm);
-      text-wrap: pretty;
-    }
-  }
-
   .news {
     display: grid;
     gap: 3rem;

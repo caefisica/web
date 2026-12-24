@@ -1,153 +1,74 @@
+{{- /* Work for physicists: the open calls by closing date, when each institution calls interns, and what and who asks for physics. */ -}}
 {{ define "main" }}
 {{- $all := hugo.Data.opportunities -}}
-{{- $phys := where $all "physics" true -}}
-{{- $months := hugo.Data.fixes.months -}}
-{{- $places := hugo.Data.physicists.places -}}
-{{- /* An employer with fewer physics postings than this joins "Otros empleadores", where each row names its employer. */ -}}
-{{- $least := 3 -}}
-{{- $employers := slice -}}
-{{- range $all }}{{ $employers = $employers | append .employer }}{{ end -}}
-{{- $employers = $employers | uniq -}}
-{{- $groups := slice -}}
-{{- $rest := slice -}}
-{{- range $employers -}}
-	{{- $rows := where $phys "employer" . -}}
-	{{- if ge (len $rows) $least }}{{ $groups = $groups | append (dict "name" . "rows" $rows "n" (len $rows)) }}{{ else }}{{ $rest = $rest | append $rows }}{{ end -}}
-{{- end -}}
-{{- $groups = sort (sort $groups "name") "n" "desc" -}}
+{{- $physics := where $all "physics" true -}}
+{{- .Store.Set "pairs" true -}}
 <div class="py-page">
 	<div class="views">
 		{{ partial "ui/index-head.html" (dict "page" .
-			"tabs" (slice (dict "value" "abiertas" "label" "Abiertas") (dict "value" "fisica" "label" "Piden física") (dict "value" "calendario" "label" "Calendario de prácticas") (dict "value" "habilidad" "label" "Habilidades") (dict "value" "empleador" "label" "Empleadores"))
+			"tabs" (slice (dict "value" "abiertas" "label" "Abiertas") (dict "value" "calendario" "label" "Calendario") (dict "value" "habilidad" "label" "Habilidades") (dict "value" "empleador" "label" "Empleadores"))
 		)
 		}}
 
 		<div class="view" data-view="abiertas">
-			{{- $jobs := slice }}
-			{{- $internships := slice }}
-			{{- range partial "oportunidades/open.html" . }}
-				{{- if hasPrefix .kind "Prácticas" }}{{ $internships = $internships | append . }}{{ else }}{{ $jobs = $jobs | append . }}{{ end }}
+			{{- $open := sort (partial "oportunidades/open.html" .) "closes" }}
+			{{- $internships := 0 }}
+			{{- $months := slice }}
+			{{- range $open }}
+				{{- if eq (partial "oportunidades/kind.html" .) "practicas" }}{{ $internships = add $internships 1 }}{{ end }}
+				{{- $months = $months | append (substr .closes 0 7) }}
 			{{- end }}
-			{{- range slice (dict "label" "Trabajo" "rows" $jobs) (dict "label" "Prácticas" "rows" $internships) }}
-				{{- $label := .label }}
-				{{- with .rows }}
-					<section class="section-group band">
-						<h2>{{ $label }} <span class="count">{{ len . }}</span></h2>
-						<ul class="rows">
-							{{- range . }}{{ partial "oportunidades/row.html" (dict "posting" . "open" true) }}{{ end }}
-						</ul>
-					</section>
-				{{- end }}
-			{{- end }}
-			{{- if not (or $jobs $internships) }}
+			{{- if $open }}
+				<div class="job-finder" data-pairs>
+					<fieldset class="job-kinds">
+						<legend class="sr-only">Tipo de convocatoria</legend>
+						<label><input type="radio" name="tipo" value="todo" checked />Todo <small>{{ len $open }}</small></label>
+						<label><input type="radio" name="tipo" value="trabajo" /><i class="job-mark" aria-hidden="true"></i>Trabajo <small>{{ sub (len $open) $internships }}</small></label>
+						<label><input type="radio" name="tipo" value="practicas" /><i class="job-mark" data-kind="practicas" aria-hidden="true"></i>Prácticas <small>{{ $internships }}</small></label>
+					</fieldset>
+					{{ partial "oportunidades/timeline.html" (dict "rows" $open) }}
+					{{- range $month := $months | uniq }}
+						<section class="section-group band">
+							<h2>Cierran en {{ index hugo.Data.fixes.months (string (int (strings.TrimLeft "0" (substr $month 5 2)))) }}</h2>
+							<ul class="rows">
+								{{- range $open }}{{ if hasPrefix .closes $month }}{{ partial "oportunidades/row.html" . }}{{ end }}{{ end }}
+							</ul>
+						</section>
+					{{- end }}
+				</div>
+			{{- else }}
 				<p class="text-muted">Hoy no hay convocatorias abiertas que pidan física.</p>
 			{{- end }}
-			<p class="text-muted">Solo Bumeran, el IGP y el SENAMHI publican la fecha de cierre, así que las convocatorias de otras entidades no salen aquí.</p>
-		</div>
-
-		<div class="view" data-view="fisica">
-			{{- range $groups }}
-				<section class="section-group band" id="{{ urlize .name }}">
-					<h2>{{ partial "oportunidades/employer-name.html" .name }} <span class="count">{{ .n }}</span></h2>
-					<ul class="rows">
-						{{- range .rows }}{{ partial "oportunidades/row.html" (dict "posting" .) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
-			{{- with $rest }}
-				<section class="section-group band">
-					<h2>Otros empleadores <span class="count">{{ len . }}</span></h2>
-					<ul class="rows">
-						{{- range sort . "published" "desc" }}{{ partial "oportunidades/row.html" (dict "posting" .) }}{{ end }}
-					</ul>
-				</section>
-			{{- end }}
+			<p class="person-note text-muted">Solo Bumeran, el IGP y el SENAMHI publican la fecha de cierre. ¿Falta una? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.</p>
 		</div>
 
 		<div class="view" data-view="calendario">
-			{{- range $employers }}
-				{{- $name := . }}
-				{{- $rows := slice }}
-				{{- range where $all "employer" $name }}{{ if and (hasPrefix .kind "Prácticas") (ge (len (.published | default "")) 7) }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
-				{{- if $rows }}
-					<section class="section-group band">
-						<h2>{{ partial "oportunidades/employer-name.html" $name }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "convocatoria" "many" "convocatorias") }}</h2>
-						<div>{{ partial "oportunidades/calendar.html" $rows }}</div>
-					</section>
-				{{- end }}
-			{{- end }}
-			<p class="text-muted">Prácticas de todas las carreras, no solo de física.</p>
+			<p class="view-lead">En cuántos años hubo convocatoria de prácticas cada mes. Son de todas las carreras, no solo de física.</p>
+			{{ partial "oportunidades/year-round.html" $all }}
 		</div>
 
 		<div class="view" data-view="habilidad">
 			{{- $named := slice }}
-			{{- range $phys }}{{ range .skills }}{{ $named = $named | append . }}{{ end }}{{ end }}
-			{{- $skills := partial "oportunidades/tally.html" $named }}
-			<section class="section-group band">
-				<h2>Habilidades <span class="count">{{ len $skills }}</span></h2>
-				<ul class="rows">
-					{{- range $skills }}
-						{{- $skill := .name }}
-						{{- $by := slice }}
-						{{- range $phys }}{{ if in .skills $skill }}{{ $by = $by | append .employer }}{{ end }}{{ end }}
-						<li class="group">
-							<div class="row-main">
-								<span class="opp-employer">{{ $skill }}</span>
-								<p>{{ delimit ($by | uniq) ", " }}</p>
-							</div>
-							<span class="row-meta">{{ partial "ui/count.html" (dict "n" .n "one" "convocatoria" "many" "convocatorias") }}</span>
-						</li>
-					{{- end }}
-				</ul>
-			</section>
+			{{- range $physics }}{{ range .skills }}{{ $named = $named | append . }}{{ end }}{{ end }}
+			{{- /* A skill asked for fewer times than this says more about one call than about the work. */ -}}
+			{{- $least := 5 }}
+			<p class="view-lead">En cuántas de las {{ len $physics }} convocatorias que piden física aparece cada una.</p>
+			{{ partial "ui/bars.html" (where (partial "oportunidades/tally.html" $named) "n" "ge" $least) }}
 		</div>
 
 		<div class="view" data-view="empleador">
-			{{- $emp := slice }}
-			{{- range $employers }}
-				{{- $rows := where $all "employer" . }}
-				{{- $first := "" }}
-				{{- range $rows }}{{ with .published }}{{ if or (not $first) (lt . $first) }}{{ $first = . }}{{ end }}{{ end }}{{ end }}
-				{{- $emp = $emp | append (dict "name" . "n" (len $rows) "phys" (len (where $rows "physics" true)) "first" $first "last" (index $rows 0).published "company" (eq (index $rows 0).source "bumeran")) }}
-			{{- end }}
-			{{- range slice (dict "label" "Estado y universidades" "company" false) (dict "label" "Empresas" "company" true) }}
-				{{- $label := .label }}
-				{{- $company := .company }}
-				{{- $rows := sort (sort (where $emp "company" $company) "name") "n" "desc" }}
-				{{- with $rows }}
-					<section class="section-group band">
-						<h2>{{ $label }} <span class="count">{{ len . }}</span></h2>
-						<ul class="rows">
-							{{- range . }}
-								{{- $org := index (where $places "short" .name) 0 }}
-								<li class="group">
-									<div class="row-main">
-										{{- $own := site.GetPage (printf "/oportunidades/%s" (urlize .name)) }}
-										{{- if $own }}
-											<a class="card-link" href="{{ $own.RelPermalink }}">{{ $own.Title }}</a>
-										{{- else if $org }}
-											<a class="card-link" href="{{ (site.GetPage (printf "/organizaciones/%s" $org.id)).RelPermalink }}">{{ $org.name }}</a>
-										{{- else }}
-											<span class="opp-employer">{{ .name }}</span>
-										{{- end }}
-										<p>{{ partial "ui/count.html" (dict "n" .n "one" "convocatoria" "many" "convocatorias") }}{{ if not $company }} desde {{ substr .first 0 4 }}{{ end }} · {{ .phys }} {{ cond (eq .phys 1) "pide" "piden" }} física</p>
-									</div>
-									{{- with .last }}<span class="row-meta max-md:hidden">Última: {{ partial "oportunidades/month.html" . }}</span>{{ end }}
-								</li>
-							{{- end }}
-						</ul>
-					</section>
+			{{- $hirers := slice }}
+			{{- range partial "oportunidades/tally.html" (apply $physics "index" "." "employer") }}
+				{{- if ne .name "Confidencial" }}
+					{{- $url := "" }}
+					{{- with site.GetPage (printf "/oportunidades/%s" (urlize .name)) }}{{ $url = .RelPermalink }}{{ end }}
+					{{- $last := (index (sort (where $physics "employer" .name) "published" "desc") 0).published }}
+					{{- $hirers = $hirers | append (dict "name" (partial "oportunidades/employer-label.html" .name) "n" .n "url" $url "note" (partial "oportunidades/month.html" $last)) }}
 				{{- end }}
 			{{- end }}
-			<p class="text-muted">Las empresas son avisos de Bumeran que aceptan física; de ellas no se guardan los demás avisos.</p>
+			<p class="view-lead">Cuántas convocatorias que piden física publicó cada uno, y cuándo fue la última.</p>
+			{{ partial "ui/bars.html" $hirers }}
 		</div>
 	</div>
-
-	<p class="person-note text-muted">
-		Convocatorias de gob.pe, de la UNSA, de la UNJFSC y de Bumeran. Una pide física cuando su formación acepta una carrera de física. Si falta una convocatoria, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
-	</p>
-	<p class="person-note text-muted">
-		Las escuelas y estancias de investigación a las que fueron físicos del Perú están en <a href="{{ (site.GetPage "/programas").RelPermalink }}">Escuelas y estancias</a>.
-	</p>
 </div>
 {{ end }}

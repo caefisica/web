@@ -41,14 +41,14 @@
       border-top: 1px solid var(--line);
     }
 
-    & > li:is(:hover, :focus-within) {
+    & > li:is(:hover, :focus-within, .is-lit) {
       &::after {
         opacity: 1;
       }
     }
 
-    & > li:is(:hover, :focus-within),
-    & > li:is(:hover, :focus-within) + li {
+    & > li:is(:hover, :focus-within, .is-lit),
+    & > li:is(:hover, :focus-within, .is-lit) + li {
       border-color: transparent;
     }
 
@@ -67,7 +67,7 @@
       content: "↗" / "";
     }
 
-    & > li:is(:hover, :focus-within)::before {
+    & > li:is(:hover, :focus-within, .is-lit)::before {
       opacity: 1;
     }
 

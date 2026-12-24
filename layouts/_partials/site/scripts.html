@@ -36,6 +36,12 @@
 {{- if .Store.Get "more" -}}
 	{{- partial "site/script.html" (dict "src" "js/rows-more.ts") -}}
 {{- end -}}
+{{- if .Store.Get "pairs" -}}
+	{{- partial "site/script.html" (dict "src" "js/pairs.ts") -}}
+{{- end -}}
+{{- if .Store.Get "finder" -}}
+	{{- partial "site/script.html" (dict "src" "js/place-finder.ts") -}}
+{{- end -}}
 {{- if .Store.Get "player" -}}
 	{{- partial "site/script.html" (dict "src" "js/player.ts" "params" (dict "driveIndex" site.Params.driveIndex)) -}}
 {{- end -}}

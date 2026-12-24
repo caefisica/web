@@ -169,8 +169,9 @@ iniciales del nombre y del primer apellido.
 
 Cuando el JSON gana una institución fuera del Perú, corre `bun run landmask`.
 Reescribe `assets/maps/land.bin` con la costa detallada alrededor de cada
-institución. El globo dibuja sus primeros puntos a cerca de 1° de distancia, así
-que 0,2° mantiene suave la costa. Con zoom, el Perú y la caja alrededor de cada
+institución, y `assets/maps/land-dots.svg`, el mapa plano de `/posgrado/`. El
+globo dibuja sus primeros puntos a cerca de 1° de distancia, así que 0,2°
+mantiene suave la costa. Con zoom, el Perú y la caja alrededor de cada
 institución en el extranjero pasan a 0,01°, cerca de un kilómetro.
 
 ### Formato de `land.bin`

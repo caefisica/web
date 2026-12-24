@@ -1,42 +1,38 @@
+{{- /* An institution abroad: where it is, how to apply, and its groups and professors by research area. A link ends in an area's id to open there. */ -}}
 {{ define "main" }}
-{{- $data := hugo.Data.abroad -}}
-{{- $i := index (where $data.institutions "id" .Params.abroad) 0 -}}
-{{- $lists := index hugo.Data "abroad-people" $i.id -}}
+{{- $institution := index (where hugo.Data.abroad.institutions "id" .Params.abroad) 0 -}}
+{{- $lists := index hugo.Data "abroad-people" $institution.id -}}
 {{- range $lists }}
 	{{ range .people }}{{ $name := .name }}
 		{{ range .areas }}
-			{{- if not (index $i.groups .) }}{{ errorf "data/abroad-people/%s.yaml: %s is in %q, an area without groups in data/abroad.yaml" $i.id $name . }}{{ end -}}
+			{{- if not (index $institution.groups .) }}{{ errorf "data/abroad-people/%s.yaml: %s is in %q, an area without groups in data/abroad.yaml" $institution.id $name . }}{{ end -}}
 		{{- end }}
 	{{ end }}
 {{ end -}}
-<article class="story py-page">
-	{{ partial "article/breadcrumbs.html" . }}
-	<h1>{{ .Title }}</h1>
-	<div class="story-rule" aria-hidden="true"></div>
-	<div class="story-body">
-		<div class="story-lead">
-			<dl class="story-info">
-				<div>
-					<dt>Lugar</dt>
-					<dd>{{ $i.city }}, {{ partial "fisicos/country.html" $i.country }}</dd>
-				</div>
-				<div>
-					<dt>Investigación</dt>
-					<dd><a href="{{ $i.research }}">Página oficial</a></dd>
-				</div>
-				{{- with $i.place }}
+<div class="py-page">
+	<header class="area-head">
+		<div>
+			<h1>{{ .Title }}</h1>
+			<p>{{ $institution.city }}, {{ partial "fisicos/country.html" $institution.country }} · <a href="{{ $institution.research }}">Página oficial</a>
+				{{- with $institution.place }}
 					{{- $place := index (where hugo.Data.physicists.places "id" .) 0 }}
-					{{- $n := (partialCached "fisicos/place-groups.html" $place $place.id).n }}
-					<div>
-						<dt>Del Perú</dt>
-						<dd><a href="{{ (site.GetPage (printf "/organizaciones/%s" $place.id)).RelPermalink }}">{{ $n }} {{ cond (eq $n 1) "persona" "personas" }} en {{ $place.name }}</a></dd>
-					</div>
-				{{- end }}
-			</dl>
+					{{- $n := (partialCached "fisicos/place-groups.html" $place $place.id).n }} · <a href="{{ (site.GetPage (printf "/organizaciones/%s" $place.id)).RelPermalink }}">{{ $n }} {{ cond (eq $n 1) "persona" "personas" }} del Perú</a>
+				{{- end -}}
+			</p>
 		</div>
-		<h2 id="postular">Cómo postular</h2>
+		{{ partial "posgrado/map.html" (dict "institutions" (slice $institution)) }}
+	</header>
+
+	<nav class="list-jump" aria-label="Áreas">
+		{{- range hugo.Data.areas }}{{ if index $institution.groups .id }}<a href="#{{ .id }}">{{ .name }}</a>{{ end }}{{ end }}
+	</nav>
+
+	<section class="section-group band" id="postular">
+		<h2>Cómo postular</h2>
 		<ul class="rows temario">
-			{{- range $i.study }}
+			{{- $offers := $institution.study }}
+			{{- with $institution.funding }}{{ $offers = $offers | append (merge . (dict "name" "Becas y financiamiento")) }}{{ end }}
+			{{- range $offers }}
 				<li class="group">
 					<div class="row-main">
 						<a class="card-link" href="{{ .url }}">{{ .name }}</a>
@@ -44,35 +40,28 @@
 					</div>
 				</li>
 			{{- end }}
-			{{- with $i.funding }}
-				<li class="group">
-					<div class="row-main">
-						<a class="card-link" href="{{ .url }}">Becas y financiamiento</a>
-						{{ partial "posgrado-extranjero/requirement.html" . }}
-					</div>
-				</li>
-			{{- end }}
 		</ul>
-		<h2 id="grupos">Qué investiga <span class="count">{{ len $i.groups }}</span></h2>
-		<ul class="rows temario">
-			{{- range $area := hugo.Data.areas }}
-				{{- with index $i.groups .id }}
-					{{- $links := slice }}
-					{{- range $name, $url := . }}{{ $links = $links | append (printf "<a href=%q>%s</a>" $url (htmlEscape $name)) }}{{ end }}
-					<li class="group" id="{{ $area.id }}">
-						<div class="row-main">
-							<a href="{{ (site.GetPage (printf "/investigacion/%s" $area.id)).RelPermalink }}">{{ $area.name }}</a>
-							<p>{{ delimit $links " · " | safeHTML }}</p>
-							{{ partial "posgrado-extranjero/roster.html" (dict "lists" $lists "area" $area.id) }}
-						</div>
-					</li>
-				{{- end }}
-			{{- end }}
-		</ul>
-		<p class="person-note text-muted">
-			Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $i.checked) }}. Cada semana revisamos los requisitos y quitamos los que ya no coinciden, pero confírmalos ahí, con las fechas, antes de postular. Tradujimos los nombres de los grupos, y la lista puede no estar completa.{{ with $lists }} Los profesores vienen de {{ if eq (len .) 1 }}<a href="{{ (index . 0).list }}">la lista oficial</a>{{ else }}listas oficiales ({{ range $n, $list := . }}{{ if $n }}, {{ end }}<a href="{{ .list }}">{{ add $n 1 }}</a>{{ end }}){{ end }}. Pregúntales si reciben estudiantes el próximo año.{{ end }} Si estudiaste aquí o algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
-		</p>
-		{{ partial "article/page-footer.html" . }}
-	</div>
-</article>
+	</section>
+
+	{{- range $area := hugo.Data.areas }}
+		{{- with index $institution.groups .id }}
+			<section class="section-group band place-area" id="{{ $area.id }}">
+				<h2>
+					{{ partial "investigacion/drawing.html" $area.id }}
+					<a href="{{ (site.GetPage (printf "/investigacion/%s" $area.id)).RelPermalink }}">{{ $area.name }}</a>
+				</h2>
+				<div class="place-area-body">
+					<ul class="place-groups">
+						{{- range $name, $url := . }}<li><a href="{{ $url }}">{{ $name }}</a></li>{{ end }}
+					</ul>
+					{{ partial "posgrado-extranjero/roster.html" (dict "lists" $lists "area" $area.id) }}
+				</div>
+			</section>
+		{{- end }}
+	{{- end }}
+
+	<p class="person-note text-muted">
+		Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $institution.checked) }}{{ with $lists }}, también {{ if eq (len .) 1 }}<a href="{{ (index . 0).list }}">la lista de profesores</a>{{ else }}las listas de profesores ({{ range $n, $list := . }}{{ if $n }}, {{ end }}<a href="{{ .list }}">{{ add $n 1 }}</a>{{ end }}){{ end }}{{ end }}. Confirma ahí los requisitos y las fechas antes de postular. ¿Algo está mal? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.
+	</p>
+</div>
 {{ end }}

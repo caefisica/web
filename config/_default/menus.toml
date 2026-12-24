@@ -113,7 +113,7 @@ description = "Dónde seguir estudiando física, en San Marcos y fuera del país
 
 [[main]]
 name = "En el extranjero"
-pageRef = "/posgrado-extranjero"
+url = "/posgrado/#extranjero"
 parent = "posgrado"
 weight = 10
 [main.params]

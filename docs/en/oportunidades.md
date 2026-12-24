@@ -82,20 +82,15 @@ datos físico», «tienda física» and «información geoquímica y geofísica�
 - **Abiertas**: the calls that ask for physics and are still open on the day the
   site is built, in jobs and internships. `open.html` picks them by closing date
   and state, and counts an ad once when an employer repeats it under the same
-  title. The home page shows the newest three. A call without `closes` does not
-  appear here.
-- **Piden física**: the calls that ask for physics, by employer. An employer
-  with fewer than three joins «Otros empleadores», where each row names its
-  employer.
-- **Calendario de prácticas**: per employer, a table of years by months with how
-  many internship calls it published, physics or not. Below it, the months with
-  calls in the most years, when one has calls in two years or more.
-- **Habilidades**: each skill, how many physics calls name it, and which
-  employers.
-- **Empleadores**: the state and universities on one side and companies on the
-  other, with their number of calls, the year of the first and the date of the
-  last. An employer links to its own page, below, or else to its organisation
-  page when a place in `data/physicists.json` has that short name.
+  title. A chart by week (`timeline.html`, also on the home page) marks each
+  closing date, and the rows below are grouped by the month they close. Trabajo
+  and Prácticas filter both. A call without `closes` does not appear here.
+- **Calendario**: a table of employers by months (`year-round.html`) with in how
+  many years each published internship calls, physics or not.
+- **Habilidades**: a bar per skill with how many physics calls name it. A skill
+  with fewer than five is left out.
+- **Empleadores**: a bar per employer with its number of physics calls and the
+  date of the last. An employer links to its own page, below.
 
 ## Employer pages
 
@@ -116,5 +111,4 @@ title is the place's full name when `data/physicists.json` has one.
 
 The sections live in `layouts/_partials/oportunidades/employer-sections.html`.
 `tally.html` counts a list of names, `calendar.html` draws the year-by-month
-table for both the list and the employer page, and `employer-name.html` links a
-short name to its page.
+table, and `employer-name.html` links a short name to its page.

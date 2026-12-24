@@ -1,0 +1,60 @@
+{{- /* Where to keep studying: the institutions abroad, found by area on a map (place-finder.ts), then what San Marcos and the short programmes offer. */ -}}
+{{ define "main" }}
+{{- $institutions := hugo.Data.abroad.institutions -}}
+{{- $menu := (index (where site.Menus.main "Identifier" "posgrado") 0).Children -}}
+{{- .Store.Set "finder" true -}}
+{{- .Store.Set "pairs" true -}}
+<div class="py-page">
+	{{ partial "ui/index-head.html" (dict "page" .) }}
+
+	<section class="place-finder" id="extranjero" aria-labelledby="extranjero-titulo" data-pairs>
+		<h2 class="sr-only" id="extranjero-titulo">En el extranjero</h2>
+		<fieldset class="place-areas">
+			<legend>¿Qué quieres investigar?</legend>
+			<label><input type="radio" name="area" value="" checked /><span>Todas las áreas</span><small>{{ len $institutions }}</small></label>
+			{{- range hugo.Data.areas }}
+				<label><input type="radio" name="area" value="{{ .id }}" /><span>{{ .name }}</span><small>{{ len (partial "investigacion/abroad.html" .id) }}</small></label>
+			{{- end }}
+		</fieldset>
+		{{ partial "posgrado/map.html" (dict "institutions" $institutions) }}
+		{{ partial "posgrado/list.html" (dict "institutions" $institutions) }}
+	</section>
+
+	<section class="section-group band">
+		<h2>En San Marcos</h2>
+		<ul class="rows">
+			{{- range $menu }}
+				{{- if in (slice "/posgrado/maestria" "/posgrado/doctorado") .PageRef }}
+					<li class="group">
+						<div class="row-main">
+							<a class="card-link" href="{{ .URL }}">{{ .Name }}</a>
+							<p>{{ .Params.description }}</p>
+						</div>
+					</li>
+				{{- end }}
+			{{- end }}
+		</ul>
+	</section>
+	<section class="section-group band">
+		<h2>Antes de postular</h2>
+		<ul class="rows">
+			{{- with site.GetPage "/programas" }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ .RelPermalink }}">Escuelas y estancias</a>
+						<p>{{ len hugo.Data.physicists.programs }} programas cortos a los que fueron físicos del Perú</p>
+					</div>
+				</li>
+			{{- end }}
+			{{- range .Params.links }}
+				<li class="group">
+					<div class="row-main">
+						<a class="card-link" href="{{ .url }}">{{ .title }}</a>
+						<p>{{ .note }}</p>
+					</div>
+				</li>
+			{{- end }}
+		</ul>
+	</section>
+</div>
+{{ end }}

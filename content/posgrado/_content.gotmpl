@@ -10,6 +10,7 @@ One page per institution in data/abroad.yaml: its groups by area, how to apply a
 	{{- with $i.place }}{{ $params = merge $params (dict "organization" .) }}{{ end -}}
 	{{- $.AddPage (dict
 		"path" $i.id
+		"type" "posgrado-extranjero"
 		"title" $i.name
 		"description" (printf "Qué investiga y cómo postular a un posgrado: %s, en %s." $i.name $i.city)
 		"params" $params

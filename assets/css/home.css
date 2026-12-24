@@ -4,5 +4,9 @@
 @source "layouts/baseof.html";
 @source "layouts/_partials/{site,home,ui,search}";
 @import "./site.css";
-@import "./components/section-links.css";
+@import "./components/area-drawing.css";
+@import "./components/place-map.css";
+@import "./components/mark-tip.css";
+@import "./components/job-chart.css";
+@import "./components/home-tiles.css";
 @import "./landing.css";

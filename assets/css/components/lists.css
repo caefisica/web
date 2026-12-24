@@ -132,13 +132,17 @@
     font-size: var(--text-sm);
   }
 
-  /* On a phone the years scroll sideways in one line instead of wrapping into a block. */
+  /* On a phone the links scroll sideways in one line instead of wrapping into a block. */
   .list-jump {
     display: flex;
     gap: 0.25rem;
     overflow-x: auto;
     scrollbar-width: none;
-    max-width: 100%;
+    margin-inline: -0.5rem;
+
+    @media (width >= 48rem) {
+      flex-wrap: wrap;
+    }
 
     & a {
       padding: 0.25rem 0.5rem;
@@ -165,11 +169,17 @@
   .views:has([value="anio"]:checked) > [data-view="anio"],
   .views:has([value="sustentacion"]:checked) > [data-view="sustentacion"],
   .views:has([value="abiertas"]:checked) > [data-view="abiertas"],
-  .views:has([value="fisica"]:checked) > [data-view="fisica"],
   .views:has([value="calendario"]:checked) > [data-view="calendario"],
   .views:has([value="habilidad"]:checked) > [data-view="habilidad"],
   .views:has([value="empleador"]:checked) > [data-view="empleador"] {
     display: block;
+  }
+
+  /* One line that says what a view counts. */
+  .view-lead {
+    margin: 0 0 1.5rem;
+    color: var(--muted);
+    font-size: var(--text-sm);
   }
 
   .rows-more {

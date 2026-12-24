@@ -1,0 +1,2 @@
+{{- /* Returns an employer's name as the site writes it, from data/fixes/employers.yml. Context: the name in data/opportunities.json. */ -}}
+{{- return (index hugo.Data.fixes.employers . | default .) -}}

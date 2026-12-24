@@ -73,15 +73,61 @@
     }
   }
 
-  .opp-skills {
-    color: var(--muted);
-    font-size: var(--text-sm);
-  }
+  /* Employers by month: the more years a month had a call, the deeper its cell. */
+  .opp-heat {
+    table-layout: fixed;
+    width: 100%;
 
-  /* A name with no page to open, set like a row's link so the list reads evenly. */
-  .opp-employer {
-    font-weight: 500;
-    line-height: 1.4;
+    & tr > :first-child {
+      width: 11rem;
+
+      @media (width < 48rem) {
+        width: 4.75rem;
+      }
+    }
+
+    & tbody th {
+      color: var(--fg);
+      font-weight: 500;
+      line-height: 1.25;
+      vertical-align: middle;
+
+      & a {
+        color: inherit;
+
+        &:hover {
+          color: var(--link);
+        }
+      }
+
+      & small {
+        color: var(--muted);
+        font-weight: 400;
+
+        @media (width < 48rem) {
+          display: block;
+        }
+      }
+    }
+
+    & .now {
+      color: var(--fg);
+      font-weight: 600;
+    }
+
+    & td {
+      width: auto;
+      height: 2.5rem;
+    }
+
+    & td.on {
+      background: color-mix(
+        in oklab,
+        var(--accent) var(--heat),
+        var(--surface)
+      );
+      color: var(--fg);
+    }
   }
 
   /* An employer's selection stages as numbered rows split by hairlines, the stage on the left and how often it appears on the right. */

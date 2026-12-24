@@ -1,0 +1,9 @@
+{{- /* A band of large numbers, each linking what it counts. Context: a slice of dicts with n, label and url; a zero is left out. */ -}}
+<ul class="figures">
+	{{- range where . "n" "gt" 0 }}
+		<li>
+			<a href="{{ .url }}"><strong>{{ lang.FormatNumber 0 .n }}</strong> <span>{{ .label }}</span></a>
+		</li>
+	{{- end }}
+</ul>
+{{- /**/ -}}

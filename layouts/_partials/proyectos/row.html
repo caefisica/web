@@ -1,4 +1,4 @@
-{{- /* One grant in a list: title linking its Observatorio page, then organisation, years, amount and «Líder» on the leader's own profile, then area, then the members with a profile and how many others. Context: dict with grant, optional slug, the profile the list sits on, which the members leave out, and optional areas, the ids the list filters by. */ -}}
+{{- /* One grant in a list: title linking its Observatorio page, then organisation, years, amount and «Líder» on the leader's own profile, then the members with a profile and how many others. Context: dict with grant, optional slug, the profile the list sits on, which the members leave out, and optional areas, the ids the list filters by. */ -}}
 {{- $g := .grant -}}
 {{- $slug := .slug -}}
 {{- $bits := slice -}}
@@ -24,7 +24,6 @@
 	<div class="row-main">
 		<a class="card-link" href="{{ $g.url }}" target="_blank" rel="noopener">{{ $g.title }}</a>
 		<p>{{ delimit $bits " · " | safeHTML }}</p>
-		<p class="opp-skills">{{ $g.area | lower | strings.FirstUpper }}</p>
 		{{- with $links }}<p>Con {{ delimit . ", " " y " | safeHTML }}</p>{{ end }}
 	</div>
 	{{- with $g.end }}{{ if ge . (now.Format "2006-01-02") }}<span class="row-meta">En curso</span>{{ end }}{{ end }}

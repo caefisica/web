@@ -1,12 +1,30 @@
-{{- /* The sections of the main menu, each beside the pages it holds. */ -}}
-<div class="home-sections mx-auto w-full max-w-page px-gutter">
-	{{- range $i, $section := site.Menus.main }}
-		<section class="home-section enter" style="--i: {{ add $i 3 }}" aria-labelledby="seccion-{{ .Identifier }}">
-			<div class="home-section-head">
-				<h2 id="seccion-{{ .Identifier }}"><a href="{{ .URL }}">{{ .Name }}</a></h2>
-				<p>{{ .Params.description }}</p>
-			</div>
-			{{ partial "ui/section-links.html" .Identifier }}
-		</section>
-	{{- end }}
+{{- /* The sections of the main menu as tiles: the name, a picture made of what the section holds, and its pages. */ -}}
+<div class="mx-auto w-full max-w-page px-gutter">
+	<div class="home-tiles enter" style="--i: 3">
+		{{- range site.Menus.main }}
+			<section class="home-tile">
+				<h2><a href="{{ .URL }}">{{ .Name }}{{ partial "ui/icon.html" "arrow-right" }}</a></h2>
+				<div class="home-picture">
+					{{- if eq .Identifier "cursos" }}
+						{{ partial "home/plan.html" . }}
+					{{- else if eq .Identifier "investigacion" }}
+						{{ partial "home/areas.html" . }}
+					{{- else if eq .Identifier "posgrado" }}
+						{{ partial "posgrado/map.html" (dict "institutions" hugo.Data.abroad.institutions) }}
+					{{- else if eq .Identifier "trabajo" }}
+						{{ partial "oportunidades/timeline.html" (dict "rows" (sort (partial "oportunidades/open.html" .) "closes") "url" .URL) }}
+					{{- else if eq .Identifier "fisicos" }}
+						{{ partial "home/faces.html" . }}
+					{{- else }}
+						{{- errorf "home/sections: no picture for the menu entry %q" .Identifier }}
+					{{- end }}
+				</div>
+				<ul class="home-pages">
+					{{- range .Children }}
+						<li><a href="{{ .URL }}">{{ .Name }}</a></li>
+					{{- end }}
+				</ul>
+			</section>
+		{{- end }}
+	</div>
 </div>

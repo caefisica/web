@@ -1,0 +1,11 @@
+{{- /* The drawing of every research area, each a link to it. /investigacion lists the same areas, so assistive technology skips it. */ -}}
+<div class="home-areas" aria-hidden="true">
+	{{- range $i, $area := hugo.Data.areas }}
+		{{- $column := mod $i 4 }}
+		<a href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}" tabindex="-1">
+			{{- partial "investigacion/drawing.html" .id -}}
+			<span class="mark-tip {{ cond (eq $column 0) "mark-tip-start" (cond (eq $column 3) "mark-tip-end" "") }}">{{ .name }}</span>
+		</a>
+	{{- end }}
+</div>
+{{- /**/ -}}

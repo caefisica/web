@@ -24,7 +24,8 @@ the journal, projects, talks, groups and
 | `sources` | By list, the labels of the original source that mean this area.       |
 
 `content/investigacion/_content.gotmpl` creates one page per area, and
-`layouts/_partials/investigacion/items.html` gathers its entries.
+`layouts/_partials/investigacion/items.html` gathers its entries. Its drawing is
+`assets/areas/<id>.svg`: a new area needs one, or the build stops.
 
 ## How an entry is sorted
 
