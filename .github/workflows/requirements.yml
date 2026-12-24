@@ -41,6 +41,8 @@ jobs:
       - name: Read the official pages
         id: read
         continue-on-error: true
+        env:
+          FETCH_PROXY: ${{ secrets.FETCH_PROXY }}
         run: bun run requirements
 
       # A commit made with this token does not start ci.yml, so the step

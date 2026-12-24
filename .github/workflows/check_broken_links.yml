@@ -12,6 +12,7 @@ on:
       - lychee.toml
       - scripts/intermediates.pem
       - scripts/links.ts
+      - .github/workflows/check_broken_links.yml
   schedule:
     - cron: "0 0 * * 1"
 
@@ -35,5 +36,6 @@ jobs:
           bun run links ${{ github.event_name == 'pull_request' && 'HEAD^1' ||
           '' }}
         env:
+          FETCH_PROXY: ${{ secrets.FETCH_PROXY }}
           # lychee reads it to raise the rate limit on github.com links.
           GITHUB_TOKEN: ${{ github.token }}

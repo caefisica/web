@@ -2,6 +2,9 @@
 // lychee. With a git ref, checks only the files changed since it. A new
 // lychee.toml is tried on data/abroad.yaml: with every page, any server down
 // for the day would block the change.
+//
+// Several universities never answer a CI runner. FETCH_PROXY, a proxy address
+// with its credentials, is asked about the addresses that ignored us.
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { rootCertificates } from "node:tls";
@@ -32,7 +35,7 @@ async function certificates(): Promise<string> {
 
 interface Result {
   url: string;
-  status: { text: string; details?: string };
+  status: { text: string; code?: number; details?: string };
   span?: { line: number };
 }
 
@@ -46,11 +49,10 @@ interface Report {
 // certificate and a dead domain have other messages and stay errors.
 const dropped = /Connection reset by peer|TLS handshake failed/;
 
-const since = process.argv[2];
-const files = since ? await changedFiles(since) : EVERY_FILE;
-if (files.length) {
-  const run = await $`lychee --format json ${files}`
-    .env({ ...process.env, SSL_CERT_FILE: await certificates() })
+async function lychee(inputs: string[], proxy?: string): Promise<Report> {
+  const through = proxy ? { HTTP_PROXY: proxy, HTTPS_PROXY: proxy } : {};
+  const run = await $`lychee --format json ${inputs}`
+    .env({ ...process.env, ...through, SSL_CERT_FILE: await certificates() })
     .nothrow()
     .quiet();
   // 2 means a link failed. Any other code means lychee did not finish.
@@ -58,7 +60,35 @@ if (files.length) {
     console.error(run.stderr.toString());
     process.exit(run.exitCode);
   }
-  const report: Report = run.json();
+  return run.json();
+}
+
+// Which of the silent addresses the proxy could reach, and which of them it
+// found missing. A failure of the proxy itself settles nothing.
+async function askThroughProxy(urls: Set<string>, proxy: string) {
+  const list = join(tmpdir(), "caefisica-links-silent.txt");
+  await write(list, [...urls].join("\n"));
+
+  const report = await lychee([list], proxy);
+  const failures = Object.values(report.error_map).flat();
+  const unreached = new Set(
+    [...failures, ...Object.values(report.timeout_map).flat()].map(
+      ({ url }) => url,
+    ),
+  );
+  const gone = new Set(
+    failures
+      .filter(({ status }) => status.code === 404 || status.code === 410)
+      .map(({ url }) => url),
+  );
+  const alive = new Set([...urls].filter((url) => !unreached.has(url)));
+  return { alive, gone };
+}
+
+const since = process.argv[2];
+const files = since ? await changedFiles(since) : EVERY_FILE;
+if (files.length) {
+  const report = await lychee(files);
   const list = (results: Report["error_map"]) =>
     Object.entries(results).flatMap(([path, links]) =>
       links.map(({ url, status, span }) => ({
@@ -67,13 +97,24 @@ if (files.length) {
       })),
     );
   const failures = list(report.error_map);
-  const silent = [
+  let silent = [
     ...list(report.timeout_map),
     ...failures.filter(({ line }) => dropped.test(line)),
   ];
   // lychee reports a repeated link that failed only as "Error (cached)".
   const unanswered = new Set(silent.map(({ url }) => url));
   const errors = failures.filter(({ url }) => !unanswered.has(url));
+
+  const proxy = process.env.FETCH_PROXY;
+  if (proxy && unanswered.size) {
+    const { alive, gone } = await askThroughProxy(unanswered, proxy);
+    errors.push(...silent.filter(({ url }) => gone.has(url)));
+    silent = silent.filter(({ url }) => !alive.has(url) && !gone.has(url));
+    console.log(
+      `Por el proxy: ${alive.size} de ${unanswered.size} respondieron.`,
+    );
+  }
+
   for (const { line } of silent) console.log(`Sin respuesta: ${line}`);
   for (const { line } of errors) console.error(`::error::${line}`);
   console.log(

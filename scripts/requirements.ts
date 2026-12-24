@@ -3,6 +3,9 @@
 // The site shows a requirement only while that day is recent, so a page that
 // changes, disappears or stops answering takes it down.
 //
+// Several universities never answer a CI runner. FETCH_PROXY, a proxy address
+// with its credentials, is asked about a page only after it ignored us.
+//
 // Exits 1 with one line per requirement that needs a person.
 //
 // Usage: bun run requirements
@@ -26,6 +29,7 @@ interface Institution {
 // Page address -> phrase -> day it was last seen.
 type Seen = Record<string, Record<string, string>>;
 
+const proxy = process.env.FETCH_PROXY;
 const source = "data/abroad.yaml";
 const output = "data/abroad-seen.json";
 // The layouts read the same limit: _partials/posgrado-extranjero/seen.html.
@@ -81,10 +85,11 @@ async function pageText(html: string): Promise<string> {
 
 // null when the site did not answer, which says nothing about the page. A page
 // the site reports as gone is an empty text: its phrases are no longer there.
-async function read(url: string): Promise<string | null> {
+async function ask(url: string, through?: string): Promise<string | null> {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const response = await fetch(url, {
+        proxy: through,
         headers: {
           "user-agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/140.0",
         },
@@ -100,6 +105,15 @@ async function read(url: string): Promise<string | null> {
     }
   }
   return null;
+}
+
+async function read(url: string): Promise<string | null> {
+  const direct = await ask(url);
+  if (direct !== null || !proxy) return direct;
+
+  const proxied = await ask(url, proxy);
+  if (proxied !== null) console.log(`Respondió por el proxy: ${url}`);
+  return proxied;
 }
 
 const items = institutions.flatMap(({ id, study, funding }) =>

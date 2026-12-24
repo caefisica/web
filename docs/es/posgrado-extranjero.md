@@ -73,6 +73,13 @@ días y `until` no ha pasado. Si no, manda al lector a la página oficial.
 quitó una nota o si nadie relee un instituto hace un año, para que GitHub mande
 un correo. El registro nombra el instituto, la página y la frase.
 
+Varias universidades nunca responden a los servidores de GitHub. Esta revisión y
+`bun run links` vuelven entonces a preguntar por un proxy en Brasil, solo por
+las direcciones que callaron. El secreto `FETCH_PROXY` del repositorio guarda su
+dirección, un proxy rotativo de centro de datos de Geonode
+(`http://usuario-country-br:clave@host:puerto`). Sin el secreto, o cuando se
+acaba su tráfico, un sitio que calla sigue sin respuesta.
+
 Algunos servidores no envían su certificado intermedio. Esta revisión y
 `bun run links` lo toman de `scripts/intermediates.pem`: el de GlobalSign para
 la UFABC, hasta el 21 de noviembre de 2028, el de SSL.com para la Universidad de
