@@ -11,8 +11,9 @@ the pages; there are no content files per organisation.
 ## Data
 
 Each place has `kind`: `universidad`, `instituto`, `estado`, `hospital` or
-`empresa`. The index groups by kind, in the order of
-`layouts/_partials/organizaciones/kinds.html`, which also gives their names.
+`empresa`. The index is one list with a search box and a menu of kinds, in the
+order of `layouts/_partials/organizaciones/kinds.html`, which also gives their
+names.
 
 A Peruvian place that OpenAlex records also has `research`:
 
@@ -31,9 +32,10 @@ falls. The authors include co-authors from other institutions.
 
 `layouts/_partials/fisicos/place-groups.html` splits the people of a place into
 Trabajan, Trabajaron, Posgrado and Pregrado, in that order: those there today
-come first. `fisicos/place-people.html` shows them. `/fisicos/` and the
-organisation page use both, so they show the same. A profile's trajectory links
-each organisation's page.
+come first. `fisicos/place-people.html` shows them on the organisation's page,
+after its groups and publications. The panel of the map on `/fisicos/` reads the
+list from that page, so both show the same. A profile's trajectory links each
+organisation's page.
 
 ## Page
 

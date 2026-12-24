@@ -12,8 +12,9 @@ contenido por organización.
 ## Datos
 
 Cada lugar tiene `kind`: `universidad`, `instituto`, `estado`, `hospital` o
-`empresa`. El índice agrupa por tipo, en el orden de
-`layouts/_partials/organizaciones/kinds.html`, que también da sus nombres.
+`empresa`. El índice es una sola lista con un buscador y un menú de tipos, en el
+orden de `layouts/_partials/organizaciones/kinds.html`, que también da sus
+nombres.
 
 Un lugar del Perú que OpenAlex registra tiene además `research`:
 
@@ -32,9 +33,10 @@ médica. Los autores incluyen a los coautores de otras instituciones.
 
 `layouts/_partials/fisicos/place-groups.html` reparte a las personas de un lugar
 en Trabajan, Trabajaron, Posgrado y Pregrado, en ese orden: primero quienes
-están ahí hoy. `fisicos/place-people.html` las muestra. `/fisicos/` y la página
-de la organización usan los dos, así que muestran lo mismo. La trayectoria de un
-perfil enlaza la página de cada organización.
+están ahí hoy. `fisicos/place-people.html` las muestra en la página de la
+organización, después de sus grupos y publicaciones. El panel del mapa de
+`/fisicos/` lee la lista de esa página, así que las dos muestran lo mismo. La
+trayectoria de un perfil enlaza la página de cada organización.
 
 ## Página
 

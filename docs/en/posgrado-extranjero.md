@@ -11,19 +11,18 @@ adapter `content/posgrado-extranjero/_content.gotmpl` from `data/abroad.yaml`.
 
 `data/abroad.yaml` is written by hand.
 
-| Field      | Content                                                                              |
-| ---------- | ------------------------------------------------------------------------------------ |
-| `areas`    | The areas, in the order they appear. An area missing here stops the build.           |
-| `short`    | The short name each area lists.                                                      |
-| `place`    | The place's `id` in `data/physicists.json`, if it has one. It links the two pages.   |
-| `country`  | Country code. Its name is in `layouts/_partials/fisicos/country.html`.               |
-| `research` | The official research page.                                                          |
-| `study`    | The degrees: name, admission page (`url`) and, in `note`, what that page asks for.   |
-| `funding`  | The funding page and what it says. Left out when the institute does not publish one. |
-| `proof`    | Exact phrases of the page at `url` that support the `note`. A note needs them.       |
-| `until`    | The last day a `note` holds, when it names a year or a closing date.                 |
-| `groups`   | By area, each group's name in Spanish and its page. A group may appear in two areas. |
-| `checked`  | The day the institute's pages were read. Its page shows it to the reader.            |
+| Field      | Content                                                                                                                                                                 |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `short`    | The short name each area lists.                                                                                                                                         |
+| `place`    | The place's `id` in `data/physicists.json`, if it has one. It links the two pages.                                                                                      |
+| `country`  | Country code. Its name is in `layouts/_partials/fisicos/country.html`.                                                                                                  |
+| `research` | The official research page.                                                                                                                                             |
+| `study`    | The degrees: name, admission page (`url`) and, in `note`, what that page asks for.                                                                                      |
+| `funding`  | The funding page and what it says. Left out when the institute does not publish one.                                                                                    |
+| `proof`    | Exact phrases of the page at `url` that support the `note`. A note needs them.                                                                                          |
+| `until`    | The last day a `note` holds, when it names a year or a closing date.                                                                                                    |
+| `groups`   | By area id of [`data/areas.yaml`](investigacion.md#areas), each group's name in Spanish and its page. A group may appear in two areas; an unknown area stops the build. |
+| `checked`  | The day the institute's pages were read. Its page shows it to the reader.                                                                                               |
 
 ## What enters
 

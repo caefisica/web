@@ -78,8 +78,10 @@ aniversario, el canal de la propia persona ni la copia que sube un tercero.
 ## Mapa de físicos
 
 `/fisicos/` dibuja un globo con las instituciones donde estudiaron o trabajaron
-las personas de `data/physicists.json`, y debajo la misma información como
-lista, que se ve por institución, por área, por formación o por persona.
+las personas de `data/physicists.json`. Encima, un buscador encuentra a una
+persona por nombre, institución o área (`assets/js/people-search.ts`). Debajo
+van las instituciones con más personas; la lista completa de cada una está en su
+[página](organizaciones.md).
 
 `data/physicists.json` no se edita a mano: se genera fuera de este repositorio.
 Para corregir a una persona, abre un issue. `fetched` guarda la fecha de la
@@ -104,10 +106,10 @@ grado en curso no cuenta, ni uno de educación física, terapia física o docenc
 
 `source` dice de dónde sale cada persona: `ctivitae`, `pucp`, `orcid` o `web`.
 Con `web`, `site` nombra el sitio de `url`. `track` dice de qué formación viene
-cada persona, y la vista por formación las agrupa. OpenAlex da el área, a partir
-de los temas de sus publicaciones, y la obra (`works_count` y `cited_by`).
-`places` lista las instituciones con sus coordenadas (`lat` y `lon` nulos si no
-tienen ubicación). `people` lista a cada persona con:
+cada persona. OpenAlex da el área, a partir de los temas de sus publicaciones, y
+la obra (`works_count` y `cited_by`). `places` lista las instituciones con sus
+coordenadas (`lat` y `lon` nulos si no tienen ubicación). `people` lista a cada
+persona con:
 
 | Campo       | Uso                                                                                                                                                                                                                                                                                   |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -140,7 +142,7 @@ pasar por ella en la ruta. Un puesto entra solo si su institución tiene fila en
 organismos técnicos del Estado. Las empresas, los colegios, los ministerios y
 los bancos quedan en la trayectoria del perfil, no en la ruta. Una estancia de
 investigación en una institución de `places` también es parada; una escuela no,
-porque su fila nombra a quien la organizó, no dónde se dictó. La lista por
+porque su fila nombra a quien la organizó, no dónde se dictó. La página de una
 institución separa a quienes trabajan ahí hoy («Trabajan») de quienes trabajaron
 antes («Trabajaron»).
 

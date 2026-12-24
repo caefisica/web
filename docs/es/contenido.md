@@ -12,6 +12,7 @@ content/
 │   ├── pregrado/plan-2018/<CÓDIGO>/   guías de curso
 │   └── tramites/                      matrícula, plan de estudios y formatos
 ├── investigacion/_index.md            lo que hay en Investigación
+├── investigacion/_content.gotmpl      una página por área de data/areas.yaml
 ├── posgrado/                          maestría y doctorado de San Marcos
 ├── apuntes/<tema>/                    apuntes por tema
 ├── blog/<NNN-nombre>/index.md         entradas del blog
@@ -106,7 +107,8 @@ videos sin `person` muestra el texto de `lecturer` sin enlace.
 `data/team.yaml`, después a los demás autores con su número de publicaciones, y
 cómo colaborar. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lista a
 cada `professor` de los sílabos y cada `author` de los exámenes con sus cursos.
-[`/personas/`](../../layouts/personas/list.html) lista a todos de la A a la Z.
+[`/fisicos/`](fisicos.md#mapa-de-físicos) encuentra a todos por nombre;
+`/personas/` redirige ahí.
 
 ## Crear un archivo
 

@@ -14,6 +14,8 @@
   publications and the physicists map.
 - [Organisations](organizaciones.md): one page per institution or company, with
   its physicists and their physics publications.
+- [Research](investigacion.md): the twelve areas, how an entry is sorted and how
+  to correct one.
 - [Research groups](grupos.md): the UNMSM and PUCP groups, their members,
   projects and publications.
 - [Postgraduate study abroad](posgrado-extranjero.md): the groups of
@@ -23,9 +25,9 @@
 - [Theses](tesis.md): the Cybertesis copy, its views and how a name links to a
   profile.
 - [Opportunities](oportunidades.md): the archive of job calls, its sources, when
-  a call asks for physics, and its views.
+  a call asks for physics, and its list.
 - [Projects](proyectos.md): the PROCIENCIA grants, when one counts as physics,
-  and its views.
+  and its list.
 - [Recordings](grabaciones.md): the Facebook and Educast recordings, their
   series and the backup copy.
 - [Deployment](despliegue.md): Cloudflare, search, headers and GitHub workflows.

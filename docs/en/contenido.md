@@ -12,6 +12,7 @@ content/
 │   ├── pregrado/plan-2018/<CODE>/     course guides
 │   └── tramites/                      enrolment, study plan and forms
 ├── investigacion/_index.md            what Investigación holds
+├── investigacion/_content.gotmpl      one page per area in data/areas.yaml
 ├── posgrado/                          San Marcos master's and doctorate
 ├── apuntes/<topic>/                   notes by topic
 ├── blog/<NNN-name>/index.md           blog posts
@@ -106,7 +107,8 @@ the `lecturer` text without a link.
 `data/team.yaml`, then the other authors with their number of publications, and
 how to collaborate. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lists
 each syllabus `professor` and each exam `author` with their courses.
-[`/personas/`](../../layouts/personas/list.html) lists everyone from A to Z.
+[`/fisicos/`](fisicos.md#physicists-map) finds everyone by name; `/personas/`
+redirects there.
 
 ## Create a file
 

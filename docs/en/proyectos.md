@@ -31,9 +31,9 @@ only the first ten team members, so a physicist further down does not count. An
 Observatorio name, «SURNAMES ,GIVEN NAMES», matches a profile when every surname
 and the first given name appear in the profile's name, and it matches only one.
 
-## Views
+## List
 
-- **Año de inicio**: projects by the year they started. «En curso» marks those
-  that end after the date of the site's last build.
-- **Organización**: projects by organisation. One with fewer than three joins
-  «Otras organizaciones». An organisation links to its page when it has `place`.
+Projects by the year they started, newest first, with a search box by title,
+person or organisation and a menu of [areas](investigacion.md). «En curso» marks
+those that end after the date of the site's last build. An organisation links to
+its page when it has `place`.
