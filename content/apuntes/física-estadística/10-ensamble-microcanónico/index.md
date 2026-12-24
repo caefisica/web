@@ -12,7 +12,6 @@ weight: 100
 toc: true
 types: ["física"]
 source: landi-10
-aliases: ["/apuntes/física-estadística/landi/landi-10"]
 ---
 
 Hasta ahora usaste el **ensamble canónico**. El sistema puede tener cualquier

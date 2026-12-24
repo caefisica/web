@@ -14,8 +14,6 @@ date: 2020-10-06T08:48:45+00:00
 lastmod: 2026-12-24T00:00:00-05:00
 draft: false
 images: []
-aliases:
-  - /unmsm/posgrado/
 links:
   - group: "Para estudiar fuera"
     links:

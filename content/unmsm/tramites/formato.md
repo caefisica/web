@@ -9,7 +9,6 @@ lead:
 date: 2022-09-09T08:48:45+00:00
 draft: false
 weight: 2020
-aliases: ["/unmsm/facultad/formato/"]
 images: []
 ---
 

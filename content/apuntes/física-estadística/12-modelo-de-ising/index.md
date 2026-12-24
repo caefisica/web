@@ -14,7 +14,6 @@ weight: 120
 toc: true
 types: ["física"]
 source: landi-12
-aliases: ["/apuntes/física-estadística/landi/landi-12"]
 ---
 
 En los capítulos anteriores las partículas casi no se hablaban entre sí. Aquí

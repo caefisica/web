@@ -205,11 +205,10 @@ detiene la compilación.
 `scripts/figures.ts`, `hugo --gc --minify` y `pagefind --site public`.
 `bun run dev` deja `scripts/math.ts` vigilando `content/` y `transcripts/`, y
 `scripts/figures.ts` vigilando `content/` y `assets/typst/`, junto al servidor
-de Hugo. Hugo escribe las páginas, `_headers`, `_redirects` y `sitemap.xml` en
-`public/`; Pagefind indexa `data-pagefind-body` y escribe `public/pagefind/`. El
-menú, las migas de pan, el pie y la paginación llevan
-`data-pagefind-ignore="all"`, así los resultados muestran solo el texto de la
-página.
+de Hugo. Hugo escribe las páginas, `_headers` y `sitemap.xml` en `public/`;
+Pagefind indexa `data-pagefind-body` y escribe `public/pagefind/`. El menú, las
+migas de pan, el pie y la paginación llevan `data-pagefind-ignore="all"`, así
+los resultados muestran solo el texto de la página.
 
 **El servidor.** [`wrangler.toml`](../../wrangler.toml) define el Worker `web`:
 `assets.directory = "./public"` lo sirve y las rutas inexistentes devuelven
@@ -243,8 +242,7 @@ El host sale de `baseURL` en
 
 - El sitio no usa taxonomías (`disableKinds`). El permalink de `blog` está en
   `[permalinks]`.
-- `home` produce además `_redirects` y `_headers` (formatos de salida
-  `REDIRECTS` y `HEADERS`), generados por `layouts/index.redirects` y
+- `home` produce además `_headers` (formato de salida `HEADERS`), generado por
   `layouts/index.headers`. La política CSP sale de `data/fixes/headers.yml`.
 - `layouts/sitemap.xml` genera `/sitemap.xml`. Una página con
   `sitemap_exclude: true` en el front matter no entra.

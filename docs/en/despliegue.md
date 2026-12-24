@@ -153,12 +153,12 @@ search.
 `bun run dev` runs `build` first, so the index also exists locally and search
 works.
 
-## Headers and redirects
+## Headers
 
-Hugo generates `public/_headers` and `public/_redirects` from
-[`layouts/index.headers`](../../layouts/index.headers) and
-[`layouts/index.redirects`](../../layouts/index.redirects). Cloudflare reads
-those files.
+Hugo generates `public/_headers` from
+[`layouts/index.headers`](../../layouts/index.headers), and Cloudflare reads it.
+
+A page that moves leaves no redirect: change the links to it in the same commit.
 
 The `Content-Security-Policy` is built from the lists in
 [`data/fixes/headers.yml`](../../data/fixes/headers.yml). `bun run csp` reads

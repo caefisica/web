@@ -12,7 +12,6 @@ weight: 60
 toc: true
 types: ["física"]
 source: landi-06
-aliases: ["/apuntes/física-estadística/landi/landi-06"]
 ---
 
 La mayoría de los libros llega al ensamble canónico por otro camino: empieza con

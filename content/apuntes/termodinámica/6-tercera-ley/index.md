@@ -9,7 +9,6 @@ lead:
 date: 2022-02-01T02:00:00
 draft: false
 weight: 70
-aliases: ["/apuntes/termodinámica/7-tercera_ley"]
 contributors: ["david-duran"]
 types: ["física"]
 ---

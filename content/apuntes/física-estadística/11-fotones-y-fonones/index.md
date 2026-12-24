@@ -14,7 +14,6 @@ weight: 110
 toc: true
 types: ["física"]
 source: landi-11
-aliases: ["/apuntes/física-estadística/landi/landi-11"]
 ---
 
 La luz dentro de una caja caliente y las vibraciones de un cristal parecen

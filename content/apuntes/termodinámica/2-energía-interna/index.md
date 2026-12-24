@@ -9,7 +9,6 @@ lead:
 date: 2022-02-01T02:00:00
 draft: false
 weight: 30
-aliases: ["/apuntes/termodinámica/3-energía_interna"]
 contributors: ["richard-avalos"]
 types: ["física"]
 ---

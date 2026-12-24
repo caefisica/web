@@ -14,7 +14,6 @@ weight: 80
 toc: true
 types: ["física"]
 source: landi-08
-aliases: ["/apuntes/física-estadística/landi/landi-08"]
 ---
 
 Landi no conoce ningún libro de texto que haga los cálculos de este capítulo. Se

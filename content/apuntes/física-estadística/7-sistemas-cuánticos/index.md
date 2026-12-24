@@ -12,7 +12,6 @@ weight: 70
 toc: true
 types: ["física"]
 source: landi-07
-aliases: ["/apuntes/física-estadística/landi/landi-07"]
 ---
 
 Para acompañar este capítulo, Landi recomienda el capítulo 5 de Salinas.

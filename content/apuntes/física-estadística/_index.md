@@ -15,7 +15,6 @@ date: 2026-11-04T12:00:00-05:00
 draft: false
 images: []
 weight: 90
-aliases: ["/apuntes/física-estadística/landi"]
 ---
 
 Estas notas adaptan al español el curso

@@ -155,12 +155,13 @@ resultados, y muestra la búsqueda más corta.
 `bun run dev` ejecuta `build` antes, así que el índice también existe en local y
 el buscador funciona.
 
-## Cabeceras y redirecciones
+## Cabeceras
 
-Hugo genera `public/_headers` y `public/_redirects` desde
-[`layouts/index.headers`](../../layouts/index.headers) y
-[`layouts/index.redirects`](../../layouts/index.redirects). Cloudflare lee esos
-archivos.
+Hugo genera `public/_headers` desde
+[`layouts/index.headers`](../../layouts/index.headers), y Cloudflare lo lee.
+
+Una página que se muda no deja redirección: cambia los enlaces a ella en el
+mismo commit.
 
 La política `Content-Security-Policy` se arma con las listas de
 [`data/fixes/headers.yml`](../../data/fixes/headers.yml). `bun run csp` lee las

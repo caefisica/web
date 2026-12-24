@@ -10,7 +10,6 @@ lead:
   onda."
 date: 2023-03-25T02:00:00
 draft: false
-aliases: ["/apuntes/cuántica/s1"]
 weight: 10
 contributors: ["david-duran"]
 types: ["física"]

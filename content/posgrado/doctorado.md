@@ -9,7 +9,6 @@ date: 2022-02-01T17:28:27
 draft: false
 images: []
 weight: 1020
-aliases: ["/unmsm/posgrado/doctorado/"]
 toc: true
 contributors: ["david-duran"]
 ---

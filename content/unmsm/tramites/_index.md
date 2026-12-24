@@ -8,7 +8,4 @@ draft: false
 weight: 30
 lead: "Lo que necesitas para matricularte y hacer un trámite en la Facultad."
 images: []
-aliases:
-  - /unmsm/facultad/
-  - /unmsm/facultad/carga_lectiva/
 ---

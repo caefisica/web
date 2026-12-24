@@ -14,7 +14,6 @@ weight: 140
 toc: true
 types: ["física"]
 source: landi-14
-aliases: ["/apuntes/física-estadística/landi/landi-14"]
 ---
 
 En el [capítulo

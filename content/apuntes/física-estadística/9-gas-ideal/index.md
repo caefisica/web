@@ -12,7 +12,6 @@ weight: 90
 toc: true
 types: ["física"]
 source: landi-09
-aliases: ["/apuntes/física-estadística/landi/landi-09"]
 ---
 
 El gas ideal se puede estudiar en tres niveles:

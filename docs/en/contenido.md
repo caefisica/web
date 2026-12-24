@@ -62,8 +62,8 @@ On a top-level section's index, the header crumb already names the section, so
 "Quién contrata físicos en el Perú". Without it the title stays for screen
 readers only and the page opens on its content.
 
-`unmsm/pregrado/_index.md` is not published (`build.render: never`):
-`/unmsm/pregrado/` redirects to `plan-2018/`, the only plan.
+`unmsm/pregrado/_index.md` is not published (`build.render: never`): `/unmsm/`
+lists the courses of `plan-2018/`, the only plan.
 
 ## People
 
@@ -107,8 +107,7 @@ the `lecturer` text without a link.
 `data/team.yaml`, then the other authors with their number of publications, and
 how to collaborate. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lists
 each syllabus `professor` and each exam `author` with their courses.
-[`/fisicos/`](fisicos.md#physicists-map) finds everyone by name; `/personas/`
-redirects there.
+[`/fisicos/`](fisicos.md#physicists-map) finds everyone by name.
 
 ## Create a file
 
