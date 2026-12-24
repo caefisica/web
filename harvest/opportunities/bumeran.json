@@ -1,5 +1,56 @@
 [
  {
+  "id": "bumeran-1118709869",
+  "source": "bumeran",
+  "employer": "Confidencial",
+  "kind": "Privado",
+  "number": "",
+  "title": "DOCENTE DE FÍSICA 2027 - SECUNDARIA",
+  "published": "2026-12-23",
+  "closes": "2027-03-23",
+  "place": "La Molina, Lima, Peru",
+  "unit": "Educación, Docencia e Investigación",
+  "degrees": "¡Únete a nuestro equipo! Somos una institución educativa con prestigio y buscamos un/a Docente de Física para el nivel secundario , apasionado/a por la enseñanza, la innovación pedagógica y el desarrollo académico de sus estudiantes. Si te motiva enseñar, despertar la curiosidad científica y formar parte de una comunidad educativa bicultural, ¡esta oportunidad es para ti! ¿Cuáles serán tus princip",
+  "physics": true,
+  "fields": [
+   "Física"
+  ],
+  "skills": [],
+  "stipend": null,
+  "vacancies": 1,
+  "state": "activo",
+  "url": "https://www.bumeran.com.pe/empleos/docente-de-fisica-2027-secundaria-1118709869.html"
+ },
+ {
+  "id": "bumeran-1118707437",
+  "source": "bumeran",
+  "employer": "Caja Arequipa",
+  "kind": "Prácticas",
+  "number": "",
+  "title": "Practicante Profesional de Riesgo de Mercado y Liquidez - Sede Lima",
+  "published": "2026-12-22",
+  "closes": "2027-03-22",
+  "place": "San Isidro, Lima, Peru",
+  "unit": "Administración, Contabilidad y Finanzas",
+  "degrees": "búsqueda del mejor talento para el puesto de PRACTICANTE PROFESIONAL DE RIESGO DE MERCADO Y LIQUIDEZ. REQUISITOS: Egresado de la carrera de Ingeniería de Sistemas, Industrial, Economía, Estadística, Física o afines. Interés en áreas de riesgos financieros, con preferencia en temas de ciencia de datos. Conocimiento de indicadores y métricas en la gestión de riesgo de mercado y liquidez, análisis d",
+  "physics": true,
+  "fields": [
+   "Física"
+  ],
+  "skills": [
+   "Python",
+   "R",
+   "SQL",
+   "Power BI",
+   "Estadística",
+   "Riesgos"
+  ],
+  "stipend": null,
+  "vacancies": 1,
+  "state": "activo",
+  "url": "https://www.bumeran.com.pe/empleos/practicante-profesional-de-riesgo-de-mercado-y-liquidez-sede-lima-caja-arequipa-1118707437.html"
+ },
+ {
   "id": "bumeran-1118705964",
   "source": "bumeran",
   "employer": "SEGYCO SAC",
