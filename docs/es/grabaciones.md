@@ -10,26 +10,29 @@ original. El sitio no aloja ningún video.
 
 ## Páginas
 
-La portada tiene una fila por serie: nombre, organizador, años, y cuántas
-charlas tiene y cuántas con video. Una serie es lo que se repite con un mismo
-organizador. Cada fila abre `/grabaciones/<serie>/`, que crea
-`content/grabaciones/_content.gotmpl` a partir de `series`. Esa página agrupa
-las charlas por año, de la más reciente a la más antigua. El título de cada fila
-abre la página de la charla, y el nombre del origen enlaza el original: el video
-de YouTube, la página de Educast, la publicación de Facebook o la invitación.
-Una charla sin video sale atenuada, para que la serie quede completa sin
-esconder cuáles se pueden ver. Cada año lleva su cuenta con el sustantivo («26
-charlas»), porque un número junto al año se lee como parte de él.
+La portada lista todas las charlas por año, de la más reciente a la más antigua,
+con un buscador y un menú de [áreas](investigacion.md), y después una fila por
+serie: nombre, organizador, años, y cuántas charlas tiene y cuántas con video.
+Una serie es lo que se repite con un mismo organizador. Cada fila abre
+`/grabaciones/<serie>/`, que crea `content/grabaciones/_content.gotmpl` a partir
+de `series`. Esa página agrupa las charlas por año, de la más reciente a la más
+antigua. El título de cada fila abre la página de la charla, y el nombre del
+origen enlaza el original: el video de YouTube, la página de Educast, la
+publicación de Facebook o la invitación. Una charla sin video sale atenuada,
+para que la serie quede completa sin esconder cuáles se pueden ver. Cada año
+lleva su cuenta con el sustantivo («26 charlas»), porque un número junto al año
+se lee como parte de él.
 
-Sobre los años hay una barra con un filtro y un enlace por año; desde md queda
-fija bajo la cabecera. El filtro (`assets/js/list-filter.ts`) deja las filas que
-contienen todas las palabras escritas, sin distinguir mayúsculas ni tildes, y
-esconde los años que quedan vacíos con su enlace. Sin JavaScript el campo no
-aparece y los enlaces siguen funcionando.
+En la página de una serie, sobre los años, hay una barra con un filtro y un
+enlace por año; desde md queda fija bajo la cabecera. El filtro
+(`assets/js/list-filter.ts`) deja las filas que contienen todas las palabras
+escritas, sin distinguir mayúsculas ni tildes, y esconde los años que quedan
+vacíos con su enlace. Sin JavaScript el campo no aparece y los enlaces siguen
+funcionando.
 
 Las sustentaciones y la divulgación no son series: son actos sueltos sin
-organizador común. Sus grabaciones salen directamente en la portada, bajo la
-lista de series.
+organizador común. Sus grabaciones salen solo en la lista completa de la
+portada.
 
 La página de una charla está en `/grabaciones/<serie>/<id>/`, o en
 `/grabaciones/<id>/` si no es de una serie. El id va en minúsculas, porque Hugo

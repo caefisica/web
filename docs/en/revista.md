@@ -3,9 +3,9 @@
 [Español](../es/revista.md)
 
 `/revista/` lists every article of the journal of the Faculty of Physical
-Sciences of the UNMSM in three views: by area, by issue, newest first, and by
-author, for those who signed three articles or more. An author's name opens
-their profile when they have one; the title opens the full text.
+Sciences of the UNMSM by issue, newest first, with a search box by title or
+author and a menu of [areas](investigacion.md). An author's name opens their
+profile when they have one; the title opens the full text.
 `layouts/revista/list.html` builds the page from `data/journal.json`, and
 `layouts/_partials/revista/person.html` shows on each profile the articles the
 person signed.
@@ -29,9 +29,8 @@ An author links their profile by ORCID, or by name with the rule of the
 profile, and two words are not enough.
 
 `area` comes from the primary topic OpenAlex gives an article with a DOI, mapped
-to an area of physics. An article without a DOI, or one OpenAlex does not
-classify, has no `area` and shows under "Sin área". An area with fewer than
-eight articles joins the others under "Otras áreas".
+to an area of physics. The site uses it when the title does not settle the area.
+An article without a DOI, or one OpenAlex does not classify, has no `area`.
 
 Some old issues were registered in Crossref years later, with the registration
 date. `year` is the year of the volume; it stays empty when it is later than

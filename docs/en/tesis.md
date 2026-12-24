@@ -24,8 +24,9 @@ the record of 5% of the theses or more, or in the body of more than 15%, is left
 out: it is too general to search for. A thesis with no full text in Cybertesis,
 or a scan without text, has no terms.
 
-The area is the first OECD code of the record. `areas` keeps the label of each
-code used, according to the vocabulary of
+`area` is the first OECD code of the record; the area the site shows follows the
+rules of [research](investigacion.md). `areas` keeps the label of each code
+used, according to the vocabulary of
 [pe-repo](https://purl.org/pe-repo/ocde/ford).
 
 ## Names and profiles
@@ -67,11 +68,10 @@ asesoradas".
 
 ## Views
 
-The list groups by area, by year, by adviser or by defence. An area with fewer
-than eight works goes into "Otras áreas", where each row says its area. The view
-by adviser shows those who advised three works or more. The defences view groups
-the invitations by year; each row opens the thesis if it is already in
-Cybertesis and the invitation if not.
+"Todas" lists the works by year, newest first, with a search box and a menu of
+[areas](investigacion.md). It opens with the newest and a button shows the rest.
+"Sustentaciones" groups the invitations by year; each row opens the thesis if it
+is already in Cybertesis and the invitation if not.
 
 A thesis page ends with the talks, theses and articles on its subject, if there
 are any (see [related content](grabaciones.md#related-content)).

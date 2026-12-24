@@ -10,9 +10,10 @@ site. The site hosts no video.
 
 ## Pages
 
-The front page has one row per series: name, organiser, years, and how many
-talks it has and how many with video. A series is what repeats with the same
-organiser. Each row opens `/grabaciones/<series>/`, which
+The front page lists every talk by year, newest first, with a search box and a
+menu of [areas](investigacion.md), and then one row per series: name, organiser,
+years, and how many talks it has and how many with video. A series is what
+repeats with the same organiser. Each row opens `/grabaciones/<series>/`, which
 `content/grabaciones/_content.gotmpl` creates from `series`. That page groups
 the talks by year, newest first. The title of each row opens the talk's page,
 and the name of the origin links the original: the YouTube video, the Educast
@@ -21,15 +22,14 @@ the series stays complete without hiding which ones can be watched. Each year
 carries its count with the noun ("26 charlas"), because a number beside the year
 reads as part of it.
 
-Above the years there is a bar with a filter and one link per year; from `md` up
-it sticks under the header. The filter (`assets/js/list-filter.ts`) keeps the
-rows that contain all the words typed, ignoring case and accents, and hides the
-years left empty with their link. Without JavaScript the field does not appear
-and the links still work.
+On a series page, above the years, there is a bar with a filter and one link per
+year; from `md` up it sticks under the header. The filter
+(`assets/js/list-filter.ts`) keeps the rows that contain all the words typed,
+ignoring case and accents, and hides the years left empty with their link.
+Without JavaScript the field does not appear and the links still work.
 
 Defences and outreach are not series: they are single events with no common
-organiser. Their recordings appear directly on the front page, below the list of
-series.
+organiser. Their recordings appear only in the full list of the front page.
 
 A talk's page is at `/grabaciones/<series>/<id>/`, or at `/grabaciones/<id>/` if
 it belongs to no series. The id is lowercase, because Hugo lowercases paths. The

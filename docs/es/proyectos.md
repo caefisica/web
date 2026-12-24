@@ -32,10 +32,10 @@ cuenta. Un nombre del Observatorio, «APELLIDOS ,NOMBRES», coincide con un perf
 cuando todos sus apellidos y su primer nombre están en el nombre del perfil, y
 con uno solo.
 
-## Vistas
+## Lista
 
-- **Año de inicio**: los proyectos por el año en que empezaron. «En curso» marca
-  los que terminan después de la fecha de la última compilación del sitio.
-- **Organización**: los proyectos por organización. Una con menos de tres entra
-  en «Otras organizaciones». Una organización enlaza su página cuando tiene
-  `place`.
+Los proyectos por el año en que empezaron, del más reciente al más antiguo, con
+un buscador por título, persona u organización y un menú de
+[áreas](investigacion.md). «En curso» marca los que terminan después de la fecha
+de la última compilación del sitio. Una organización enlaza su página cuando
+tiene `place`.

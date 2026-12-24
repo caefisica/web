@@ -68,8 +68,10 @@ recordings, and a personal channel does not count.
 ## Physicists map
 
 `/fisicos/` draws a globe with the institutions where the people in
-`data/physicists.json` studied or worked, and below it the same information as a
-list, which shows by institution, by area, by training or by person.
+`data/physicists.json` studied or worked. Above it, a search box finds a person
+by name, institution or area (`assets/js/people-search.ts`). Below it are the
+institutions with the most people; the full list of each one's people is on its
+[page](organizaciones.md).
 
 `data/physicists.json` is not edited by hand: it is generated outside this
 repository. To correct a person, open an issue. `fetched` keeps the date of the
@@ -94,10 +96,10 @@ does not count, nor one in physical education, physical therapy or teaching.
 
 `source` says where each person comes from: `ctivitae`, `pucp`, `orcid` or
 `web`. With `web`, `site` names the site of `url`. `track` says which training
-each person comes from, and the view by training groups them. OpenAlex gives the
-area, from the topics of their publications, and the output (`works_count` and
-`cited_by`). `places` lists the institutions with their coordinates (`lat` and
-`lon` null if they have no location). `people` lists each person with:
+each person comes from. OpenAlex gives the area, from the topics of their
+publications, and the output (`works_count` and `cited_by`). `places` lists the
+institutions with their coordinates (`lat` and `lon` null if they have no
+location). `people` lists each person with:
 
 | Field       | Use                                                                                                                                                                                                                                                                |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -130,7 +132,7 @@ institution has a row in `places`: universities, research centres,
 observatories, hospitals and technical state agencies. Companies, schools,
 ministries and banks stay in the profile's trajectory, not in the route. A
 research stay at an institution in `places` is a stop too; a school is not,
-since its row names who organised it, not where it met. The list by institution
+since its row names who organised it, not where it met. An institution's page
 separates those who work there today ("Trabajan") from those who worked there
 before ("Trabajaron").
 

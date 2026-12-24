@@ -3,9 +3,9 @@
 [English](../en/revista.md)
 
 `/revista/` lista todos los artículos de la revista de la Facultad de Ciencias
-Físicas de la UNMSM en tres vistas: por área, por número, del más reciente al
-más antiguo, y por autor, con quienes firman tres artículos o más. El nombre de
-un autor con perfil lleva a su perfil; el título, al texto completo.
+Físicas de la UNMSM por número, del más reciente al más antiguo, con un buscador
+por título o autor y un menú de [áreas](investigacion.md). El nombre de un autor
+con perfil lleva a su perfil; el título, al texto completo.
 `layouts/revista/list.html` arma la página desde `data/journal.json`, y
 `layouts/_partials/revista/person.html` muestra en cada perfil los artículos que
 firmó.
@@ -29,9 +29,8 @@ Un autor enlaza su perfil por su ORCID, o por su nombre con la regla de los
 único perfil, y dos palabras no bastan.
 
 `area` sale del tema principal que OpenAlex asigna a un artículo con DOI,
-llevado a un área de la física. Un artículo sin DOI, o que OpenAlex no
-clasifica, no tiene `area` y aparece como «Sin área». Un área con menos de ocho
-artículos se junta con las demás en «Otras áreas».
+llevado a un área de la física. El sitio lo usa cuando el título no define el
+área. Un artículo sin DOI, o que OpenAlex no clasifica, no tiene `area`.
 
 Algunos números antiguos se registraron en Crossref años después, con la fecha
 del registro. `year` es el año del volumen; queda vacío cuando es posterior al

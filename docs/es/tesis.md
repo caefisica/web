@@ -24,7 +24,8 @@ término que sale en el registro del 5 % de las tesis o más, o en el cuerpo de
 más del 15 %, no entra: es demasiado general para buscar. Una tesis sin texto
 completo en Cybertesis, o con un escaneo sin texto, no tiene términos.
 
-El área es el primer código OCDE del registro. `areas` guarda la etiqueta de
+`area` es el primer código OCDE del registro; el área que muestra el sitio sigue
+las reglas de [investigación](investigacion.md). `areas` guarda la etiqueta de
 cada código usado, según el vocabulario de
 [pe-repo](https://purl.org/pe-repo/ocde/ford).
 
@@ -66,11 +67,10 @@ sustentaciones», sin las que asesoró, que ya salen en «Tesis asesoradas».
 
 ## Vistas
 
-La lista agrupa por área, por año, por asesor o por sustentación. Un área con
-menos de ocho trabajos entra en «Otras áreas», donde cada fila dice su área. La
-vista por asesor muestra a quienes asesoraron tres trabajos o más. La vista de
-sustentaciones agrupa las invitaciones por año; cada fila abre la tesis si ya
-está en Cybertesis y la invitación si no.
+«Todas» lista los trabajos por año, del más reciente al más antiguo, con un
+buscador y un menú de [áreas](investigacion.md). Abre con los más recientes y un
+botón muestra el resto. «Sustentaciones» agrupa las invitaciones por año; cada
+fila abre la tesis si ya está en Cybertesis y la invitación si no.
 
 La página de una tesis termina con las charlas, tesis y artículos sobre su tema,
 si los hay (ver [contenido relacionado](grabaciones.md#contenido-relacionado)).

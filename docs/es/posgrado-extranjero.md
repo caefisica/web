@@ -11,19 +11,18 @@ institutos por área y por país; cada uno tiene su página, que crea el adaptad
 
 `data/abroad.yaml` se escribe a mano.
 
-| Campo      | Contenido                                                                               |
-| ---------- | --------------------------------------------------------------------------------------- |
-| `areas`    | Las áreas, en el orden en que salen. Un área que no está aquí detiene el build.         |
-| `short`    | El nombre corto que lista cada área.                                                    |
-| `place`    | El `id` del lugar en `data/physicists.json`, si lo tiene. Enlaza las dos páginas.       |
-| `country`  | Código del país. Su nombre está en `layouts/_partials/fisicos/country.html`.            |
-| `research` | La página oficial de investigación.                                                     |
-| `study`    | Los posgrados: nombre, página de admisión (`url`) y, en `note`, lo que esa página pide. |
-| `funding`  | La página de becas y lo que dice. Se omite si el instituto no publica una.              |
-| `proof`    | Frases exactas de la página de `url` que sustentan la `note`. Toda nota las necesita.   |
-| `until`    | El último día en que vale una `note` que nombra un año o una fecha de cierre.           |
-| `groups`   | Por área, el nombre de cada grupo en español y su página. Un grupo puede repetirse.     |
-| `checked`  | El día en que se leyeron las páginas del instituto. La ficha lo muestra al lector.      |
+| Campo      | Contenido                                                                                                                                                                      |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `short`    | El nombre corto que lista cada área.                                                                                                                                           |
+| `place`    | El `id` del lugar en `data/physicists.json`, si lo tiene. Enlaza las dos páginas.                                                                                              |
+| `country`  | Código del país. Su nombre está en `layouts/_partials/fisicos/country.html`.                                                                                                   |
+| `research` | La página oficial de investigación.                                                                                                                                            |
+| `study`    | Los posgrados: nombre, página de admisión (`url`) y, en `note`, lo que esa página pide.                                                                                        |
+| `funding`  | La página de becas y lo que dice. Se omite si el instituto no publica una.                                                                                                     |
+| `proof`    | Frases exactas de la página de `url` que sustentan la `note`. Toda nota las necesita.                                                                                          |
+| `until`    | El último día en que vale una `note` que nombra un año o una fecha de cierre.                                                                                                  |
+| `groups`   | Por id de área de [`data/areas.yaml`](investigacion.md#áreas), el nombre de cada grupo en español y su página. Un grupo puede repetirse; un área desconocida detiene el build. |
+| `checked`  | El día en que se leyeron las páginas del instituto. La ficha lo muestra al lector.                                                                                             |
 
 ## Qué entra
 
