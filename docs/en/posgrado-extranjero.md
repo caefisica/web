@@ -83,7 +83,8 @@ Without the secret, or when its traffic runs out, a silent site stays silent.
 Some servers do not send their intermediate certificate. This check and
 `bun run links` read it from `scripts/intermediates.pem`: GlobalSign for the
 UFABC, until 21 November 2028, SSL.com for the University of Texas, until 18
-October 2032, and Sectigo for CICESE, until 21 March 2036.
+October 2032, Sectigo for CICESE, until 21 March 2036, and HARICA for the
+Universidad Autónoma de Madrid, until 31 December 2039.
 
 To fix it, read the page, correct `note`, `proof` and `until`, change `checked`
 if you reread the whole institute, run `bun run requirements` and commit
