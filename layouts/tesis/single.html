@@ -19,10 +19,14 @@
 						<dd>{{ . }}</dd>
 					</div>
 				{{- end }}
-				{{- with $t.area }}
+				{{- with index (partialCached "data/areas-of.html" "theses" "theses") $t.id }}
 					<div>
-						<dt>Área</dt>
-						<dd><a href="{{ $section.RelPermalink }}#area-{{ replace . "." "-" }}">{{ index $data.areas . }}</a></dd>
+						<dt>{{ cond (gt (len .) 1) "Áreas" "Área" }}</dt>
+						<dd>
+							{{- range $i, $id := . -}}
+								{{ if $i }} · {{ end }}<a href="{{ $section.RelPermalink }}?area={{ $id }}">{{ (index (where hugo.Data.areas "id" $id) 0).name }}</a>
+							{{- end -}}
+						</dd>
 					</div>
 				{{- end }}
 				{{- with $t.advisors }}

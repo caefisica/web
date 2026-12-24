@@ -1,0 +1,253 @@
+# The 12 research areas of the site, in the order every page lists them. The
+# rules for sorting an item are in docs/en/investigacion.md.
+#
+# `titles` are regular expressions over a title in lowercase and without
+# accents, unless `except` matches it. When no area is left, `sources` gives the area by the
+# label the item came with. data/area-fixes.yaml corrects single items.
+- id: particulas
+  name: Partículas y campos
+  about: De qué está hecha la materia y qué fuerzas actúan entre las partículas.
+  titles:
+    - neutrin|quark|gluon|higgs|hadron|lepton|muon|\bmeson|barion|axion|fermion|bosonic|sector
+      oscuro
+    - \b(qcd|qed|qft|lhc|cms|alice|atlas|dune|minerva|cp)\b|modelo
+      estandar|standard model
+    - particulas? elemental|fisica de particulas|particle physics|altas
+      energias|high.energy|flavou?r
+    - supersimetria|supersymmetr|supergravedad|teoria.{0,12} campos|quantum
+      field|field theor|gauge|yang.mills
+    - renormaliz|monopol|instanton|dinamica de la cuerda|\bcuerdas?\b|string
+      theor|branas|campo de dirac|schwinger
+    - rayos cosmicos|cosmic ray|dispersion inelastica|deep
+      inelastic|positroni|positron\b|ositron
+    - electrodinamica cuantica|quantum
+      electrodynamics|cromodinamica|chromodynamics|ads/cft|duffin
+  sources:
+    grants: [FÍSICA DE PARTÍCULAS Y CAMPOS]
+- id: astrofisica
+  name: Astrofísica, cosmología y gravitación
+  about: Las estrellas, las galaxias, la gravedad y el origen del universo.
+  titles:
+    - astrof|astron(o|a)|estrella|estelar|stellar|\bstars?\b|galax|cosmolog|cosmic
+      microwave|\bcmb\b
+    - agujeros? negros?|black hole|gravitac|gravitat|gravedad
+      (cuantica|modificada|de)|relativistic theory
+    - relatividad|relativity|materia oscura|dark matter|energia oscura|dark
+      energy|sector oscuro
+    - corona solar|solar corona|viento solar|solar wind|fulguraci|solar
+      flare|manchas solares|heliosf
+    - exoplanet|pulsar|supernova|quasar|cuasar|blazar|telescop|cumulos?
+      (abierto|globular)|open cluster
+    - big bang|universo|universe|inflacion
+      (cosm|primord)|cometa|asteroide|meteorit|schwarzschild|\bkerr\b
+    - friedmann|bianchi|espacio.?tiempo|spacetime|enanas?\b|radioastron|cosmic
+      (string|web)|planetari
+  sources:
+    theses: ["1.03.08"]
+    journal: [Astronomía y astrofísica]
+    grants: [ASTRONOMÍA]
+    people: [Astronomía y astrofísica]
+- id: nuclear
+  name: Física nuclear
+  about: El núcleo del átomo, la radiactividad y sus aplicaciones.
+  titles:
+    - fisica nuclear|nuclear physics|reaccion(es)? nuclear|nuclear
+      reaction|energia nuclear|nucleos\b|nuclei
+    - neutron|radiactiv|radioactiv|radon\b|thoron|uranio|huellas
+      nucleares|trazas nucleares|nuclear track
+    - lr.?115|cr.?39|reactor(es)? (nuclear|de investig|pwr|rp)|decaimiento
+      (alfa|beta)|(alpha|beta) decay|fision\b|fission|plutonio|rp.?10
+    - activacion neutronica|(espectrometria|espectroscopia) gamma|gamma.ray
+      spectro|centelle|scintillat
+  except: estrellas? de neutrones|neutron stars?|compact star|ionosf|ionosph
+  sources:
+    grants: [FÍSICA NUCLEAR]
+- id: materia
+  name: Materia condensada y materiales
+  about: Los sólidos, los materiales nuevos y sus propiedades.
+  titles:
+    - nano|cuasicristal|quasicrystal|superconduct|supercondutiv|semiconduct|ferromagn|ferrimagn|antiferro|altermagn|magnetismo|magnetism\b
+    - magnetic (propert|material|order|anisotrop|refriger|memor)|propiedades
+      magneticas|magnetorres|magnetocal
+    - espintron|spintron|magnon|ondas de espin|skyrmion|monocristal|cristales?
+      (liquid|fotonic)|cristalograf|crystal
+    - peliculas? (delgada|fina)|thin
+      film|films?\b|perovski|grafeno|graphen|grapheno|bidimensional|two.dimensional
+      mat|2d\b
+    - aleaci|alloy|difraccion de rayos|difractometr|x.ray
+      diffraction|rietveld|mossbauer|estructura (electronica|cristalina)
+    - electronic (structure|propert)|estado solido|solid.state|materia
+      condensada|condensed matter|materiales|materials
+    - polimeros?\b|polimeric|polymer|ceramic|dopa(do|da|je)|doped|doping|\bzno\b|\btio2\b|fe2o3|fe3o4|\boxidos?
+      de|\boxides?\b|hematita|magnetita
+    - sputtering|sol.?gel|coprecipit|molienda|mechanosynth|zeolita|vidrio|\bglass|celdas?
+      solar|solar cell|fotovoltaic|photovolt
+    - fotocatal|photocatal|catalys|topological (insul|mat|semi)|aislantes?
+      topolog|efecto hall|hall effect|fonon|phonon|exciton
+    - puntos cuanticos|quantum (dot|well|material)|pozos
+      cuanticos|heteroestruct|heterostruct|electrodep|corrosion|intermetal|hidruro
+    - manganita|ferrita|ferrite|multicapa|multilayer|superred|recubrimiento|coating|termoelectric|thermoelectric|luminiscen|luminescen
+    - ybco|yba2|sinteriz|sinter|biochar|carbon
+      (activado|dots)|silicio|silicon|kondo|baterias|batter|supercapac|apatit|hidrogel|fluorescencia
+      de rayos x
+    - arqueometr|orfebre|microscopia electronica|electron
+      microscop|metalic[oa]s?\b.{0,20}(vidrio|alea|cumulo)
+  except: enan[oa]s?\b|nanopore|espesor optico|monoxido|polimerasa|estrella
+  sources:
+    theses: ["1.03.02", "2.10.01"]
+    journal: [Materia condensada y materiales]
+    grants: [FÍSICA DE LA MATERIA, INGENIERÍA DE LOS MATERIALES, NANOTECNOLOGÍA]
+    people: [Materia condensada y materiales]
+    talks: [lafmat, ieee-nano]
+- id: cuantica
+  name: Óptica, átomos e información cuántica
+  about: La luz, los átomos y las moléculas, y la computación cuántica.
+  titles:
+    - \bfibras?
+      optica|\boptic(a|o|s)\b|laser|fotonic|photonic|\bfotones|photons?\b|(informacion|computacion|criptografia|optica|metrologia|termodinamica)
+      cuantica
+    - quantum
+      (information|comput|optic|correl|coher|channel|state|walk|thermo|simul|metrol|control|algor|memor|ensemble|week|communic|technolog|system)
+    - entrelaza|entangle|qubit|atomos? frios|cold
+      atom|ultracold|bose.einstein|atomo de (hidrogeno|bohr)|atomos de
+      (estroncio|rydberg)|rydberg|\batoms?\b|corrales cuanticos|sistema
+      espin.boson
+    - interferom|holografia (digital|optica)|holograma|polarizacion de la
+      luz|quantum coherence|no localidad|nonlocality|decoheren
+    - speckle|moteado|difractiv|plasmon|pinzas|optical|(cuantic[ao]s?.{0,12}
+      coherencia)|(medicion|sistemas?|gotas|emisores).{0,14} cuantic|open
+      quantum|perfilometr|microesferas
+  except: aerosol|satelit|sentinel|radar|dosimetr|radioterap|acelerador|qcd|agujero|\bplanck\b|bloqueadores|holografico
+  sources:
+    grants: [ÓPTICA]
+    people: [Óptica y física atómica]
+- id: complejos
+  name: Física estadística y sistemas complejos
+  about:
+    Lo que hacen juntos muchos componentes, desde un gas hasta una red social.
+  titles:
+    - sistemas? complejos?|complex (system|network)|redes
+      complejas|\bcaos\b|chaos|chaotic|caotic|dinamica no.?lineal|nonlinear
+      dynam
+    - (mecanica|fisica) estadistica|statistical
+      (mechanic|physic)|transicion(es)? de fase|phase
+      transition|percola|\bising\b|fractal
+    - sincroniza|synchroni|automatas? celular|cellular
+      automat|autoorganiz|self.organ|criticality|comportamiento
+      critico|estocast|stochastic
+    - econofis|econophys|precios|medios granular|granular|medios porosos|porous
+      media|redes sociales|entropia|entropy|random walk|difusion
+      anomala|anomalous diffusion
+    - soliton|bifurca|dinamica de
+      poblac|epidemia|(evolucion|dinamica).{0,40}covid|trafico
+      vehic|agent.based|materia activa|active matter|hormiga
+    - fuera (de|del)
+      equilibrio|no.equilibrio|non.?equilib|out.of.equilib|circuito de
+      chua|hopfield
+- id: biofisica
+  name: Biofísica
+  about: La física de las células, las proteínas y los seres vivos.
+  titles:
+    - biof[i]?sic|biophys|proteina|protein|celulas?\b.{0,20}(vivas?|cancer|biolog)|\bcells\b|cianobacterias
+    - membranas? (celular|lipid|de lps|biolog)|lipid|neuronas?\b|neuronal
+      (activ|dynam)|cerebr|\bbrain|quimiotaxis|enzim|enzym|biomolec
+    - fisico en ecologia|impedancia (bio|electrica
+      portatil)|bioelectric|bioimped|bioinformat|cardiac|corazon|electroencefal|\beeg\b|biosens|tejidos?
+      (vivo|biolog)
+- id: medica
+  name: Física médica
+  about: La radiación y las imágenes para diagnosticar y tratar enfermedades.
+  titles:
+    - fisica medica|medical
+      physics|dosimetr|radioterap|radiotherap|braquiterap|brachyther|radiocirug|radiosurg|terapia
+    - tomograf[oi]|tomograph|mamograf|mammogra|radiolog|radiodiagn|radiografia|medicina
+      nuclear|nuclear medicine|resonancia magnetica (funcional|por imag|nuclear
+      en)
+    - (imagenes|imagen) medica|medical imag|cancer|tumor|acelerador(es)?
+      lineal|proteccion radiol|radioprotec|blindaje|pacientes?\b
+    - fluoroscop|\b(spect|imrt|vmat|ctdi\w*)\b|dosis|\bdose\b|fantoma|phantom|equipos?
+      de rayos x|rayos x diagnost|monitor(es)? de tasa
+  except:
+    tuberculosis|vacuna|covid|sars|residu|bacteri|muon|geofisic|pozo a
+    pozo|fotoelectro
+  sources:
+    theses: ["3.02.12"]
+    people: [Física médica y radiaciones]
+- id: plasmas
+  name: Plasmas y fusión
+  about: El gas ionizado, desde una descarga eléctrica hasta la fusión.
+  titles:
+    - \bplasmas?\b|energia de fusion|fusion nuclear|nuclear
+      fusion|tokamak|descargas? (electrica|luminisc|glow)|glow
+      discharge|magnetohidro|magnetohydro|\bmhd\b
+- id: atmosfera
+  name: Atmósfera y Tierra
+  about: El clima, el mar, los sismos y el ambiente.
+  titles:
+    - atmosf|atmosph|clima\b|climatic|climate|meteorolog|lluvia|rainfall|oceano|ocean|\bmar\b|maritim|marin[oa]|oleaje|\bolas\b|costera|litoral|bahia|hidrograf|corrientes
+      marinas|\blagos?\b|laguna
+    - upwelling|afloramiento|el
+      nino|\benso\b|sismo|sismic|sismol|seism|earthquake|terremoto|maremoto|tsunami|hipocentr|mecanismo
+      focal|geofisic|geophys|volcan
+    - ionosf|ionosph|jicamarca|electrojet|aerosol|material particulado|\bpm
+      ?(10|2)|contaminacion|contaminantes|pollution|glaciar|glacier|nevado
+    - hidrolog|hydrolog|hidrodinamic|hydrodynam|caudal|\brios?\b|cuenca|hidric|teledetec|remote
+      sens|sensoramiento|satelit|satellite|landsat|modis|noaa|deforest|vegetacion
+    - vientos?\b|\bwind\b|ozono|ozone|radiacion (solar|uv|ultravioleta)|indices?
+      uv|solar
+      radiation|geotermi|geomagnet|gravimetr|magnetotel|sequia|inundac|flood|calidad
+      de(l)? (aire|agua)
+    - air
+      quality|convectiv[oa]s?\b.{0,20}(meso|amaz|nub)|\bnubes\b|\bclouds?\b|temperatura
+      superficial|anomalias? de
+      temperatura|\bsuelos?\b|\bsoils?\b|tormentas|pronostico del
+      tiempo|calentamiento global|efecto invernadero|antartic|acustica
+      ambiental|ruido ambiental
+  except: \bhep\b|condensado|cuantic|microesferas|nanohibrid|nanoparticul|bionano
+  sources:
+    theses:
+      - "1.05.00"
+      - "1.05.01"
+      - "1.05.04"
+      - "1.05.05"
+      - "1.05.08"
+      - "1.05.09"
+      - "1.05.10"
+      - "1.05.11"
+      - "2.07.04"
+      - "5.07.01"
+    journal: ["Geofísica, océano y atmósfera", Ambiente y energía]
+    grants: [CIENCIAS DE LA TIERRA Y MEDIOAMBIENTALES]
+    people: ["Tierra, clima y ambiente"]
+- id: matematica
+  name: Física matemática
+  about: Las matemáticas detrás de las teorías físicas.
+  titles:
+    - fisica matematica|mathematical physics|funcion(es)? de green|green.?s
+      function|(grupos?|algebras?) de lie|lie (group|algebra)|superalgebra
+    - geometrias? (no|diferencial|algebra|generaliz|de
+      sitter|riemann)|geometrotermo|las geometrias|geometry of|algebras? de
+      (clifford|grassmann)|calculo exterior|analisis funcional|numeros
+      primos|problemas de
+      stefan|no.?conmutativ|non.?commut|integrabil|integrable|cuantizacion|quantization|no.?hermit|non.?hermit|octonion
+    - ecuacion(es)? (de |diferencial\w*
+      )(schr|laplace|helmholtz|klein|painlev|parcial|stefan)|schrodinger
+      equation|teoria de grupos|with constraints|constrained system|sistema con
+      vinculos|ligaduras
+    - faddeev|path integral|integral(es)? de
+      (camino|trayect)|simplect|symplect|hamiltonian (system|formalism)|sistemas
+      hamiltonianos|formalismo (lagrang|hamilt|funcional)|principio de accion
+- id: ensenanza
+  name: Enseñanza de la física
+  about: Cómo se aprende y se enseña la física, y su historia.
+  titles:
+    - ensenanza|teaching|aprendizaje (de la|de las|activo|signific|en
+      |cooper)|didactic|pedagog|alumnos|classroom|curricul|educaci|education
+    - historia de la (fisica|ciencia)|history of|breve historia|uma breve
+      historia|olimpiada|laboratorio virtual|virtual lab|filosofia de la
+      fisica|museo de ciencia|mujeres fisicas|como vocacion|estudiantes
+      universit
+  sources:
+    theses: ["5.03.01"]
+    journal: [Enseñanza e historia de la física]
+    people: [Enseñanza de la física]

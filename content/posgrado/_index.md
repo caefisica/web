@@ -16,6 +16,18 @@ draft: false
 images: []
 aliases:
   - /unmsm/posgrado/
+links:
+  - group: "Para estudiar fuera"
+    links:
+      - title: "Becas DAAD"
+        url: "https://www.daad.co/es/becas"
+        note: "Maestrías y doctorados en Alemania."
+      - title: "Admisión al posgrado de Física del MIT"
+        url: "https://gradadmissions.mit.edu/programs/physics"
+        note: "Requisitos y fechas del doctorado."
+      - title: "Reconocimiento de grados extranjeros"
+        url: "https://www.gob.pe/648-obtener-reconocimiento-de-grados-y-titulos-universitarios-del-extranjero"
+        note: "El trámite de SUNEDU para un grado obtenido fuera."
 ---
 
 ¿Buscas cómo pagarlo? El blog explica [las becas del

@@ -5,33 +5,28 @@
 {{- $places := slice -}}
 {{- range $data.places -}}
 	{{- $who := partialCached "fisicos/place-groups.html" . .id -}}
-	{{- $places = $places | append (dict "place" . "groups" $who.groups "n" $who.n "mapped" (ne .lat nil)) -}}
+	{{- $places = $places | append (dict "place" . "n" $who.n) -}}
 {{- end -}}
 {{- $places = sort (sort $places "place.name") "n" "desc" -}}
-{{- /* One entry per área, largest first; people OpenAlex names no área for come last. */ -}}
-{{- $names := slice -}}
-{{- range $data.people }}{{ with .area }}{{ $names = $names | append . }}{{ end }}{{ end -}}
-{{- $areas := slice -}}
-{{- range $names | uniq -}}
-	{{- $people := where $data.people "area" . -}}
-	{{- $areas = $areas | append (dict "name" . "people" $people "n" (len $people)) -}}
-{{- end -}}
-{{- $areas = sort (sort $areas "name") "n" "desc" -}}
-{{- with where $data.people "area" nil }}{{ $areas = $areas | append (dict "name" "Sin área identificada" "people" . "n" (len .)) }}{{ end -}}
-{{- /* One entry per career path, in the order the build ranks them. */ -}}
-{{- $tracks := slice -}}
-{{- range slice "Física" "Geofísica" "Ingeniería" "Otra formación" "Sin grado registrado" -}}
-	{{- with where $data.people "track" . }}{{ $tracks = $tracks | append (dict "name" (index . 0).track "people" . "n" (len .)) }}{{ end -}}
-{{- end -}}
 {{- /* The map gets the mapped places and, for each person, the mapped stops of their path. */ -}}
 {{- $pins := slice -}}
-{{- range where $places "mapped" true -}}
-	{{- $pins = $pins | append (dict "id" .place.id "short" (.place.short | default .place.name) "lat" .place.lat "lon" .place.lon "n" .n) -}}
+{{- range $places -}}
+	{{- $n := .n -}}
+	{{- with .place -}}
+		{{- if ne .lat nil -}}
+			{{- $pins = $pins | append (dict
+				"id" .id "name" .name "short" (.short | default .name)
+				"country" (partial "fisicos/country.html" .country)
+				"url" (site.GetPage (printf "/organizaciones/%s" .id)).RelPermalink
+				"lat" .lat "lon" .lon "n" $n
+			)
+			-}}
+		{{- end -}}
+	{{- end -}}
 {{- end -}}
-{{- /* The panel's person view also gets every stop of the path, mapped or not, with what the person did there. */ -}}
+{{- /* The search and the panel's person view also get every stop of the path, mapped or not, with what the person did there. */ -}}
 {{- $routes := slice -}}
 {{- range $data.people -}}
-	{{- $person := . -}}
 	{{- $mapped := slice -}}
 	{{- $stops := slice -}}
 	{{- range .path -}}
@@ -55,98 +50,45 @@
 {{- .Store.Set "physicistsMap" (dict "land" $land.RelPermalink "places" ($pins | jsonify) "people" ($routes | jsonify)) -}}
 
 <div class="py-page">
-	{{- /* A radio group, so the views switch without script. A browser without :has shows them all. The map is no view, so it stays in every one. */}}
-	<div class="views">
-		{{ partial "ui/index-head.html" (dict "page" .
-			"tabs" (slice (dict "value" "lugar" "label" "Institución") (dict "value" "area" "label" "Área") (dict "value" "formacion" "label" "Formación") (dict "value" "persona" "label" "Persona"))
-		)
-		}}
+	{{ partial "ui/index-head.html" (dict "page" .) }}
 
-		<div class="map" hidden>
-			<canvas tabindex="0" role="img" aria-label="Globo con las instituciones donde estudiaron o trabajaron. La lista de abajo tiene los mismos datos."></canvas>
-			<div class="map-controls">
-				<button class="map-btn" type="button" data-map="in" aria-label="Acercar">{{ partial "ui/icon.html" (dict "name" "plus" "size" 16) }}</button>
-				<button class="map-btn" type="button" data-map="out" aria-label="Alejar">{{ partial "ui/icon.html" (dict "name" "minus" "size" 16) }}</button>
-				<button class="map-btn map-btn-text" type="button" data-map="peru">Perú</button>
-				<button class="map-btn map-btn-text" type="button" data-map="world">Mundo</button>
-			</div>
-			<aside class="map-panel" hidden aria-live="polite">
-				<button class="map-btn map-panel-close" type="button" aria-label="Cerrar">{{ partial "ui/icon.html" (dict "name" "close" "size" 16) }}</button>
-				<div class="map-panel-body"></div>
-				<div class="map-panel-foot" hidden></div>
-				{{- /* Icons the script copies into the person view. */}}
-				<template class="map-icons">
-					{{- range slice "chevron-left" "chevron-right" }}
-						<span data-icon="{{ . }}">{{ partial "ui/icon.html" (dict "name" . "size" 16) }}</span>
-					{{- end }}
-				</template>
-			</aside>
-		</div>
-
-
-		<div class="view map-list" data-view="lugar" data-more="lugares">
-			{{- range $places }}
-				{{- $p := .place }}
-				<section class="section-group band" id="lugar-{{ $p.id }}">
-					<h2>
-						<a href="{{ (site.GetPage (printf "/organizaciones/%s" $p.id)).RelPermalink }}">{{ $p.name }}</a>
-						<span class="map-where">{{ partial "fisicos/country.html" $p.country }}{{ if not .mapped }} · sin ubicación en el mapa{{ end }}</span>
-					</h2>
-					{{ partial "fisicos/place-people.html" .groups }}
-				</section>
-			{{- end }}
-		</div>
-
-		{{- range slice (dict "view" "area" "groups" $areas) (dict "view" "formacion" "groups" $tracks) }}
-			<div class="view" data-view="{{ .view }}">
-				{{- range .groups }}
-					<section class="section-group band">
-						<h2>{{ .name }} <span class="count">{{ .n }}</span></h2>
-						<ul class="rows">
-							{{- range .people }}
-								{{- $note := slice }}
-								{{- with .degree }}{{ $note = $note | append . }}{{ end }}
-								{{- with .works }}{{ $place := index $byId (index . 0).place }}{{ $note = $note | append ($place.short | default $place.name) }}{{ end }}
-								{{ partial "fisicos/row.html" (dict "person" . "note" (delimit $note " · ")) }}
-							{{- end }}
-						</ul>
-					</section>
-				{{- end }}
-			</div>
-		{{- end }}
-
-		<div class="view" data-view="persona">
-			<section class="section-group">
-				<ul class="rows">
-					{{- range $data.people }}
-						{{- $stops := slice }}
-						{{- range .path }}{{ $place := index $byId .place }}{{ $stops = $stops | append ($place.short | default $place.name) }}{{ end }}
-						{{ partial "fisicos/row.html" (dict "person" . "note" (delimit $stops " → ") "meta" .area) }}
-					{{- end }}
-				</ul>
-			</section>
-		</div>
+	{{- /* The script shows the search and the map; without it the page still lists the institutions. */}}
+	<div class="people-search" hidden>
+		<input class="list-filter" type="search" placeholder="Buscar por nombre, institución o área" aria-label="Buscar físicos por nombre, institución o área" />
+		<p class="people-status text-muted" role="status"></p>
+		<ul class="rows"></ul>
 	</div>
 
-	{{- with .Params.opportunities }}
-		<h2 id="oportunidades">Oportunidades</h2>
-		<p class="text-muted">Directorios, becas y buscadores para seguir esos pasos.</p>
-		{{- range . }}
-			<section class="section-group band">
-				<h3>{{ .group }}</h3>
-				<ul class="rows">
-					{{- range .links }}
-						<li class="group">
-							<div class="row-main">
-								<a class="card-link" href="{{ .url }}">{{ .title }}</a>
-								{{- with .note }}<p>{{ . }}</p>{{ end }}
-							</div>
-						</li>
-					{{- end }}
-				</ul>
-			</section>
-		{{- end }}
-	{{- end }}
+	<div class="map" hidden>
+		<canvas tabindex="0" role="img" aria-label="Globo con las instituciones donde estudiaron o trabajaron. Cada una tiene su página, con la lista de su gente."></canvas>
+		<div class="map-controls">
+			<button class="map-btn" type="button" data-map="in" aria-label="Acercar">{{ partial "ui/icon.html" (dict "name" "plus" "size" 16) }}</button>
+			<button class="map-btn" type="button" data-map="out" aria-label="Alejar">{{ partial "ui/icon.html" (dict "name" "minus" "size" 16) }}</button>
+			<button class="map-btn map-btn-text" type="button" data-map="peru">Perú</button>
+			<button class="map-btn map-btn-text" type="button" data-map="world">Mundo</button>
+		</div>
+		<aside class="map-panel" hidden aria-live="polite">
+			<button class="map-btn map-panel-close" type="button" aria-label="Cerrar">{{ partial "ui/icon.html" (dict "name" "close" "size" 16) }}</button>
+			<div class="map-panel-body"></div>
+			<div class="map-panel-foot" hidden></div>
+			{{- /* Icons the script copies into the person view. */}}
+			<template class="map-icons">
+				{{- range slice "chevron-left" "chevron-right" }}
+					<span data-icon="{{ . }}">{{ partial "ui/icon.html" (dict "name" . "size" 16) }}</span>
+				{{- end }}
+			</template>
+		</aside>
+	</div>
+
+	<section class="section-group band">
+		<h2>Dónde hay más</h2>
+		<ul class="rows">
+			{{- range first 12 $places }}
+				{{ partial "organizaciones/row.html" (dict "place" .place "n" .n) }}
+			{{- end }}
+			<li><a href="{{ (site.GetPage "/organizaciones").RelPermalink }}">Ver las {{ len $places }} organizaciones</a></li>
+		</ul>
+	</section>
 
 	<p class="person-note text-muted">
 		Datos de <a href="https://ctivitae.concytec.gob.pe/">CTI Vitae</a>, del <a href="https://www.pucp.edu.pe/profesor/">Portal del Profesorado de la PUCP</a>, de ORCID y del <a href="https://renati.sunedu.gob.pe/">RENATI</a>, al {{ time.AsTime $data.fetched | time.Format ":date_long" }}; el área, de OpenAlex. Si apareces aquí y quieres corregir algo o salir del mapa, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.

@@ -1,0 +1,25 @@
+{{- /* The search box over a .filtered list and an optional menu beside it. list-filter.ts shows both. Context: dict with placeholder, empty (the text when nothing matches) and one of areas (the map data/areas-of.html returns for the list, whose rows carry data-area) or menu (dict with name, label, all and options, each option with id, name and n; rows carry data-<name>). */ -}}
+{{- $menu := .menu -}}
+{{- with .areas -}}
+	{{- $all := . -}}
+	{{- $options := slice -}}
+	{{- range $area := hugo.Data.areas -}}
+		{{- $n := 0 -}}
+		{{- range $all }}{{ if in . $area.id }}{{ $n = add $n 1 }}{{ end }}{{ end -}}
+		{{- $options = $options | append (dict "id" $area.id "name" $area.name "n" $n) -}}
+	{{- end -}}
+	{{- $menu = dict "name" "area" "label" "Área de investigación" "all" "Todas las áreas" "options" $options -}}
+{{- end -}}
+<div class="list-tools">
+	<input class="list-filter" type="search" placeholder="{{ .placeholder }}" aria-label="{{ .placeholder }}" hidden />
+	{{- with $menu }}
+		<select class="list-menu" name="{{ .name }}" aria-label="{{ .label }}" hidden>
+			<option value="">{{ .all }}</option>
+			{{- range where .options "n" ">" 0 }}
+				<option value="{{ .id }}">{{ .name }} ({{ .n }})</option>
+			{{- end }}
+		</select>
+	{{- end }}
+</div>
+<p class="list-empty text-muted" hidden>{{ .empty }}</p>
+{{- /**/ -}}

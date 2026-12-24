@@ -1,0 +1,27 @@
+@layer components {
+  /* The search box over the globe of /fisicos/, with its results between the two. */
+  .people-search {
+    &[hidden] {
+      display: none;
+    }
+
+    & > .list-filter {
+      display: block;
+      width: 100%;
+      max-width: 30rem;
+    }
+
+    & > .people-status {
+      margin: 0.75rem 0 0;
+      font-size: var(--text-sm);
+
+      &:empty {
+        display: none;
+      }
+    }
+
+    & > .rows:empty {
+      display: none;
+    }
+  }
+}

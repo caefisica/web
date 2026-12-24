@@ -1,0 +1,38 @@
+{{- /*
+The research areas of every item of one list: a map from the item's id to the
+ids of data/areas.yaml, empty for an item no rule sorts. Context: "theses",
+"journal", "grants", "talks" or "groups". Call it with partialCached and the
+same word as its key. docs/en/investigacion.md has the rules.
+*/ -}}
+{{- $kind := . -}}
+{{- $items := slice -}}
+{{- if eq $kind "theses" -}}
+	{{- range hugo.Data.theses.theses }}{{ $items = $items | append (dict "id" .id "title" .title "label" .area) }}{{ end -}}
+{{- else if eq $kind "journal" -}}
+	{{- range hugo.Data.journal.issues }}{{ range .articles }}{{ $items = $items | append (dict "id" (.doi | default .url) "title" .title "label" .area) }}{{ end }}{{ end -}}
+{{- else if eq $kind "grants" -}}
+	{{- range hugo.Data.grants }}{{ $items = $items | append (dict "id" .id "title" .title "label" (cond .physics_area .discipline .area)) }}{{ end -}}
+{{- else if eq $kind "talks" -}}
+	{{- range hugo.Data.recordings.recordings }}{{ $items = $items | append (dict "id" .id "title" .title "label" .series) }}{{ end -}}
+{{- end -}}
+
+{{- $fixes := index (index hugo.Data "area-fixes") $kind -}}
+{{- $sorted := newScratch -}}
+{{- range $id, $areas := $fixes }}{{ $sorted.SetInMap "areas" $id $areas }}{{ end -}}
+
+{{- range $item := $items -}}
+	{{- if not (isset $fixes $item.id) -}}
+		{{- $title := partial "search/fold.html" $item.title -}}
+		{{- $areas := slice -}}
+		{{- range $area := hugo.Data.areas -}}
+			{{- $rule := delimit $area.titles "|" -}}
+			{{- $wrong := and $area.except (findRE $area.except $title 1) -}}
+			{{- if and (findRE $rule $title 1) (not $wrong) }}{{ $areas = $areas | append $area.id }}{{ end -}}
+		{{- end -}}
+		{{- if not $areas -}}
+			{{- range hugo.Data.areas }}{{ if in (index (.sources | default dict) $kind) $item.label }}{{ $areas = $areas | append .id }}{{ end }}{{ end -}}
+		{{- end -}}
+		{{- $sorted.SetInMap "areas" $item.id $areas -}}
+	{{- end -}}
+{{- end -}}
+{{- return $sorted.Get "areas" -}}
