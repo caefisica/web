@@ -8,6 +8,12 @@
       areas: [particulas, nuclear]
       url: https://inspirehep.net/authors/1049873
       works: Fenomenología de partículas, teoría nuclear
+    - name: Francisco Javier Albiol Colomer
+      areas: [medica]
+      url: https://inspirehep.net/authors/1018734
+      works:
+        Aplicaciones médicas de la física de partículas y nuclear, inteligencia
+        artificial en salud
     - name: Alejandro Algora
       areas: [nuclear]
       url: https://inspirehep.net/authors/1060218
@@ -16,10 +22,27 @@
       areas: [nuclear, particulas]
       url: https://inspirehep.net/authors/1018553
       works: Teoría nuclear, fenomenología de partículas
+    - name: Gabriela Barenboim Szuchman
+      areas: [particulas, astrofisica]
+      url: https://inspirehep.net/authors/1017365
+      works: Neutrinos, física más allá del modelo estándar, cosmología
+    - name: José Benlliure Anaya
+      areas: [nuclear]
+      url: https://webific.ific.uv.es/web/content/benlliure-anaya-jos%C3%A9
+      works: Física nuclear experimental, reacciones e hipernúcleos
     - name: José Manuel Bordes Villagrasa
       areas: [particulas]
       url: https://inspirehep.net/authors/1015785
       works: Fenomenología de partículas, teoría de campos
+    - name: Lorenzo Brualla Barberà
+      areas: [medica]
+      url: https://webific.ific.uv.es/web/content/brualla-barber%C3%A0-lorenzo
+      works: Física médica en radioterapia
+    - name: Luis Caballero Ontanaya
+      areas: [nuclear, medica]
+      url: https://webific.ific.uv.es/web/content/caballero-ontanaya-luis
+      works:
+        Imagen gamma de residuos radiactivos, medidas de nucleosíntesis estelar
     - name: Francisco Campanario Pallás
       areas: [particulas]
       url: https://inspirehep.net/authors/1042133
@@ -28,6 +51,10 @@
       areas: [particulas]
       url: https://inspirehep.net/authors/1067220
       works: Experimentos de partículas
+    - name: Ramón Cases Ruiz
+      areas: [medica]
+      url: https://webific.ific.uv.es/web/content/cases-ruiz-ram%C3%B3n
+      works: Física médica
     - name: Anselmo Cervera Villanueva
       areas: [particulas]
       url: https://inspirehep.net/authors/1032864
@@ -46,6 +73,10 @@
       works:
         Experimentos de partículas, fenomenología de partículas, física nuclear
         experimental
+    - name: César Domingo Pardo
+      areas: [nuclear, astrofisica]
+      url: https://webific.ific.uv.es/web/content/domingo-pardo-c%C3%A9sar
+      works: Astrofísica nuclear con haces de neutrones y de iones exóticos
     - name: Andrea Donini
       areas: [particulas]
       url: https://inspirehep.net/authors/1011554
@@ -75,6 +106,10 @@
       areas: [particulas]
       url: https://inspirehep.net/authors/1009147
       works: Experimentos de partículas
+    - name: Andrés Gadea Raga
+      areas: [nuclear]
+      url: https://webific.ific.uv.es/web/content/gadea-raga-andr%C3%A9s
+      works: Espectroscopía gamma de núcleos exóticos, detectores (AGATA)
     - name: Camilo Alfredo García Cely
       areas: [particulas, astrofisica]
       url: https://inspirehep.net/authors/1251352
@@ -91,6 +126,14 @@
       areas: [astrofisica, particulas]
       url: https://inspirehep.net/authors/1255353
       works: Astrofísica y cosmología, fenomenología de partículas
+    - name: Manuel Gessner
+      areas: [cuantica]
+      url: https://webific.ific.uv.es/web/content/gessner-manuel
+      works: Información, metrología y tecnologías cuánticas
+    - name: Benito Gimeno Martinez
+      areas: [particulas]
+      url: https://webific.ific.uv.es/web/content/gimeno-martinez-benito
+      works: Aceleradores y búsqueda de axiones
     - name: Juan José Gómez Cadenas
       areas: [particulas]
       url: https://inspirehep.net/authors/1014784
@@ -128,6 +171,10 @@
       areas: [particulas]
       url: https://inspirehep.net/authors/1005899
       works: Fenomenología de partículas
+    - name: Fernando Hueso Gonzalez
+      areas: [medica]
+      url: https://webific.ific.uv.es/web/content/hueso-gonzalez-fernando
+      works: Protonterapia y verificación del alcance del haz
     - name: Adrian Irles Quiles
       areas: [particulas]
       url: https://inspirehep.net/authors/1066942
@@ -148,6 +195,10 @@
       areas: [particulas]
       url: https://inspirehep.net/authors/1050355
       works: Fenomenología de partículas
+    - name: Miriam Lucio Martínez
+      areas: [particulas]
+      url: https://webific.ific.uv.es/web/content/lucio-mart%C3%ADnez-miriam
+      works: Experimentos de partículas, desintegraciones de mesones B
     - name: Carlos Manuel Mariñas Pardo
       areas: [particulas]
       url: https://inspirehep.net/authors/1269989
@@ -172,6 +223,16 @@
       areas: [particulas, nuclear]
       url: https://inspirehep.net/authors/1057377
       works: QCD en retículo, fenomenología de partículas, teoría de campos
+    - name: María Moreno Llácer
+      areas: [particulas]
+      url: https://inspirehep.net/authors/1066789
+      works: Bosón de Higgs y quark top en ATLAS
+    - name: Enrique Nácher González
+      areas: [nuclear, medica]
+      url: https://webific.ific.uv.es/web/content/n%C3%A1cher-gonz%C3%A1lez-enrique
+      works:
+        Desintegración beta de núcleos exóticos, instrumentación para
+        protonterapia
     - name: José Navarro Salas
       areas: [astrofisica, particulas]
       url: https://inspirehep.net/authors/995983
@@ -214,11 +275,19 @@
       areas: [astrofisica, particulas]
       url: https://inspirehep.net/authors/994098
       works: Astrofísica y cosmología, fenomenología de partículas
+    - name: Jorge Miguel Peñarrubia Garrido
+      areas: [astrofisica]
+      url: https://webific.ific.uv.es/web/content/pe%C3%B1arrubia-garrido-jorge-miguel
+      works: Materia oscura y dinámica de galaxias
     - name: Armando Pérez Cañellas
       areas: [astrofisica, particulas, nuclear, cuantica]
       url: https://inspirehep.net/authors/993789
       works:
         Astrofísica y cosmología, fenomenología de partículas, teoría nuclear
+    - name: Rosa Maria Perez Vidal
+      areas: [nuclear]
+      url: https://webific.ific.uv.es/web/content/perez-vidal-rosa-maria
+      works: Estructura nuclear experimental
     - name: Antonio Pich Zardoya
       areas: [particulas]
       url: https://inspirehep.net/authors/993429
@@ -265,6 +334,10 @@
       areas: [astrofisica]
       url: https://inspirehep.net/authors/1258860
       works: Astrofísica y cosmología
+    - name: Arantxa Ruiz Martínez
+      areas: [particulas]
+      url: https://webific.ific.uv.es/web/content/ruiz-mart%C3%ADnez-arantxa
+      works: Higgs y física del modelo estándar en ATLAS
     - name: Francisco Salesa Greus
       areas: [astrofisica]
       url: https://inspirehep.net/authors/1037384
@@ -297,6 +370,10 @@
       areas: [particulas, astrofisica]
       url: https://inspirehep.net/authors/1657376
       works: Fenomenología de partículas, astrofísica y cosmología, gravitación
+    - name: Ariel Tarifeño Saldivia
+      areas: [nuclear]
+      url: https://webific.ific.uv.es/web/content/tarife%C3%B1o-saldivia-ariel
+      works: Física nuclear experimental, detectores de neutrones
     - name: Emma Torró Pastor
       areas: [particulas]
       url: https://inspirehep.net/authors/1066631
@@ -309,6 +386,10 @@
       areas: [particulas]
       url: https://inspirehep.net/authors/2972600
       works: Experimentos de partículas
+    - name: José Javier Valiente Dobón
+      areas: [nuclear]
+      url: https://webific.ific.uv.es/web/content/valiente-dob%C3%B3n-jos%C3%A9-javier
+      works: Estructura nuclear experimental
     - name: Juan Antonio Valls Ferrer
       areas: [particulas]
       url: https://inspirehep.net/authors/1010072
@@ -321,10 +402,19 @@
       areas: [particulas, nuclear]
       url: https://inspirehep.net/authors/985129
       works: Fenomenología de partículas, teoría nuclear
+    - name: Javier Vijande Asenjo
+      areas: [particulas, medica]
+      url: https://webific.ific.uv.es/web/content/vijande-asenjo-javier
+      works: Hadrones exóticos, dosimetría en braquiterapia
     - name: Miguel Villaplana Pérez
       areas: [particulas]
       url: https://inspirehep.net/authors/1066376
       works: Experimentos de partículas
+    - name: Giuseppe Vitagliano
+      areas: [cuantica]
+      url: https://webific.ific.uv.es/web/content/vitagliano-giuseppe
+      works:
+        Información cuántica, sistemas de muchos cuerpos, fundamentos cuánticos
     - name: Oscar Vives García
       areas: [particulas]
       url: https://inspirehep.net/authors/984553
@@ -346,3 +436,7 @@
       areas: [astrofisica, particulas]
       url: https://inspirehep.net/authors/1021171
       works: Astrofísica y cosmología, experimentos de partículas
+    - name: Juan Zuñiga Román
+      areas: [particulas, astrofisica]
+      url: https://inspirehep.net/authors/981902
+      works: Física de astropartículas, neutrinos, búsqueda de materia oscura
