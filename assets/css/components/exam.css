@@ -52,10 +52,13 @@
 
   /* The contents column of an exam: its problems as numbers. */
   .toc .toc-numbers {
+    /* The digits line up with the label above. The contents column has room at its left for the chosen number's background. */
+    margin-left: -0.5rem;
+
     & ol {
       display: grid;
       grid-template-columns: repeat(auto-fill, 2rem);
-      margin: 0 0 0 -0.5rem;
+      margin: 0;
       padding: 0;
       list-style: none;
     }

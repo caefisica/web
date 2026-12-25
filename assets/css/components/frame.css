@@ -57,7 +57,9 @@
       display: block;
       align-self: start;
       max-height: calc(100dvh - 3.5rem);
-      padding-block: 2rem;
+      /* A scrolling box cuts what sticks out of it, so the room at the left is inside. */
+      margin-left: -0.75rem;
+      padding: 2rem 0 2rem 0.75rem;
       overflow-y: auto;
       font-size: 0.8125rem;
       scrollbar-width: thin;

@@ -3,8 +3,13 @@
   .index-head {
     display: flex;
     flex-direction: column;
-    gap: 1.125rem;
-    padding-block: 2rem 2.5rem;
+    gap: 0.5rem;
+    padding-block: 0 1.25rem;
+
+    @media (width >= 48rem) {
+      gap: 1.125rem;
+      padding-block: 2rem 2.5rem;
+    }
 
     @media (width >= 62rem) {
       padding-top: 3rem;
