@@ -40,7 +40,9 @@ course list names it at the end. The home page does not read the menu:
 shows are chosen by hand in `data/home-problems.yaml`. A problem's drawing moves
 on its own only when the question is about something that moves, like a gas or a
 wave; the others move when someone answers. `data/careers.yaml` names the people
-of "Adónde llegaron otros", who need a doctorate and a job in physics today.
+of "Adónde llegaron otros", who need a doctorate and a job in physics today. The
+portraits below them are of everyone with a photo in `data/photos.yaml`,
+students too.
 
 ## Names
 

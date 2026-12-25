@@ -38,16 +38,12 @@
       color: var(--link);
     }
 
-    /* The site the library lives on is not this one. */
+    /* The site the library lives on is not this one. The word joiner keeps the arrow beside the last word. */
     & a[href^="http"]::after {
-      display: inline-block;
-      width: 0.875em;
-      height: 0.875em;
-      margin-left: 0.25rem;
+      padding-left: 1.125em;
       background: var(--muted);
-      content: "";
-      mask: var(--icon-arrow-up-right) center / contain no-repeat;
-      vertical-align: -0.1em;
+      content: "\2060" / "";
+      mask: var(--icon-arrow-up-right) right center / 0.875em no-repeat;
     }
 
     & p {

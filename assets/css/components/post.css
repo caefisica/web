@@ -156,16 +156,12 @@
       }
     }
 
-    /* An inline-block keeps the arrow out of the underline. */
+    /* The arrow fills the padding of a word joiner, so it never wraps away from the last word, as an inline-block can. The underline skips padding. */
     & dd a[href^="http"]::after {
-      display: inline-block;
-      width: 0.875em;
-      height: 0.875em;
-      margin-left: 0.125em;
+      padding-left: 1em;
       background: currentcolor;
-      content: "";
-      mask: var(--icon-arrow-up-right) center / contain no-repeat;
-      vertical-align: -0.1em;
+      content: "\2060" / "";
+      mask: var(--icon-arrow-up-right) right center / 0.875em no-repeat;
     }
 
     @media (width < 40rem) {

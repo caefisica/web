@@ -227,7 +227,9 @@ field marks a syllabus. `original` links the file it was transcribed from. The
 "Exámenes" tab lists them by term, newest first, and the list of courses says
 how many each one has. In a term the midterm and the final go first, then the
 practices by number. The "Anterior" and "Siguiente" links of an exam follow that
-order.
+order, and so does the sidebar, where a numbered series by one lecturer takes a
+single row. Write each problem as `## Problema 1`: the page draws it as a label
+and puts its number in the table of contents.
 
 An exam and a topic print with their solutions or without them.
 `assets/js/print.ts` opens or closes them while it prints, and

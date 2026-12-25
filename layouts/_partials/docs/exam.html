@@ -1,49 +1,43 @@
-{{- /* The body of an exam page: its facts, the transcribed problems and whose text it is. Context: the exam page. */ -}}
+{{- /* The body of an exam page: its facts, without the course and the semester that its title says, the transcribed problems and whose text it is. Context: the exam page. */ -}}
 {{- $author := false -}}
 {{- with .Params.author }}{{ $author = partial "data/person.html" . }}{{ end -}}
-<section class="facts" aria-labelledby="exam-info">
-	<h2 id="exam-info">Información del examen</h2>
-	<dl>
-		<div>
-			<dt data-pagefind-ignore>Curso</dt>
-			<dd><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></dd>
-		</div>
-		<div>
-			<dt data-pagefind-ignore>Semestre</dt>
-			<dd>{{ .Params.semester }}</dd>
-		</div>
-		{{- with $author }}
-			<div>
-				<dt data-pagefind-ignore>Docente</dt>
-				<dd><a href="{{ .RelPermalink }}">{{ .Title }}</a></dd>
-			</div>
-		{{- end }}
-		{{- $topics := slice }}
-		{{- range partialCached "data/topics.html" .Parent .Parent.Path }}
-			{{- if where .problems "exam" "eq" $ }}{{ $topics = $topics | append . }}{{ end }}
-		{{- end }}
-		{{- with $topics }}
-			<div class="print:hidden">
-				<dt data-pagefind-ignore>Temas</dt>
-				<dd>
-					{{- range $i, $topic := . -}}
-						{{- if $i }} · {{ end -}}
-						<a href="{{ ($.Parent.GetPage (printf "tema-%s" .id)).RelPermalink }}">{{ .title }}</a>
-					{{- end -}}
-				</dd>
-			</div>
-		{{- end }}
-		{{- partial "docs/notes-row.html" .Parent }}
-		{{- with .Params.original }}
-			<div class="print:hidden">
-				<dt data-pagefind-ignore>Original</dt>
-				<dd><a href="{{ partial "site/drive-url.html" . }}">PDF del examen</a></dd>
-			</div>
-		{{- end }}
-	</dl>
-</section>
+{{- $topics := slice -}}
+{{- range partialCached "data/topics.html" .Parent .Parent.Path -}}
+	{{- if where .problems "exam" "eq" $ }}{{ $topics = $topics | append . }}{{ end -}}
+{{- end -}}
+{{- if or $author $topics .Parent.Params.notes .Params.original }}
+	{{- /* Paper keeps only the teacher's row. */}}
+	<section class="facts{{ if not $author }} print:hidden{{ end }}" aria-label="Información del examen">
+		<dl>
+			{{- with $author }}
+				<div>
+					<dt data-pagefind-ignore>Docente</dt>
+					<dd><a href="{{ .RelPermalink }}">{{ .Title }}</a></dd>
+				</div>
+			{{- end }}
+			{{- with $topics }}
+				<div class="print:hidden">
+					<dt data-pagefind-ignore>Temas</dt>
+					<dd>
+						{{- range $i, $topic := . -}}
+							{{- if $i }}&nbsp;· {{ end -}}
+							<a href="{{ ($.Parent.GetPage (printf "tema-%s" .id)).RelPermalink }}">{{ .title }}</a>
+						{{- end -}}
+					</dd>
+				</div>
+			{{- end }}
+			{{- partial "docs/notes-row.html" .Parent }}
+			{{- with .Params.original }}
+				<div class="print:hidden">
+					<dt data-pagefind-ignore>Original</dt>
+					<dd><a href="{{ partial "site/drive-url.html" . }}">PDF del examen</a></dd>
+				</div>
+			{{- end }}
+		</dl>
+	</section>
+{{- end }}
 {{ partial "docs/print.html" (dict "page" . "solutions" (.HasShortcode "details")) }}
-<div class="markdown print-exam">{{ .Content }}</div>
+<div class="markdown print-exam exam">{{ .Content }}</div>
 <p class="mt-8 text-muted">
 	Los enunciados son de {{ with $author }}{{ .Title }}{{ else }}los docentes del curso{{ end }} y no están bajo la licencia de este sitio.
 	{{- if .HasShortcode "details" }} Las soluciones son nuestras, no del docente: si encuentras un error, edita la página.{{ end }}

@@ -30,5 +30,7 @@
 @import "./components/place-map.css";
 @import "./components/home-abroad.css";
 @import "./components/home-calls.css";
+@import "./components/mark-tip.css";
+@import "./components/home-faces.css";
 @import "./components/home-careers.css";
 @import "./landing.css";

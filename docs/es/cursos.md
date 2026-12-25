@@ -229,7 +229,10 @@ marca un sílabo. `original` enlaza el archivo del que se transcribió. La pesta
 «Exámenes» los lista por semestre, del más reciente al más antiguo, y la lista
 de cursos dice cuántos tiene cada uno. En un semestre van primero el parcial y
 el final, y después las prácticas por número. Los enlaces «Anterior» y
-«Siguiente» de un examen siguen ese orden.
+«Siguiente» de un examen siguen ese orden, y también el menú lateral, donde una
+serie numerada del mismo docente ocupa una sola fila. Escribe cada problema como
+`## Problema 1`: la página lo dibuja como una etiqueta y pone su número en el
+índice.
 
 Un examen y un tema se imprimen con sus soluciones o sin ellas.
 `assets/js/print.ts` las abre o las cierra mientras imprime, y

@@ -1,0 +1,39 @@
+{{- /*
+The exams of a course for its sidebar: a label per semester and, under it, a row per kind of exam and teacher. A numbered series, such as fourteen practices, is one row with its numbers. Context: dict with course and page, the page being read.
+*/ -}}
+{{- $page := .page -}}
+{{- range partial "docs/exam-order.html" .course -}}
+	{{- $rows := slice -}}
+	{{- $series := newScratch -}}
+	{{- range .exams -}}
+		{{- $name := partialCached "docs/exam-name.html" . .Path -}}
+		{{- /* An exam with no number or form has nothing to be told apart by, so it keeps a row of its own. */ -}}
+		{{- $key := cond (or $name.number (ne $name.form "")) (printf "%s|%s" $name.kind $name.teacher) .Path -}}
+		{{- if not ($series.Get $key) }}{{ $rows = $rows | append $key }}{{ end -}}
+		{{- $series.Add $key (slice (dict "exam" . "name" $name)) -}}
+	{{- end -}}
+	<li class="exam-term">
+		<p>{{ .semester }}</p>
+		<ul class="nav-tree">
+			{{- range $rows }}
+				{{- $entries := $series.Get . }}
+				{{- $first := index $entries 0 }}
+				{{- $name := $first.name }}
+				{{- /* The branch already says "Exámenes". */}}
+				{{- $kind := strings.FirstUpper (replaceRE `^Examen (de )?` "" $name.kind) }}
+				{{- if gt (len $entries) 1 }}
+					<li class="exam-series">
+						<p>{{ $kind }}{{ with $name.teacher }} <small>{{ . }}</small>{{ end }}</p>
+						<ol>
+							{{- range $entries }}
+								<li><a class="docs-link" href="{{ .exam.RelPermalink }}" aria-label="{{ .exam.Params.exam }}"{{ if $page.Eq .exam }} data-active aria-current="page"{{ end }}>{{ with .name.number }}{{ . }}{{ end }}{{ .name.form }}</a></li>
+							{{- end }}
+						</ol>
+					</li>
+				{{- else }}
+					<li><a class="docs-link" href="{{ $first.exam.RelPermalink }}"{{ if $page.Eq $first.exam }} data-active aria-current="page"{{ end }}>{{ $kind }}{{ with $name.number }} {{ . }}{{ end }}{{ with $name.form }}, forma {{ . }}{{ end }}{{ with $name.teacher }} <small>{{ . }}</small>{{ end }}</a></li>
+				{{- end }}
+			{{- end }}
+		</ul>
+	</li>
+{{- end -}}

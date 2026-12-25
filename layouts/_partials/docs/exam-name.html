@@ -1,0 +1,30 @@
+{{- /*
+The parts of an exam's name. Context: the exam page.
+Returns a dict: kind ("Práctica calificada"), number (0 when it has none), form ("A" or "") and teacher (the one in the name, or "").
+"Segunda práctica calificada" and "Práctica calificada 2" give the same parts.
+*/ -}}
+{{- $kind := .Params.exam -}}
+{{- $number := 0 -}}
+{{- $form := "" -}}
+{{- $teacher := "" -}}
+
+{{- with findRESubmatch `^(.*) \((.*)\)$` $kind 1 -}}
+	{{- $kind = index . 0 1 -}}
+	{{- $teacher = index . 0 2 -}}
+{{- end -}}
+{{- with findRESubmatch `^(.*), forma (\w+)$` $kind 1 -}}
+	{{- $kind = index . 0 1 -}}
+	{{- $form = index . 0 2 -}}
+{{- end -}}
+{{- with findRESubmatch `^(.*?)(?: N°)? (\d+)$` $kind 1 -}}
+	{{- $kind = index . 0 1 -}}
+	{{- $number = int (index . 0 2) -}}
+{{- end -}}
+
+{{- range $i, $ordinal := slice "Primera " "Segunda " "Tercera " "Cuarta " -}}
+	{{- if hasPrefix $kind $ordinal -}}
+		{{- $kind = strings.FirstUpper (strings.TrimPrefix $ordinal $kind) -}}
+		{{- $number = add $i 1 -}}
+	{{- end -}}
+{{- end -}}
+{{- return dict "kind" $kind "number" $number "form" $form "teacher" $teacher -}}

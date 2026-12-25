@@ -1,0 +1,81 @@
+/* An exam's problems read as on the paper: a small label over each statement, a hairline between problems and a solution that opens in place (docs/exam.html). */
+@layer components {
+  .exam {
+    & > :is(h2, h3)[id^="problema"] {
+      margin: 2.25rem 0 0.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-weight: 500;
+      line-height: 1.45;
+      letter-spacing: normal;
+
+      /* The first problem follows the print buttons or a section heading, which already separate it. */
+      &:first-child,
+      :is(h2, h3) + & {
+        margin-top: 0;
+      }
+    }
+
+    & > details {
+      margin: 1rem 0 0;
+      padding: 0;
+      border: 0;
+
+      &[open] {
+        padding: 0 0 0 1.25rem;
+        border-left: 1px solid var(--line);
+      }
+
+      & > summary {
+        width: fit-content;
+        margin: 0;
+        padding: 0.25rem 0;
+        border: 0;
+        color: var(--muted);
+        font-size: var(--text-sm);
+        font-weight: 500;
+
+        &:hover {
+          background: none;
+          color: var(--fg);
+        }
+      }
+
+      &[open] > summary {
+        margin: 0 0 0.5rem -1.25rem;
+        border: 0;
+      }
+    }
+  }
+
+  /* The contents column of an exam: its problems as numbers. */
+  .toc .toc-numbers {
+    & ol {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, 2rem);
+      margin: 0 0 0 -0.5rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    & p {
+      margin: 0;
+    }
+
+    & ol + p {
+      margin-top: 0.75rem;
+    }
+
+    & li a {
+      border-radius: 0.375rem;
+      font-variant-numeric: tabular-nums;
+      text-align: center;
+    }
+
+    & li a[aria-current] {
+      background: color-mix(in oklab, var(--fg) 7%, transparent);
+    }
+  }
+}
