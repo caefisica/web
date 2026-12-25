@@ -1,0 +1,6 @@
+{{- /* A list of links in the footer. Context: the entries of a menu. */ -}}
+<ul>
+	{{- range . }}
+		<li><a href="{{ .URL }}">{{ .Name }}</a></li>
+	{{- end }}
+</ul>

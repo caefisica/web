@@ -1,21 +1,26 @@
-{{- /* The map of the site: the name and the social networks, then a group per main menu section and one for the project's own pages. */ -}}
-<footer class="border-t border-edge pt-14 pb-14 text-sm">
-	<div class="mx-auto w-full max-w-page px-gutter">
-		<div class="mb-12 flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
-			<div>
-				<a class="inline-flex items-center gap-2 font-semibold text-fg" href="{{ "/" | relURL }}">
-					{{- partial "ui/logo.html" (dict "class" "size-5 shrink-0") }}
-					{{- site.Params.title -}}
-				</a>
-				<p class="mt-2 mb-0 text-muted">{{ site.Params.footer }}</p>
-			</div>
-			{{ partial "site/socials.html" }}
+{{- /* The map of the site: whose it is, four groups of pages, then a row with the project's own pages and its social networks. */ -}}
+<footer class="site-footer">
+	<div class="site-footer-body px-gutter">
+		<div class="site-footer-brand">
+			<a href="{{ "/" | relURL }}">
+				{{- partial "ui/logo.html" (dict "class" "size-5 shrink-0") }}
+				{{- site.Params.title -}}
+			</a>
+			<p>{{ site.Params.footer }}</p>
 		</div>
-		<div class="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3 lg:grid-cols-6">
-			{{- range site.Menus.main }}
-				{{ partial "site/footer-column.html" (dict "id" .Identifier "name" .Name "url" .URL "entries" .Children) }}
+		<div class="site-footer-groups">
+			{{- range site.Menus.footer }}
+				<nav aria-labelledby="footer-{{ .Identifier }}">
+					<h2 id="footer-{{ .Identifier }}">{{ .Name }}</h2>
+					{{ partial "site/footer-links.html" .Children }}
+				</nav>
 			{{- end }}
-			{{ partial "site/footer-column.html" (dict "id" "proyecto" "name" "Proyecto" "entries" site.Menus.footer) }}
+		</div>
+		<div class="site-footer-end">
+			<nav aria-label="Proyecto">
+				{{ partial "site/footer-links.html" site.Menus.project }}
+			</nav>
+			{{ partial "site/socials.html" }}
 		</div>
 	</div>
 </footer>

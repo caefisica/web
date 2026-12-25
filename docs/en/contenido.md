@@ -37,19 +37,21 @@ content/
 
 The list of courses is `unmsm/_index.md` (`layout: "courses"`), which takes the
 courses of `plan-2018/` and what each one has. The five entries of
-`config/_default/menus.toml` and their children are the header and the footer:
-add a new page there. The cards of the course list (`ui/section-links.html`)
-also show its `description`. An entry with `quiet` is left out of the cards; the
-course list names it at the end. The home page does not read the menu:
-`home/hero.html` opens it with the course map, `home/sections.html` writes the
-other sections one by one, and the exam problems it shows are chosen by hand in
-`data/home-problems.yaml`. A problem's drawing moves on its own only when the
-question is about something that moves, like a gas or a wave; the others move
-when someone answers. On a phone a problem has to fit one screen, so write its
-question in three lines at most, its answer in four, and short options.
-`data/careers.yaml` names the people of "Adónde llegaron otros", who need a
-doctorate and a job in physics today. The portraits below them are of everyone
-with a photo in `data/photos.yaml`, students too.
+`config/_default/menus.toml` are the header, and their children the pages of
+each section: add a new page there. The footer has its own menu in the same
+file, four groups of five links: when a page goes in, another comes out. The
+cards of the course list (`ui/section-links.html`) also show its `description`.
+An entry with `quiet` is left out of the cards; the course list names it at the
+end. The home page does not read the menu: `home/hero.html` opens it with the
+course map, `home/sections.html` writes the other sections one by one, and the
+exam problems it shows are chosen by hand in `data/home-problems.yaml`. A
+problem's drawing moves on its own only when the question is about something
+that moves, like a gas or a wave; the others move when someone answers. On a
+phone a problem has to fit one screen, so write its question in three lines at
+most, its answer in four, and short options. `data/careers.yaml` names the
+people of "Adónde llegaron otros", who need a doctorate and a job in physics
+today. The portraits below them are of everyone with a photo in
+`data/photos.yaml`, students too.
 
 ## Names
 
