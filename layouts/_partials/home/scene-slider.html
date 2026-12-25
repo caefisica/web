@@ -1,0 +1,7 @@
+{{- /* What the reader can change in an experiment once it is answered. home-problems.ts puts its value in --value and rewrites the reading. Context: dict with label, min, max, step, value and reading, the text for that first value. */ -}}
+<label class="scene-slider">
+	<span>{{ .label }}</span>
+	<output>{{ .reading }}</output>
+	<input type="range" min="{{ .min }}" max="{{ .max }}" step="{{ .step | default 1 }}" value="{{ .value }}" autocomplete="off">
+</label>
+{{- /**/ -}}

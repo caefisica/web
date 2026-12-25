@@ -9,7 +9,7 @@
     scroll-margin-top: 4.5rem;
     background: var(--bg);
 
-    &[hidden] {
+    @media (scripting: none) {
       display: none;
     }
 

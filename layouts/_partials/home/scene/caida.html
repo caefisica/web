@@ -1,0 +1,18 @@
+{{- /* Two particles pulled to a centre with a force that grows with the distance. The one twice as far is pulled twice as hard, so both arrive together. */ -}}
+{{- $falls := slice (dict "y" 110 "distance" 185 "pull" 45 "label" "R") (dict "y" 250 "distance" 370 "pull" 90 "label" "2R") -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Dos partículas a distancia R y 2R de un centro. La más lejana recibe el doble de fuerza">
+	<path class="wire" d="M60 40V320" />
+	<text x="60" y="348">centro</text>
+	{{- range $falls }}
+		<g transform="translate(60 {{ .y }})">
+			<path class="way" d="M0 0H{{ .distance }}" />
+			<text x="{{ div .distance 2 }}" y="36">{{ .label }}</text>
+			<g class="pull" transform="translate({{ .distance }} -24)">
+				<path d="M0 0H-{{ .pull }}" />
+				<path class="head" d="M-{{ .pull }} -7L-{{ add .pull 13 }} 0L-{{ .pull }} 7Z" />
+			</g>
+			<circle class="ball" r="11" style="--distance: {{ .distance }}px" />
+		</g>
+	{{- end }}
+</svg>
+{{- /**/ -}}

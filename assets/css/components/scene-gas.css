@@ -1,0 +1,63 @@
+/* A gas under a piston: 120 units high at 20 °C. */
+@layer components {
+  .scene-gas {
+    --value: 20;
+    --rise: calc(-120px * (var(--value) - 20) / 293);
+
+    & .gas {
+      fill: color-mix(in oklab, var(--figure-warm) 20%, transparent);
+      transform: scaleY(calc((var(--value) + 273) / 293));
+      transform-box: fill-box;
+      transform-origin: bottom;
+    }
+
+    & .piston {
+      transform: translateY(var(--rise));
+    }
+
+    & .flame {
+      fill: var(--figure-warm);
+      opacity: 0;
+      transition: opacity 200ms ease-out;
+    }
+
+    & .line,
+    & .mark {
+      opacity: 0;
+      transition: opacity 300ms ease-out;
+    }
+
+    & .line {
+      stroke: var(--accent);
+      stroke-width: 2;
+    }
+
+    & .join {
+      stroke: color-mix(in oklab, var(--fg) 35%, transparent);
+      stroke-dasharray: 2 7;
+      stroke-width: 1.5;
+      transform: translateY(var(--rise))
+        scaleX(calc(1 + 100 / 190 * (var(--value) - 20) / 293));
+      transform-box: fill-box;
+      transform-origin: left;
+    }
+
+    & .mark {
+      fill: var(--accent);
+      transform: translate(
+        calc(100px * (var(--value) - 20) / 293),
+        var(--rise)
+      );
+    }
+
+    .home-problem:has(.home-options :checked) & {
+      --value: 40;
+
+      & .flame,
+      & .line,
+      & .mark {
+        opacity: 1;
+      }
+    }
+  }
+}

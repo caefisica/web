@@ -229,6 +229,9 @@ class Globe {
   private hover?: Cluster;
   private selected = new Set<string>();
   private readonly byId: Map<string, Place>;
+  // Both may arrive after the first frame, which then shows the markers alone.
+  private masks: Masks = { land: [], peru: [] };
+  private people: Person[] = [];
   // The paths drawn, and the one drawn on top when a person is focused.
   private routes: Person[] = [];
   private focus?: string;
@@ -248,9 +251,7 @@ class Globe {
 
   constructor(
     private readonly canvas: HTMLCanvasElement,
-    private readonly masks: Masks,
     private readonly places: Place[],
-    private readonly people: Person[],
     private readonly onPick: (places: Place[]) => void,
   ) {
     this.ctx = canvas.getContext("2d")!;
@@ -283,6 +284,17 @@ class Globe {
   // The globe fills the shorter side at zoom 1.
   private get radius(): number {
     return Math.min(this.width, this.height) * 0.45 * this.zoom;
+  }
+
+  setMasks(masks: Masks): void {
+    this.masks = masks;
+    this.draw();
+  }
+
+  setPeople(people: Person[]): void {
+    this.people = people;
+    // Places picked before the people arrived still lack their paths.
+    if (this.selected.size) this.select([...this.selected]);
   }
 
   peru(): void {
@@ -1207,20 +1219,22 @@ function panel(
   return { pick, show };
 }
 
-async function start(root: HTMLElement, people: Person[]): Promise<void> {
-  const canvas = root.querySelector("canvas")!;
+async function load(url: string): Promise<Response> {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url}: ${response.status}`);
+  return response;
+}
+
+function start(root: HTMLElement, arriving: Promise<Person[]>): void {
   const places = (JSON.parse(params.places) as Place[]).sort(
     (a, b) => b.n - a.n,
   );
-  const response = await fetch(params.land);
-  if (!response.ok) throw new Error(`land.bin: ${response.status}`);
-  const masks = readMasks(await response.arrayBuffer());
-  const bySlug = new Map(people.map((p) => [p.slug, p]));
   const byId = new Map(places.map((p) => [p.id, p]));
+  const bySlug = new Map<string, Person>();
   let globe: Globe | undefined;
   const { pick, show } = panel(root, byId, bySlug, () => globe);
-  root.hidden = false;
-  globe = new Globe(canvas, masks, places, people, pick);
+  globe = new Globe(root.querySelector("canvas")!, places, pick);
+
   // A profile links its route here with #ruta-<slug>, and an institution's page
   // its place with #lugar-<id>.
   const route = () => {
@@ -1233,8 +1247,7 @@ async function start(root: HTMLElement, people: Person[]): Promise<void> {
     else return;
     root.scrollIntoView({ block: "start" });
   };
-  addEventListener("hashchange", route);
-  route();
+
   const actions: Record<string, () => void> = {
     in: () => globe.zoomBy(2),
     out: () => globe.zoomBy(0.5),
@@ -1244,13 +1257,32 @@ async function start(root: HTMLElement, people: Person[]): Promise<void> {
   for (const button of root.querySelectorAll<HTMLButtonElement>("[data-map]")) {
     button.addEventListener("click", () => actions[button.dataset.map!]?.());
   }
+
+  load(params.land)
+    .then((response) => response.arrayBuffer())
+    .then((buffer) => globe.setMasks(readMasks(buffer)))
+    .catch((error: unknown) => console.error(error));
+
+  arriving
+    .then((people) => {
+      for (const person of people) bySlug.set(person.slug, person);
+      globe.setPeople(people);
+      addEventListener("hashchange", route);
+      route();
+    })
+    .catch((error: unknown) => console.error(error));
 }
 
-const people = JSON.parse(params.people) as Person[];
+const people = load(params.people).then(
+  (response) => response.json() as Promise<Person[]>,
+);
 
 const search = document.querySelector<HTMLElement>(".people-search");
-if (search) startSearch(search, people);
+if (search) {
+  people
+    .then((found) => startSearch(search, found))
+    .catch(() => (search.hidden = true));
+}
 
-// Without the land file the page keeps its search and its institutions.
 const map = document.querySelector<HTMLElement>(".map");
-if (map) start(map, people).catch((error: unknown) => console.error(error));
+if (map) start(map, people);

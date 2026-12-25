@@ -3,7 +3,7 @@
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 
-	<ul class="area-cards">
+	<ul class="area-cards mt-8">
 		{{- range hugo.Data.areas }}
 			{{- $items := partialCached "investigacion/items.html" . .id }}
 			{{- $facts := slice }}

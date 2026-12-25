@@ -39,6 +39,7 @@ target = "assets/flags"
 source = "node_modules/@tabler/icons/icons/outline"
 target = "assets/icons"
 files = [
+  "arrow-left.svg",
   "arrow-right.svg",
   "arrow-up-right.svg",
   "brand-facebook.svg",

@@ -47,19 +47,23 @@
 	-}}
 {{- end -}}
 {{- $land := resources.Get "maps/land.bin" | fingerprint -}}
-{{- .Store.Set "physicistsMap" (dict "land" $land.RelPermalink "places" ($pins | jsonify) "people" ($routes | jsonify)) -}}
+{{- $people := $routes | jsonify | resources.FromString "maps/people.json" | fingerprint -}}
+{{- .Store.Set "physicistsMap" (dict "land" $land.RelPermalink "places" ($pins | jsonify) "people" $people.RelPermalink) -}}
+{{- /* Both files load beside the script, not after it. */}}
+<link rel="preload" href="{{ $land.RelPermalink }}" as="fetch" crossorigin />
+<link rel="preload" href="{{ $people.RelPermalink }}" as="fetch" crossorigin />
 
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 
-	{{- /* The script shows the search and the map; without it the page still lists the institutions. */}}
-	<div class="people-search" hidden>
+	{{- /* The search and the map need the script. Without scripting the CSS hides both, and the page still lists the institutions. */}}
+	<div class="people-search">
 		<input class="list-filter" type="search" placeholder="Buscar por nombre, institución o área" aria-label="Buscar físicos por nombre, institución o área" />
 		<p class="people-status text-muted" role="status"></p>
 		<ul class="rows"></ul>
 	</div>
 
-	<div class="map" hidden>
+	<div class="map">
 		<canvas tabindex="0" role="img" aria-label="Globo con las instituciones donde estudiaron o trabajaron. Cada una tiene su página, con la lista de su gente."></canvas>
 		<div class="map-controls">
 			<button class="map-btn" type="button" data-map="in" aria-label="Acercar">{{ partial "ui/icon.html" (dict "name" "plus" "size" 16) }}</button>

@@ -1,0 +1,29 @@
+{{- /* The southern sky when the Southern Cross is highest, 7 units per degree. A star of declination δ stands 90° − |φ − δ| over the horizon, so the latitude φ (--value) lowers all of them alike. */ -}}
+{{- $stars := slice
+	(dict "x" 246 "y" 141.7 "r" 5.5)
+	(dict "x" 242 "y" 99.7 "r" 5)
+	(dict "x" 228 "y" 117.9 "r" 5)
+	(dict "x" 256 "y" 110.9 "r" 4)
+	(dict "x" 251 "y" 122.8 "r" 2.5)
+	(dict "x" 161 "y" 122.8 "r" 5)
+	(dict "x" 130 "y" 125.6 "r" 5.5)
+-}}
+<svg viewBox="0 0 490 370" role="img" aria-label="El cielo hacia el sur, con la Cruz del Sur sobre el horizonte. Mientras más al norte estás, más cerca del horizonte queda">
+	{{- range slice 15 30 45 }}
+		{{- $y := sub 330 (mul . 7) }}
+		<path class="altitude" d="M52 {{ $y }}H490" />
+		<text x="24" y="{{ add $y 5 }}">{{ . }}°</text>
+	{{- end }}
+	<g class="stars">
+		<path d="M246 141.7L242 99.7M228 117.9L256 110.9" />
+		{{- range $stars }}
+			<circle cx="{{ .x }}" cy="{{ .y }}" r="{{ .r }}" />
+		{{- end }}
+		<text x="325" y="126">Cruz del Sur</text>
+	</g>
+	<path class="ground" d="M0 330H490V370H0Z" />
+	<path class="wire" d="M0 330H490" />
+	<text x="245" y="356">horizonte sur</text>
+</svg>
+{{ partial "home/scene-slider.html" (dict "label" "Viaja al norte" "min" -12 "max" 45 "value" 26 "reading" "26° norte: sale completa") }}
+{{- /**/ -}}

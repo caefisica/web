@@ -1,0 +1,34 @@
+/* Carbon 14: the point goes down the curve, and the dots of the coffin go out one by one. */
+@layer components {
+  .scene-momia {
+    --left: pow(2, var(--value) / -5570);
+
+    & .curve {
+      stroke: var(--accent);
+      stroke-width: 2;
+    }
+
+    & .half {
+      stroke: color-mix(in oklab, var(--fg) 30%, transparent);
+      stroke-dasharray: 2 7;
+      stroke-width: 1.5;
+    }
+
+    & .atom {
+      fill: var(--figure-warm);
+      opacity: clamp(0.15, 16 * var(--left) - var(--n), 1);
+    }
+
+    & .mark {
+      fill: var(--accent);
+      transform: translate(
+        calc(400px * var(--value) / 11140),
+        calc(240px * (1 - var(--left)))
+      );
+    }
+
+    .home-problem:has(.home-options :checked) & {
+      --value: 2310;
+    }
+  }
+}

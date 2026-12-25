@@ -1,0 +1,19 @@
+{{- /* Two stars that give off the same energy, so they have the same rays. The cold one is --value times as wide, and its temperature is 1/√--value of the other's: the bars below. */ -}}
+{{- $rays := seq 0 30 330 -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Una estrella fría y grande y otra caliente y pequeña, con los mismos rayos">
+	{{- range slice (dict "name" "cold" "x" 155) (dict "name" "hot" "x" 390) }}
+		<g class="{{ .name }}" transform="translate({{ .x }} 145)">
+			<circle r="24" />
+			{{- range $rays }}<g transform="rotate({{ . }})"><path d="M34 0H54" /></g>{{ end }}
+		</g>
+	{{- end }}
+	<text x="155" y="318">fría</text>
+	<text x="390" y="318">caliente</text>
+	<g class="heat">
+		<text x="272" y="346">temperatura</text>
+		<rect class="is-cold" x="100" y="336" width="110" height="10" rx="5" />
+		<rect x="335" y="336" width="110" height="10" rx="5" />
+	</g>
+</svg>
+{{ partial "home/scene-slider.html" (dict "label" "Agranda la fría" "min" 1 "max" 4 "step" 0.1 "value" 3 "reading" "3 veces el diámetro") }}
+{{- /**/ -}}

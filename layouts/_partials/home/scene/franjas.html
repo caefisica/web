@@ -1,0 +1,24 @@
+{{- /* Two slits and the light on a screen. Each bar is the light of one strip, (1 + cos) of the average. Without interference every bar would end at the dashed line. */ -}}
+{{- $strips := slice -}}
+{{- range $n := seq 0 51 }}
+	{{- $y := add 29 (mul $n 6) }}
+	{{- $phase := div (mul (sub $y 182) 2 math.Pi) 78.0 }}
+	{{- $strips = $strips | append (dict "y" $y "light" (printf "%.3f" (div (add 1 (math.Cos $phase)) 2))) }}
+{{- end -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="La luz de dos rendijas forma franjas brillantes y oscuras en una pantalla">
+	<clipPath id="between"><path d="M112 20H288V350H112Z" /></clipPath>
+	<g class="ripples" clip-path="url(#between)">
+		{{- range $y := slice 163 207 }}
+			{{- range $r := seq 14 22 212 }}<circle cx="110" cy="{{ $y }}" r="{{ $r }}" />{{ end }}
+		{{- end }}
+	</g>
+	<path class="beam" d="M0 185H108" />
+	<path class="plate" d="M110 20V157M110 169V201M110 213V350" />
+	{{- range $strips }}
+		<rect class="strip" style="--light: {{ .light }}" x="290" y="{{ .y }}" width="12" height="6" />
+		<rect class="energy" style="--light: {{ .light }}" x="308" y="{{ .y }}" width="150" height="4.5" />
+	{{- end }}
+	<path class="average" d="M383 22V346" />
+	<text class="average-name" x="383" y="366">promedio</text>
+</svg>
+{{- /**/ -}}

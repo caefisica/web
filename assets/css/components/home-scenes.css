@@ -1,8 +1,10 @@
-/* The experiments of the exam problems (home/scene). They stand still until the reader picks an option, then run. */
-@property --angle {
-  syntax: "<angle>";
+/* What the experiments of the exam problems share (home/scene). They stand still until the reader picks an option, then run. The styles of each one are in scene-<name>.css. */
+
+/* What the slider of a scene marks. It is registered so it can change little by little. */
+@property --value {
+  syntax: "<number>";
   inherits: true;
-  initial-value: 0deg;
+  initial-value: 0;
 }
 
 @layer components {
@@ -11,6 +13,14 @@
     flex-direction: column;
     justify-content: center;
     min-width: 0;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: --value 1400ms cubic-bezier(0.45, 0, 0.15, 1);
+
+      &.is-held {
+        transition: none;
+      }
+    }
 
     /* On a phone the experiment stays above the options, in view when it runs. */
     @media (width < 62rem) {
@@ -49,289 +59,9 @@
     }
   }
 
-  /* Lamps: the current runs, the lamps with an ammeter light up, and every meter shows its reading. */
-  .scene-bombillas {
-    & svg {
-      overflow: visible;
-    }
-
-    & .current {
-      stroke: var(--accent);
-      stroke-width: 5;
-      stroke-dasharray: 0 18;
-      opacity: 0;
-      transition: opacity 200ms ease-out;
-    }
-
-    & .lamp {
-      transition:
-        fill 500ms ease-out,
-        stroke 500ms ease-out;
-    }
-
-    & .glow {
-      opacity: 0;
-      transform: scale(0.6);
-      transition:
-        opacity 500ms ease-out,
-        transform 700ms var(--ease-snap);
-    }
-
-    & .dial {
-      stroke: color-mix(in oklab, var(--fg) 30%, var(--surface));
-      stroke-width: 1.5;
-    }
-
-    & .needle {
-      stroke: var(--accent);
-      stroke-width: 1.75;
-      transform: rotate(-52deg);
-
-      /* The needle passes its reading and comes back, as a real one does. */
-      @media (prefers-reduced-motion: no-preference) {
-        transition: transform 900ms
-          linear(
-            0,
-            0.35 12%,
-            0.92 26%,
-            1.13 36%,
-            1.1 44%,
-            0.97 60%,
-            1.02 76%,
-            1
-          );
-      }
-    }
-
-    & .meter {
-      fill: var(--fg);
-      font-size: 13px;
-    }
-  }
-
-  .home-problem:has(.home-options :checked) .scene-bombillas {
-    & .needle {
-      transform: rotate(48deg);
-    }
-
-    & .has-current {
-      & .current {
-        opacity: 1;
-      }
-
-      & .glow {
-        opacity: 1;
-        transform: none;
-      }
-
-      & .lamp {
-        fill: color-mix(in oklab, var(--figure-warm) 35%, var(--surface));
-        stroke: var(--figure-warm);
-      }
-    }
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .is-seen .home-problem.is-on:has(.home-options :checked) .current {
-      animation: home-current 700ms linear infinite;
-    }
-  }
-
-  @keyframes home-current {
-    to {
-      stroke-dashoffset: -18;
-    }
-  }
-
-  /* Blocks: the push of the water is an arrow as long as the part under the water. */
-  .scene-tres-bloques {
-    & .water {
-      fill: color-mix(in oklab, var(--accent) 12%, transparent);
-    }
-
-    & .surface {
-      stroke: var(--accent);
-      stroke-width: 1.75;
-      stroke-opacity: 0.6;
-    }
-
-    & .string {
-      stroke: color-mix(in oklab, var(--fg) 35%, transparent);
-      stroke-width: 1.25;
-    }
-
-    & .scene-block {
-      --under: 1;
-
-      transform: translate(var(--x), calc(var(--y) + var(--drop, 0px)));
-      pointer-events: none;
-
-      & .part {
-        fill: color-mix(in oklab, var(--figure-warm) 24%, var(--surface));
-        stroke: var(--figure-warm);
-      }
-
-      & text {
-        fill: var(--fg);
-      }
-
-      &:focus-visible {
-        outline: none;
-
-        & .part {
-          stroke-width: 3.5;
-        }
-      }
-    }
-
-    & .push {
-      stroke: var(--accent);
-      stroke-width: 3.5;
-      fill: var(--accent);
-      transform: scaleY(0);
-    }
-
-    & .head {
-      stroke-width: 1;
-    }
-  }
-
-  .home-problem:has(.home-options :checked) .scene-tres-bloques {
-    & .scene-block {
-      cursor: grab;
-      pointer-events: auto;
-      touch-action: none;
-
-      &:active {
-        cursor: grabbing;
-      }
-    }
-
-    & .push {
-      transform: scaleY(var(--under));
-
-      @media (prefers-reduced-motion: no-preference) {
-        animation: home-push 700ms var(--ease-snap) backwards;
-      }
-    }
-  }
-
-  @keyframes home-push {
-    from {
-      transform: scaleY(0);
-    }
-  }
-
-  /* Polarizers. The light that passes is sin²(2θ)/8 of the first, and the picture shows it four times brighter. */
-  .scene-polarizadores {
-    --angle: 0deg;
-    --passed: pow(sin(2 * var(--angle)), 2);
-
-    @media (prefers-reduced-motion: no-preference) {
-      transition: --angle 1400ms cubic-bezier(0.45, 0, 0.15, 1);
-
-      &.is-turning {
-        transition: none;
-      }
-    }
-
-    & .beam {
-      stroke: var(--figure-warm);
-      stroke-linecap: butt;
-      stroke-width: 9;
-    }
-
-    & .beam-1 {
-      stroke-opacity: 0.6;
-    }
-
-    & .beam-2 {
-      stroke-opacity: calc(0.6 * pow(cos(var(--angle)), 2));
-    }
-
-    & .beam-3 {
-      stroke-opacity: calc(0.5 * var(--passed));
-    }
-
-    & .spot {
-      fill: color-mix(
-        in oklab,
-        var(--figure-warm) calc(100% * var(--passed)),
-        var(--surface)
-      );
-      stroke: color-mix(in oklab, var(--fg) 40%, var(--surface));
-      stroke-width: 1.5;
-    }
-
-    & .disc {
-      & path {
-        vector-effect: non-scaling-stroke;
-      }
-
-      & .part {
-        fill: color-mix(in oklab, var(--surface) 82%, transparent);
-        vector-effect: non-scaling-stroke;
-      }
-    }
-
-    & .is-loose {
-      transform: rotate(var(--angle));
-
-      & .part {
-        stroke: var(--accent);
-      }
-    }
-
-    & .slits {
-      stroke: color-mix(in oklab, var(--fg) 25%, transparent);
-      stroke-width: 1.25;
-    }
-
-    & .axis {
-      stroke: var(--fg);
-      stroke-width: 2.25;
-    }
-
-    & .is-loose .axis {
-      stroke: var(--accent);
-    }
-
-    & .curve {
-      stroke: var(--accent);
-      stroke-dasharray: 1 1.1;
-      stroke-dashoffset: 1;
-      stroke-width: 2;
-
-      @media (prefers-reduced-motion: no-preference) {
-        transition: stroke-dashoffset 1200ms cubic-bezier(0.45, 0, 0.15, 1);
-      }
-    }
-
-    & .mark {
-      fill: var(--accent);
-      opacity: 0;
-      transform: translate(
-        calc(400px * var(--angle) / 180deg),
-        calc(-70px * var(--passed))
-      );
-    }
-  }
-
-  .home-problem:has(.home-options :checked) .scene-polarizadores {
-    --angle: 45deg;
-
-    & .curve {
-      stroke-dashoffset: 0;
-    }
-
-    & .mark {
-      opacity: 1;
-    }
-  }
-
   /* What the reader can move appears with the answer, in a place already kept for it. */
   .scene-hint,
-  .scene-angle {
+  .scene-slider {
     visibility: hidden;
     opacity: 0;
     transition: opacity 250ms ease-out 700ms;
@@ -348,11 +78,16 @@
     text-align: center;
   }
 
-  .scene-angle {
+  .scene-slider {
     display: grid;
     grid-template-columns: 1fr auto;
     margin-top: 0.5rem;
     padding-inline: 7.5%;
+
+    @media (width < 40rem) {
+      grid-template-columns: 1fr;
+      padding-inline: 0;
+    }
 
     & output {
       color: var(--muted);
