@@ -25,6 +25,10 @@
 	{{- $selection := resources.Get "js/pdf-selection.ts" | js.Build (dict "target" "es2022" "format" "esm" "minify" hugo.IsProduction) | fingerprint -}}
 	{{- partial "site/script.html" (dict "src" "js/pdf-viewer.ts" "params" (dict "lib" $lib.RelPermalink "worker" $worker.RelPermalink "selection" $selection.RelPermalink)) -}}
 {{- end -}}
+{{- if strings.Contains .Content "data-photo" -}}
+	{{- partial "media/viewer.html" . -}}
+	{{- partial "site/script.html" (dict "src" "js/viewer.ts") -}}
+{{- end -}}
 {{- if .Store.Get "toc" -}}
 	{{- partial "site/script.html" (dict "src" "js/toc.ts") -}}
 {{- end -}}
