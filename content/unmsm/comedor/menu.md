@@ -5,8 +5,7 @@ description:
   "Las bandejas del comedor de San Marcos día por día, con foto: almuerzos,
   cenas y desayunos."
 lead:
-  "Las bandejas que salieron cada día, con foto, para que sepas qué esperar
-  antes de hacer la cola."
+  "Lo que salió cada día, para que sepas qué esperar antes de hacer la cola."
 date: 2026-12-25T00:00:00-05:00
 lastmod: 2026-12-25T00:00:00-05:00
 ---

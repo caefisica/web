@@ -81,6 +81,5 @@ registro.
 
 Los puntos y los plazos son los del
 [reglamento del RENACYT](https://servicio-renacyt.concytec.gob.pe/normativas/reglamento/)
-(Resolución 090-2021-CONCYTEC-P), revisado el 25 de diciembre de 2026. CONCYTEC
-tiene también su propio
+(Resolución 090-2021-CONCYTEC-P). CONCYTEC tiene también su propio
 [simulador](https://servicio-renacyt.concytec.gob.pe/simulador-renacyt/).

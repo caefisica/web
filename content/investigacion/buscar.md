@@ -137,6 +137,6 @@ links:
 ---
 
 Las bases de San Marcos son las que da la
-[guía de física de la biblioteca central](https://sisbib.unmsm.edu.pe/guias-tematicas/cienciasfisicas.php),
-revisada el 25 de diciembre de 2026. Si tu correo no entra, escribe a
-<automatizacion_bc@unmsm.edu.pe> o llama al (01) 619-7000, anexo 7643.
+[guía de física de la biblioteca central](https://sisbib.unmsm.edu.pe/guias-tematicas/cienciasfisicas.php).
+Si tu correo no entra, escribe a <automatizacion_bc@unmsm.edu.pe> o llama al
+(01) 619-7000, anexo 7643.
