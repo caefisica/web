@@ -1,0 +1,30 @@
+{{- /* The newest works of each research area, one area at a time. home-tabs.css switches them. */ -}}
+<ul class="home-tabs home-research">
+	{{- range $i, $area := hugo.Data.areas }}
+		{{- $items := partialCached "investigacion/items.html" . .id }}
+		{{- $works := slice }}
+		{{- range first 2 $items.theses }}
+			{{- $works = $works | append (dict "kind" "Tesis" "title" .title "year" .year "url" (site.GetPage (printf "/tesis/%s" .id)).RelPermalink) }}
+		{{- end }}
+		{{- range first 1 $items.articles }}
+			{{- $works = $works | append (dict "kind" "Artículo" "title" .article.title "year" .issue.year "url" .article.url) }}
+		{{- end }}
+		{{- range first 1 (where $items.talks "host" "ne" "Invitación") }}
+			{{- $page := site.GetPage (printf "/grabaciones/%s/%s" .series (lower .id)) | default (site.GetPage (printf "/grabaciones/%s" (lower .id))) }}
+			{{- $works = $works | append (dict "kind" "Charla" "title" .title "year" (substr .month 0 4) "url" $page.RelPermalink) }}
+		{{- end }}
+		<li>
+			<label class="home-tab"><input type="radio" name="area"{{ if not $i }} checked{{ end }}>{{ .name }}</label>
+			<div class="home-panel home-works">
+				<p>{{ .about }}</p>
+				<ul>
+					{{- range $works }}
+						<li><a href="{{ .url }}"><small>{{ .kind }}, {{ .year }}</small><span>{{ .title }}</span></a></li>
+					{{- end }}
+				</ul>
+				<a class="home-go" href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">Todo sobre esta área{{ partial "ui/icon.html" "arrow-right" }}</a>
+			</div>
+		</li>
+	{{- end }}
+</ul>
+{{- /**/ -}}

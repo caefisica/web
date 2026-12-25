@@ -1,7 +1,9 @@
-{{- /* A section of the home page: a heading in two tones, one body and one link. Context: dict with title, note, body, and the link's label and page. */ -}}
+{{- /* A section of the home page: a heading in two tones, one body and an optional link. Context: dict with title, note, body, and the link's label and page. */ -}}
 <section class="home-section">
 	<h2 class="tone">{{ .title }} <span>{{ .note }}</span></h2>
 	{{ .body }}
-	<a class="home-go" href="{{ (site.GetPage .page).RelPermalink }}">{{ .label }}{{ partial "ui/icon.html" "arrow-right" }}</a>
+	{{- with .page }}
+		<a class="home-go" href="{{ (site.GetPage .).RelPermalink }}">{{ $.label }}{{ partial "ui/icon.html" "arrow-right" }}</a>
+	{{- end }}
 </section>
 {{- /**/ -}}

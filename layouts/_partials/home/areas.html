@@ -1,7 +1,0 @@
-{{- /* The research areas by name, each a link to its page. */ -}}
-<ul class="home-areas">
-	{{- range hugo.Data.areas }}
-		<li><a href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">{{ .name }}</a></li>
-	{{- end }}
-</ul>
-{{- /**/ -}}

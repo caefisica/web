@@ -1,0 +1,34 @@
+/* A country's outline with a dot on each city (posgrado/outline.html). */
+@layer components {
+  .country-outline {
+    display: block;
+    width: 100%;
+    overflow: visible;
+
+    & path {
+      fill: light-dark(
+        color-mix(in oklab, var(--accent) 22%, var(--bg)),
+        color-mix(in oklab, var(--accent) 40%, var(--bg))
+      );
+    }
+
+    & circle {
+      fill: var(--accent);
+      stroke: var(--bg);
+      stroke-width: 2;
+      transform-box: fill-box;
+      transform-origin: center;
+      transition:
+        opacity 150ms ease,
+        scale 150ms var(--ease-snap);
+
+      &.is-lit {
+        scale: 1.5;
+      }
+
+      &.is-off {
+        opacity: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{{- /* Problems from real exams (data/home-problems.yaml), one at a time, each with its answer folded. home-tabs.css switches them. */ -}}
+<ul class="home-tabs home-problems">
+	{{- range $i, $problem := index hugo.Data "home-problems" }}
+		{{- $exam := site.GetPage .page }}
+		{{- if not $exam }}{{ errorf "data/home-problems.yaml: no page %q" .page }}{{ end }}
+		{{- $figure := resources.Get (printf "figuras%s/%s.svg" .page .figure) }}
+		{{- if not $figure }}{{ errorf "data/home-problems.yaml: no figure %q in %q" .figure .page }}{{ end }}
+		<li>
+			<label class="home-tab"><input type="radio" name="problema"{{ if not $i }} checked{{ end }}>{{ .course }}</label>
+			<div class="home-panel home-problem">
+				<div class="home-problem-text">
+					<h3>{{ .question }}</h3>
+					<p>{{ .detail }}</p>
+					<details>
+						<summary>Ver la respuesta</summary>
+						<p>{{ .answer }}</p>
+					</details>
+					<a class="home-go" href="{{ $exam.RelPermalink }}">Todo el examen{{ partial "ui/icon.html" "arrow-right" }}</a>
+				</div>
+				<div class="home-problem-figure" role="img" aria-label="{{ .alt }}">{{ $figure.Content | safeHTML }}</div>
+			</div>
+		</li>
+	{{- end }}
+</ul>
+{{- /**/ -}}

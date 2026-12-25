@@ -16,6 +16,8 @@
 @import "./components/figures.css";
 @import "./components/place-map.css";
 @import "./components/place-finder.css";
+@import "./components/outline.css";
+@import "./components/travel.css";
 @import "./components/mark-tip.css";
 @import "./components/flag.css";
 @import "./components/institution.css";

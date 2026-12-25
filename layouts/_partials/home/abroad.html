@@ -1,0 +1,43 @@
+{{- /* The countries where most physicists of Peru did a postgraduate degree, each a link to its places in /posgrado. The outline at the right is that of the row under the pointer, or of the first. */ -}}
+{{- $list := (site.GetPage "/posgrado").RelPermalink -}}
+{{- $places := partialCached "fisicos/places.html" . -}}
+{{- $visits := newScratch -}}
+{{- range hugo.Data.physicists.people -}}
+	{{- $countries := slice -}}
+	{{- range .path -}}
+		{{- $place := index $places .place -}}
+		{{- if findRE `(?i)maestr|doctor` (delimit (.did | default slice) " ") -}}
+			{{- $visits.Add (printf "%s names" $place.country) (slice (dict "name" $place.short)) -}}
+			{{- $countries = $countries | append $place.country -}}
+		{{- end -}}
+	{{- end -}}
+	{{- range uniq $countries }}{{ $visits.Add . 1 }}{{ end -}}
+{{- end -}}
+
+{{- $rows := slice -}}
+{{- range partialCached "posgrado/countries.html" "" -}}
+	{{- $names := $visits.Get (printf "%s names" .code) | default slice -}}
+	{{- $seen := slice -}}
+	{{- $byCount := slice -}}
+	{{- range $names -}}
+		{{- if not (in $seen .name) -}}
+			{{- $seen = $seen | append .name -}}
+			{{- $byCount = $byCount | append (dict "name" .name "n" (len (where $names "name" .name))) -}}
+		{{- end -}}
+	{{- end -}}
+	{{- $rows = $rows | append (dict "country" . "people" ($visits.Get .code | default 0) "names" (first 3 (sort $byCount "n" "desc"))) -}}
+{{- end -}}
+<p class="home-abroad-count">Cuántos físicos del Perú hicieron un posgrado en cada país</p>
+<ol class="home-abroad">
+	{{- range first 6 (sort $rows "people" "desc") }}
+		{{- $names := slice }}
+		{{- range .names }}{{ $names = $names | append .name }}{{ end }}
+		<li>
+			<a href="{{ $list }}#pais-{{ lower .country.code }}">
+				<b>{{ .people }}</b>{{ partial "fisicos/flag.html" .country.code }}<strong>{{ .country.name }}</strong><small>{{ delimit $names ", " }}</small>
+			</a>
+			{{ partial "posgrado/outline.html" .country }}
+		</li>
+	{{- end }}
+</ol>
+{{- /**/ -}}

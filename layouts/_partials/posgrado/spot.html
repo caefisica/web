@@ -1,0 +1,5 @@
+{{- /* The lat and lon of an institution of data/abroad.yaml. One without `place` gives its own. Context: the institution. */ -}}
+{{- $spot := . -}}
+{{- with .place }}{{ $spot = index (where hugo.Data.physicists.places "id" .) 0 }}{{ end -}}
+{{- if not (and $spot.lat $spot.lon) }}{{ errorf "data/abroad.yaml: %s has no coordinates; give it lat and lon" .id }}{{ end -}}
+{{- return dict "lat" $spot.lat "lon" $spot.lon -}}
