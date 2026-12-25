@@ -1,0 +1,106 @@
+/* The sheet that letter-print.ts adds to print one letter alone. It follows the look of the Word document in letter-docx.ts. */
+@layer components {
+  .sheet {
+    display: none;
+  }
+
+  @page letter {
+    size: A4;
+    margin: 2.5cm 2.5cm 2cm;
+  }
+
+  @media print {
+    body:has(> .sheet) > :not(.sheet) {
+      display: none;
+    }
+
+    .sheet {
+      display: block;
+      page: letter;
+      background: white;
+      color: black;
+      font-size: 11.5pt;
+      line-height: 1.5;
+
+      & p {
+        margin: 0 0 10pt;
+        white-space: pre-line;
+      }
+
+      & [data-part="date"] {
+        margin-bottom: 24pt;
+        text-align: right;
+      }
+
+      & :is([data-part="to"], .sheet-signers-title) {
+        margin-bottom: 0;
+        font-weight: 600;
+      }
+
+      & .sheet-signers-title {
+        break-before: page;
+      }
+
+      & [data-part="subject"] {
+        margin-block: 18pt 15pt;
+        padding-bottom: 6pt;
+        border-bottom: 0.5pt solid gray;
+      }
+
+      & [data-part="sign"] {
+        margin-bottom: 0;
+        break-inside: avoid;
+      }
+
+      & :not([data-part="sign"]) + [data-part="sign"] {
+        width: 7.4cm;
+        margin-top: 65pt;
+        padding-top: 6pt;
+        border-top: 0.5pt solid gray;
+        font-weight: 600;
+      }
+    }
+
+    .sheet-blank {
+      display: inline-block;
+      width: 4.5cm;
+      border-bottom: 0.5pt solid gray;
+    }
+
+    .sheet-line {
+      display: block;
+      height: 24pt;
+      border-bottom: 0.5pt solid gray;
+    }
+
+    .sheet-signers {
+      width: 100%;
+      border-collapse: collapse;
+
+      /* The site makes a table header sticky, and a sticky one loses its top edge on paper. */
+      & thead {
+        position: static;
+      }
+
+      & :is(th, td) {
+        height: 25pt;
+        padding: 0 5pt;
+        border: 0.5pt solid darkgray;
+        text-align: left;
+        vertical-align: middle;
+      }
+
+      & th:first-child {
+        width: 1.1cm;
+      }
+
+      & th:nth-child(3) {
+        width: 2.7cm;
+      }
+
+      & th:last-child {
+        width: 4.8cm;
+      }
+    }
+  }
+}

@@ -70,19 +70,31 @@ the viewer. The build fails if the file does not exist.
 
 ## `letter`
 
-A request to fill in on the page and copy. `to` is the address that receives it.
-A blank goes in brackets, and blanks with the same name fill together in every
-letter on the page. In double brackets, the blank takes several lines.
+A request to fill in on the page and download as Word or PDF, or copy. A blank
+goes in brackets, and blanks with the same name fill together in every letter on
+the page. In double brackets, the blank takes several lines. Write only the
+body: the shortcode adds the date, the greeting and the signature.
 
 ```markdown
-{{< letter to="eapfis@unmsm.edu.pe" >}}
+{{< letter to="eapfis@unmsm.edu.pe" office="Director de la Escuela Profesional de Física" subject="Solicitud de apertura del curso [curso]" signers="true" >}}
 
-Mi nombre es [nombre completo]. Solicito la apertura del curso [curso].
+Soy [nombre completo]. Solicito la apertura del curso [curso].
 
 [[Los motivos]]
 
 {{< /letter >}}
 ```
+
+| Parameter | Values                                                 |
+| --------- | ------------------------------------------------------ |
+| `to`      | The address that receives it.                          |
+| `office`  | Who it is addressed to. It can hold blanks.            |
+| `subject` | The subject. It can hold blanks. It names the file.    |
+| `signers` | `true` adds a sheet with the list for a group to sign. |
+
+`assets/js/letter-docx.ts` writes the Word file in the browser, and
+`assets/js/letter-print.ts` prepares the sheet to print or save as PDF. When you
+change the design of one, change the other too.
 
 ## `meals`
 
