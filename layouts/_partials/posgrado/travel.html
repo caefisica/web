@@ -1,9 +1,9 @@
-{{- /* The institutions abroad by country, the nearest to Lima first, each country with its outline. An institution is paired with its city's dot. place-finder.ts hides what an area leaves out. */ -}}
+{{- /* The institutions abroad by country, the nearest to Lima first, each country with its outline. An institution is paired with its city's dot. place-finder.ts hides what an area leaves out and counts the professors of that area. */ -}}
 <div class="travel-list">
 	<svg class="travel-dots" width="0" height="0" aria-hidden="true">
 		<pattern id="puntos" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.4" /></pattern>
 	</svg>
-	<p class="travel-order">Del país más cercano a Lima al más lejano</p>
+	<p class="travel-order">Del país más cercano a Lima al más lejano. Contamos a los profesores e investigadores a tiempo completo según la página oficial de cada lugar. Un <b>+</b> indica que esa página no los nombra a todos.</p>
 	<ol class="travel">
 		{{- range partialCached "posgrado/countries.html" "" }}
 			{{- $km := string (mul 100 (int (math.Round (div .km 100)))) }}
@@ -13,10 +13,16 @@
 				<div>
 					<h3>{{ partial "fisicos/flag.html" .code }}{{ .name }}</h3>
 					<ul>
-						{{- range .here }}
+						{{- range partial "posgrado/ranked.html" (dict "institutions" .here) }}
+							{{- $name := .at.short | default .at.name }}
 							{{- $areas := slice }}
-							{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end }}
-							<li data-areas="{{ delimit $areas " " }}" data-pair="{{ urlize .city }}"><a href="{{ (site.GetPage (printf "/posgrado/%s" .id)).RelPermalink }}">{{ .short | default .name }}{{ if ne .city (.short | default .name) }}<small>{{ .city }}</small>{{ end }}</a></li>
+							{{- range $area, $_ := .at.groups }}{{ $areas = $areas | append $area }}{{ end }}
+							<li data-areas="{{ delimit $areas " " }}" data-pair="{{ urlize .at.city }}" data-professors="{{ merge .professors.areas (dict "all" .professors.all) | jsonify }}"{{ if .professors.least }} data-least{{ end }}>
+								<a href="{{ (site.GetPage (printf "/posgrado/%s" .at.id)).RelPermalink }}">
+									<span>{{ $name }}{{ if ne .at.city $name }}<small>{{ .at.city }}</small>{{ end }}</span>
+									{{ partial "posgrado/count.html" (dict "n" .n "least" .professors.least) }}
+								</a>
+							</li>
 						{{- end }}
 					</ul>
 				</div>

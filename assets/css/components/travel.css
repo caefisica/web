@@ -11,6 +11,7 @@
   }
 
   .travel-order {
+    max-width: 42rem;
     margin: 0 0 1.75rem;
     color: var(--muted);
     font-size: 0.9375rem;
@@ -74,16 +75,16 @@
     }
 
     & ul {
-      display: flex;
-      flex-wrap: wrap;
-      column-gap: 1.75rem;
       margin: 0;
       padding: 0;
       list-style: none;
     }
 
     & a {
-      display: block;
+      display: flex;
+      gap: 1rem;
+      align-items: baseline;
+      justify-content: space-between;
       padding-block: 0.375rem;
       color: var(--fg);
       font-size: 1.0625rem;
@@ -103,6 +104,11 @@
       margin-left: 0.4375rem;
       color: var(--muted);
       font-size: 0.9375rem;
+
+      @media (width < 48rem) {
+        display: block;
+        margin-left: 0;
+      }
     }
   }
 

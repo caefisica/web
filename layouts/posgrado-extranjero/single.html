@@ -9,6 +9,7 @@
 		{{- end }}
 	{{ end }}
 {{ end -}}
+{{- $professors := partialCached "posgrado/professors.html" $institution $institution.id -}}
 <div class="py-page">
 	<header class="area-head">
 		<div>
@@ -49,6 +50,7 @@
 				<h2>
 					{{ partial "investigacion/drawing.html" $area.id }}
 					<a href="{{ (site.GetPage (printf "/investigacion/%s" $area.id)).RelPermalink }}">{{ $area.name }}</a>
+					{{ partial "posgrado/count.html" (dict "n" (index $professors.areas $area.id) "least" $professors.least) }}
 				</h2>
 				<div class="place-area-body">
 					<ul class="place-groups">
