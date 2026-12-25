@@ -32,6 +32,7 @@
       grid-template-columns: var(--home-plan-columns);
       gap: 2.5rem;
       align-items: end;
+      margin-right: calc(-1 * var(--home-plan-spill, 0rem));
       margin-bottom: 3.5rem;
     }
   }
