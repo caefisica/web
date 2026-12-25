@@ -1,34 +1,63 @@
 {{- /*
-A request to copy, with its blanks to fill in the page (letter.ts). Usage: {{< letter to="eapfis@unmsm.edu.pe" >}}…{{< /letter >}}
-  to     the address that receives it
-  Inner  plain paragraphs. [nombre completo] is a blank, and blanks with the same name fill together. [[motivos]] is a blank of several lines.
-Without scripts the blanks still take text, and the button copies the letter with them empty.
+A request to fill in on the page and take away as Word, PDF or text (letter.ts). Usage: {{< letter to="eapfis@unmsm.edu.pe" office="Escuela Profesional de Física" subject="Solicitud de apertura" >}}…{{< /letter >}}
+  to       the address that receives it
+  office   who it is addressed to
+  subject  what it asks for
+  signers  "true" adds a sheet for the signatures of a group
+  Inner    the plain paragraphs of the body. The date, the greeting and the signature are the same in every letter and come from here.
+[nombre completo] is a blank, in any of them, and blanks with the same name fill together. [[motivos]] is a blank of several lines.
+Each paragraph names its part of the letter in data-part, which letter-docx.ts and the print styles read.
 */ -}}
-{{- partial "css.html" (dict "page" .Page "styles" (slice "/_shortcodes/letter" "ui/copy" "ui/file-button")) -}}
+{{- partial "css.html" (dict "page" .Page "styles" (slice "/_shortcodes/letter" "/_shortcodes/letter-print" "ui/copy" "ui/file-button")) -}}
 {{- .Page.Store.Set "copy" true -}}
 {{- .Page.Store.Set "letter" true -}}
-{{- $complete := dict "nombre completo" "name" "celular" "tel" -}}
+
+{{- $parts := slice
+	(dict "part" "date" "text" "Lima, [fecha]")
+	(dict "part" "to" "text" (.Get "office"))
+	(dict "part" "to" "text" "Universidad Nacional Mayor de San Marcos")
+	(dict "part" "subject" "text" (printf "Asunto: %s" (.Get "subject")))
+	(dict "part" "body" "text" "De mi consideración:")
+-}}
 {{- $text := trim (replaceRE `\r` "" .Inner) "\n " -}}
-{{- $paragraphs := slice -}}
-{{- range split (replaceRE `\n\s*\n+` "\n\n" $text) "\n\n" }}{{ $paragraphs = $paragraphs | append (replaceRE `\s*\n\s*` " " .) }}{{ end -}}
-{{- $plain := delimit $paragraphs "\n\n" | replaceRE `\[\[([^\]]+)\]\]` "[$1]" -}}
-<div class="letter">
+{{- range split (replaceRE `\n\s*\n+` "\n\n" $text) "\n\n" -}}
+	{{- $parts = $parts | append (dict "part" "body" "text" (replaceRE `\s*\n\s*` " " .)) -}}
+{{- end -}}
+{{- $parts = $parts | append
+	(dict "part" "body" "text" "Atentamente,")
+	(dict "part" "sign" "text" "[nombre completo]")
+	(dict "part" "sign" "text" "DNI [DNI]")
+	(dict "part" "sign" "text" "Código [código]")
+	(dict "part" "sign" "text" "Celular [celular]")
+-}}
+
+<div class="letter"{{ if eq (.Get "signers") "true" }} data-signers{{ end }}>
 	<div class="letter-body">
-		{{- range $paragraphs }}
-			{{- $html := . | htmlEscape -}}
-			{{- range uniq (findRESubmatch `\[\[([^\]]+)\]\]` $html) }}
-				{{- $name := index . 1 -}}
-				{{- $html = replace $html (index . 0) (printf `<textarea name="%s" aria-label="%s" placeholder="%s" rows="2"></textarea>` $name $name $name) -}}
-			{{- end }}
-			{{- range uniq (findRESubmatch `\[([^\]]+)\]` $html) }}
-				{{- $name := index . 1 -}}
-				{{- $html = replace $html (index . 0) (printf `<input name="%s" aria-label="%s" placeholder="%s" size="%d" autocomplete="%s">` $name $name $name (strings.RuneCount $name) (index $complete $name | default "off")) -}}
-			{{- end }}
-			<p>{{ $html | safeHTML }}</p>
+		{{- range $parts }}
+			<p data-part="{{ .part }}">{{ partial "inline/letter-blanks.html" .text }}</p>
 		{{- end }}
 	</div>
 	<div class="letter-foot">
 		<span>Para <a href="mailto:{{ .Get "to" }}">{{ .Get "to" }}</a></span>
-		<button class="doc-btn copy-link" type="button" data-clipboard-text="{{ $plain }}" data-copied="Solicitud copiada">Copiar</button>
+		<div class="letter-actions" hidden>
+			<button class="doc-btn" type="button" data-letter="word">{{ partial "ui/icon.html" (dict "name" "download" "size" 16) }}Word</button>
+			<button class="doc-btn" type="button" data-letter="pdf">{{ partial "ui/icon.html" (dict "name" "download" "size" 16) }}PDF</button>
+			<button class="doc-btn copy-link" type="button" data-clipboard-text="" data-copied="Solicitud copiada">Copiar</button>
+		</div>
 	</div>
 </div>
+
+{{- /* A text with its blanks as fields. */ -}}
+{{- define "_partials/inline/letter-blanks.html" -}}
+{{- $complete := dict "nombre completo" "name" "celular" "tel" -}}
+{{- $html := . | htmlEscape -}}
+{{- range uniq (findRESubmatch `\[\[([^\]]+)\]\]` $html) -}}
+	{{- $name := index . 1 -}}
+	{{- $html = replace $html (index . 0) (printf `<textarea name="%s" aria-label="%s" placeholder="%s" rows="2"></textarea>` $name $name $name) -}}
+{{- end -}}
+{{- range uniq (findRESubmatch `\[([^\]]+)\]` $html) -}}
+	{{- $name := index . 1 -}}
+	{{- $html = replace $html (index . 0) (printf `<input name="%s" aria-label="%s" placeholder="%s" size="%d" autocomplete="%s">` $name $name $name (strings.RuneCount $name) (index $complete $name | default "off")) -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}
+{{- end -}}

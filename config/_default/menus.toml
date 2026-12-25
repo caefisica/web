@@ -71,7 +71,7 @@ pageRef = "/unmsm/tramites"
 parent = "cursos"
 weight = 50
 [main.params]
-description = "Matrícula, pagos, solicitudes para copiar y directorio"
+description = "Matrícula, pagos, solicitudes en Word y directorio"
 
 [[main]]
 name = "Comedor"

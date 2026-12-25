@@ -70,20 +70,32 @@ despliega el visor. La compilación falla si el archivo no existe.
 
 ## `letter`
 
-Una solicitud para completar en la página y copiar. `to` es el correo que la
-recibe. Un espacio va entre corchetes, y los que llevan el mismo nombre se
-llenan juntos en todas las cartas de la página. Con corchetes dobles, el espacio
-es de varias líneas.
+Una solicitud para completar en la página y descargar en Word o PDF, o copiar.
+Un espacio va entre corchetes, y los que llevan el mismo nombre se llenan juntos
+en todas las cartas de la página. Con corchetes dobles, el espacio es de varias
+líneas. Escribe solo el cuerpo: la fecha, el saludo y la firma los pone el
+shortcode.
 
 ```markdown
-{{< letter to="eapfis@unmsm.edu.pe" >}}
+{{< letter to="eapfis@unmsm.edu.pe" office="Director de la Escuela Profesional de Física" subject="Solicitud de apertura del curso [curso]" signers="true" >}}
 
-Mi nombre es [nombre completo]. Solicito la apertura del curso [curso].
+Soy [nombre completo]. Solicito la apertura del curso [curso].
 
 [[Los motivos]]
 
 {{< /letter >}}
 ```
+
+| Parámetro | Valores                                                     |
+| --------- | ----------------------------------------------------------- |
+| `to`      | El correo que la recibe.                                    |
+| `office`  | A quién va dirigida. Puede tener espacios.                  |
+| `subject` | El asunto. Puede tener espacios. Da nombre al archivo.      |
+| `signers` | `true` agrega una hoja con la lista para que firmen varios. |
+
+`assets/js/letter-docx.ts` escribe el Word en el navegador, y
+`assets/js/letter-print.ts` prepara la hoja que se imprime o se guarda como PDF.
+Si cambias el diseño de una, cambia también la otra.
 
 ## `meals`
 
