@@ -18,6 +18,7 @@ content/
 ├── apuntes/<topic>/                   notes by topic
 ├── blog/<NNN-name>/index.md           blog posts
 ├── unmsm/docentes/_index.md           list of who teaches the syllabi
+├── unmsm/facultad.md                  schools, departments and teachers
 ├── personas/_content.gotmpl           one page per person in the registries
 ├── personas/<slug>/index.md           written text about a person
 ├── fisicos/_index.md                  the map of Peruvian physicists
@@ -121,6 +122,23 @@ the `lecturer` text without a link.
 how to collaborate. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lists
 each syllabus `professor` and each exam `author` with their courses.
 [`/fisicos/`](fisicos.md#physicists-map) finds everyone by name.
+
+## The faculty
+
+[`/unmsm/facultad/`](../../layouts/facultad/single.html) shows the schools, the
+students per year and the teachers of each department. Its data is in three
+files:
+
+- [`data/schools.yaml`](../../data/schools.yaml): each school, with its new
+  students and graduates per year.
+- [`data/departments.json`](../../data/departments.json): each department with
+  its teachers, from the lists the faculty publishes every year. `person` is the
+  slug of a teacher with a page; the others have `name`. `category` is
+  principal, associate or assistant, and `hours` is `exclusive`, `full` or
+  `part`. The person's page shows this post under "En San Marcos".
+- [`data/directory.yaml`](../../data/directory.yaml): the offices and who runs
+  them. A school and a department name theirs in `office`, so a new director is
+  written once, there.
 
 ## Create a file
 

@@ -269,15 +269,17 @@ Other folders in `layouts/`: each section uses the folder with its name.
 [people](contenido.md#people)). That page gathers their courses with
 `data/person-courses.html` and numbers its sources with `data/cite-marks.html`.
 `equipo` and `docentes` (`/unmsm/docentes/`) list people; `fisicos` is the map.
-`videos` has no content files: its adapter `content/videos/_content.gotmpl`
-creates one page per playlist in the courses' `playlists.yaml` (see
-[courses](cursos.md#playlists)), and `assets/js/player.ts` plays each lesson on
-the same page. `grabaciones` has none either: its adapter creates one page per
-series and one per talk from `data/recordings.json` (see
-[talks](grabaciones.md)). `organizaciones` creates one page per place in
-`data/physicists.json` (see [organisations](organizaciones.md)), and `grupos`,
-one per group in `data/groups.json` (see [research groups](grupos.md)).
-`posgrado` creates one per institute in `data/abroad.yaml` (see
+`facultad` is the page of the faculty (see
+[the faculty](contenido.md#the-faculty)). `videos` has no content files: its
+adapter `content/videos/_content.gotmpl` creates one page per playlist in the
+courses' `playlists.yaml` (see [courses](cursos.md#playlists)), and
+`assets/js/player.ts` plays each lesson on the same page. `grabaciones` has none
+either: its adapter creates one page per series and one per talk from
+`data/recordings.json` (see [talks](grabaciones.md)). `organizaciones` creates
+one page per place in `data/physicists.json` (see
+[organisations](organizaciones.md)), and `grupos`, one per group in
+`data/groups.json` (see [research groups](grupos.md)). `posgrado` creates one
+per institute in `data/abroad.yaml` (see
 [postgraduate study abroad](posgrado-extranjero.md)). `revista` is a single page
 that lists `data/journal.json` (see [journal](revista.md)), `revistas` creates
 one per journal in `data/venues.json` (see [journals](revistas.md)),

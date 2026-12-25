@@ -50,6 +50,14 @@ weight = 40
 description = "Quién dicta cada curso"
 
 [[main]]
+name = "La facultad"
+pageRef = "/unmsm/facultad"
+parent = "cursos"
+weight = 45
+[main.params]
+description = "Las cuatro escuelas, los cuatro departamentos y sus docentes"
+
+[[main]]
 name = "Trámites"
 pageRef = "/unmsm/tramites"
 parent = "cursos"
