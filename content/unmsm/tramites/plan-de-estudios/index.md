@@ -47,10 +47,20 @@ carreras: la lista es la misma en toda la universidad.
 
 ## Electivos de quinto año
 
-Son los que eliges tú. Llevas cuatro cursos de 4 créditos, dos en el noveno
-ciclo y dos en el décimo, de una de estas tres áreas. No se abren solos: lee
-[cómo pedir los de tu
-área]({{< relref "blog/012-apertura-electivos/index.md" >}}).
+Llevas cuatro cursos de 4 créditos, dos en el noveno ciclo y dos en el décimo,
+de una de estas tres áreas.
+
+**La mayoría de estos cursos casi nunca se abre.** Casi siempre falta un docente
+que pueda dictarlos, y a veces también alumnos. Antes de elegir tu área,
+pregunta en la Escuela qué cursos tienen docente este ciclo. Después, junta a
+tus compañeros y [pidan la
+apertura]({{< relref "blog/012-apertura-electivos/index.md" >}}).
+
+**Los Tópicos Avanzados sirven para un tema que no está en el plan.** El tema se
+conversa con el docente y suele ser su especialidad. Por ejemplo, Tópicos
+Avanzados de Geofísica I ya se dictó como una segunda parte de Sismología,
+dedicada a los tsunamis, con el profesor César Jiménez Tintaya. Es una
+costumbre, no una regla escrita.
 
 ### Área A: Física de Materiales
 

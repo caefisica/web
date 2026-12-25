@@ -34,8 +34,16 @@ la Facultad, y una vez al año piden un certificado de salud.
 
 ## Cuántos créditos puedes llevar
 
-Entre 12 y 26 por ciclo. Puedes llevar menos de 12 solo si es lo que te falta
-para terminar la carrera.
+Entre 12 y 26 por ciclo. **Con menos de 12 créditos dejas de ser estudiante
+regular**. El reglamento prevé una amonestación escrita la primera vez y, si se
+repite, la separación por hasta dos ciclos o definitiva.
+
+Hay tres excepciones:
+
+- Te faltan menos de 12 créditos para terminar la carrera.
+- Vuelves de una separación temporal y solo puedes llevar el curso que
+  desaprobaste.
+- Cambiaste de plan de estudios y no se abrieron más cursos para ti.
 
 Si desaprobaste un curso, ese va primero en tu matrícula.
 
@@ -82,7 +90,7 @@ La **rectificación** sirve para agregar o retirar cursos después de la matríc
 regular. Se pide dentro de las fechas del cronograma.
 
 - Los cursos nuevos no pueden cruzarse con los que ya tienes.
-- No puedes bajar de 12 créditos.
+- Si bajas de 12 créditos, pierdes la condición de estudiante regular.
 
 Presenta la
 [solicitud]({{< relref "/unmsm/tramites/formato#rectificación-de-matrícula" >}})
