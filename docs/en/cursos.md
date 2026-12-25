@@ -185,14 +185,15 @@ layout: "offering"
 ```
 
 `professor` is a person's slug (see [people](contenido.md#people)). Without
-`professor` the syllabus shows no "Docente" row. The syllabus page shows the
-term, the lecturer and each `silabo*.pdf` file in a viewer. Without a PDF it
+`professor` the syllabus names no lecturer. The page is titled "Sílabo 2022-I"
+and shows the lecturer and each `silabo*.pdf` file in a viewer. Without a PDF it
 shows "No hay sílabo disponible para este semestre".
 
 When two lecturers taught the course that term, each PDF is named
-`silabo_<surname>.pdf` and the page titles it "Sílabo de Surname". Before
-publishing a syllabus, remove personal emails from the PDF, including those left
-in links and metadata.
+`silabo_<surname>.pdf`, with the surname in lower case and without accents. The
+page titles each one "Sílabo de" and the lecturer's full name, which it finds in
+the course's syllabi and exams. Before publishing a syllabus, remove personal
+emails from the PDF, including those left in links and metadata.
 
 The person's page lists the courses of the syllabi that name them in
 `professor`, with one link per term, and the exams that name them in `author`.

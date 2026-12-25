@@ -1,9 +1,11 @@
-{{- /* The body of an offering page: its facts and each syllabus PDF. Context: the offering page. */ -}}
-{{ partial "docs/offering-info.html" . }}
-{{- /* A second syllabus in one term is named silabo_<surname>.pdf. */ -}}
+{{- /*
+The body of an offering page: each syllabus PDF. Context: the offering page.
+A second syllabus in one semester is named silabo_<surname>.pdf, and then each document names its teacher.
+*/ -}}
 {{- range $i, $pdf := .Resources.Match "silabo*.pdf" }}
-	{{- $who := path.BaseName .Name | strings.TrimPrefix "silabo" | strings.TrimPrefix "_" -}}
-	{{- $title := cond (eq $who "") "Sílabo" (printf "Sílabo de %s" (title $who)) -}}
+	{{- $surname := path.BaseName .Name | strings.TrimPrefix "silabo" | strings.TrimPrefix "_" -}}
+	{{- $title := "" -}}
+	{{- with $surname }}{{ $title = printf "Sílabo de %s" (partial "docs/teacher-name.html" (dict "course" $.Parent "surname" .)) }}{{ end -}}
 	{{ partial "media/document.html" (dict "page" $ "pdf" . "title" $title "open" (eq $i 0)) }}
 {{- else }}
 	<p class="text-muted">No hay sílabo disponible para este semestre.</p>

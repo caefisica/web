@@ -75,9 +75,12 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   puts the date of the last commit and the "Edita esta página" link.
 - The syllabus `2022-I/index.md` uses `layout: "offering"`:
   [`layouts/docs/offering.html`](../../layouts/docs/offering.html) passes to
-  `docs/layout.html` the body of `docs/offering.html`, which shows the lecturer
-  with `docs/offering-info.html` and each `silabo*.pdf` of the bundle as a
+  `docs/layout.html` the lecturer, from `docs/offering-lead.html`, and the body
+  of `docs/offering.html`, which shows each `silabo*.pdf` of the bundle as a
   document (`media/document.html`, see the PDF viewer below).
+- The title of a syllabus or an exam does not repeat the course on screen
+  (`docs/short-title.html`). Paper, the browser tab and the search show the full
+  title.
 - The exam `examen-parcial-2022-II/index.md` uses `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) passes the body of
   `docs/exam.html`, which shows the facts, the statement and the authorship
