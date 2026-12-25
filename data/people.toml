@@ -156,6 +156,60 @@ name = "Wilfredo Mendoza Quispe"
 faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
+slug = "aristides-ramon-serruto-colque"
+name = "Arístides Ramón Serruto Colque"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "bernardino-pedro-salvador-rojas"
+name = "Bernardino Pedro Salvador Rojas"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "cesar-alejandro-quispe-gonzales"
+name = "César Alejandro Quispe Gonzales"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "douglas-donal-sarango-julca"
+name = "Douglas Donal Sarango Julca"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "guido-americo-rozas-olivera"
+name = "Guido Américo Rozas Olivera"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "javier-sempronio-montenegro-joo"
+name = "Javier Sempronio Montenegro Joo"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "mississippi-valenzuela"
+name = "Mississippi Valenzuela"
+
+[[people]]
+slug = "oscar-santiago-monroy-cardenas"
+name = "Óscar Santiago Monroy Cárdenas"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "rocio-amelia-montalvo-balarezo"
+name = "Rocío Amelia Montalvo Balarezo"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "victor-alfredo-yzocupe-curahua"
+name = "Víctor Alfredo Yzocupe Curahua"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
+slug = "wilson-emilio-alvarado-torres"
+name = "Wilson Emilio Alvarado Torres"
+faculty = "Facultad de Ciencias Físicas"
+
+[[people]]
 slug = "alvaro-siesquen"
 name = "Alvaro Siesquen"
 about = "Estudiante de física"

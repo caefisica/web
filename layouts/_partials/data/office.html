@@ -1,0 +1,5 @@
+{{- /* An office of data/directory.yaml by its name. An unknown name fails the build. Context: the name. */ -}}
+{{- $found := false -}}
+{{- range hugo.Data.directory.groups }}{{ range where .offices "office" $ }}{{ $found = . }}{{ end }}{{ end -}}
+{{- if not $found }}{{ errorf "data/directory.yaml has no office %q" . }}{{ end -}}
+{{- return $found -}}

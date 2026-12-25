@@ -1,0 +1,12 @@
+{{- /*
+The post of each teacher in data/departments.json who has a page, as a text such as "Departamento de Física Interdisciplinaria, categoría asociado, a tiempo completo". Returns a dict by slug. Call it with partialCached.
+The category keeps the name the university gives it, since the lists do not say how each person writes it.
+*/ -}}
+{{- $hours := dict "exclusive" "a dedicación exclusiva" "full" "a tiempo completo" "part" "a tiempo parcial" -}}
+{{- $posts := dict -}}
+{{- range $department := hugo.Data.departments.departments -}}
+	{{- range where .teachers "person" "ne" nil -}}
+		{{- $posts = merge $posts (dict .person (printf "Departamento de %s, categoría %s, %s" $department.office (lower .category) (index $hours .hours))) -}}
+	{{- end -}}
+{{- end -}}
+{{- return $posts -}}

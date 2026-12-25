@@ -18,6 +18,7 @@
 {{- with $p }}{{ $updated = split .updated "-" }}{{ $initials = .initials }}{{ end -}}
 {{- $courses := partial "data/person-courses.html" $slug -}}
 {{- $exams := partial "data/person-exams.html" $slug -}}
+{{- $post := index (partialCached "data/department-posts.html" "") $slug -}}
 {{- .Store.Set "more" true -}}
 {{- /* The intro is written copy only. A record's post and degree are facts, so they sit in the facts row. */ -}}
 {{- $lead := .Params.role -}}
@@ -27,6 +28,7 @@
 		{{- $lead = "Docente de la carrera de Física en la UNMSM" -}}
 		{{- with $row.faculty }}{{ $lead = printf "Docente de la %s, UNMSM" . }}{{ end -}}
 	{{- end -}}
+	{{- with $post }}{{ $lead = printf "Docente de la UNMSM, %s" . }}{{ end -}}
 {{- end -}}
 {{- $degree := "" -}}
 {{- with $p }}
@@ -91,6 +93,12 @@
 						<div>
 							<dt>Trabaja en</dt>
 							<dd>{{ range $i, $w := . }}{{ if $i }}; {{ end }}{{ with $w.role }}{{ . }}, {{ end }}{{ (index $places $w.place).name }}{{ end }}</dd>
+						</div>
+					{{- end }}
+					{{- with $post }}
+						<div>
+							<dt>En San Marcos</dt>
+							<dd>{{ . }}</dd>
 						</div>
 					{{- end }}
 					{{- with .Params.collaborations }}

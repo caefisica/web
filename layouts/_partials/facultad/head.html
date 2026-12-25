@@ -1,0 +1,2 @@
+{{- /* Who leads an office, linked when they have a page. Context: an office of data/directory.yaml. */ -}}
+{{- with .person }}<a href="{{ (partial "data/person.html" .).RelPermalink }}">{{ $.name }}</a>{{ else }}{{ .name }}{{ end -}}

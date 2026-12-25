@@ -269,16 +269,17 @@ adaptador `content/personas/_content.gotmpl` crea una página por persona de
 [personas](contenido.md#personas)). Esa página reúne sus cursos con
 `data/person-courses.html` y numera sus fuentes con `data/cite-marks.html`.
 `equipo` y `docentes` (`/unmsm/docentes/`) listan personas; `fisicos` es el
-mapa. `videos` no tiene archivos de contenido: su adaptador
-`content/videos/_content.gotmpl` crea una página por lista de los
-`playlists.yaml` de los cursos (ver [cursos](cursos.md#listas-de-reproducción)),
-y `assets/js/player.ts` reproduce cada clase en la misma página. `grabaciones`
-tampoco: su adaptador crea una página por serie y una por charla a partir de
-`data/recordings.json` (ver [charlas](grabaciones.md)). `organizaciones` crea
-una página por lugar de `data/physicists.json` (ver
-[organizaciones](organizaciones.md)), y `grupos`, una por grupo de
-`data/groups.json` (ver [grupos de investigación](grupos.md)). `posgrado` crea
-una por instituto de `data/abroad.yaml` (ver
+mapa. `facultad` es la página de la facultad (ver
+[la facultad](contenido.md#la-facultad)). `videos` no tiene archivos de
+contenido: su adaptador `content/videos/_content.gotmpl` crea una página por
+lista de los `playlists.yaml` de los cursos (ver
+[cursos](cursos.md#listas-de-reproducción)), y `assets/js/player.ts` reproduce
+cada clase en la misma página. `grabaciones` tampoco: su adaptador crea una
+página por serie y una por charla a partir de `data/recordings.json` (ver
+[charlas](grabaciones.md)). `organizaciones` crea una página por lugar de
+`data/physicists.json` (ver [organizaciones](organizaciones.md)), y `grupos`,
+una por grupo de `data/groups.json` (ver [grupos de investigación](grupos.md)).
+`posgrado` crea una por instituto de `data/abroad.yaml` (ver
 [posgrado en el extranjero](posgrado-extranjero.md)). `revista` es una sola
 página que lista `data/journal.json` (ver [revista](revista.md)), `revistas`
 crea una por revista de `data/venues.json` (ver

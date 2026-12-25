@@ -1,0 +1,33 @@
+{{- /* A department: who heads it, how many of its teachers work full time, and their names by category. Context: a department of data/departments.json. */ -}}
+{{- $total := len .teachers -}}
+{{- $part := len (where .teachers "hours" "part") -}}
+{{- $teachers := slice -}}
+{{- range .teachers -}}
+	{{- $teacher := . -}}
+	{{- with .person }}{{ with partial "data/person.html" . }}{{ $teacher = merge $teacher (dict "name" .Title "url" .RelPermalink) }}{{ end }}{{ end -}}
+	{{- $teachers = $teachers | append $teacher -}}
+{{- end -}}
+<section class="section-group band" id="{{ .id }}">
+	<h2>{{ .office }} <span class="count">{{ $total }}</span></h2>
+	<div class="faculty-body">
+		<p class="department-head">
+			Dirige: {{ partial "facultad/head.html" (partial "data/office.html" .office) }}. {{ sub $total $part }} de sus {{ $total }} docentes trabajan a tiempo completo, según <a href="{{ .source }}">la lista de 2026</a>.
+		</p>
+		<div class="department">
+			{{- range slice (slice "Principal" "Principales") (slice "Asociado" "Asociados") (slice "Auxiliar" "Auxiliares") }}
+				{{- $group := where $teachers "category" (index . 0) }}
+				<div>
+					<h3>{{ index . 1 }} <span class="count">{{ len $group }}</span></h3>
+					<ul>
+						{{- range sort $group "name" }}
+							<li>
+								{{- if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+								{{- if eq .hours "part" }} <span class="department-part">parcial</span>{{ end -}}
+							</li>
+						{{- end }}
+					</ul>
+				</div>
+			{{- end }}
+		</div>
+	</div>
+</section>

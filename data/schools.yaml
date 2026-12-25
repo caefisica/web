@@ -1,0 +1,55 @@
+# The four schools of the Facultad de Ciencias Físicas, for
+# content/unmsm/facultad.md. `office` is the school's line in
+# data/directory.yaml, which names its director; a school without one there
+# gives `director`, a slug. `entrants` and `graduates` count students per year,
+# from `numbers`, read on `checked`. The 2026 graduates are left out: the file
+# came out before the year closed.
+checked: 2026-12-25
+numbers: https://fisica.unmsm.edu.pe/uploads/fisica/Numero_de_Alumnos_Ingresantes_Matriculados_y_Egresados_por_ano_2020_2026_3fe42e152f_023e9368d5.pdf
+
+schools:
+  - name: Física
+    about:
+      Forma investigadores y docentes en física teórica, experimental y
+      aplicada. Este sitio cubre sus cursos.
+    page: /unmsm
+    link: Los cursos, ciclo por ciclo
+    office: Escuela Profesional de Física
+    entrants:
+      { 2020: 74, 2021: 85, 2022: 109, 2023: 125, 2024: 56, 2025: 73, 2026: 80 }
+    graduates: { 2020: 47, 2021: 29, 2022: 28, 2023: 48, 2024: 26, 2025: 27 }
+
+  - name: Ingeniería Mecánica de Fluidos
+    about:
+      Estudia el movimiento de líquidos y gases y lo aplica a obras hidráulicas,
+      máquinas, energía y ambiente. Es la escuela con más estudiantes.
+    office: Escuela Profesional de Ingeniería Mecánica de Fluidos
+    entrants:
+      {
+        2020: 89,
+        2021: 101,
+        2022: 98,
+        2023: 151,
+        2024: 66,
+        2025: 87,
+        2026: 104,
+      }
+    graduates: { 2020: 116, 2021: 118, 2022: 108, 2023: 39, 2024: 19, 2025: 38 }
+
+  - name: Geofísica
+    about:
+      Estudia la Tierra sólida, el océano y la atmósfera con las herramientas de
+      la física. Dura cinco años y recibió a su primera promoción con el examen
+      de admisión 2026-II.
+    source: https://www.unmsm.edu.pe/noticias-y-eventos/noticias/noticia-detalle/san-marcos-lanza-nueva-carrera-de-geofisica-para-contribuir-a-la-gestion-de-riesgo-de-desastres-y-al-desarrollo-sostenible-del-pais
+    link: El anuncio de San Marcos
+    entrants: { 2026: 89 }
+
+  - name: Ciencia de Materiales y Nanotecnología
+    about:
+      Estudia y diseña materiales para la medicina, la minería, la energía y la
+      electrónica. El Consejo Universitario la aprobó en junio de 2026, con 40
+      vacantes para la admisión 2027.
+    source: https://www.unmsm.edu.pe/noticias-y-eventos/noticias/noticia-detalle/unmsm-formara-expertos-en-nanotecnologia-y-materiales-avanzados-con-nueva-escuela-profesional
+    link: El anuncio de San Marcos
+    director: juan-carlos-gonzalez-gonzalez

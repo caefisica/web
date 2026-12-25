@@ -1,0 +1,22 @@
+{{- /* The faculty: its schools (data/schools.yaml), how many students enter and finish, and its departments with their teachers (data/departments.json). Who leads each one is in data/directory.yaml. */ -}}
+{{ define "main" }}
+{{- $schools := hugo.Data.schools }}
+{{- $departments := hugo.Data.departments }}
+<div class="py-page">
+	{{ partial "ui/page-head.html" (dict "page" .) }}
+	<section class="section-group band" id="escuelas">
+		<h2>Escuelas</h2>
+		{{ partial "facultad/schools.html" $schools.schools }}
+	</section>
+	<section class="section-group band" id="estudiantes">
+		<h2>Quiénes ingresan y egresan</h2>
+		{{ partial "facultad/students.html" $schools }}
+	</section>
+	{{- range $departments.departments }}
+		{{ partial "facultad/department.html" . }}
+	{{- end }}
+	<p class="mt-8 text-muted">
+		Principal, asociado y auxiliar son las categorías de la carrera docente, de mayor a menor. Las listas son las que publicó la facultad para 2026, leídas el {{ partial "ui/date.html" (time.AsTime $departments.checked) }}. Para saber quién dictó cada curso, mira <a href="{{ (site.GetPage "/unmsm/docentes").RelPermalink }}">los docentes</a>; para escribir a una oficina, <a href="{{ (site.GetPage "/unmsm/tramites/directorio").RelPermalink }}">el directorio</a>.
+	</p>
+</div>
+{{ end }}

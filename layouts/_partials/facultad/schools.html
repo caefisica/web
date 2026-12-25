@@ -1,0 +1,15 @@
+{{- /* The schools as blocks, each with what it studies, who directs it and one link. Context: the schools of data/schools.yaml. */ -}}
+<ul class="schools faculty-body">
+	{{- range . }}
+		{{- $link := .link }}
+		{{- $url := .source }}
+		{{- with .page }}{{ $url = (site.GetPage .).RelPermalink }}{{ end }}
+		<li>
+			<h3>{{ .name }}</h3>
+			<p>{{ .about }}</p>
+			{{- with .office }}<p>Dirige: {{ partial "facultad/head.html" (partial "data/office.html" .) }}</p>{{ end }}
+			{{- with .director }}<p>Dirige: {{ partial "data/person-links.html" (slice .) }}</p>{{ end }}
+			{{- with $url }}<p><a href="{{ . }}">{{ $link }}</a></p>{{ end }}
+		</li>
+	{{- end }}
+</ul>

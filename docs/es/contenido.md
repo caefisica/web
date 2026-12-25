@@ -18,6 +18,7 @@ content/
 ├── apuntes/<tema>/                    apuntes por tema
 ├── blog/<NNN-nombre>/index.md         entradas del blog
 ├── unmsm/docentes/_index.md           lista de quienes dictan los sílabos
+├── unmsm/facultad.md                  escuelas, departamentos y docentes
 ├── personas/_content.gotmpl           una página por persona de los registros
 ├── personas/<slug>/index.md           texto escrito sobre una persona
 ├── fisicos/_index.md                  el mapa de los físicos peruanos
@@ -122,6 +123,24 @@ videos sin `person` muestra el texto de `lecturer` sin enlace.
 cómo colaborar. [`/unmsm/docentes/`](../../layouts/docentes/list.html) lista a
 cada `professor` de los sílabos y cada `author` de los exámenes con sus cursos.
 [`/fisicos/`](fisicos.md#mapa-de-físicos) encuentra a todos por nombre.
+
+## La facultad
+
+[`/unmsm/facultad/`](../../layouts/facultad/single.html) muestra las escuelas,
+los estudiantes por año y los docentes de cada departamento. Sus datos están en
+tres archivos:
+
+- [`data/schools.yaml`](../../data/schools.yaml): cada escuela, con sus
+  ingresantes y egresados por año.
+- [`data/departments.json`](../../data/departments.json): cada departamento con
+  sus docentes, de las listas que la facultad publica cada año. `person` es el
+  slug de un docente con página; los demás llevan `name`. `category` es
+  principal, asociado o auxiliar, y `hours` es `exclusive` (dedicación
+  exclusiva), `full` (tiempo completo) o `part` (tiempo parcial). La página de
+  la persona muestra este puesto en «En San Marcos».
+- [`data/directory.yaml`](../../data/directory.yaml): las oficinas y quién las
+  dirige. Una escuela y un departamento nombran la suya en `office`, así que un
+  cambio de director se escribe una sola vez, ahí.
 
 ## Crear un archivo
 

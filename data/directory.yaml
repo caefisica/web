@@ -86,6 +86,7 @@ groups:
         mail: depfis@unmsm.edu.pe
       - office: Física Atómica, Nuclear y Molecular
         name: Mg. Óscar Santiago Monroy Cárdenas
+        person: oscar-santiago-monroy-cardenas
         extension: 3807
         mail: depfis@unmsm.edu.pe
       - office: Física Interdisciplinaria
@@ -95,6 +96,7 @@ groups:
         mail: depfis@unmsm.edu.pe
       - office: Ingeniería Mecánica de Fluidos
         name: Dr. Arístides Serruto Colque
+        person: aristides-ramon-serruto-colque
         extension: 3811
         mail: daimf@unmsm.edu.pe
 

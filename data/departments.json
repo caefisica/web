@@ -1,0 +1,688 @@
+{
+  "checked": "2026-12-25",
+  "departments": [
+    {
+      "id": "estado-solido",
+      "office": "Física del Estado Sólido",
+      "source": "https://fisica.unmsm.edu.pe/uploads/fisica/PLANA_DOCENTE_DAFES_2026_ACTUALIZADO_57cef14013.pdf",
+      "teachers": [
+        {
+          "person": "felix-julian-acevedo-poma",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "angel-guillermo-bustamante-dominguez",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "cesar-cabrera-arista",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "miguel-angel-castillo-corzo",
+          "category": "Principal",
+          "hours": "part"
+        },
+        {
+          "person": "andres-nestor-diaz-sandoval",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "robert-marino-espinoza-bernardo",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "person": "sthy-warren-flores-daorta",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "person": "jesus-walter-flores-santibanez",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "moises-humberto-garcia-santivanez",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "juan-carlos-gonzalez-gonzalez",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "robert-mikhail-guzman-arellano",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "name": "Jorge Enrique Huayna Dueñas",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "carlos-vladimir-landauro-saenz",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "whualkuer-enrique-lozano-bartra",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "erich-victor-manrique-castillo",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "jose-julian-medina-medina",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Emilio Medrano Atencio",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "rocio-amelia-montalvo-balarezo",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "name": "José Moreno Tarazona",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "miguel-angel-mosquera-molina",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "name": "Percy Arturo Paz Retuerto",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "victor-antonio-pena-rodriguez",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "mauro-quiroga-agurto",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "justiniano-quispe-marcatoma",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "juan-adrian-ramos-guivar",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "felipe-americo-reyes-navarro",
+          "category": "Principal",
+          "hours": "part"
+        },
+        {
+          "name": "Malco Hayti Reyes Sifuentes",
+          "category": "Auxiliar",
+          "hours": "exclusive"
+        },
+        {
+          "person": "pablo-rivera",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "chachi-rojas-ayala",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "justo-rojas-tapia",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "richard-saul-toribio-saavedra",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "alejandro-ladislao-trujillo-quinde",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "jaime-francisco-vento-flores",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "augurio-narciso-zavala-trujillo",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "elvira-leticia-zeballos-velasquez",
+          "category": "Principal",
+          "hours": "exclusive"
+        }
+      ]
+    },
+    {
+      "id": "atomica-nuclear",
+      "office": "Física Atómica, Nuclear y Molecular",
+      "source": "https://fisica.unmsm.edu.pe/uploads/fisica/PLANA_DOCENTE_DAFA_Ny_M_2026_ACTUALIZADO_7bf25ae429.pdf",
+      "teachers": [
+        {
+          "person": "oscar-adan-acevedo-sanchez",
+          "category": "Auxiliar",
+          "hours": "exclusive"
+        },
+        {
+          "person": "cesar-augusto-aguirre-cespedes",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Pablo Ciro Alarcón Velazco",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "oscar-rolando-baltuano-elias",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Emilio Manuel Becerra Castro",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "jorge-aurelio-bravo-cabrejos",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "raul-felix-carita-montero",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "eduardo-becquer-carrasco-solis",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "name": "Julio Mariano Chicana López",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "eduardo-custodio-chung",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "name": "Antonio Escalante Aburto",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "navor-enrique-figueroa-jamanca",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "walter-flores-vega",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "José Hermenegildo Galarreta Díaz",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "jhonny-richard-huamani-chaviguri",
+          "category": "Auxiliar",
+          "hours": "exclusive"
+        },
+        {
+          "person": "jose-fernando-marquez-pachas",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Luis Bernardo Mendoza Carbajal",
+          "category": "Auxiliar",
+          "hours": "exclusive"
+        },
+        {
+          "person": "marco-antonio-merma-jara",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "oscar-santiago-monroy-cardenas",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "javier-sempronio-montenegro-joo",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Fanny Esmeralda Mori Escobar",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "erick-oscar-natividad-zevallos",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "alejandro-daniel-paredes-cabrel",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "galo-patino-camargo",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "jesus-felix-sanchez-ortiz",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "carlos-javier-solano-salinas",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "eduardo-gonzalo-villarreyes-pena",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "fulgencio-villegas-silva",
+          "category": "Principal",
+          "hours": "exclusive"
+        }
+      ]
+    },
+    {
+      "id": "interdisciplinaria",
+      "office": "Física Interdisciplinaria",
+      "source": "https://fisica.unmsm.edu.pe/uploads/fisica/PLANA_DOCENTE_DAFI_2026_ACTUALIZADO_9edface36c.pdf",
+      "teachers": [
+        {
+          "person": "rolando-wilder-adriano-pena",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "jaime-aguilar-lome",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "jose-domingo-arbanil-vela",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "luis-alberto-bolarte-canals",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "rafael-edgardo-carlos-reyes",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "maria-luisa-ceron-loayza",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Raúl Ángel Contreras Contreras",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "jose-carlos-eche",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "silvia-espinoza-suarez",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "julio-andres-fabian-salvador",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "octavio-fashe-raymundo",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "walter-robert-guevara-day",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Arnulfo Alipio Guillén Guevara",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "garin-fedor-janampa-ananos",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "cesar-omar-jimenez-tintaya",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "melchor-nicolas-llosa-demartini",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "mirian-esther-mejia-santillan",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "juan-neil-mendoza-nolorbe",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Fernando Mestanza Hernández",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Biviano Miramira Tipula",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "person": "jenny-aleida-montoya-burga",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "nick-jhonatan-moreno-moreno",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "david-pareja-quispe",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "mara-elizabeth-pelayo-baldarrago",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Erick Félix Quesquén Alarcón",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "jorge-martin-quispe-sanchez",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "joel-rojas-acuna",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "miguel-fidencio-saavedra-juan-de-dios",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Felipe Sánchez Nolasco",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "person": "jorge-luis-susanibar-zevallos",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "mabel-erlinda-tesillo-quispe",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "person": "teofilo-vargas-auccalla",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "cesar-gualberto-victoria-barros",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "luis-pablo-vilcapoma-lazaro",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "gilberto-yactayo-yactayo",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "person": "roxani-marisa-yaringano-limache",
+          "category": "Auxiliar",
+          "hours": "part"
+        }
+      ]
+    },
+    {
+      "id": "mecanica-fluidos",
+      "office": "Ingeniería Mecánica de Fluidos",
+      "source": "https://fisica.unmsm.edu.pe/uploads/fisica/PLANA_DOCENTE_DAIMF_2026_ACTUALIZADO_90d44c42ea.pdf",
+      "teachers": [
+        {
+          "name": "Jesús Walter Acha Espinoza",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Reuter Arturo Aliaga Díaz",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "person": "wilson-emilio-alvarado-torres",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Miguel Ernesto Arámbulo Manrique",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "name": "Miguel Ángel Astorayme Valenzuela",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Carlos Augusto Antonio Carbonel Huamán",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "name": "María del Pilar Chávez Lizama",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Juan Miguel de la Torre Ostos",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Mario Alberto García Pérez",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Jorge Luis Gastelo Villanueva",
+          "category": "Principal",
+          "hours": "part"
+        },
+        {
+          "name": "Juan José Guillermo Navarro",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Emanuel Jesús Guzmán Zorrilla",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Manuel Vicente Herquinio Arias",
+          "category": "Auxiliar",
+          "hours": "full"
+        },
+        {
+          "name": "Adolfo Carlos Lozada Pedraza",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Enoch Aurelio Maguiña Rodríguez",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Rubén Esaú Mogrovejo Gutiérrez",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Gustavo Ordóñez Cárdenas",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Miguel Ángel Ormeño Valeriano",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Eliseo Páez Apolinario",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "name": "Henry Manuel Pala Reyes",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Jairo Pinedo Taquía",
+          "category": "Auxiliar",
+          "hours": "part"
+        },
+        {
+          "name": "Julio Jesús Quijano Vargas",
+          "category": "Asociado",
+          "hours": "part"
+        },
+        {
+          "person": "cesar-alejandro-quispe-gonzales",
+          "category": "Principal",
+          "hours": "full"
+        },
+        {
+          "person": "guido-americo-rozas-olivera",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "name": "Beatriz Luisa Salvador Gutiérrez",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "person": "bernardino-pedro-salvador-rojas",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Lozano Pedro Sánchez Cortez",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "person": "douglas-donal-sarango-julca",
+          "category": "Principal",
+          "hours": "exclusive"
+        },
+        {
+          "person": "aristides-ramon-serruto-colque",
+          "category": "Asociado",
+          "hours": "full"
+        },
+        {
+          "name": "Elmer Raúl Vargas Roncal",
+          "category": "Auxiliar",
+          "hours": "exclusive"
+        },
+        {
+          "person": "victor-alfredo-yzocupe-curahua",
+          "category": "Asociado",
+          "hours": "exclusive"
+        },
+        {
+          "name": "Roberto Luis Zegarra Velásquez",
+          "category": "Auxiliar",
+          "hours": "part"
+        }
+      ]
+    }
+  ]
+}

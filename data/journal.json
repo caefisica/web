@@ -50,7 +50,8 @@
           "title": "Hamiltonian systems with constraints",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.29i2.30583",
@@ -94,7 +95,8 @@
               "slug": "marco-antonio-merma-jara"
             },
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Fulgencio Villegas",
@@ -393,13 +395,15 @@
           "title": "Evaluación del producto de precipitación PISCO y ERA5 para generar Caudales Diarios en la cuenca del río Pativilca",
           "authors": [
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Jorge Gastelo Villanueva"
             },
             {
-              "name": "Aristides Ramon Serruto Colque"
+              "name": "Aristides Ramon Serruto Colque",
+              "slug": "aristides-ramon-serruto-colque"
             },
             {
               "name": "Yazid Cordero"
@@ -421,7 +425,8 @@
               "slug": "pablo-rivera"
             },
             {
-              "name": "Rocío Amelia Montalvo Balarezo"
+              "name": "Rocío Amelia Montalvo Balarezo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             }
           ],
           "doi": "10.15381/rif.v28i3.32452",
@@ -463,7 +468,8 @@
               "name": "Enrique Tafur"
             },
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Emanuel Guzmán"
@@ -487,7 +493,8 @@
               "name": "Teresa Velásquez"
             },
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             }
           ],
           "doi": "10.15381/rif.28i2.30511",
@@ -510,7 +517,8 @@
           "title": "Origin and oscillation of neutrinos in the matter",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.28i2.28594",
@@ -562,7 +570,8 @@
           "title": "Corrección: Pruebas estadísticas en física de partículas",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v28i2.30414",
@@ -628,7 +637,8 @@
           "title": "Formalismo Hamiltoniano de los modelos de Bianchi con constante cosmológica",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v28i1.27302",
@@ -640,7 +650,8 @@
           "title": "Perfilometría de superficies mediante franjas desfocalizadas",
           "authors": [
             {
-              "name": "Rocío Amelia Montalvo Balarezo"
+              "name": "Rocío Amelia Montalvo Balarezo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "Pablo Héctor Rivera Riofano",
@@ -656,14 +667,16 @@
           "title": "Implicaciones de la Medición Cuántica en la Naturaleza de la Realidad",
           "authors": [
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Marco Merma",
               "slug": "marco-antonio-merma-jara"
             },
             {
-              "name": "Javier Montenegro"
+              "name": "Javier Montenegro",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v28i1.29411",
@@ -759,7 +772,8 @@
           "title": "Statistical tests in particle physics",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v27i3.23824",
@@ -838,7 +852,8 @@
               "slug": "marco-antonio-merma-jara"
             },
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Miguel Castillo",
@@ -900,7 +915,8 @@
           "title": "The symmetry S3 in the dark matter",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v27i2.28264",
@@ -1090,7 +1106,8 @@
           "title": "Relativistic theory of the gravitation for Modified Newtonian Dynamics",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v26i3.23641",
@@ -1156,7 +1173,8 @@
               "name": "T. O. Velásquez Bejarano"
             },
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             }
           ],
           "doi": "10.15381/rif.v26i3.25624",
@@ -1265,7 +1283,8 @@
           "title": "Global symmetry breaking and topological defects",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v26i2.23688",
@@ -1294,7 +1313,8 @@
           "title": "The Boltzmann equation and Cosmic Microwave Background",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v26i2.23631",
@@ -1347,7 +1367,8 @@
           "title": "La aceleración de la luz en el vacío de un medio resistente",
           "authors": [
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Marco Merma",
@@ -1408,7 +1429,8 @@
           "title": "Gravitation, cosmology and dark matter",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v26i1.22806",
@@ -1427,7 +1449,8 @@
           "title": "Relic Particle Production",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i3.22291",
@@ -1463,7 +1486,8 @@
           "title": "Análisis de la velocidad de la luz en el vacío de un medio resistente",
           "authors": [
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Marco Merma",
@@ -1505,7 +1529,8 @@
           "title": "Corrigendum: On the relativistic theory of the asymmetric field",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i3.23719",
@@ -1581,7 +1606,8 @@
           "title": "Relativistic theory of the asymmetric field",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i2.21449",
@@ -1593,7 +1619,8 @@
           "title": "Corrigendum: A relativistic theory of the field",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i2.22486",
@@ -1605,7 +1632,8 @@
           "title": "Corrigendum: A relativistic theory of the field II",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i2.22487",
@@ -1624,7 +1652,8 @@
           "title": "General relativistic theory of gravity and electricity",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i1.14972",
@@ -1681,7 +1710,8 @@
           "title": "Hamiltonian formalism of the Bianchi's models",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v25i1.21413",
@@ -1768,7 +1798,8 @@
           "title": "A relativistic theory of the field II: Hamilton's principle and Bianchi's identities",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v24i3.14375",
@@ -1903,7 +1934,8 @@
               "name": "Abel Carmona Arteaga"
             },
             {
-              "name": "Douglas Donal Sarango Julca"
+              "name": "Douglas Donal Sarango Julca",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Mario García Pérez"
@@ -1997,7 +2029,8 @@
           "title": "Estudio de la aceleración de la luz en el vacío",
           "authors": [
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Marco Merma",
@@ -2144,7 +2177,8 @@
           "title": "Análisis espectral de la cinemática esencial del vacío",
           "authors": [
             {
-              "name": "Oscar Santiago Monroy Cárdenas"
+              "name": "Oscar Santiago Monroy Cárdenas",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Marco Antonio Merma Jara",
@@ -2160,7 +2194,8 @@
           "title": "A relativistic theory of the field",
           "authors": [
             {
-              "name": "Mississippi Valenzuela"
+              "name": "Mississippi Valenzuela",
+              "slug": "mississippi-valenzuela"
             }
           ],
           "doi": "10.15381/rif.v24i2.14245",
@@ -2254,7 +2289,8 @@
           "title": "Calibrando una cámara digital",
           "authors": [
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "P. H. Rivera",
@@ -2270,7 +2306,8 @@
           "title": "Emisión de gases de efecto invernadero en la planificación de la generación de energía del Sistema Eléctrico Interconectado del Perú",
           "authors": [
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Teresa Velásquez"
@@ -2596,7 +2633,8 @@
           "title": "Determinación del coeficiente de descarga de una compuerta plana deslizante de fuerte carga hidráulica",
           "authors": [
             {
-              "name": "Bernardino Salvador Rojas"
+              "name": "Bernardino Salvador Rojas",
+              "slug": "bernardino-pedro-salvador-rojas"
             }
           ],
           "doi": "10.15381/rif.v23i3.20316",
@@ -2898,7 +2936,8 @@
           "title": "Estudio de la posible variación de la velocidad de la luz en el vacío utilizando el modelo de los cuantos vectoriales",
           "authors": [
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Marco Merma",
@@ -3149,7 +3188,8 @@
               "name": "Alexander Leandro"
             },
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             }
           ],
           "doi": "10.15381/rif.v22i1.20280",
@@ -3262,13 +3302,15 @@
           "title": "Influencia de los volúmenes hídricos almacenados en la laguna Sibinacocha en la 2da etapa de rehabilitación de la central hidroeléctrica Machupicchu",
           "authors": [
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Teresa Velasquez"
             },
             {
-              "name": "Guido Rozas"
+              "name": "Guido Rozas",
+              "slug": "guido-americo-rozas-olivera"
             },
             {
               "name": "Jorge Gastelo"
@@ -3319,7 +3361,8 @@
           "title": "Impresiones 3D en física aplicada",
           "authors": [
             {
-              "name": "Rocío Montalvo"
+              "name": "Rocío Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "A.D. De la Cruz"
@@ -3350,7 +3393,8 @@
           "title": "Análisis de un Sistema de Referencia Inercial",
           "authors": [
             {
-              "name": "Oscar Monroy"
+              "name": "Oscar Monroy",
+              "slug": "oscar-santiago-monroy-cardenas"
             }
           ],
           "doi": "10.15381/rif.v21i1.20231",
@@ -3479,7 +3523,8 @@
               "name": "Emanuel Guzmán"
             },
             {
-              "name": "Douglas Sarango"
+              "name": "Douglas Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Carlos Carbonel"
@@ -3597,7 +3642,8 @@
           "title": "Experimentando el circuito de Chua",
           "authors": [
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "P. H. Rivera",
@@ -3667,7 +3713,8 @@
           "title": "El uso del decremento logarítmico para evaluar el amortiguamiento en las oscilaciones",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v19i1.13552",
@@ -3783,7 +3830,8 @@
           "title": "Estructura de la velocidad durante un episodio caótico",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v18i2.11582",
@@ -3797,7 +3845,8 @@
               "name": "G. A. Valdivia"
             },
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "P. H. Rivera",
@@ -3908,7 +3957,8 @@
           "title": "Evaluación de la concavidad de un espejo para telescopio mediante procesamiento de un solo interferograma",
           "authors": [
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "Mabel Tesillo",
@@ -3986,7 +4036,8 @@
           "title": "Multiplicidad y transitoriedad de los eventos caóticos",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v17i2.11542",
@@ -4019,7 +4070,8 @@
           "title": "Simulación del sistema hidraúlico e hidrológico de la cuenca del río Rímac-Santa Eulalia",
           "authors": [
             {
-              "name": "D. D. Sarango"
+              "name": "D. D. Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "J. Gástelo"
@@ -4043,7 +4095,8 @@
           "title": "Virtual Lab para la binarización vía histograma de imágenes en niveles de gris: Umbral heurístico",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v17i2.11541",
@@ -4124,7 +4177,8 @@
           "title": "Diseño aerodinámico de un túnel de viento de bajas velocidades",
           "authors": [
             {
-              "name": "C. A. Quispe Gonzáles"
+              "name": "C. A. Quispe Gonzáles",
+              "slug": "cesar-alejandro-quispe-gonzales"
             },
             {
               "name": "W. J. Urcuhuaranga Esteban"
@@ -4173,7 +4227,8 @@
               "name": "M. C. Gutiérrez"
             },
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "P. H. Rivera",
@@ -4380,7 +4435,8 @@
               "name": "J. M. Marchena"
             },
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "J. W. Flores"
@@ -4477,13 +4533,16 @@
           "title": "Determinación del rendimiento hídrico en la cuenca alta del río Grande en Puno",
           "authors": [
             {
-              "name": "Douglas D. Sarango"
+              "name": "Douglas D. Sarango",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
-              "name": "Guido A. Rozas"
+              "name": "Guido A. Rozas",
+              "slug": "guido-americo-rozas-olivera"
             },
             {
-              "name": "Bernardino Salvador"
+              "name": "Bernardino Salvador",
+              "slug": "bernardino-pedro-salvador-rojas"
             },
             {
               "name": "Teresa O. Velásquez"
@@ -4537,7 +4596,8 @@
           "title": "Uso del OSLO en la enseñanza de la óptica",
           "authors": [
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "P. H. Rivera",
@@ -4560,10 +4620,12 @@
           "title": "Análisis de flujo y su influencia en el diámetro medio de las gotas para inyectores de mistura interna tipo Y",
           "authors": [
             {
-              "name": "C. A. Quispe Gonzáles"
+              "name": "C. A. Quispe Gonzáles",
+              "slug": "cesar-alejandro-quispe-gonzales"
             },
             {
-              "name": "W. E. Alvarado Torres"
+              "name": "W. E. Alvarado Torres",
+              "slug": "wilson-emilio-alvarado-torres"
             },
             {
               "name": "F. S. Costa"
@@ -4581,10 +4643,12 @@
           "title": "Comparación de costos de producción conjunta de electricidad y calor usando gas natural y glicerol",
           "authors": [
             {
-              "name": "C. A. Quispe Gonzáles"
+              "name": "C. A. Quispe Gonzáles",
+              "slug": "cesar-alejandro-quispe-gonzales"
             },
             {
-              "name": "W. E. Alvarado Torres"
+              "name": "W. E. Alvarado Torres",
+              "slug": "wilson-emilio-alvarado-torres"
             },
             {
               "name": "M. A. Ormeño Valeriano"
@@ -5005,7 +5069,8 @@
               "slug": "abrahan-pablo-aslla-quispe"
             },
             {
-              "name": "R. A. Montalvo"
+              "name": "R. A. Montalvo",
+              "slug": "rocio-amelia-montalvo-balarezo"
             },
             {
               "name": "P. H. Rivera",
@@ -5284,7 +5349,8 @@
               "name": "H. Herrera Pamo"
             },
             {
-              "name": "Douglas D. Sarango"
+              "name": "Douglas D. Sarango",
+              "slug": "douglas-donal-sarango-julca"
             }
           ],
           "doi": "10.15381/rif.v13i01.8922",
@@ -5672,7 +5738,8 @@
           "title": "TRANSITION TO CHAOS IN THE DAMPED & FORCED NON-LINEAR OSCILLATOR",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v12i01.8722",
@@ -5684,7 +5751,8 @@
           "title": "EL PROBLEMA DE LA ESCALA DE PLANCK",
           "authors": [
             {
-              "name": "Oscar Monroy Cárdenas"
+              "name": "Oscar Monroy Cárdenas",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Mateo Márquez Jacome",
@@ -5700,7 +5768,8 @@
           "title": "USO DE SERIES SINTÉTICAS DE CAUDALES MENSUALES EN EL CÁLCULO DEL COSTO MARGINAL DE ENERGÍA DEL SISTEMA ELÉCTRICO INTERCONECTADO NACIONAL DEL PERÚ",
           "authors": [
             {
-              "name": "Douglas Sarango J."
+              "name": "Douglas Sarango J.",
+              "slug": "douglas-donal-sarango-julca"
             },
             {
               "name": "Teresa Velásquez B."
@@ -5788,7 +5857,8 @@
           "title": "MODELACION DE FLUJO 1D EN EL RIO UCAYALI",
           "authors": [
             {
-              "name": "Victor A. Yzocupe"
+              "name": "Victor A. Yzocupe",
+              "slug": "victor-alfredo-yzocupe-curahua"
             }
           ],
           "doi": "10.15381/rif.v9i02.8583",
@@ -5813,7 +5883,8 @@
           "title": "IMAGERY: A VIRTUAL LABORATORY FOR TRAINING ON DIGITAL IMAGE PROCESSING",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v9i02.8585",
@@ -5911,7 +5982,8 @@
           "title": "ANALISIS DEL PROBLEMA DE INTRUSION MARINA DEL ACUIFERO DE CHILCA MEDIANTE MODELAMIENTO NUMERICO",
           "authors": [
             {
-              "name": "Douglas D. Sarango J."
+              "name": "Douglas D. Sarango J.",
+              "slug": "douglas-donal-sarango-julca"
             }
           ],
           "doi": "10.15381/rif.v9i02.8592",
@@ -5972,7 +6044,8 @@
           "title": "EFECTOS DEL LASER Y LOS RAYOS X EN METALES",
           "authors": [
             {
-              "name": "Oscar S. Monroy C."
+              "name": "Oscar S. Monroy C.",
+              "slug": "oscar-santiago-monroy-cardenas"
             },
             {
               "name": "Mateo Márquez J.",
@@ -6015,7 +6088,8 @@
           "title": "SIMULACION DE FLUJO 1D EN CANALES ABIERTOS",
           "authors": [
             {
-              "name": "Víctor A. Yzocupe"
+              "name": "Víctor A. Yzocupe",
+              "slug": "victor-alfredo-yzocupe-curahua"
             }
           ],
           "doi": "10.15381/rif.v9i01.8608",
@@ -6080,7 +6154,8 @@
           "title": "A VIRTUAL LAB TO VISUALIZE THE PERFORMANCE OF THE HOPFIELD’S NEURAL NETWORK FOR ASSOCIATIVE CONTENT-ADDRESSABLE MEMORY",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v9i01.8614",
@@ -6159,7 +6234,8 @@
           "title": "CRITICA A LOS PRINCIPIOS FUNDAMENTALES DE LA FISICA: EL PROBLEMA DE LA PARTICULA ELEMENTAL",
           "authors": [
             {
-              "name": "Oscar S. Monroy Cárdenas"
+              "name": "Oscar S. Monroy Cárdenas",
+              "slug": "oscar-santiago-monroy-cardenas"
             }
           ],
           "doi": "10.15381/rif.v9i01.8620",
@@ -6306,7 +6382,8 @@
           "title": "Impacto Ambiental por uso del Gas Natural de Camisea en la Generación de Energía Eléctrica en el Perú",
           "authors": [
             {
-              "name": "Douglas D. Sarango J."
+              "name": "Douglas D. Sarango J.",
+              "slug": "douglas-donal-sarango-julca"
             }
           ],
           "doi": "10.15381/rif.v8i02.8555",
@@ -6438,7 +6515,8 @@
           "title": "Searching for Regularities in the Square Net Site Percolation",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v8i02.8563",
@@ -6621,7 +6699,8 @@
           "title": "MODELO DE DISPERSION DE CONTAMINANTES EN AGUAS RASAS",
           "authors": [
             {
-              "name": "Víctor A. Yzocupe"
+              "name": "Víctor A. Yzocupe",
+              "slug": "victor-alfredo-yzocupe-curahua"
             }
           ],
           "doi": "10.15381/rif.v8i01.8838",
@@ -6688,7 +6767,8 @@
           "title": "SELECTIVE DYNAMICS RELEASING FRAME KNOW HOW & WHY",
           "authors": [
             {
-              "name": "Javier Montenegro Joo"
+              "name": "Javier Montenegro Joo",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v7i01-02.8803",
@@ -6919,7 +6999,8 @@
           "title": "Modelo numérico de flujo bidimensional de la Bahía Paracas",
           "authors": [
             {
-              "name": "Víctor A. Yzocupea"
+              "name": "Víctor A. Yzocupea",
+              "slug": "victor-alfredo-yzocupe-curahua"
             }
           ],
           "doi": "10.15381/rif.v5i01-02.8743",
@@ -6994,7 +7075,8 @@
           "title": "Invariant recognition of rectangular biscuits through an algorithm operating exclusively in hough space. Flawed pieces detection",
           "authors": [
             {
-              "name": "Javier Montenegro J."
+              "name": "Javier Montenegro J.",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v5i01-02.8791",
@@ -7006,7 +7088,8 @@
           "title": "lntroducing a selective dynamics releasing frame algorithm to speed-up stochastic aggregation computer simulations",
           "authors": [
             {
-              "name": "Javier Montenegro J."
+              "name": "Javier Montenegro J.",
+              "slug": "javier-sempronio-montenegro-joo"
             }
           ],
           "doi": "10.15381/rif.v5i01-02.8792",
@@ -7166,7 +7249,8 @@
           "title": "FOTOIONIZACIÓN DE METALES",
           "authors": [
             {
-              "name": "Oscar S. Monroy Cárdenas"
+              "name": "Oscar S. Monroy Cárdenas",
+              "slug": "oscar-santiago-monroy-cardenas"
             }
           ],
           "doi": "10.15381/rif.v3i01-02.8601",
