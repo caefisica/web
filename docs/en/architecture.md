@@ -218,11 +218,10 @@ the breadcrumbs, the footer and the pagination carry
 `data-pagefind-ignore="all"`, so results show only the page's text.
 
 **The server.** [`wrangler.toml`](../../wrangler.toml) defines the Worker `web`:
-`assets.directory = "./public"` serves it and missing routes return `404.html`
-(`not_found_handling = "404-page"`). Its script, `worker/index.ts`, answers only
-`/api/search` and `/api/visit`, which log searches and page views. The host
-comes from `baseURL` in
-[`config/_default/config.toml`](../../config/_default/config.toml). Details:
+`assets.directory = "./public"` serves it. Its script, `worker/index.ts`,
+answers `/api/search` and `/api/visit`, which log searches and page views, and
+the paths with no file, which return `404.html`. The host comes from `baseURL`
+in [`config/_default/config.toml`](../../config/_default/config.toml). Details:
 [deployment](despliegue.md).
 
 ## Code map

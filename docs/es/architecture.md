@@ -218,10 +218,9 @@ migas de pan, el pie y la paginación llevan `data-pagefind-ignore="all"`, así
 los resultados muestran solo el texto de la página.
 
 **El servidor.** [`wrangler.toml`](../../wrangler.toml) define el Worker `web`:
-`assets.directory = "./public"` lo sirve y las rutas inexistentes devuelven
-`404.html` (`not_found_handling = "404-page"`). Su script, `worker/index.ts`,
-responde solo `/api/search` y `/api/visit`, que registran búsquedas y visitas.
-El host sale de `baseURL` en
+`assets.directory = "./public"` lo sirve. Su script, `worker/index.ts`, responde
+`/api/search` y `/api/visit`, que registran búsquedas y visitas, y las rutas sin
+archivo, que devuelven `404.html`. El host sale de `baseURL` en
 [`config/_default/config.toml`](../../config/_default/config.toml). Detalles:
 [despliegue](despliegue.md).
 
