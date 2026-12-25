@@ -1,0 +1,8 @@
+{{- /* The dialog viewer.ts fills with the photos of the page: one slide for each a[data-photo], in page order. A finger moves the strip; the buttons are for the mouse and the keyboard. */ -}}
+<dialog id="viewer" aria-label="Fotos" autofocus tabindex="-1">
+	<ul class="viewer-strip" role="list" tabindex="-1"></ul>
+	<p class="viewer-count" role="status"></p>
+	<button class="viewer-button viewer-close" type="button" aria-label="Cerrar">{{ partial "ui/icon.html" "x" }}</button>
+	<button class="viewer-button viewer-prev" type="button" aria-label="Foto anterior">{{ partial "ui/icon.html" "chevron-left" }}</button>
+	<button class="viewer-button viewer-next" type="button" aria-label="Foto siguiente">{{ partial "ui/icon.html" "chevron-right" }}</button>
+</dialog>

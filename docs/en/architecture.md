@@ -261,6 +261,12 @@ in [`config/_default/config.toml`](../../config/_default/config.toml). Details:
   go through [`media/picture.html`](../../layouts/_partials/media/picture.html),
   which builds the `srcset` with the widths in `params.toml` and uses the
   browser's lazy loading (`loading="lazy"`).
+- A photo that opens large is a link to its file with `data-photo`, `data-width`
+  and `data-height`. A page that has one loads the viewer
+  ([`media/viewer.html`](../../layouts/_partials/media/viewer.html) and
+  `assets/js/viewer.ts`), which goes through all its photos. The value of
+  `data-photo` is the caption; when it is empty, the `figcaption` is.
+  `media/picture.html` sets them.
 
 Other folders in `layouts/`: each section uses the folder with its name.
 `personas` has no content files except the written pages: its adapter

@@ -261,6 +261,12 @@ archivo, que devuelven `404.html`. El host sale de `baseURL` en
   pasan por [`media/picture.html`](../../layouts/_partials/media/picture.html),
   que arma el `srcset` con los anchos de `params.toml` y usa la carga diferida
   del navegador (`loading="lazy"`).
+- Una foto que abre en grande es un enlace a su archivo con `data-photo`,
+  `data-width` y `data-height`. La página que tiene uno carga el visor
+  ([`media/viewer.html`](../../layouts/_partials/media/viewer.html) y
+  `assets/js/viewer.ts`), que pasa por todas sus fotos. El valor de `data-photo`
+  es el pie; si está vacío, vale el `figcaption`. `media/picture.html` ya lo
+  pone.
 
 Otras carpetas de `layouts/`: cada sección usa la carpeta con su nombre.
 `personas` no tiene archivos de contenido salvo las páginas escritas: su
