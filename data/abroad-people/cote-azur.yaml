@@ -1,0 +1,36 @@
+- list: https://inphyni.univ-cotedazur.eu/research/waves-and-quantum-physics
+  people:
+    - name: Fabrice Mortessagne
+      areas: [cuantica]
+      works: Dirige el grupo de ondas en sistemas complejos
+    - name: Frédéric Hébert
+      areas: [cuantica]
+      works: Dirige el grupo de física teórica
+    - name: William Guerin
+      areas: [cuantica]
+      works: Dirige el grupo de átomos fríos
+- list: https://inphyni.univ-cotedazur.eu/research/photonics
+  people:
+    - name: Nicolas Forget
+      areas: [cuantica]
+      works: Dirige el grupo de sistemas fotónicos complejos
+    - name: Sébastien Tanzilli
+      areas: [cuantica]
+      works: Dirige el grupo de fotónica e información cuántica
+    - name: Wilfried Blanc
+      areas: [cuantica]
+      works: Dirige el grupo de fibras ópticas
+- list: https://inphyni.univ-cotedazur.eu/research/nonlinear-physics-complex-fluids-and-biophysics
+  people:
+    - name: Céline Cohen
+      areas: [biofisica, complejos]
+      works: Dirige el grupo de microfluídica y biología en interfaces
+    - name: Christophe Raufaste
+      areas: [complejos]
+      works: Dirige el grupo de fluidos complejos
+    - name: Elisabeth Lemaire
+      areas: [complejos]
+      works: Dirige el grupo de suspensiones concentradas
+    - name: Pavel Kuzhir
+      areas: [materia, complejos]
+      works: Dirige el grupo de magnetorreología y nanomateriales

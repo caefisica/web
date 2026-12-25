@@ -1,0 +1,79 @@
+- list: https://fisica.uniandes.edu.co/investigacion/grupos-de-investigacion
+  people:
+    - name: Alejandra Valencia
+      areas: [cuantica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/alejandra-catalina-valencia
+      works: Óptica cuántica experimental y fotones entrelazados
+    - name: Alejandro García
+      areas: [astrofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/alejandro-garcia
+      works: Poblaciones estelares y escala de distancias
+    - name: Andrés Florez
+      areas: [particulas]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/andres-florez
+      works: Búsqueda de nueva física en CMS
+    - name: Antonio Manu Forero
+      areas: [biofisica, ensenanza]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/antonio-manu-forero
+      works: Microscopía, instrumentos de bajo costo y enseñanza
+    - name: Beatriz Sabogal
+      areas: [astrofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/beatriz-sabogal
+      works: Fotometría y espectroscopía de estrellas Be
+    - name: Benjamin Oostra
+      areas: [astrofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/benjamin-oostra
+      works: Espectrografía de estrellas e instrumentación
+    - name: Bernardo Gómez
+      areas: [particulas, astrofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/bernardo-gomez
+      works: Rayos cósmicos y detectores de partículas
+    - name: Carlos Ávila
+      areas: [particulas]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/carlos-avila
+    - name: Chad Leidy
+      areas: [biofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/chad-leidy
+      works: Membranas celulares y antibióticos
+    - name: Edgar Patiño
+      areas: [materia]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/edgar-patino
+      works: Nanodispositivos, superconductividad y espintrónica
+    - name: Ferney Rodríguez
+      areas: [materia]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/ferney-rodriguez
+      works: Propiedades optoelectrónicas y magnéticas de materiales
+    - name: Gabriel Téllez
+      areas: [complejos]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/gabriel-tellez
+      works: Coloides, matrices aleatorias y termodinámica estocástica
+    - name: Jaime Forero
+      areas: [astrofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/jaime-forero
+    - name: Juan Carlos Sanabria
+      areas: [particulas]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/juan-carlos-sanabria
+    - name: Juan Manuel Pedraza
+      areas: [biofisica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/juan-manuel-pedraza
+      works: Biología cuantitativa y sistemas biológicos complejos
+    - name: Julián Rincón
+      areas: [cuantica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/julian-rincon
+      works: Muchos cuerpos, entrelazamiento y redes tensoriales
+    - name: Luis Quiroga
+      areas: [cuantica]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/luis-quiroga-puello
+      works: Información cuántica y sistemas cuánticos abiertos
+    - name: Neelima Kelkar
+      areas: [nuclear]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/neelima-kelkar
+      works: Física nuclear teórica y sistemas exóticos
+    - name: Paula Giraldo
+      areas: [materia]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/paula-giraldo
+      works: Síntesis de monocristales y materiales cuánticos
+    - name: Yenny Hernández
+      areas: [materia]
+      url: https://fisica.uniandes.edu.co/departamento/nuestros-profesores/yenny-hernandez
+      works: Grafeno y otros materiales bidimensionales

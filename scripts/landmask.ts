@@ -54,6 +54,7 @@ const COUNTRY_NUMBERS: Record<string, string> = {
   CO: "170",
   DE: "276",
   ES: "724",
+  FR: "250",
   IT: "380",
   MX: "484",
   NL: "528",
