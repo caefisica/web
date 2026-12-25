@@ -1,0 +1,22 @@
+{{- /* Where a person's page comes from and how to ask for a change. Context: page and person (in data/physicists.json), if they have a record. */ -}}
+{{- partial "css.html" (slice "ui/person-note" "ui/text-links") -}}
+{{- $contact := "/contacto/" | relURL -}}
+{{- $title := .page.Title -}}
+{{- $sourced := .page.Params.sources -}}
+{{- with .person -}}
+	<p class="person-note text-links">
+		{{ if $sourced }}Cada dato enlaza su fuente pública. La ruta y la obra vienen de{{ else }}Copia de{{ end }}
+		{{ if eq .source "ctivitae" -}}
+			{{- $day := split .updated "-" -}}
+			su ficha de CTI Vitae, actualizada el {{ partial "ui/date.html" (time.AsTime (printf "%s-%s-%s" (index $day 2) (index $day 1) (index $day 0))) }}, con grados de SUNEDU
+		{{- else if eq .source "pucp" -}}
+			su página en el Portal del Profesorado de la PUCP, que no da los años
+		{{- else if eq .source "web" -}}
+			su página en {{ .site }}
+		{{- else -}}
+			su registro de ORCID
+		{{- end }}{{ with .openalex }}, y de OpenAlex para el área y la obra{{ end }}. Si eres {{ $title }} y quieres corregir algo, enviar una foto o salir del mapa, <a href="{{ $contact }}">escríbenos</a>.
+	</p>
+{{- else -}}
+	<p class="person-note text-links">Si eres {{ $title }} y quieres corregir algo o enviar una foto, <a href="{{ $contact }}">escríbenos</a>.</p>
+{{- end }}

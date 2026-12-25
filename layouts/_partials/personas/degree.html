@@ -1,0 +1,8 @@
+{{- /* The highest degree of a person, with where they studied it when the record says so. Context: person (in data/physicists.json) and places. Returns a string. */ -}}
+{{- $places := .places -}}
+{{- $degree := .person.degree | default "" -}}
+{{- $level := index (split $degree " ") 0 -}}
+{{- if $degree -}}
+	{{- range where .person.studied "level" $level }}{{ $degree = printf "%s, %s" $level (index $places .place).name }}{{ end -}}
+{{- end -}}
+{{- return $degree -}}

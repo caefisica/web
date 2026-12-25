@@ -1,0 +1,73 @@
+{{- /* The facts of a person's record beside the intro. Context: page, person (in data/physicists.json), places, post (their post at San Marcos) and works (in data/researchers/). */ -}}
+{{- partial "css.html" "ui/story" -}}
+{{- $p := .person -}}
+{{- $places := .places -}}
+{{- $links := partial "personas/links.html" $p -}}
+{{- /* What the page cites under "Referencias" is not listed again. */ -}}
+{{- $cited := slice }}{{ range .page.Params.sources }}{{ $cited = $cited | append .url }}{{ end -}}
+<dl class="story-info">
+	{{- with partial "personas/degree.html" (dict "person" $p "places" $places) }}
+		<div>
+			<dt>Grado más alto</dt>
+			<dd>{{ . }}</dd>
+		</div>
+	{{- end }}
+	{{- with or .page.Params.fields $p.fields }}
+		<div>
+			<dt>Campos</dt>
+			{{- /* Field names are common nouns, capitalised only to stand alone as tags. */}}
+			{{- $names := slice (index . 0) }}{{ range after 1 . }}{{ $names = $names | append (lower .) }}{{ end }}
+			<dd>{{ delimit $names ", " " y " }}</dd>
+		</div>
+	{{- else }}
+		{{- with $p.area }}
+			<div>
+				<dt>Área</dt>
+				<dd>{{ . }}</dd>
+			</div>
+		{{- end }}
+	{{- end }}
+	{{- with $p.works }}
+		<div>
+			<dt>Trabaja en</dt>
+			<dd>{{ range $i, $w := . }}{{ if $i }}; {{ end }}{{ with $w.role }}{{ . }}, {{ end }}{{ (index $places $w.place).name }}{{ end }}</dd>
+		</div>
+	{{- end }}
+	{{- with .post }}
+		<div>
+			<dt>En San Marcos</dt>
+			<dd>{{ . }}</dd>
+		</div>
+	{{- end }}
+	{{- with .page.Params.collaborations }}
+		<div>
+			<dt>Colaboraciones</dt>
+			<dd>{{ delimit . ", " " y " }}</dd>
+		</div>
+	{{- end }}
+	{{- with .works }}
+		<div>
+			<dt>Obra</dt>
+			<dd>{{ lang.FormatNumber 0 .works }} trabajos, {{ lang.FormatNumber 0 .citations }} citas</dd>
+		</div>
+	{{- else }}
+		{{- with $p.works_count }}
+			<div>
+				<dt>Obra</dt>
+				<dd>{{ lang.FormatNumber 0 . }} trabajos, {{ lang.FormatNumber 0 $p.cited_by }} citas</dd>
+			</div>
+		{{- end }}
+	{{- end }}
+	<div>
+		<dt>Fichas</dt>
+		<dd>
+			{{- range $i, $l := where $links.records "url" "not in" $cited }}{{ if $i }}&nbsp;· {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end -}}
+		</dd>
+	</div>
+	{{- with $links.web }}
+		<div>
+			<dt>En la web</dt>
+			<dd>{{ range $i, $l := . }}{{ if $i }}&nbsp;· {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end }}</dd>
+		</div>
+	{{- end }}
+</dl>
