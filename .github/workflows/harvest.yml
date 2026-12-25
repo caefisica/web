@@ -76,7 +76,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           bun scripts/commit.ts "oportunidades: harvest the job calls" \
-            harvest/opportunities data/opportunities.json
+            harvest/opportunities data/opportunities.json data/calls
           gh workflow run ci.yml --ref master
 
       - name: Fail on a failed source

@@ -1,0 +1,73 @@
+/* Two stars with the same rays. The bars are their temperatures. */
+@layer components {
+  .scene-estrellas {
+    --value: 3;
+
+    & circle {
+      stroke-width: 1.75;
+    }
+
+    & .cold circle {
+      fill: color-mix(in oklab, var(--figure-warm) 30%, var(--surface));
+      stroke: var(--figure-warm);
+      transform: scale(var(--value));
+      vector-effect: non-scaling-stroke;
+    }
+
+    & .hot circle {
+      fill: color-mix(in oklab, var(--accent) 30%, var(--surface));
+      stroke: var(--accent);
+    }
+
+    & path {
+      stroke: var(--figure-warm);
+      stroke-width: 2.5;
+    }
+
+    & .hot path {
+      stroke: var(--accent);
+    }
+
+    & .cold path {
+      transform: translateX(calc(24px * (var(--value) - 1)));
+    }
+
+    & .heat text {
+      opacity: 0;
+      transition: opacity 250ms ease-out;
+    }
+
+    & .heat rect {
+      fill: var(--accent);
+      transform: scaleX(0);
+      transform-box: fill-box;
+      transform-origin: left;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: transform 700ms var(--ease-snap);
+      }
+    }
+
+    & .heat .is-cold {
+      fill: var(--figure-warm);
+    }
+
+    &.is-held .heat rect {
+      transition: none;
+    }
+
+    .home-problem:has(.home-options :checked) & {
+      & .heat text {
+        opacity: 1;
+      }
+
+      & .heat rect {
+        transform: none;
+      }
+
+      & .heat .is-cold {
+        transform: scaleX(calc(1 / sqrt(var(--value))));
+      }
+    }
+  }
+}

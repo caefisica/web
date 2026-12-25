@@ -2,12 +2,14 @@
 {{- $calls := sort (partial "oportunidades/open.html" .) "closes" -}}
 {{- $places := len hugo.Data.abroad.institutions -}}
 {{- $physicists := len hugo.Data.physicists.people -}}
-{{- .Store.Set "home" (slice "home-plan" "home-tabs" "home-problems") }}
+{{- .Store.Set "home" (slice "home-plan" "home-tabs" "home-gallery" "home-problems") }}
 <div class="mx-auto w-full max-w-page px-gutter">
-	{{- partial "home/section.html" (dict "title" "Cada curso abre otro." "note" "Elige uno y mira qué necesitas antes." "body" (partial "home/plan.html" .) "label" "Todos los cursos" "page" "/unmsm") }}
-	{{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Responde y mira el experimento." "body" (partial "home/problems.html" .)) }}
+	{{- partial "home/section.html" (dict "title" "Los cursos de la carrera." "note" "Elige uno para ver qué cursos necesitas antes y cuáles podrás llevar después." "body" (partial "home/plan.html" .) "label" "Todos los cursos" "page" "/unmsm") }}
+</div>
+{{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Elige una respuesta y el dibujo te muestra qué ocurre." "body" (partial "home/problems.html" .) "isWide" true) }}
+<div class="mx-auto w-full max-w-page px-gutter">
 	{{- partial "home/section.html" (dict "title" "Qué se investiga hoy." "note" "Tesis, artículos y charlas del Perú, por área." "body" (partial "home/research.html" .)) }}
-	{{- partial "home/section.html" (dict "title" "Dónde seguir estudiando." "note" (printf "%d lugares en %d países." $places (len (partialCached "posgrado/countries.html" ""))) "body" (partial "home/abroad.html" .) "label" "Comparar lugares" "page" "/posgrado") }}
+	{{- partial "home/section.html" (dict "title" "Dónde seguir estudiando." "note" (printf "%d universidades e institutos en %d países." $places (len (partialCached "posgrado/countries.html" ""))) "body" (partial "home/abroad.html" .) "label" "Comparar lugares" "page" "/posgrado") }}
 	{{- with $calls }}
 		{{- $note := cond (eq (len .) 1) "Una convocatoria abierta." (printf "%d convocatorias abiertas. Estas cierran primero." (len .)) }}
 		{{- partial "home/section.html" (dict "title" "Quién contrata físicos." "note" $note "body" (partial "home/calls.html" .) "label" "Todas las convocatorias" "page" "/oportunidades") }}

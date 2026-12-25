@@ -1,6 +1,6 @@
 """Write itp.json: every posting of the Instituto Tecnológico de la Producción since 2015.
 
-Usage: uvx --with pypdf python -I itp.py
+Usage: uvx --with pypdf --with pdfplumber python -I itp.py
 
 The ITP portal serves the current years on /postulacion/?anio=YEAR and the earlier
 ones on two archive pages, one for CAS and one for prácticas. Every page uses
@@ -18,6 +18,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+import copies  # noqa: E402
 
 SITE = "https://convocatorias.itp.gob.pe"
 PAGES = [
@@ -87,6 +88,7 @@ def record(group, number, title, files):
         "vacancies": common.vacancies(title),
         "state": "",
         "url": urls[0],
+        **({"documents": urls} if fields and len(urls) > 1 else {}),
         **(common.process(text) if fields else {}),
     }
 
@@ -99,6 +101,7 @@ def main():
             out[r["id"]] = r
         print(path, len(out), flush=True)
     common.write(os.path.join(os.path.dirname(os.path.abspath(__file__)), "itp.json"), list(out.values()))
+    copies.save(out.values())
 
 
 if __name__ == "__main__":

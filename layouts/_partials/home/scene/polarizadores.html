@@ -1,4 +1,4 @@
-{{- /* Three polarizers in a beam and, below, how much light passes for each angle of the middle one: sin²(2θ)/8. --angle turns the disc, lights the beam and moves the dot. */ -}}
+{{- /* Three polarizers in a beam and, below, how much light passes for each angle of the middle one: sin²(2θ)/8. --value turns the disc, lights the beam and moves the dot. */ -}}
 {{- $curve := slice -}}
 {{- range $step := seq 0 90 }}
 	{{- $wave := math.Pow (math.Sin (math.Div (math.Mul $step math.Pi) 45.0)) 2 }}
@@ -28,9 +28,5 @@
 	<text x="245" y="354">90°</text>
 	<text x="445" y="354">180°</text>
 </svg>
-<label class="scene-angle">
-	<span>Gira el del medio</span>
-	<output>45°: pasa el 12,5 %</output>
-	<input type="range" min="0" max="180" value="45" autocomplete="off">
-</label>
+{{ partial "home/scene-slider.html" (dict "label" "Gira el del medio" "min" 0 "max" 180 "value" 45 "reading" "45°: pasa el 12,5 %") }}
 {{- /**/ -}}

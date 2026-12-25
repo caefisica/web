@@ -1,6 +1,6 @@
 """Write igp.json: every posting of the Instituto Geofísico del Perú since 2021.
 
-Usage: uvx --with pypdf python -I igp.py
+Usage: uvx --with pypdf --with pdfplumber python -I igp.py
 
 The convocatorias page reads one API that returns all postings at once, each
 with its degree text (formacionAcademica), stipend, seat and bases PDF. The
@@ -17,6 +17,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+import copies  # noqa: E402
 
 API = "https://www.igp.gob.pe/api/convocatorias/v1/convocatorias"
 DOCS = "https://www.igp.gob.pe/convocatorias"
@@ -64,7 +65,9 @@ def record(x):
 def main():
     items = common.fetch_json(API, refresh=True)["convocatoria"]
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "igp.json")
-    common.write(out, [record(x) for x in items])
+    records = [record(x) for x in items]
+    common.write(out, records)
+    copies.save(records)
 
 
 if __name__ == "__main__":

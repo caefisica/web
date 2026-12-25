@@ -1,0 +1,95 @@
+/* Lamps: the current runs, the lamps with an ammeter light up, and every meter shows its reading. */
+@layer components {
+  .scene-bombillas {
+    & svg {
+      overflow: visible;
+    }
+
+    & .current {
+      stroke: var(--accent);
+      stroke-width: 5;
+      stroke-dasharray: 0 18;
+      opacity: 0;
+      transition: opacity 200ms ease-out;
+    }
+
+    & .lamp {
+      transition:
+        fill 500ms ease-out,
+        stroke 500ms ease-out;
+    }
+
+    & .glow {
+      opacity: 0;
+      transform: scale(0.6);
+      transition:
+        opacity 500ms ease-out,
+        transform 700ms var(--ease-snap);
+    }
+
+    & .dial {
+      stroke: color-mix(in oklab, var(--fg) 30%, var(--surface));
+      stroke-width: 1.5;
+    }
+
+    & .needle {
+      stroke: var(--accent);
+      stroke-width: 1.75;
+      transform: rotate(-52deg);
+
+      /* The needle passes its reading and comes back, as a real one does. */
+      @media (prefers-reduced-motion: no-preference) {
+        transition: transform 900ms
+          linear(
+            0,
+            0.35 12%,
+            0.92 26%,
+            1.13 36%,
+            1.1 44%,
+            0.97 60%,
+            1.02 76%,
+            1
+          );
+      }
+    }
+
+    & .meter {
+      fill: var(--fg);
+      font-size: 13px;
+    }
+  }
+
+  .home-problem:has(.home-options :checked) .scene-bombillas {
+    & .needle {
+      transform: rotate(48deg);
+    }
+
+    & .has-current {
+      & .current {
+        opacity: 1;
+      }
+
+      & .glow {
+        opacity: 1;
+        transform: none;
+      }
+
+      & .lamp {
+        fill: color-mix(in oklab, var(--figure-warm) 35%, var(--surface));
+        stroke: var(--figure-warm);
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .is-seen:has(.home-options :checked) .current {
+      animation: home-current 700ms linear infinite;
+    }
+  }
+
+  @keyframes home-current {
+    to {
+      stroke-dashoffset: -18;
+    }
+  }
+}

@@ -40,7 +40,7 @@ portal, una tras otra. `harvested.tsv` anota el último día en que terminó cad
 fuente. La corrida programada de `checks` falla cuando una fuente lleva tres
 días sin terminar, así que un portal que cambió de formato aparece como un job
 fallido. Para correr una sola fuente:
-`uvx --with pypdf python -I harvest/opportunities/run.py igp`.
+`uvx --with pypdf --with pdfplumber python -I harvest/opportunities/run.py igp`.
 
 Cada convocatoria tiene `id`, `source`, `employer`, `kind`, `number`, `title`,
 `published`, `closes`, `place`, `stipend`, `vacancies` y `url`, que apunta a las
@@ -97,6 +97,35 @@ hay una señal de carrera, como «bachiller», «egresado», «carrera», «doce
   piden física y la fecha de la última. Un empleador enlaza su propia página,
   abajo.
 
+## Copias de las convocatorias
+
+Los empleadores retiran sus bases, así que `data/calls/<id>.json` guarda lo que
+pidió cada convocatoria de física: funciones, perfil, condiciones, beneficios y
+los documentos por presentar, con las palabras de las bases y sin datos de
+contacto. La base legal, el cronograma y las reglas del concurso quedan fuera.
+`copies.py` las lee del PDF, o del texto de un aviso de Bumeran, cuando una
+fuente encuentra la convocatoria. Una copia se escribe una vez y se queda aunque
+el portal retire la convocatoria. `read` es el día en que se hizo.
+
+Después de un cambio en el lector,
+`uvx --with pypdf --with pdfplumber python -I harvest/opportunities/copies.py --again [fuente...]`
+las hace de nuevo con los PDF de la caché. Sin `--again` solo agrega las que
+faltan. Las bases escaneadas y las tablas de una página no tienen copia.
+
+## Páginas de convocatoria
+
+`content/oportunidades/_content.gotmpl` crea también una página por convocatoria
+de física, en `/oportunidades/convocatoria/<id>/`.
+`layouts/oportunidades/call.html` la dibuja: si todavía recibe postulaciones,
+sus datos, la copia (`call-copy.html`), las etapas de la selección y otras
+convocatorias del empleador. Una convocatoria sin copia muestra sus `duties`,
+`knowledge` y `degrees`.
+
+`status.html` decide si una convocatoria está abierta, para estas páginas y para
+la lista de abiertas. Está cerrada la que el portal retiró o canceló, y la que
+pasó su fecha `closes`. Una sin `closes` se cierra dos meses después de
+`published`, y antes de eso no se sabe.
+
 ## Páginas de empleador
 
 `content/oportunidades/_content.gotmpl` crea una página por empleador con una
@@ -112,9 +141,8 @@ dibuja:
 - **Cómo es el proceso** lista las etapas que nombran sus bases, en cuántas
   convocatorias aparece cada una y el peso que más se repite;
 - **Cuándo publica** es la tabla de años por meses de todas sus convocatorias;
-- **Convocatorias** muestra cada convocatoria de física con sus funciones,
-  conocimientos, etapas y un enlace a las bases. El ancla de cada una es su
-  `id`, y las filas de `/oportunidades/` enlazan ahí.
+- **Convocatorias** lista sus convocatorias de física. Cada fila abre la página
+  de la convocatoria.
 
 Las secciones están en `layouts/_partials/oportunidades/employer-sections.html`.
 `tally.html` cuenta una lista de nombres, `calendar.html` dibuja la tabla de

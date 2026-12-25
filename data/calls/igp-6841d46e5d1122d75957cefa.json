@@ -1,0 +1,108 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Realizar la toma de datos fotogramétricos y de posicionamiento con GPS RTK para la caracterización topográfica de terrenos en áreas de proyectos de investigación de la entidad.",
+      "- Realizar la toma de datos geodésicos GNSS y de gravedad terrestre para aportar con información a los estudios de investigación de deformación de la corteza terrestre, de la Entidad.",
+      "- Apoyar en la elaboración de informes técnicos-científicos para su aplicación en la gestión del riesgo de desastres.",
+      "- Participar en eventos técnicos-científicos para la difusión de los conocimientos obtenidos por la Dirección de Ciencias de la Tierra Sólida.",
+      "- Participar en reuniones de trabajo sobre la gestión del riesgo de desastres para contribuir con el aporte científico - técnico en los campos competentes a las Ciencias de la Tierra Sólida.",
+      "- Realizar otras funciones asignadas por el director de la Dirección en Ciencias de la Tierra Sólida, afines a la misión del puesto."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "Egresado en ingeniería geofísica o afines por la formación profesional"
+     ]
+    },
+    {
+     "label": "Conocimientos",
+     "lines": [
+      "- Conocimientos Técnicos",
+      "- Conocimiento en el procesamiento y análisis de datos geodésicos y/o gravimétricos.",
+      "- Conocimiento en programas de interpolación de datos y generación de mapas: surfer o GMT.",
+      "- Conocimiento en programas de interpolación de datos geofísicos: Oasis Montaj, GM-SYS, Geoplot, WinSEV, RES2DIN, TBC, TEQC, GAMIT",
+      "- Conocimiento en lenguaje de programación a nivel básico Python o Matlab.",
+      "- Conocimiento del programa ArcGIS o Qgis básico.",
+      "- Conocimientos de Ofimática",
+      "- Procesador de Texto nivel básico.",
+      "- Hojas de Cálculo nivel básico.",
+      "- Programa de presentaciones nivel básico",
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "label": "Experiencia Laboral",
+     "lines": [
+      "Experiencia General:",
+      "Un (01) año, ya sea sector público o privado Experiencia Laboral Específica:",
+      "Un (01) año específica en la función o la materia."
+     ]
+    },
+    {
+     "label": "Habilidad o Competencias",
+     "lines": [
+      "Adaptabilidad, análisis, organización, planificación y cooperación."
+     ]
+    },
+    {
+     "label": "Condiciones atípicas",
+     "lines": [
+      "Disponibilidad para realizar trabajos de campo en zona de clima agreste o altitud mayor a 4000 msnm, según necesidad."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del servicio",
+     "lines": [
+      "Instituto Geofísico del Perú - Sede Arbolera",
+      "Modalidad de trabajo: Presencial."
+     ]
+    },
+    {
+     "label": "Duración del contrato",
+     "lines": [
+      "3 meses de periodo de prueba, con posibilidad de renovación."
+     ]
+    },
+    {
+     "label": "Tipo de contratación",
+     "lines": [
+      "D. LEG 1057 – DETERMINADO (NECESIDAD TRANSITORIA)",
+      "Contratación a plazo determinado según la Cuarta",
+      "Disposición Complementaria y Final del Decreto",
+      "Legislativo Nª 1602."
+     ]
+    },
+    {
+     "label": "Remuneración mensual",
+     "lines": [
+      "S/. 2,200.00 (Dos Mil doscientos 00/100 Soles), más montos aprobados por negociación colectiva.",
+      "Incluyen los impuestos y afiliaciones de ley, así como toda deducción aplicable al trabajador bajo esta modalidad."
+     ]
+    },
+    {
+     "label": "Otras condiciones esenciales del contrato",
+     "lines": [
+      "- No estar inhabilitado para contratar con el Estado.",
+      "- No tener antecedentes sobre sanción por falta administrativa, disciplinaria, antecedentes penales, policiales, judiciales."
+     ]
+    }
+   ]
+  }
+ ]
+}

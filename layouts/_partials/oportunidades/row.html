@@ -1,5 +1,4 @@
-{{- /* An open call on /oportunidades/, paired with its block in the chart. The title opens the summary on the employer's page, or the ad itself for an employer with no page. Context: the posting. */ -}}
-{{- $page := site.GetPage (printf "/oportunidades/%s" (urlize .employer)) -}}
+{{- /* An open call on /oportunidades/, paired with its block in the chart. The title opens the call's page. Context: the posting. */ -}}
 {{- $kind := partial "oportunidades/kind.html" . -}}
 {{- $closes := time.AsTime .closes -}}
 {{- $facts := slice (partial "oportunidades/employer-label.html" .employer) -}}
@@ -9,11 +8,7 @@
 <li class="group" id="{{ .id }}" data-pair="{{ .id }}" data-kind="{{ $kind }}">
 	<i class="job-mark" data-kind="{{ $kind }}" aria-hidden="true"></i>
 	<div class="row-main">
-		{{- if $page }}
-			<a class="card-link" href="{{ $page.RelPermalink }}#{{ .id }}">{{ .title | strings.FirstUpper }}</a>
-		{{- else }}
-			<a class="card-link" href="{{ .url }}" target="_blank" rel="noopener">{{ .title | strings.FirstUpper }}</a>
-		{{- end }}
+		<a class="card-link" href="{{ (site.GetPage (printf "/oportunidades/convocatoria/%s" .id)).RelPermalink }}">{{ .title | strings.FirstUpper }}</a>
 		<p>{{ delimit $facts " · " }}{{ if eq $kind "practicas" }}<span class="sr-only"> · Prácticas</span>{{ end }}</p>
 	</div>
 	<time class="row-meta" datetime="{{ .closes }}">{{ $closes.Day }} {{ substr (index hugo.Data.fixes.months (printf "%d" $closes.Month)) 0 3 }}</time>

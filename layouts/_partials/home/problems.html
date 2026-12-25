@@ -1,21 +1,15 @@
 {{- /*
-Problems from real exams (data/home-problems.yaml), one at a time. The reader picks an option and the experiment runs:
-home-problems.css starts it when an option is checked. home-tabs.ts switches the problems.
+Problems from real exams (data/home-problems.yaml) in a row that scrolls sideways. The reader picks an option and the
+experiment runs: the styles of each scene start it when an option is checked. home-gallery.ts joins the ends of the row.
 */ -}}
-{{- $problems := index hugo.Data "home-problems" -}}
-<div class="home-problems" data-tabs>
-	<div class="home-tablist" role="radiogroup" aria-label="Problema">
-		<span class="home-tab-mark" aria-hidden="true"></span>
-		{{- range $i, $problem := $problems }}
-			<label class="home-tab"><input type="radio" name="problema" autocomplete="off"{{ if not $i }} checked{{ end }}>{{ .course }}</label>
-		{{- end }}
-	</div>
-	<div class="home-stack">
-		{{- range $i, $problem := $problems }}
+<div class="home-gallery" role="region" aria-label="Problemas de exámenes">
+	<div class="home-track">
+		{{- range $problem := index hugo.Data "home-problems" }}
 			{{- $exam := site.GetPage .page }}
 			{{- if not $exam }}{{ errorf "data/home-problems.yaml: no page %q" .page }}{{ end }}
-			<div class="home-problem{{ if not $i }} is-on{{ end }}" data-panel>
+			<article class="home-problem" aria-labelledby="problema-{{ .scene }}">
 				<div class="home-problem-text">
+					<p class="home-problem-course">{{ .course }}</p>
 					<h3 id="problema-{{ .scene }}">{{ .question }}</h3>
 					<p>{{ .detail }}</p>
 					<div class="home-options" role="radiogroup" aria-labelledby="problema-{{ .scene }}">
@@ -34,8 +28,12 @@ home-problems.css starts it when an option is checked. home-tabs.ts switches the
 					</div>
 				</div>
 				<div class="home-scene scene-{{ .scene }}">{{ partial (printf "home/scene/%s.html" .scene) . }}</div>
-			</div>
+			</article>
 		{{- end }}
+	</div>
+	<div class="home-gallery-buttons" hidden>
+		<button type="button" data-step="-1" aria-label="Problema anterior">{{ partial "ui/icon.html" "arrow-left" }}</button>
+		<button type="button" data-step="1" aria-label="Problema siguiente">{{ partial "ui/icon.html" "arrow-right" }}</button>
 	</div>
 </div>
 {{- /**/ -}}

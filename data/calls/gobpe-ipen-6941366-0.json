@@ -1,0 +1,74 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "label": "Misión del puesto",
+     "lines": [
+      "Supervisar los procesos de autorizaciones de las prácticas médicas, para verificar el cumplimiento de la normativa vigente."
+     ]
+    },
+    {
+     "lines": [
+      "Evaluar los informes técnicos de autorización de las instalaciones radiactivas médicas, para verificar el cumplimiento de los requisitos administrativos y técnicos de 1 seguridad radiológica y física.",
+      "- Evaluar los casos de reconsideración presentados por instalaciones radiactivas médicas, para determinar su procedencia acorde a la normativa.",
+      "- Evaluar los métodos de análisis de seguridad aplicados a solicitudes de instalaciones radiactivas médicas, para proponer mejoras y actualizaciones ajustadas a la normativa.",
+      "- Proponer guías y normas sobre seguridad física y radiológica, para mantener actualizado el marco normativo.",
+      "- Revisar el proceso de exámenes de licenciamiento individual, para su actualización permanente.",
+      "- Otras funciones asignadas por el superior inmediato, que estén relacionadas a la misión del puesto y/o unidad de organización a la que pertenece."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "label": "Formación académica",
+     "lines": [
+      "Titulo/licenciatura",
+      "Ingeniería, Derecho, Economía, Administración, Ciencias Físicas, Medicina, Tecnología Médica, Biología, Química o afines por la formación."
+     ]
+    },
+    {
+     "label": "Conocimientos",
+     "lines": [
+      "A) Conocimientos técnicos principales requeridos para el puesto (No se requiere sustentar con documentos):",
+      "Gestión Pública, Protección Radiológica, Sistema de gestión de calidad o afines.",
+      "B) Cursos y/o programas de especialización requeridos y sustentados con documentos:",
+      "Cursos en Gestión Pública, Protección Radiológica, Sistema de gestión de calidad o afines. (mínimo 60 horas acumuladas)",
+      "C) Conocimientos de Ofimática e Idiomas/Dialectos"
+     ]
+    },
+    {
+     "lines": [
+      "- Procesador de textos: intermedio",
+      "- Inglés: intermedio",
+      "- Hojas de cálculo: intermedio",
+      "- Programa de presentaciones: intermedio"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "Experiencia laboral general",
+      "5 años",
+      "Experiencia laboral específica",
+      "En la función o la materia:",
+      "3 años",
+      "En el puesto o cargo (precisando este):",
+      "De los 5 años de experiencia general, mínimo 3 años de Analista"
+     ]
+    },
+    {
+     "label": "Habilidades o competencias",
+     "lines": [
+      "Análisis, Planificación, Iniciativa, Síntesis."
+     ]
+    }
+   ]
+  }
+ ]
+}

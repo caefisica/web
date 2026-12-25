@@ -1,0 +1,692 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología X – DGH",
+      "- Actualizar, analizar y procesar la información hidrometeorológica y satelital para el Monitoreo hidrológico",
+      "- Monitorear la información hidrológica en tiempo real para la Alerta Temprana",
+      "- Realizar el servicio de pronóstico hidrológico diario en turno de amanecida por la emergencia del Fenómeno El Niño 2015-2016 para atender los medios de prensa y Centros de Operaciones de Emergencia",
+      "- Elaborar reportes hidrológicos diarios para la Alerta Hidrológica",
+      "- Cumplir con otras funciones que le asigne el Director",
+      "- Servicio de un (01) Especialista en Hidrología XI – DGH",
+      "- Actualizar, analizar y procesar la información hidrometeorológica para la elaboración de partes diarios",
+      "- Monitorear y mapear la información hidrológica en tiempo real para la Alerta Nacional",
+      "- Realizar el servicio de pronóstico hidrológico diario en turno de amanecida por la emergencia del Fenómeno El Niño 2015-2016 para atender la prensa y centros de operaciones de emergencia",
+      "- Elaborar reportes hidrológicos diarios para la Alerta nacional",
+      "- Cumplir con otras funciones que le asigne el Director",
+      "- Servicio de un (01) Especialista en Hidrología XII – DGH",
+      "- Actualizar, analizar y procesar la información hidrometeorológica para la elaboración de reportes de monitoreo",
+      "- Monitorear la información hidrológica en tiempo real para la Alerta Nacional",
+      "- Realizar el servicio de pronóstico hidrológico diario en turno de amanecida por la emergencia del Fenómeno El Niño 2015-2016 para atender la prensa y centros de operaciones de emergencia",
+      "- Elaborar reportes hidrológicos diarios para la Alerta nacional",
+      "- Cumplir con otras funciones que le asigne el Director",
+      "- Servicio de un (01) Especialista en Redes y Soporte Informático – OGEI",
+      "- Verificar la operatividad de los servicios de comunicaciones y equipamiento del centro de datos para su funcionamiento óptimo.",
+      "- Mantener y administrar las políticas de seguridad del equipamiento informático para el buen funcionamiento de los mimos.",
+      "- Realizar el mantenimiento del servicio de red para el uso del personal pronosticador meteorólogo e hidrólogo.",
+      "- Realizar el mantenimiento correctivo y preventivo de los equipos de la sala de servidores (hardware y software) para la vigilancia de su buen funcionamiento.",
+      "- Brindar el soporte técnico a usuarios internos en temas informáticos y de uso de la tecnología para el aprovechamiento adecuado de los recursos computacionales.",
+      "- Generar documentación técnica sobre los procesos internos de administración del centro de datos para su implementación en el Plan de Contingencia.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Oceanografía – DGM - Climatología",
+      "- Analizar datos oceanográficos y datos en estaciones terrestres para generar pronósticos climáticos",
+      "- Interpretar los resultados de los modelos numéricos climáticos para la elaboración del pronóstico climático.",
+      "- Elaborar pronósticos climáticos a nivel de cuencas para brindar la proyección de las condiciones con respecto a sur normal.",
+      "- Elaborar informes hidrometeorológicos mensuales para determinar la afectación a nivel nacional.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Meteorología VIII – DGM - Sinóptica",
+      "- Analizar datos meteorológicos y seguimiento diario de imágenes de satélite meteorológico para generar el pronóstico del tiempo.",
+      "- Interpretar los resultados de los modelos numéricos del tiempo (Global y Regional) para la elaboración de pronósticos del tiempo.",
+      "- Elaborar pronósticos diarios de tiempo extendido a tres a cinco (03-05) días para dar a conocer las condiciones de tiempo por ciudad a nivel nacional.",
+      "- Elaborar avisos hidrometeorológicos para difundir la presencia de eventos severos a nivel nacional.",
+      "- Elaborar informes hidrometeorológicos mensuales para determinar la afectación a nivel nacional.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Meteorología IX – DGM - Sinóptica",
+      "- Analizar datos meteorológicos y seguimiento diario de imágenes de satélite meteorológico para generar el pronóstico del tiempo.",
+      "- Interpretar los resultados de los modelos numéricos del tiempo (Global y Regional) para la elaboración de pronósticos del tiempo.",
+      "- Elaborar pronósticos diarios de tiempo extendido a tres a cinco (03-05) días para dar a conocer las condiciones de tiempo por ciudad a nivel nacional.",
+      "- Elaborar avisos hidrometeorológicos para difundir la presencia de eventos severos a nivel nacional.",
+      "- Elaborar informes hidrometeorológicos mensuales para determinar la afectación a nivel nacional.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Meteorología X – DGM - Sinóptica",
+      "- Analizar datos meteorológicos y seguimiento diario de imágenes de satélite meteorológico para generar el pronóstico del tiempo.",
+      "- Interpretar los resultados de los modelos numéricos del tiempo (Global y Regional) para la elaboración de pronósticos del tiempo.",
+      "- Elaborar pronósticos diarios de tiempo extendido a tres a cinco (03-05) días para dar a conocer las condiciones de tiempo por ciudad a nivel nacional.",
+      "- Elaborar avisos hidrometeorológicos para difundir la presencia de eventos severos a nivel nacional.",
+      "- Elaborar informes hidrometeorológicos mensuales para determinar la afectación a nivel nacional.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Meteorología XI – DGM - Sinóptica",
+      "- Analizar datos meteorológicos y seguimiento diario de imágenes de satélite meteorológico para generar el pronóstico del tiempo.",
+      "- Interpretar los resultados de los modelos numéricos del tiempo (Global y Regional) para la elaboración de pronósticos del tiempo.",
+      "- Elaborar pronósticos diarios de tiempo extendido a tres a cinco (03-05) días para dar a conocer las condiciones de tiempo por ciudad a nivel nacional.",
+      "- Elaborar avisos hidrometeorológicos para difundir la presencia de eventos severos a nivel nacional.",
+      "- Elaborar informes hidrometeorológicos mensuales para determinar la afectación a nivel nacional.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Meteorología XII – DGM - Sinóptica",
+      "- Monitorear y analizar datos meteorológicos diarios para la elaboración de Nowcasting",
+      "- Elaborar informes mensuales para el monitoreo de las condiciones atmosféricas adversas del tiempo a nivel costero.",
+      "- Elaborar el pronóstico del tiempo en la costa extendido a cinco (05) días para informar a la población sobre las condiciones meteorológicas.",
+      "- Elaborar avisos meteorológicos ante eventos severos del tiempo para la prevención ante los fenómenos adversos.",
+      "- Atender a los medios de comunicación para la difusión de las condiciones del tiempo y eventos severos a nivel costero.",
+      "- Cumplir con otras funciones que le asigne el Director",
+      "- Servicio de un (01) Especialista en Gestión de la Calidad – OGOT",
+      "- Proponer y supervisar la inclusión de actividades e indicadores de calidad en la tarea y/o actividades operativas para garantizar la calidad del Servicio de mantenimiento y calibración.",
+      "- Programar, dirigir, monitorear, supervisar y evaluar procesos de mejoramiento de calidad de los servicios que provee esta OGOT, para optimizar procesos a través de la Mejora Continua.",
+      "- Desarrollar técnicas y herramientas que propicien el incremento de calidad en los servicios que ofrece esta OGOT y plasmarlo en manuales, revistas y folletos.",
+      "- Dirigir, planificar, organizar y realizar el proceso de implementación de estrategias, metodologías e instrumentos de calidad y mejora continua de los procedimientos internos.",
+      "- Promover estudios de investigación de la calidad en servicios del sector, cumpliendo y haciendo cumplir los dispositivos legales para el cumplimiento de los objetivos funcionales de esta OGOT en temas relacionadas a la Calidad.",
+      "- Garantizar el cumplimiento de las metas programadas en el Plan Operativo de la Oficina.",
+      "- Cumplir con otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Comunicaciones – DGM - Tumbes",
+      "- Ejecutar las estrategias de comunicación y difusión de las actividades desarrolladas por el SENAMHI",
+      "- Coordinar con los medios de comunicación social sobre la difusión oportuna de la información meteorológica, hidrológica, agrometeorológica, medio ambiental y otras de interés para la comunidad que emite el SENAMHI.",
+      "- Generar y manejar herramientas comunicacionales que se requieran: notas de prensa, spots, videos, boletines, folletos, presentaciones, trípticos, páginas web, listas electrónicas y otras piezas comunicacionales para lograr un mayor impacto en la difusión de nuestros servicios.",
+      "- Promover el intercambio de información y el desarrollo de eventos con instituciones afines y otras entidades públicas y/o privadas para establecer lazos de apoyo, colaboración y difusión de nuestras informaciones y servicios con otras entidades.",
+      "- Cumplir con otras funciones que le asigne el Director."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología X – DGH"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 02 años de experiencia general",
+      "- 01 año de experiencia como especialista en actividades hidrológicas operativas."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Proactiva",
+      "- Capacidad analítica",
+      "- Compromiso Institucional",
+      "- Trabajo en equipo",
+      "- Iniciativa"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ing. Agrícola, Mecánico de Fluidos o Ciencias Físicas"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en Sistemas de información geográfica - ArcGis",
+      "- Curso en modelamiento hidrológico o hidráulico",
+      "- Curso en Teledetección (deseable)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Hidrometría",
+      "- Conocimiento de ERDAS, ENVI entre otros"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología XI – DGH"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 01 año de experiencia como especialista en actividades hidrológicas operativas."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Proactiva",
+      "- Capacidad analítica",
+      "- Compromiso Institucional",
+      "- Trabajo en equipo",
+      "- Iniciativa"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ing. Agrícola, Ing. Geográfica o Mecánico de Fluidos"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en Sistemas de información geográfica - ArcGis",
+      "- Curso en modelamiento hidrológico o hidráulico",
+      "- Curso de Gestión de Riesgos (deseable)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Hidrometría",
+      "- Conocimiento de programación Matlab, R, entre otros"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología XII – DGH"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 02 años de experiencia general",
+      "- 01 año de experiencia como especialista en actividades hidrológicas operativas."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Proactiva",
+      "- Capacidad analítica",
+      "- Compromiso Institucional",
+      "- Trabajo en equipo",
+      "- Iniciativa"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ing. Agrícola, Ing. Geográfica o Mecánico de Fluidos"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en Sistemas de información geográfica - ArcGis",
+      "- Curso en modelamiento hidrológico",
+      "- Curso en Programación Matlab, R entre otros (deseable)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Hidrometría",
+      "- Conocimiento de estadística aplicada al tratamiento de datos climáticos."
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Redes y Soporte Informático – OGEI - Informática"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 01 año de experiencia como analista o especialista en administración y mantenimiento de redes."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Análisis",
+      "- Dinamismo",
+      "- Innovación",
+      "- Cooperación",
+      "- Disposición para trabajar en horarios rotativos, inclusive madrugada."
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ing. de Sistemas o Ing. Electrónica"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de administración en redes y/o protocolo de enrutamiento CCNA",
+      "- Curso de Linux",
+      "- Curso de administración en base de datos Oracle"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de ArcServe Backup, Zimbra, Firewall Juniper"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Oceanografía – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en análisis de datos oceanográficos"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Capacidad para trabajar en equipo bajo presión",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en ciencias de Ing. Pesquera"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de cambio climático"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de lenguaje de programación",
+      "- Conocimiento de datos oceanográficos"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Meteorología VIII – DGM - Sinóptica"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia general (deseable)",
+      "- 06 meses de experiencia como especialista en la elaboración de pronósticos meteorológicos (deseable)"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Capacidad para trabajar en equipo bajo presión",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de avisos hidrometeorológicos",
+      "- Curos en GrADS"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de lenguaje de programación",
+      "- Conocimiento de Sistema de información geográfica"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Meteorología IX – DGM - Sinóptica"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia general (deseable)",
+      "- 06 meses de experiencia como especialista en la elaboración de pronósticos meteorológicos (deseable)"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Capacidad para trabajar en equipo bajo presión",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de meteorología costera",
+      "- Curos de modelamiento de datos",
+      "- Curso en GrADS"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de lenguaje de programación",
+      "- Conocimiento de Sistema de información geográfica"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Meteorología X – DGM - Sinóptica"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia general (deseable)",
+      "- 06 meses de experiencia como especialista en la elaboración de pronósticos meteorológicos (deseable)"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Capacidad para trabajar en equipo bajo presión",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de meteorología costera",
+      "- Curso en GrADS"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de lenguaje de programación",
+      "- Conocimiento de Sistema de información geográfica"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Meteorología XI – DGM - Sinóptica"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia general (deseable)",
+      "- 06 meses de experiencia como especialista en la elaboración de pronósticos meteorológicos (deseable)"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Capacidad para trabajar en equipo bajo presión",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en GrADS"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de lenguaje de programación",
+      "- Conocimiento de Sistema de información geográfica"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Meteorología XII – DGM - Sinóptica"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia general (deseable)",
+      "- 06 meses de experiencia como especialista en meteorología (deseable)"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Capacidad para trabajar en equipo bajo presión",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en meteorología costera"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Sistema de información geográfica"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Gestión de la Calidad – OGOT"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia como especialista en gestión de la calidad"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Colaboración",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Proactivo",
+      "- Capacidad de organización",
+      "- Innovación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Mecánica, Ing. Industrial, Ing. Químico, Químico, Ing. Físico o Físico."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de Gestión de la Calidad",
+      "- Idioma Inglés nivel básico (deseable)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de sistemas de gestión de la calidad ISO 9001:2008",
+      "- Conocimiento de calidad total, herramientas de la calidad, reingeniería de procesos."
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Comunicaciones – DGM - Tumbes"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 04 años de experiencia general",
+      "- 02 años de experiencia como especialista en prensa, redacción, y/o comunicaciones."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Creatividad",
+      "- Trabajo en equipo",
+      "- Proactividad",
+      "- Compromiso",
+      "- Iniciativa",
+      "- Responsabilidad"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ciencias de la Comunicación, Comunicación Social",
+      "- Periodismo."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de redes sociales (deseable)",
+      "- Curso de edición audiovisual (deseable)",
+      "- Idioma Inglés básico (deseable)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de redacción periodística",
+      "- Conocimiento de fotografía básica",
+      "- Conocimiento en medios de comunicación masiva (Radio TV y prensa escrita, medios digitales)"
+     ]
+    },
+    {
+     "label": "Residencia",
+     "lines": [
+      "- De preferencia residir al norte del País"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del Servicio",
+     "lines": [
+      "Dirección de Hidrología y Recursos Hídricos Oficina General de Estadística e Informática Dirección General de Meteorología Oficina General de Operaciones Técnicas"
+     ]
+    },
+    {
+     "label": "Duración del Contrato",
+     "lines": [
+      "Inicio : 07/09/2015 Término : 31/12/2015"
+     ]
+    },
+    {
+     "label": "Contraprestación mensual",
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología X",
+      "S/. 4.000 (Cuatro mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Hidrología XI",
+      "S/. 4.000 (Cuatro mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Hidrología XII",
+      "S/. 4.000 (Cuatro mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Redes y Soporte Informático S/. 4.000 (Cuatro mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Oceanografía",
+      "S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología VIII S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología IX",
+      "S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología X",
+      "S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología XI",
+      "S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología XII S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Gestión de la Calidad S/. 3.600 (Tres mil Seiscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Comunicaciones - Tumbes S/. 3.500 (Tres mil Quinientos y 00/100 nuevos Soles)",
+      "Incluyen los montos y afiliaciones de ley así como toda la deducción aplicable al trabajador."
+     ]
+    },
+    {
+     "label": "Otras condiciones esenciales del contrato",
+     "lines": [
+      "No tener impedimentos para contratar con el estado. No tener antecedentes vigentes sobre sanción por falta administrativa, disciplinaria, antecedentes judiciales, policiales, penales o de proceso de determinación de responsabilidades, contar con RUC.",
+      "El postulante debe domiciliar dentro del ámbito del lugar de la prestación del servicio."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qué presentar",
+   "blocks": [
+    {
+     "lines": [
+      "Www.senamhi.gob.pe/convocatorias) :",
+      "- Declaración del Currículum Vitae",
+      "La información consignada en el Currículum Vitae (Anexo Nº 01) tiene carácter de declaración jurada, por lo que el postulante será responsable de la información consignada en dicho documento y se somete al proceso de fiscalización posterior que lleve a cabo la entidad. Adicionalmente deben adjuntarse fotocopia simple de su DNI y de la documentación sustentatoria de su currículum vitae.",
+      "Los Currículum Vitae presentados no serán devueltos.",
+      "Los Currículos se presentarán en Jr. Cahuide N° 721, Jesús María - Lima, en las fechas programadas desde las 08:30 a.m. hasta las 16:30 horas en un sobre cerrado y rotulado tal como se muestra en el recuadro siguiente:",
+      "Señores",
+      "SENAMHI",
+      "Jr. Cahuide N° 721, Jesús María - Lima",
+      "Att. : Oficina de Personal",
+      "PROCESO DE CONTRATACION Nº /2015-OPE",
+      "Contrato Administrativo de Servicios – CAS",
+      "Servicio de: ……………………………………..…………………………………..……….",
+      "Apellidos y nombres……….………………………………………………………………………………...",
+      "D.N.I.: …………….……………",
+      "Dirección: ……..………………………………………………………………………………………………",
+      "Teléfono: ……..…………………..",
+      "Nº de folios que contiene el folder del postulante: ………………….",
+      "La documentación a presentar por el postulante debe estar contenida en un folder manila tamaño A4 conservando el orden de los anexos, la documentación complementaria al final de estos, todos los folios deben ser enumerados desde la última hoja hasta la primera, asimismo cada hoja será debidamente firmada por el postulante.",
+      "La inobservancia de estas recomendaciones dará lugar a la descalificación del postulante. b.- DECLARACION JURADA DE NO TENER INHABILITACION VIGENTE SEGUN R.N.S.D.D. (Anexo Nº 2) c.- DECLARACION JURADA (D.S. Nº 034-2005-PCM-NEPOTISMO) (Anexo Nº 3) d.- DECLARACION JURADA (Antecedentes policiales y penales) (Anexo Nº 4)"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 """Harvest every source, then write data/opportunities.json.
 
-Usage: uvx --with pypdf python -I harvest/opportunities/run.py [SOURCE...]
+Usage: uvx --with pypdf --with pdfplumber python -I harvest/opportunities/run.py [SOURCE...]
 (bun run harvest)
 
 Each source runs on its own, so one portal that is down or has changed keeps its

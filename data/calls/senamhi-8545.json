@@ -1,0 +1,385 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología I – DGM - Climatología",
+      "- Desarrollar programas y scripts para la implementación y automatización de una interfase gráfica de patrones de circulación climáticos en la región tropical.",
+      "- Determinar anomalías de circulación asociadas a la célula de Walker, el Anticiclón del Pacífico Sur y la circulación antártica para la predicción intraestacional en el Perú.",
+      "- Analizar la información de metadatos para la homogenización de datos climáticos.",
+      "- Participar en foros climáticos regionales para la difusión de servicios de información a usuarios específicos",
+      "- Cumplir con otras funciones que le asigne la Directora.",
+      "- Servicio de un (01) Especialista en Climatología II – DGM - Climatología",
+      "- Controlar la calidad de los datos para homogenización de series climáticas.",
+      "- Monitorear las sequías a través de índices estadísticos para el diseño y provisión de servicios climáticos.",
+      "- Simular el pronóstico estadístico estacional de la precipitación en le contexto de eventos El Niño pasados para su validación.",
+      "- Coordinar y participar de foros climáticos a nivel nacional para la difusión de servicios climáticos.",
+      "- Cumplir con otras funciones que le asigne la Directora",
+      "- Servicio de un (01) Especialista en Climatología III – DGM - Climatología",
+      "- Desarrollar programas y scripts para la implementación y automatización de una interfase gráfica de patrones de circulación a nivel nacional.",
+      "- Analizar el comportamiento de la presión y vientos en la región ecuatorial para determinar la formación de ondas Kelvin cálidas.",
+      "- Generar servicios de información climática para difusión y sensibilización de usuarios específicos.",
+      "- Automatizar salidas gráficas para el monitoreo del fenómeno El Niño.",
+      "- Cumplir con otras funciones que le asigne la Directora",
+      "- Servicio de un (01) Especialista en Climatología IV – DGM - Climatología",
+      "- Controlar la calidad de datos para homogenizar series climáticas.",
+      "- Analizar y redactar el pronóstico estacional de temperaturas extremas del aire y lluvias para la gestión de riesgos.",
+      "- Diseñar e implementar la interfaz de servicios climáticos para usuarios priorizados en el marco mundial.",
+      "- Generar servicios de información climática para difusión y sensibilización de usuarios específicos.",
+      "- Cumplir con otras funciones que le asigne la Directora",
+      "- Servicio de un (01) Especialista en Climatología V – DGM - Climatología",
+      "- Elaborar mapas en GIS y cuadros resúmenes del procesamiento de datos meteorológicos para la preparación de los boletines climáticos.",
+      "- Generar servicios de información climática para difusión y sensibilización de usuarios específicos.",
+      "- Implementar metodologías de interpretación de variables climáticas.",
+      "- Coordinar y participar en foros climáticos a nivel nacional para identificar usuarios específicos.",
+      "- Monitorear y analizar datos meteorológicos",
+      "- Cumplir con otras funciones que le asigne la Directora",
+      "- Servicio de un (01) Especialista en Climatología VI – DGM - Climatología",
+      "- Implementar la base datos de climatología que incluirá control de calidad y homogenización (grid, netCDF, entre otros) para la optimización de procesos",
+      "- Automatizar gráficos de información climática para interfaz con usuarios específicos.",
+      "- Analizar la distribución Espacio-temporal de la temperatura del aire y la precipitación durante los eventos El Niño/La Niña y otros asociados para el diagnóstico y predicción.",
+      "- Participar en foros climáticos a nivel nacional para la difusión de servicios de información.",
+      "- Cumplir con otras funciones que le asigne la Directora"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología I – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en análisis y visualización de modelos numéricos."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Trabajo en equipo",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Innovación",
+      "- Vocación",
+      "- Capacidad de organización"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de lenguaje de programación (de preferencia Fortran y/o Matlab)",
+      "- Curso de GRADS o CDO",
+      "- Idioma Inglés nivel básico"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de metodologías",
+      "- Conocimiento de homogenización de series climáticas"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología II – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en análisis de datos climáticos"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Trabajo en equipo",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Innovación",
+      "- Vocación",
+      "- Capacidad de organización"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de lenguaje de programación (de preferencia Fortran y/o Matlab)",
+      "- Curso de GRADS o CDO",
+      "- Idioma Inglés nivel básico"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de modelamiento numérico",
+      "- Conocimiento de predicción estacional"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología III – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en análisis y visualización de modelos"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Trabajo en equipo",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Innovación",
+      "- Vocación",
+      "- Capacidad de organización"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de lenguaje de programación (de preferencia Fortran y/o Matlab)",
+      "- Curso de meteorología costera",
+      "- Idioma Inglés nivel básico"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de programación GRADS en entorno LINUX"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología IV – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en análisis de datos climáticos"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Trabajo en equipo",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Innovación",
+      "- Vocación",
+      "- Capacidad de organización"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de lenguaje de programación (de preferencia Fortran y/o Matlab)",
+      "- Curso de control de calidad de datos",
+      "- Idioma Inglés nivel básico"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de climatología estadística"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología V – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en análisis y manejo de información climática"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Trabajo en equipo",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Innovación",
+      "- Vocación",
+      "- Capacidad de organización"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Meteorología."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de lenguaje de programación (de preferencia Fortran y/o Matlab)",
+      "- Curso de sistemas de información Geográfica (de preferencia nivel intermedio)",
+      "- Idioma Inglés nivel básico"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de procesamiento de datos meteorológicos"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología VI – DGM - Climatología"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 01 año de experiencia general",
+      "- 06 meses de experiencia como especialista en generación e interpretación de mapas"
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Trabajo en equipo",
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Innovación",
+      "- Vocación",
+      "- Capacidad de organización"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Física."
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de estadística en probabilidades e incertidumbre",
+      "- Curso de análisis estadístico aplicado a series hidroclimáticas"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de desarrollo de programación en visualizadores de modelos numéricos",
+      "- Conocimiento de datos climáticos (Grads)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del Servicio",
+     "lines": [
+      "DGM – Climatología"
+     ]
+    },
+    {
+     "label": "Duración del Contrato",
+     "lines": [
+      "Inicio : 06/07/2015 Término : 31/12/2015"
+     ]
+    },
+    {
+     "label": "Contraprestación mensual",
+     "lines": [
+      "- Servicio de un (01) Especialista en Climatología I",
+      "S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Climatología II",
+      "S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Climatología III S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Climatología IV",
+      "S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Climatología V",
+      "S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Climatología VI",
+      "S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "Incluyen los montos y afiliaciones de ley así como toda la deducción aplicable al trabajador."
+     ]
+    },
+    {
+     "label": "Otras condiciones esenciales del contrato",
+     "lines": [
+      "No tener impedimentos para contratar con el estado. No tener antecedentes vigentes sobre sanción por falta administrativa, disciplinaria, antecedentes judiciales, policiales, penales o de proceso de determinación de responsabilidades, contar con RUC.",
+      "El postulante debe domiciliar dentro del ámbito del lugar de la prestación del servicio."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qué presentar",
+   "blocks": [
+    {
+     "lines": [
+      "Www.senamhi.gob.pe/convocatorias) :",
+      "- Declaración del Currículum Vitae",
+      "La información consignada en el Currículum Vitae (Anexo Nº 01) tiene carácter de declaración jurada, por lo que el postulante será responsable de la información consignada en dicho documento y se somete al proceso de fiscalización posterior que lleve a cabo la entidad. Adicionalmente deben adjuntarse fotocopia simple de su DNI y de la documentación sustentatoria de su currículum vitae.",
+      "Los Currículum Vitae presentados no serán devueltos.",
+      "Los Currículos se presentarán en Jr. Cahuide N° 721, Jesús María - Lima, en las fechas programadas desde las 08:30 a.m. hasta las 16:30 horas en un sobre cerrado y rotulado tal como se muestra en el recuadro siguiente:",
+      "Señores",
+      "SENAMHI",
+      "Jr. Cahuide N° 721, Jesús María - Lima",
+      "Att. : Oficina de Personal",
+      "PROCESO DE CONTRATACION Nº /2015-OPE",
+      "Contrato Administrativo de Servicios – CAS",
+      "Servicio de: ……………………………………..…………………………………..……….",
+      "Apellidos y nombres……….………………………………………………………………………………...",
+      "D.N.I.: …………….……………",
+      "Dirección: ……..………………………………………………………………………………………………",
+      "Teléfono: ……..…………………..",
+      "Nº de folios que contiene el folder del postulante: ………………….",
+      "La documentación a presentar por el postulante debe estar contenida en un folder manila tamaño A4 conservando el orden de los anexos, la documentación complementaria al final de estos, todos los folios deben ser enumerados en el margen derecho iniciándose desde la última hoja hasta la primera, asimismo cada hoja en el margen izquierdo será debidamente firmada por el postulante con lapicero de color azul.",
+      "La inobservancia de estas recomendaciones dará lugar a la descalificación del postulante. b.- DECLARACION JURADA DE NO TENER INHABILITACION VIGENTE SEGUN R.N.S.D.D. (Anexo Nº 2) c.- DECLARACION JURADA (D.S. Nº 034-2005-PCM-NEPOTISMO) (Anexo Nº 3) d.- DECLARACION JURADA (Antecedentes policiales y penales) (Anexo Nº 4)"
+     ]
+    }
+   ]
+  }
+ ]
+}

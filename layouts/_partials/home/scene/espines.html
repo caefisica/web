@@ -1,0 +1,18 @@
+{{- /* A magnet splits spin 3/2 atoms prepared with S_x = ħ/2 into four beams, with 3, 1, 1 and 3 of every 8 atoms. */ -}}
+{{- $beams := slice (dict "y" 65 "share" 3) (dict "y" 145 "share" 1) (dict "y" 225 "share" 1) (dict "y" 305 "share" 3) -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Un haz de átomos entra en un imán y se separa en cuatro haces, que llegan a una pantalla">
+	<path class="atoms" style="--gap: 9" d="M0 185H120" />
+	{{- range $beams }}
+		{{- $way := printf "M120 185C190 185 210 %d 320 %d" .y .y }}
+		<path class="way" d="{{ $way }}" />
+		<path class="atoms is-split" style="--gap: {{ div 36 .share }}" d="{{ $way }}" />
+		<rect class="share" x="330" y="{{ sub .y 13 }}" width="{{ mul .share 36 }}" height="26" rx="4" />
+		<text class="fraction" x="{{ add 358 (mul .share 36) }}" y="{{ add .y 6 }}">{{ .share }}/8</text>
+	{{- end }}
+	<path class="part" d="M104 60H180V148L142 164L104 148Z" />
+	<path class="part" d="M104 310H180V210H104Z" />
+	<text x="142" y="112">N</text>
+	<text x="142" y="266">S</text>
+	<path class="wire" d="M324 30V340" />
+</svg>
+{{- /**/ -}}

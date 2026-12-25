@@ -1,0 +1,18 @@
+{{- /* A wave goes from deep water to the coast. Where the depth is 1/16 it is twice as high, a quarter as wide and four times slower. home-problems.ts moves it. */ -}}
+{{- $points := slice -}}
+{{- range $step := seq -30 30 }}
+	{{- $at := div $step 10.0 }}
+	{{- $points = $points | append (printf "%.2f %.4f" $at (sub 0 (math.Pow 2.718282 (sub 0 (mul $at $at))))) }}
+{{- end -}}
+{{- $hump := delimit $points "L" -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Corte del mar, hondo a la izquierda y cada vez menos hondo hasta la costa a la derecha. Una ola avanza hacia la costa">
+	<path class="water" d="M0 150H430L180 330H0Z" />
+	<path class="surface" d="M0 150H430" />
+	<path class="wave" d="M{{ $hump }}" />
+	<path class="wave is-moving" d="M{{ $hump }}" />
+	<path class="ground" d="M0 330H180L430 150L490 134V370H0Z" />
+	<path class="wire" d="M0 330H180L430 150L490 134" />
+	<text x="75" y="250">altamar</text>
+	<text x="440" y="205">costa</text>
+</svg>
+{{- /**/ -}}

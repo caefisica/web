@@ -9405,7 +9405,11 @@
   "duties": [],
   "knowledge": [],
   "stages": [],
-  "days": null
+  "days": null,
+  "documents": [
+   "https://cdn.www.gob.pe/uploads/document/file/2824006/Base.pdf",
+   "https://cdn.www.gob.pe/uploads/document/file/2830484/Proceso%20Cancelado.pdf"
+  ]
  },
  {
   "id": "gobpe-ingemmet-2711072-0",

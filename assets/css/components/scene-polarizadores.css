@@ -1,0 +1,100 @@
+/* Polarizers. The light that passes is sin²(2θ)/8 of the first, and the picture shows it four times brighter. */
+@layer components {
+  .scene-polarizadores {
+    --angle: calc(1deg * var(--value));
+    --passed: pow(sin(2 * var(--angle)), 2);
+
+    & .beam {
+      stroke: var(--figure-warm);
+      stroke-linecap: butt;
+      stroke-width: 9;
+    }
+
+    & .beam-1 {
+      stroke-opacity: 0.6;
+    }
+
+    & .beam-2 {
+      stroke-opacity: calc(0.6 * pow(cos(var(--angle)), 2));
+    }
+
+    & .beam-3 {
+      stroke-opacity: calc(0.5 * var(--passed));
+    }
+
+    & .spot {
+      fill: color-mix(
+        in oklab,
+        var(--figure-warm) calc(100% * var(--passed)),
+        var(--surface)
+      );
+      stroke: color-mix(in oklab, var(--fg) 40%, var(--surface));
+      stroke-width: 1.5;
+    }
+
+    & .disc {
+      & path {
+        vector-effect: non-scaling-stroke;
+      }
+
+      & .part {
+        fill: color-mix(in oklab, var(--surface) 82%, transparent);
+        vector-effect: non-scaling-stroke;
+      }
+    }
+
+    & .is-loose {
+      transform: rotate(var(--angle));
+
+      & .part {
+        stroke: var(--accent);
+      }
+    }
+
+    & .slits {
+      stroke: color-mix(in oklab, var(--fg) 25%, transparent);
+      stroke-width: 1.25;
+    }
+
+    & .axis {
+      stroke: var(--fg);
+      stroke-width: 2.25;
+    }
+
+    & .is-loose .axis {
+      stroke: var(--accent);
+    }
+
+    & .curve {
+      stroke: var(--accent);
+      stroke-dasharray: 1 1.1;
+      stroke-dashoffset: 1;
+      stroke-width: 2;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: stroke-dashoffset 1200ms cubic-bezier(0.45, 0, 0.15, 1);
+      }
+    }
+
+    & .mark {
+      fill: var(--accent);
+      opacity: 0;
+      transform: translate(
+        calc(400px * var(--angle) / 180deg),
+        calc(-70px * var(--passed))
+      );
+    }
+  }
+
+  .home-problem:has(.home-options :checked) .scene-polarizadores {
+    --value: 45;
+
+    & .curve {
+      stroke-dashoffset: 0;
+    }
+
+    & .mark {
+      opacity: 1;
+    }
+  }
+}

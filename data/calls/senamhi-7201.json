@@ -1,0 +1,728 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología I – Dirección de Hidrología Aplicada",
+      "- Actualizar, analizar y procesar los datos hidrometeorológicos para la elaboración de los productos y estudios",
+      "- Desarrollar y aplicar técnicas estadísticas para la regionalización de variables hidrológicas",
+      "- Aplicar métodos geo-estadísticos para la interpolación de variables hidroclimáticas",
+      "- Analizar y evaluar extremos hidrológicos para la evaluación de la vulnerabilidad de los Recursos Hídricos",
+      "- Realizar el Monitoreo de sequías hidrológicas para la Prevención",
+      "- Elaborar Mapas de variables hidroclimáticas para portal de Sequías",
+      "- Realizar el Servicio de pronóstico hidrológico diario para la Alerta de inundaciones",
+      "- Cumplir otras funciones encargadas por el Director General",
+      "- Servicio de un (01) Especialista en Hidrología II – Dirección de Hidrología Aplicada",
+      "- Actualizar, analizar y procesar información hidrometeorológica basado en sensoramiento remoto para la Alerta Temprana.",
+      "- Realizar el Monitoreo de caudales usando productos de sensoramiento remoto para la Alerta de Inundaciones.",
+      "- Elaborar mapas de sequías basados en sensoramiento remoto, para portal de Sequías.",
+      "- Realizar el Monitoreo de sequías meteorológicas e hidrológicas para la Prevención.",
+      "- Realizar el Mapeo de variables hidroclimáticas para la caracterización hidrológica espacial de cuencas.",
+      "- Realizar el Servicio de pronóstico hidrológico diario para la Alerta de Inundaciones.",
+      "- Cumplir otras funciones encargadas por el Director General.",
+      "- Servicio de un (01) Especialista en Hidrología III – Dirección de Hidrología Operativa",
+      "- Actualizar, analizar y procesar datos hidrometeorológicos para la elaboración de productos de monitoreo y pronóstico",
+      "- Calibrar y validar modelos hidrológicos para el pronóstico de caudales en cuencas del Pacífico.",
+      "- Realizar el procesamiento de aforos para la elaboración de curvas altura gasto.",
+      "- Realizar el pronóstico de caudales a nivel diario y mensual para la Alerta Temprana",
+      "- Realizar el Servicio de Pronóstico Hidrológico diario para la Alerta Hidrológica Nacional.",
+      "- Cumplir otras funciones encargadas por el Director General",
+      "- Servicio de un (01) Especialista en Hidrología IV – Dirección de Hidrología Operativa",
+      "- Actualizar, analizar y procesar los datos hidrometeorológicos para la elaboración de los productos y estudios",
+      "- Realizar el Procesamiento y análisis de información satelital del TRMM y MODIS para la determinación de Índices de Sequías",
+      "- Realizar el Modelamiento hidrológico de cuencas para la estimación de caudales",
+      "- Aplicar métodos de generación de información hidrológica para la reconstrucción de caudales en cuencas no aforadas.",
+      "- Elaborar Mapas de variables hidroclimáticas para la caracterización hidrológica espacial de cuencas",
+      "- Elaborar mapas de sequías y precipitaciones máximas para la zonificación de zonas de mayor vulnerabilidad",
+      "- Elaborar estudio de caracterización hidrológica y monitoreo de variables climáticas para atender producto de Generación de Información hidrológica distrital.",
+      "- Cumplir otras funciones encargadas por el Director General",
+      "- Servicio de un (01) Especialista en Sistemas de Información Geográfica – Oficina de Informática",
+      "- Desarrollar productos cartográficos en sistemas de información geográfica para la elaboración de estudios e investigaciones vinculadas en la gestión ambiental.",
+      "- Procesar información cartográfica y satelital para actividades de alerta temprana y gestión del riesgo.",
+      "- Elaborar y publicar mapas dinámicos y metadatos geográficos para la difusión a través del geoportal web",
+      "- Diseñar mapas temáticos con datos cartográficos y satelitales para las actividades de gestión del riesgo climático y monitoreo hidrológico",
+      "- Elaborar y visar planos de áreas geográficas con elementos meteorológicos analizados, para servicios brindados a usuarios externos",
+      "- Capacitar a usuarios finales sobre los productos en Sistemas de Información Geográfica desarrollados y generar documentación técnica para la difusión de las metodologías de trabajo",
+      "- Cumplir otras funciones que le asigne el Director",
+      "- Servicio de un (01) Especialista en Procesamiento de Imágenes Satelitales – Oficina de Informática",
+      "- Procesar e Interpretar imágenes satelitales de alta resolución para la elaboración de estudios e investigaciones vinculadas en la gestión ambiental.",
+      "- Interpretar y analizar las imágenes de radar para la generación de modelos tridimensionales.",
+      "- Revisar el funcionamiento del sistema de información geográfica y del procesamiento de imágenes satelitales para mantener la operatividad en el apoyo cartográfico a los usuarios",
+      "- Desarrollar productos cartográficos y satelitales para las actividades de gestión del riesgo climático",
+      "- Preparar mapas dinámicos y metadatos de imágenes satelitales para su publicación en el geoportal web",
+      "- Capacitar a usuarios finales sobre los productos satelitales y en sistemas de información geográfica elaborados y generar documentación técnica para la difusión de metodologías de trabajo.",
+      "- Cumplir otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Asistente Técnico en Geomática – Oficina de Informática",
+      "- Diseñar mapas temáticos en sistemas de información geográfica para la elaboración de estudios e investigaciones vinculadas en la gestión hidrometeorológica y ambiental.",
+      "- Desarrollar plantillas cartográficas para la elaboración de documentos técnicos en hidrometeorología.",
+      "- Publicar mapas dinámicos en sistemas de información geográfica para conexión remota vía web con las Direcciones Regionales",
+      "- Procesar información cartográfica para la generación de modelos geoestadísticos en sistemas de información geográfica.",
+      "- Capacitar a usuarios finales sobre los productos sistemas de información geográfica desarrollados y generar documentación técnica para la difusión de las metodologías de trabajo",
+      "- Cumplir otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Asistente Técnico en Soporte Informático – Oficina de Informática",
+      "- Implementar y mantener redes de área local (LAN) para la operatividad de la infraestructura informática.",
+      "- Brindar soporte informático a los usuarios internos del SENAMHI para el monitoreo y operatividad de equipos de cómputo y periféricos.",
+      "- Elaborar proyectos de implementación y mantenimiento de cableado estructurado para la actualización de infraestructura tecnológica",
+      "- Brindar atención a consultas de usuarios para el mantenimiento de hardware y software.",
+      "- Actualizar las fichas de servicios informáticos de acuerdo a formatos establecidos en la institución para el mantenimiento del inventario del parque informático.",
+      "- Cumplir otras funciones que le asigne el Director",
+      "- Servicio de un (01) Asistente Técnico en Programación Estadística e Informática – Oficina de Informática",
+      "- Desarrollar aplicaciones informáticas para reporte de datos estadísticos.",
+      "- Elaborar procedimientos almacenados a nivel de base de datos para control estadístico.",
+      "- Desarrollar mapas dinámicos en sistemas de información geográfica para el sistema de control de calidad de datos hidrometeorológicos.",
+      "- Brindar soporte informático para el monitoreo y operatividad de sistemas integrados administrativos.",
+      "- Capacitar a usuarios finales sobre aplicativos desarrollados y generar documentación técnica para la difusión de las metodologías de desarrollo.",
+      "- Cumplir otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Auditor – Órgano de Control Institucional",
+      "- Revisar y evaluar la documentación sustentatoria de las acciones y actividades de control para determinar los hallazgos.",
+      "- Elaborar los hallazgos emergentes de las acciones de control y evaluar los descargos para incluirlos en los informes.",
+      "- Elaborar informes legales para que sirvan de sustento al órgano de control institucional.",
+      "- Asesorar en materia legal al órgano de control institucional para que se éste pueda sustentar adecuadamente los informes de control.",
+      "- Asistir como integrante del equipo encargado de realizar las acciones y actividades de control programadas en el plan anual de control.",
+      "- Cumplir otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Programas Presupuestales – Oficina de Presupuesto",
+      "- Asesorar a las dependencias en la Formulación de Presupuesto con enfoque de resultado para la asignación de recursos.",
+      "- Realizar el seguimiento de la ejecución financiera de los Programas Presupuestales a fin de tomar medidas preventivas o correctivas para cumplir con la ejecución anual",
+      "- Realizar el seguimiento trimestral de la ejecución física de los Programas Presupuestales a fin de que se adopten medidas para el cumplimiento de lo programado.",
+      "- Apoyar en la revisión y actualización de contenidos mínimos para programas presupuestales (Anexo 2), para mejorar la Planificación del Programa Presupuestal.",
+      "- Asistir a las reuniones que solicite los Sectores Responsables de los Programas Presupuestales a fin de realizar las coordinaciones a nivel Institucional",
+      "- Establecer o mejorar procedimientos internos dentro del Programa Presupuestal, para una mejor gestión.",
+      "- Cumplir otras funciones que le asigne el Director.",
+      "- Servicio de un (01) Especialista en Agronomía – Dirección de Agrometeorología Operativa",
+      "- Elaborar boletines de pronóstico de riesgo agroclimático para informar a los agricultores sobre los probables riesgos climáticos a presentarse en un lapso de un mes que podrían afectar el normal crecimiento de sus cultivos.",
+      "- Elaborar alertas agroclimáticas para que los agricultores puedan tomar medidas preventivas ante la ocurrencia de un evento meteorológico extremo.",
+      "- Elaborar estudios agroclimáticos que permitan identificar los potenciales riesgos agroclimáticos de la zona en estudio.",
+      "- Elaborar material divulgativo para sensibilizar sobre la adecuada interpretación de los productos generados en base a riesgos agroclimáticos.",
+      "- Realizar actividades de difusión agrometeorológica para capacitar sobre la importancia del uso de la información agrometeorológica.",
+      "- Cumplir otras funciones que le asigne el Director."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología I – Dirección de Hidrología Aplicada"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia como especialista en aplicación de métodos geoestadísticos de interpolación espacial y análisis de frecuencias hidrológicas."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Iniciativa",
+      "- Innovación",
+      "- Cooperación",
+      "- Síntesis",
+      "- Razonamiento lógico y matemático"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ingeniería Agrícola o Mecánica de Fluidos.",
+      "- Egresado de maestría en Ing. de Recursos Hídricos"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de Python en Hidrología",
+      "- Curso de Geoestadística aplicado al mapeamiento de variables climáticas.",
+      "- Curso de modelamiento hidrológico – hidraúlico con Rs MINERVA",
+      "- Curso de modelamiento hidrológico con PRMS"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de estadística avanzada",
+      "- Conocimiento de Sistema de Información Geográfica – SIG",
+      "- Conocimiento de Programación R",
+      "- Conocimiento de Técnicas de interpolación espacial de variables hidroclimáticas"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología II – Dirección de Hidrología Aplicada"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia como especialista en monitoreo de índices de sequías basado en sensoramiento remoto."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Iniciativa",
+      "- Innovación",
+      "- Cooperación",
+      "- Síntesis",
+      "- Razonamiento lógico y matemático"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ingeniería Agrícola o en ciencias Físicas"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de Geoestadística aplicado al mapeamiento de variables climáticas",
+      "- Curso de programación Matlab o R",
+      "- Curso de Sistema de Información Geográfica – SIG a la Gestión del Agua",
+      "- Curso de LINUX",
+      "- Curso de Python en Hidrología"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de estadística avanzada",
+      "- Conocimiento de Programación y teledetección"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología III – Dirección de Hidrología Operativa"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 06 meses de experiencia como especialista hidrólogo para la vigilancia y pronóstico hidrológico."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Iniciativa",
+      "- Innovación",
+      "- Cooperación",
+      "- Síntesis",
+      "- Razonamiento lógico y matemático"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ingeniería Agrícola o Mecánica de Fluidos"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de Sistema de Información Geográfica – SIG a la gestión del Agua",
+      "- Curso de modelamiento hidrológico e hidraúlico",
+      "- Curso de Programación Matlab",
+      "- Curso de ArcGis"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de estadística avanzada",
+      "- Conocimiento de Programación y aplicación de modelos de pronóstico hidrológico"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología IV – Dirección de Hidrología Operativa"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 02 años de experiencia general.",
+      "- 01 año de experiencia como especialista en sistema de información geográfica – SIG en estudios de cambio climático y recursos hídricos.",
+      "- 01 año de experiencia como especialista en la elaboración de estudios de caracterización hidrológica de cuencas y modelamiento hidrológico.",
+      "- 01 año de experiencia en el sector público como especialista en sistema de información geográfica – SIG en estudios hidrológicos de cambio climático y modelamiento hidrológico de cuencas."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Iniciativa",
+      "- Innovación",
+      "- Cooperación",
+      "- Síntesis",
+      "- Razonamiento lógico y matemático"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Ingeniería Agrícola o Ambiental"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de modelización hidrológica e hidrúlica con RS-MINERVA",
+      "- Curso de interpolación de alta resolución con ANUSPLIN",
+      "- Curso de Sistema de Información Geográfica – SIG aplicado a la gestión del agua.",
+      "- Curso de modelamiento Hidrológico de grandes cuencas con MGB-IPH",
+      "- Curso de Geoestadística aplicado al mapeamiento de variables climáticas."
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de estadística avanzada, modelos hidrológicos, y teledetección."
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Sistemas de Información Geográfica – Oficina de Informática"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia como analista o especialista en sistemas de información geográfica – SIG",
+      "- 01 año de experiencia como analista o especialista en actividades de análisis y sistematización de información meteorológica."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Análisis",
+      "- Dinamismo",
+      "- Innovación",
+      "- Cooperación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ingeniero Geógrafo, colegiado y habilitado",
+      "- Egresado de Maestría de Ciencias Ambientales"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de sistemas de información geográfica - ArcGis",
+      "- Curso de mapeo de riesgo",
+      "- Curso de sistemas de alerta temprana",
+      "- Curso de sensoramiento remoto aplicado a hidrología",
+      "- Curso de autocad avanzado",
+      "- Idioma Inglés nivel intermedio"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de software QGIS",
+      "- Conocimiento de procesamiento de imágenes satelitales"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Procesamiento de Imágenes Satelitales – Oficina de Informática"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 08 años de experiencia general",
+      "- 04 años de experiencia como analista o especialista en procesamiento de imágenes satelitales en estudios hidrometeorológicos y ambientales.",
+      "- 02 años de experiencia como analista o especialista en sistemas de información geográfica."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Análisis",
+      "- Dinamismo",
+      "- Innovación",
+      "- Cooperación"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ingeniero Geográfico",
+      "- Egresado en Maestría de Ciencias Ambientales"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de teledetección espacial y procesamiento de imágenes satelitales.",
+      "- Curso de interferometría radar",
+      "- Curso de sistemas de información geográfica ArcGIS",
+      "- Curso de desarrollo de aplicaciones con ArcGIS Server y Java"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de software DIVA-GIS",
+      "- Conocimiento de software QGIS",
+      "- Conocimiento operativo LINUX"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Asistente Técnico en Geomática – Oficina de Informática"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia como auxiliar o asistente en geomática",
+      "- 01 año de experiencia como auxiliar o asistente en actividades de desarrollo de mapas temáticos para conexión remota en sistemas de información geográfica."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Dinamismo",
+      "- Innovación",
+      "- Cooperación",
+      "- Orden"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Técnico Titulado en Geomática"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en Gestión Ambiental",
+      "- Curso de sistemas de información geográfica ArcGIS",
+      "- Curso de Diseño Gráfico Digital",
+      "- Curso de Geoestadística",
+      "- Ofimática básico (Word, Excel, Power Point)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de software QGIS",
+      "- Conocimiento de modelamiento hidrológico, Autocad"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Asistente Técnico en Soporte Informático – Oficina de Informática"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general",
+      "- 04 años de experiencia como auxiliar o asistente en soporte técnico informático.",
+      "- 06 meses de experiencia como auxiliar o asistente en actividades de implementación de cableado estructurado y redes de área local."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Dinamismo",
+      "- Innovación",
+      "- Cooperación",
+      "- Orden"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Técnico Titulado en Computación e Informática"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de especialización en soporte técnico",
+      "- Curso avanzado de administración de Linux, Unix",
+      "- Curso de reparación y mantenimiento de computadoras (Unidad de Procesamiento – CPU, monitores, impresoras)",
+      "- Curso de tecnología de redes de área local (LAN)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de administración de redes y seguridad",
+      "- Conocimiento de redes inalámbricas (WIFI)",
+      "- Conocimiento de Tecnologías de Hardware y Software."
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Asistente Técnico en Programación Estadística e Informática – Oficina de Informática"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 04 años de experiencia general",
+      "- 03 años de experiencia como auxiliar o asistente en computación e informática.",
+      "- 01 año de experiencia como auxiliar o asistente en operación de base de datos y control de información hidrometeorológica y/o ambiental."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Dinamismo",
+      "- Innovación",
+      "- Cooperación",
+      "- Orden"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Técnico egresado en Computación e Informática"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de especialización en desarrollo de aplicaciones con Java.",
+      "- Curso de control de datos hidrometeorológicos",
+      "- Curso de sistema integrado de administración financiera."
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de sistema de información geográfica - SIG"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Auditor – Órgano de Control Institucional"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general",
+      "- 03 años de experiencia como analista o especialista en auditoria.",
+      "- 03 años de experiencia en el sector público en el Órgano de Control Institucional."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Adaptabilidad",
+      "- Análisis",
+      "- Control",
+      "- Comunicación Oral",
+      "- Cooperación",
+      "- Dinamismo",
+      "- Iniciativa"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Abogado, colegiado y habilitado"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Diplomado en contrataciones del estado",
+      "- Curso de auditoria gubernamental de la contraloría general"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de auditoria gubernamental"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Programas Presupuestales – Oficina de Presupuesto"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia como analista o especialista en programas presupuestales.",
+      "- 01 año de experiencia en el sector público en programas presupuestales."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Trabajo en equipo",
+      "- Interés e aprendizaje continuo",
+      "- Compromiso Institucional",
+      "- Capacidad de análisis"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Economía, Administración o Contabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso en Presupuesto por Resultados",
+      "- Curso de Gestión Pública (deseable)"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en programas presupuestales",
+      "- Conocimiento en el sistema integral de gestión administrativa – SIGA-MEF",
+      "- Conocimiento en el sistema integrado de administración financiera – SIAF-SP"
+     ]
+    },
+    {
+     "lines": [
+      "- Servicio de un (01) Especialista en Agronomía – Dirección de Agrometeorología Operativa"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 02 años de experiencia general",
+      "- 02 años de experiencia como analista o especialista en procesamiento de información agrícola y/o extensión agrícola."
+     ]
+    },
+    {
+     "label": "Competencias",
+     "lines": [
+      "- Iniciativa",
+      "- Responsabilidad",
+      "- Compromiso Institucional",
+      "- Cooperación",
+      "- Organización de información",
+      "- Síntesis"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ingeniero Agrónomo"
+     ]
+    },
+    {
+     "label": "Capacitación en: Cursos y/o estudios de especialización (debidamente acreditado",
+     "lines": [
+      "- Curso de producción agrícola"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en software de sistemas de información geográfica",
+      "- SIG",
+      "- Conocimiento de manejo de base de datos",
+      "- Conocimiento en gestión de riesgos"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del Servicio",
+     "lines": [
+      "Dirección General de Hidrología y Recursos Hídricos Dirección General de Estadística e Informática Órgano de Control Institucional",
+      "Oficina General de Presupuesto y Planificación"
+     ]
+    },
+    {
+     "label": "Duración del Contrato",
+     "lines": [
+      "Inicio : 09/03/2015 Término : 31/12/2015"
+     ]
+    },
+    {
+     "label": "Contraprestación mensual",
+     "lines": [
+      "- Servicio de un (01) Especialista en Hidrología I",
+      "S/. 4,000 (Cuatro Mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Hidrología II",
+      "S/. 4,000 (Cuatro Mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Hidrología III",
+      "S/. 3,600 (Tres Mil Seiscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Hidrología IV",
+      "S/. 4,000 (Cuatro Mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Sistemas de Información Geográfica.",
+      "S/. 3,500 (Tres Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en procesamiento de imágenes satelitales.",
+      "S/. 4,100 (Cuatro Mil Cien y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Asistente Técnico en Geomática",
+      "S/. 2,500 (Dos Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Asistente Técnico en soporte informático S/. 2,500 (Dos Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Asistente Técnico en Programación estadística e informática",
+      "S/. 2,300 (Dos Mil Trescientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Auditor",
+      "S/. 4,500 (Cuatro Mil Quinientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en programas presupuestales S/. 5,000 (Cinco Mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en agronomía",
+      "S/. 3,600 (Tres Mil Seiscientos y 00/100 nuevos Soles)",
+      "Incluyen los montos y afiliaciones de ley así como toda la deducción aplicable al trabajador."
+     ]
+    },
+    {
+     "label": "Otras condiciones esenciales del contrato",
+     "lines": [
+      "No tener impedimentos para contratar con el estado. No tener antecedentes vigentes sobre sanción por falta administrativa, disciplinaria, antecedentes judiciales, policiales, penales o de proceso de determinación de responsabilidades, contar con RUC.",
+      "El postulante debe domiciliar dentro del ámbito del lugar de la prestación del servicio."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qué presentar",
+   "blocks": [
+    {
+     "lines": [
+      "Www.senamhi.gob.pe/convocatorias) :",
+      "- Declaración del Currículum Vitae",
+      "La información consignada en el Currículum Vitae (Anexo Nº 01) tiene carácter de declaración jurada, por lo que el postulante será responsable de la información consignada en dicho documento y se somete al proceso de fiscalización posterior que lleve a cabo la entidad. Adicionalmente deben adjuntarse fotocopia simple de su DNI y de la documentación sustentatoria de su currículum vitae.",
+      "Los Currículum Vitae presentados no serán devueltos.",
+      "Los Currículos se presentarán en Jr. Cahuide N° 721, Jesús María - Lima, en las fechas programadas desde las 08:30 a.m. hasta las 16:30 horas en un sobre cerrado y rotulado tal como se muestra en el recuadro siguiente:",
+      "Señores",
+      "SENAMHI",
+      "Jr. Cahuide N° 721, Jesús María - Lima",
+      "Att. : Oficina de Personal",
+      "PROCESO DE CONTRATACION Nº /2015-OPE",
+      "Contrato Administrativo de Servicios – CAS",
+      "Servicio de: ……………………………………..…………………………………..……….",
+      "Apellidos y nombres……….………………………………………………………………………………...",
+      "D.N.I.: …………….……………",
+      "Dirección: ……..………………………………………………………………………………………………",
+      "Teléfono: ……..…………………..",
+      "Nº de folios que contiene el folder del postulante: ………………….",
+      "La documentación a presentar por el postulante debe estar contenida en un folder manila tamaño A4 conservando el orden de los anexos, la documentación complementaria al final de estos, todos los folios deben ser enumerados en el margen derecho iniciándose desde la última hoja hasta la primera, asimismo cada hoja en el margen izquierdo será debidamente firmada por el postulante con lapicero de color azul.",
+      "La inobservancia de estas recomendaciones dará lugar a la descalificación del postulante. b.- DECLARACION JURADA DE NO TENER INHABILITACION VIGENTE SEGUN R.N.S.D.D. (Anexo Nº 2) c.- DECLARACION JURADA (D.S. Nº 034-2005-PCM-NEPOTISMO) (Anexo Nº 3) d.- DECLARACION JURADA (Antecedentes policiales y penales) (Anexo Nº 4) e.- PARA LA SUSCRIPCION DEL CONTRATO EL GANADOR DEBERA PRESENTAR LA DOCUMENTACION SEÑALADA EN EL ANEXO N° 5."
+     ]
+    }
+   ]
+  }
+ ]
+}

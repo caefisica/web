@@ -1,0 +1,38 @@
+/* A ball in a loop. home-problems.ts moves it; here it rests at its start. */
+@layer components {
+  .scene-rizo {
+    & .level {
+      stroke: color-mix(in oklab, var(--fg) 35%, transparent);
+      stroke-dasharray: 2 7;
+      stroke-width: 1.5;
+    }
+
+    & .ball {
+      fill: var(--figure-warm);
+      transform: translate(31px, 120px);
+    }
+
+    & .flight,
+    & .leaves {
+      stroke: var(--accent);
+      stroke-width: 2;
+      opacity: 0;
+      transition: opacity 300ms ease-out 1700ms;
+    }
+
+    & .flight {
+      stroke-dasharray: 1 7;
+    }
+
+    .home-problem:has(.home-options :checked) & {
+      & .flight,
+      & .leaves {
+        opacity: 1;
+      }
+
+      & .ball {
+        transform: translate(315.5px, 305.3px);
+      }
+    }
+  }
+}

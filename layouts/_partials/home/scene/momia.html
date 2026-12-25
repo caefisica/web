@@ -1,0 +1,20 @@
+{{- /* The carbon-14 left after --value years, 2^(−t/5570), as a point on a curve and as the dots in a coffin. */ -}}
+{{- $curve := slice -}}
+{{- range $step := seq 0 50 }}
+	{{- $curve = $curve | append (printf "%d %.1f" (add 45 (mul $step 8)) (sub 310 (mul 240 (math.Pow 2 (mul $step -0.04))))) }}
+{{- end -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Curva del carbono 14 que queda según los años. A los 5570 años queda la mitad. Al lado, un sarcófago con puntos de carbono 14">
+	<path class="half" d="M45 190H245V310" />
+	<path class="wire" d="M45 55V310H458" />
+	<path class="curve" d="M{{ delimit $curve "L" }}" />
+	<text x="22" y="76">1</text>
+	<text x="22" y="196">½</text>
+	<text x="245" y="336">5570 años</text>
+	<path class="part" d="M355 28H397L420 68L402 172H350L332 68Z" />
+	{{- range $n := seq 0 15 }}
+		<circle class="atom" style="--n: {{ $n }}" cx="{{ add 355 (mul (mod $n 4) 14) }}" cy="{{ add 62 (mul (div $n 4) 27) }}" r="4.5" />
+	{{- end }}
+	<circle class="mark" cx="45" cy="70" r="7" />
+</svg>
+{{ partial "home/scene-slider.html" (dict "label" "Deja pasar el tiempo" "min" 0 "max" 11140 "step" 10 "value" 2310 "reading" "2310 años: queda el 75 %") }}
+{{- /**/ -}}

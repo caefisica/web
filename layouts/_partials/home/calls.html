@@ -1,4 +1,4 @@
-{{- /* The calls that close first, each with its closing date. The title opens the summary on the employer's page, or the ad itself for an employer with no page. Context: the open calls, sorted by closing date. */ -}}
+{{- /* The calls that close first, each with its closing date. The title opens the call's page. Context: the open calls, sorted by closing date. */ -}}
 <ol class="home-calls">
 	{{- range first 5 . }}
 		{{- $closes := time.AsTime .closes }}
@@ -6,13 +6,7 @@
 		{{- with .place }}{{ $place = $place | append (index (split . ",") 0) }}{{ end }}
 		<li>
 			<time datetime="{{ .closes }}"><b>{{ $closes.Day }}</b> {{ substr (index hugo.Data.fixes.months (printf "%d" $closes.Month)) 0 3 }}</time>
-			{{- $title := .title | strings.FirstUpper }}
-			{{- $id := .id }}
-			{{- with site.GetPage (printf "/oportunidades/%s" (urlize .employer)) }}
-				<a href="{{ .RelPermalink }}#{{ $id }}">{{ $title }}</a>
-			{{- else }}
-				<a href="{{ .url }}" target="_blank" rel="noopener">{{ $title }}</a>
-			{{- end }}
+			<a href="{{ (site.GetPage (printf "/oportunidades/convocatoria/%s" .id)).RelPermalink }}">{{ .title | strings.FirstUpper }}</a>
 			<span>{{ delimit $place ", " }}</span>
 		</li>
 	{{- end }}

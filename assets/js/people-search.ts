@@ -105,8 +105,8 @@ export function startSearch(root: HTMLElement, people: Person[]): void {
     status.textContent = words.length > 0 ? describe(found.length) : "";
   }
 
-  root.hidden = false;
-  input.value = new URLSearchParams(location.search).get("q") ?? "";
+  // The box is there before the people are, so what the reader typed stays.
+  input.value ||= new URLSearchParams(location.search).get("q") ?? "";
   input.addEventListener("input", update);
   update();
 }

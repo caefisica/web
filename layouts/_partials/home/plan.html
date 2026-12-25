@@ -59,13 +59,13 @@ data/home-plan.yaml places the courses. The card at the side describes the chose
 					{{- with complement (slice "No aplica") .Params.prerequisites }}
 						{{- $rest := sub (len $all) (len .) }}
 						<div>
-							<dt>Antes</dt>
+							<dt>Necesitas aprobar antes</dt>
 							<dd>{{ delimit . ", " " y " }}</dd>
-							{{- with $rest }}<dd class="home-plan-rest">y {{ . }} {{ cond (eq . 1) "curso" "cursos" }} más atrás</dd>{{ end }}
+							{{- with $rest }}<dd class="home-plan-rest">y {{ . }} {{ cond (eq . 1) "curso" "cursos" }} de ciclos anteriores</dd>{{ end }}
 						</div>
 					{{- end }}
 					{{- with index $opens .Title }}
-						<div><dt>Abre</dt><dd>{{ delimit . ", " " y " }}</dd></div>
+						<div><dt>Después puedes llevar</dt><dd>{{ delimit . ", " " y " }}</dd></div>
 					{{- end }}
 				</dl>
 				{{- with partial "docs/course-links.html" . }}

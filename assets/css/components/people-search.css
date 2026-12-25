@@ -5,6 +5,10 @@
       display: none;
     }
 
+    @media (scripting: none) {
+      display: none;
+    }
+
     & > .list-filter {
       display: block;
       width: 100%;

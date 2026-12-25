@@ -1,0 +1,55 @@
+/* Four beams. The atoms of all go at the same speed, and the outer ones carry three times as many. */
+@layer components {
+  .scene-espines {
+    & .way {
+      stroke: color-mix(in oklab, var(--fg) 25%, transparent);
+      stroke-width: 1.5;
+    }
+
+    & .atoms {
+      stroke: var(--figure-warm);
+      stroke-dasharray: 0 var(--gap);
+      stroke-width: 5;
+    }
+
+    & .is-split,
+    & .fraction {
+      opacity: 0;
+      transition: opacity 300ms ease-out;
+    }
+
+    & .share {
+      fill: color-mix(in oklab, var(--figure-warm) 45%, var(--surface));
+      transform: scaleX(0);
+      transform-box: fill-box;
+      transform-origin: left;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: transform 1200ms var(--ease-snap) 300ms;
+      }
+    }
+
+    .home-problem:has(.home-options :checked) & {
+      & .is-split,
+      & .fraction {
+        opacity: 1;
+      }
+
+      & .share {
+        transform: none;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .is-seen:has(.home-options :checked) .atoms {
+      animation: home-atoms 900ms linear infinite;
+    }
+  }
+
+  @keyframes home-atoms {
+    to {
+      stroke-dashoffset: -36;
+    }
+  }
+}

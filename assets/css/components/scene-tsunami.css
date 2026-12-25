@@ -1,0 +1,40 @@
+/* A wave. home-problems.ts moves it; a faint one stays where it began, to compare. */
+@layer components {
+  .scene-tsunami {
+    & .water {
+      fill: color-mix(in oklab, var(--accent) 12%, transparent);
+    }
+
+    & .surface,
+    & .wave {
+      stroke: var(--accent);
+      stroke-width: 2;
+      vector-effect: non-scaling-stroke;
+    }
+
+    & .surface {
+      stroke-opacity: 0.6;
+    }
+
+    & .wave {
+      transform: translate(65px, 150px) scale(20, 24);
+
+      &:not(.is-moving) {
+        stroke-dasharray: 2 6;
+        stroke-opacity: 0.6;
+      }
+
+      &.is-moving {
+        fill: color-mix(in oklab, var(--accent) 12%, var(--surface));
+      }
+    }
+
+    & .ground {
+      fill: color-mix(in oklab, var(--fg) 7%, var(--surface));
+    }
+
+    .home-problem:has(.home-options :checked) & .is-moving {
+      transform: translate(414px, 150px) scale(5, 48);
+    }
+  }
+}

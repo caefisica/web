@@ -1,0 +1,19 @@
+{{- /* A gas under a loose piston and, beside it at the same height, the line of its volume. The volume is zero at −273 °C, so twice the degrees Celsius is not twice the volume. */ -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Un cilindro con gas y un pistón que sube al calentarse. Al lado, la recta del volumen según la temperatura, que llega a cero a los 273 grados bajo cero">
+	<rect class="gas" x="31" y="210" width="148" height="120" />
+	<path class="wire" d="M30 60V331H180V60" />
+	<g class="piston">
+		<path class="wire" d="M105 198V150M85 150H125" />
+		<rect class="part" x="32" y="198" width="146" height="12" rx="3" />
+	</g>
+	<path class="flame" d="M104 335C107 343 119 347 119 357A14 10 0 0 1 91 357C91 351 95 349 96 344C99 346 101 347 102 345C104 342 104 339 104 335Z" />
+	<path class="wire" d="M270 60V330H480" />
+	<path class="line" d="M270 330L470 90" />
+	<path class="join" d="M180 210H370" />
+	<circle class="mark" cx="370" cy="210" r="7" />
+	<text x="270" y="356">−273 °C</text>
+	<text x="370" y="356">20 °C</text>
+	<text x="455" y="356">313 °C</text>
+</svg>
+{{ partial "home/scene-slider.html" (dict "label" "Calienta el gas" "min" 20 "max" 313 "value" 40 "reading" "40 °C: 1,07 veces el volumen") }}
+{{- /**/ -}}

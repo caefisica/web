@@ -1,0 +1,75 @@
+/* Two slits: the bars grow alike up to the average, then the dark strips give what they have to the bright ones. */
+@layer components {
+  .scene-franjas {
+    & .ripples {
+      stroke: color-mix(in oklab, var(--figure-warm) 35%, transparent);
+      stroke-width: 1.25;
+    }
+
+    & .beam {
+      stroke: var(--figure-warm);
+      stroke-linecap: butt;
+      stroke-width: 9;
+      stroke-opacity: 0.6;
+    }
+
+    & .plate {
+      stroke: var(--fg);
+      stroke-linecap: butt;
+      stroke-width: 4;
+    }
+
+    & .strip {
+      fill: color-mix(
+        in oklab,
+        var(--figure-warm) calc(100% * var(--light)),
+        color-mix(in oklab, var(--fg) 12%, var(--surface))
+      );
+    }
+
+    & .energy {
+      fill: var(--accent);
+      transform: scaleX(0);
+      transform-box: fill-box;
+      transform-origin: left;
+    }
+
+    & .average {
+      stroke: var(--fg);
+      stroke-dasharray: 2 7;
+      stroke-width: 1.5;
+    }
+
+    & .average,
+    & .average-name {
+      opacity: 0;
+      transition: opacity 250ms ease-out;
+    }
+
+    .home-problem:has(.home-options :checked) & {
+      & .average,
+      & .average-name {
+        opacity: 1;
+      }
+
+      & .energy {
+        transform: scaleX(var(--light));
+
+        @media (prefers-reduced-motion: no-preference) {
+          animation: home-energy 1800ms ease-in-out backwards;
+        }
+      }
+    }
+  }
+
+  @keyframes home-energy {
+    from {
+      transform: scaleX(0);
+    }
+
+    25%,
+    50% {
+      transform: scaleX(0.5);
+    }
+  }
+}

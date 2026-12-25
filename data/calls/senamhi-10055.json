@@ -1,0 +1,856 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "1.- Secretaria – Oficia de Contabilidad y Tesorería – Oficina de Contabilidad y Tesorería",
+      "- Recepcionar, registrar y distribuir los documentos de la Oficina para su atención interna y externa.",
+      "- Redactar documentos de acuerdo a instrucciones generales del Director o del personal asignado a la Oficina para asegurar una tramitación de los mismos.",
+      "- Coordinar telefónicamente las reuniones y concretar citas de la Dirección o del personal de la Oficina a nivel interno o externo para la realización de los mismos.",
+      "- Efectuar pedidos de útiles de la Oficina, distribuirlos para controlar y mantener la existencia de acuerdo a instrucciones del Director.",
+      "- Atender y orientar al personal y público en general en sus consultas y gestiones a realizar en la Oficina para dar trámite a las consultas.",
+      "- Otras funciones que le asigne la Directora relacionadas con la misión y funciones del puesto.",
+      "2.- Asistente Administrativo – Oficina de Trámite Documentario y Archivo",
+      "- Participar en la redacción y formulación de las normas, directivas y otros documentos de Gestión para la conservación de los archivos.",
+      "- Realizar los procesos archivísticos y preservar los expedientes de carácter administrativo para las consultas posteriores de los usuarios internos y externos.",
+      "- Mantener actualizado el inventario de los expedientes administrativos para atender a los usuarios externos e internos.",
+      "- Informar al Director de la Oficina de Trámite Documentario y Archivo referente al movimiento de los expedientes para una ubicación y tramitación del mismo.",
+      "- Participar en comisiones de trabajo Institucional para emitir opinión técnica respecto a la conservación del patrimonio documental del SENAMHI.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "3.- Asistente Hidrometeorológico – Dirección Regional de Ica",
+      "- Realizar el control de calidad de la información agrometeorológica, hidrológica, agrometeorológica y ambiental, generada por los observadores en las diferentes estaciones de las Direcciones Regionales del SENAMHI para mantener actualizada la base de datos hidrometeorológicos.",
+      "- Monitorear las condiciones hidrometeorológicas así como elaborar boletines, reportes, fichas técnicas, pronósticos, partes meteorológicos diarios y documentos técnicos de la jurisdicción regional para su difusión en los diferentes medios de comunicación.",
+      "- Participar en la elaboración del inventario de la Red de Estaciones Meteorológicas, Hidrológicas, Agrometeorológicas y Ambientales de la jurisdicción en coordinación con el Especialista Hidrometeorológico para mantener actualizado el archivo de los bienes patrimoniales y el registro nacional de estaciones.",
+      "- Realizar el mantenimiento preventivo anual del instrumental, equipo y accesorios meteorológicos, hidrológicos o ambientales para el acopio de la información hidrometeorológica.",
+      "- Controlar el cumplimiento y caducidad de los convenios específicos de Cooperación Técnica, ejecutadas por la Dirección Regional del SENAMHI para la toma de decisiones.",
+      "- Apoyar en el asesoramiento y/o capacitación de los observadores de la jurisdicción, en el área de la meteorología e hidrometría para fortalecer las capacidades operativas de dicho personal.",
+      "- Atender solicitudes o requerimientos especiales de los usuarios y generar presupuestos de información, estudios e investigaciones hidrometeorológicas para generar recursos económicos en beneficio de la Institución.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "4.- Técnico en Archivo III – Oficina de Estadística",
+      "- Analizar y clasificar la información procedente de las estaciones de la Red Nacional del SENAMHI y de las entidades públicas y privadas para el control y resguardo de la documentación recibida.",
+      "- Atender los requerimientos de información meteorológica e hidrológica de las oficinas que los requieran, previa coordinación con la Dirección General para su atención.",
+      "- Analizar y actualizar el sistema Informático de Inventario del Archivo Nacional de Meteorología e Hidrología, para la atención de los requerimientos internos y externos.",
+      "- Realizar los procesos de depuración o transferencia de archivos autorizados por la Jefatura del SENAMHI para la descongestión documental de los repositorios",
+      "- Desarrollar los procesos de archivo técnico en base a las Normas técnicas y dispositivos legales vigentes relacionados al Sistema Nacional de Archivo para preservar su integridad y confidencialidad.",
+      "- Otras funciones que le asigne la Directora relacionadas con la misión y funciones del puesto.",
+      "5.- Especialista en Servicio Jurídico – Oficina de Asesoría Jurídica",
+      "- Absolver consultas que le fueran sometidas para estudio y/o coordinación y/o aprobación de Director.",
+      "- Redactar informes legales que se le encomienden y revisar los documentos remitidos por otras Oficinas para la autorización y/o firma del Director.",
+      "- Asistir al Director en las funciones de la Oficina de Asesoría Jurídica para dar continuidad a las actividades establecidas en el Plan Operativo Institucional.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "6.- Especialista en Meteorología – Dirección de Investigación Científica",
+      "- Coordinar la ejecución de los estudios e investigación radiativa, a nivel interno y externo al SENAMHI, para su seguimiento y consolidación final.",
+      "- Proponer y ejecutar estudios e investigación, para la vigilancia atmosférica global y su interacción con el ambiente urbano, rural, antrópico y natural.",
+      "- Desarrollar aplicaciones en modelado de la geofísica ambiental, para evaluar la dinámica atmosférica natural y las incidencias del cambio climático en el ambiente natural y urbano.",
+      "- Mantener la base de datos de radiación ultravioleta y ozono, a nivel operativo y actualizada, para investigar, consultar y generar nuevos proyectos sobre incidencias en el clima y el ambiente.",
+      "- Participar en actividades de capacitación y/o actualización; así como brindar asesoramiento y desarrollo de capacidades al personal de las Direcciones Regionales, para mejorar los boletines, pronósticos y alertas.",
+      "- Elaborar boletines, informes técnicos, notas informativas, artículos periodísticos y científicos, para el mayor entendimiento de los cambios del clima que ayuden al proceso de adaptación ante los eventos extremos.",
+      "- Implementar un sistema de asimilación de datos (recepción, procesamiento, análisis y validación), para alimentar los requerimientos de los modelos operativos del tiempo, calidad de aire, radiación ultravioleta y de las variables que se generan en la estación de Vigilancia Atmosférica Global.",
+      "- Elaborar los pronósticos a corto y mediano plazo, para la toma de decisión ante eventos extremos que puedan generar impactos ambientales a la población.",
+      "- Analizar los procesos de calibración de los modelos operativos, para el funcionamiento e interpretación de la variabilidad climática e incidencias radiativas en el medio ambiente.",
+      "- Atender los requerimientos técnicos de los usuarios, para la absolución de consultas y asesoramientos ambientales.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "7.- Especialista en Meteorología – Dirección de Proyectos de Desarrollo y Medio Ambiente",
+      "- Elaborar los pronósticos de la calidad del aire, avisos, reportes diurnos y/o nocturnos todos los días del año para informar y/o prevenir a los diversos usuarios.",
+      "- Acondicionar y optimizar modelos de predicción numérica, técnicas de validación de modelos numéricos y de sensoramiento remoto, para la obtención de información, precisión de pronósticos e incremento de su periodo de validez y porcentaje de acierto en el campo de la calidad del aire.",
+      "- Elaborar pronósticos meteorológicos, de calidad de aire a diferentes escalas del tiempo para ser difundidos en los medios de prensa en general.",
+      "- Estudiar los eventos meteorológicos extremos para elaborar los avisos, notas de prensa, pronósticos especiales de calidad del aire.",
+      "- Analizar las condiciones sinópticas del tiempo y la evolución de los sistemas meteorológicos a nivel local, nacional, continental y global para elaborar el pronóstico de calidad del aire.",
+      "- Proponer estudios e investigaciones en la dinámica atmosférica para interpretar las condiciones meteorológicas, estructura vertical de la atmósfera y los procesos químicos.",
+      "- Elaborar opiniones técnicas y recomendaciones en el ámbito de las actividades meteorológicas y su aplicación para contribuir a la gestión de la calidad del aire.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "8.- Especialista en Meteorología – Dirección de Meteorología Aplicada",
+      "- Realizar aplicaciones en modelos numéricos del tiempo y clima para fortalecer su capacidad predictiva.",
+      "- Implementar técnicas estadísticas descriptivas para la evaluación de los modelos numéricos y aplicados a la variabilidad climática.",
+      "- Analizar y validar las herramientas predictivas resultado del modelamiento del tiempo y clima para atender solicitudes de usuarios internos o externos.",
+      "- Realizar estudios y/o investigación en variabilidad y/o cambio climático para la prestación de servicios, difusión y la toma de decisiones.",
+      "- Participar en la elaboración y ejecución de programas o proyectos relacionados con el modelamiento numérico y cambio climático para fortalecer su desarrollo, la toma de decisiones y la gestión del cambio climático en el país.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "9.- Especialista en Hidrología – Dirección de Hidrología Operativa",
+      "- Realizar los reportes hidrológicos, pronósticos diarios de caudales a corto plazo para la alerta temprana de inundaciones.",
+      "- Realizar la calibración y/o mantener la operatividad de los modelos hidrológicos numéricos implementados en las principales cuencas de los ríos del Perú para asegurar el funcionamiento.",
+      "- Atender a los diferentes medios de comunicación en coordinación con la OCI, según requerimiento para difundir, aclarar y explicar los productos hidrológicos de Monitoreo y pronóstico.",
+      "- Estudiar los eventos hidrológicos extremos (sequía y excesos hídricos) para elaborar los avisos preventivos, notas de prensa y pronósticos especiales.",
+      "- Proponer y normar los métodos de mediciones hidrológicas para cuerpos de agua teniendo como referencia los métodos de la Organización Meteorológica Mundial, para uniformizar las observaciones y mediciones de los recursos hídricos superficiales.",
+      "- Coordinar con las Direcciones de Línea, Oficinas de Apoyo y Direcciones regionales del SENAMHI la Asistencia Técnica y desarrollo de la red observacional nacional para mejorar la Vigilancia y Pronóstico Hidrológico.",
+      "- Mantener actualizado en Banco de datos Hidrológico Nacional para la Gestión de los Recursos Hídricos y la Gestión de Riesgos de Desastres.",
+      "- Apoyar en la elaboración de productos y servicios hidrológicos a instituciones públicas y/o privadas para su conocimiento y toma de decisiones.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "10.- Especialista en Climatología – Dirección de Climatología",
+      "- Elaborar los pronósticos climáticos estacionales usando modelos dinámicos para ser difundidos a los medios de prensa en general.",
+      "- Validar los pronósticos climáticos a nivel nacional y de cuencas para la verificación del grado de acierto de los pronósticos.",
+      "- Desarrollar e implementar metodologías de regionalización dinámica y establecer técnicas de ensamblados para la resolución espacial y aumentar el grado de certeza.",
+      "- Formular y proponer nuevas técnicas y/o herramientas para la implementación del pronóstico climático.",
+      "- Elaborar estudios y/o investigaciones sobre la génesis y desarrollo de fenómenos atmosféricos en el campo de la climatología, así como variabilidad climática para poder emitir alertas, informes y pronósticos.",
+      "- Otras funciones que le asigne la Directora relacionadas con la misión y funciones del puesto.",
+      "11.- Especialista en Sistemas de Información – Oficina de Informática",
+      "- Planificar el proyecto informático en todos sus aspectos, identificando sus componentes y los recursos necesarios, para la sostenibilidad del proyecto.",
+      "- Analizar, Diseñar y Desarrollar Aplicaciones Informáticas para Comunicación de Datos, para dar apoyo a las dependencias.",
+      "- Elaborar Proyectos Informáticos, para mejorar los servicios informáticos.",
+      "- Elaborar proyectos de Redes de Comunicaciones a nivel nacional, para mejorar el acceso a la Información.",
+      "- Elaborar Directivas y Procedimientos para uso de las Tecnologías de Información y Comunicaciones, para la Seguridad Informática de la Institución.",
+      "- Investigar y evaluar los avances tecnológicos relacionados a redes, telecomunicaciones, data center para proponer su implementación, que permita la disponibilidad de los servicios informáticos.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "12.- Especialista Hidrometeorológico – Dirección Regional de Arequipa",
+      "- Ejecutar las actividades de operación y mantenimiento de la Red de Estaciones Agrometeorológicas, Meteorológicas y Ambientales de la Red Regional a fin de generar información de calidad para los estudios, proyectos e investigaciones que de ésta se generen.",
+      "- Analizar e interpretar semanalmente la información meteorológica, hidrometeorológica, agrometeorológica y ambiental, de la red de la jurisdicción para la calidad de los estudios, proyectos e investigaciones que se generen.",
+      "- Supervisar las actividades de centralización y transmisión de la información meteorológica, hidrológica, agrometeorológica y ambiental generada por las estaciones de la Red Regional para que las Direcciones de Línea del SENAMHI elaboren los documentos técnicos respectivos.",
+      "- Monitorear las condiciones meteorológicas, hidrológicas, agrometeorológicas y ambientales de la jurisdicción regional, así como elaborar los pronósticos respectivos para difundir la información obtenida o determinar sus impactos en los diferentes sectores productivos vinculantes.",
+      "- Determinar los índices agroclimáticos de las fases fenológicas de los cultivos agrícolas de la jurisdicción regional, para obtener los pronósticos de cosecha o rendimientos de cultivos principales.",
+      "- Elaborar las curvas altura - gasto para el análisis e interpretación de la información hidrológica y respectiva calibración del equipo, así como realizar el proceso de cálculo hidrométrico para la obtención de caudales medios.",
+      "- Coordinar y participar en las actividades de formulación, programación, ejecución y evaluación del Plan Estratégico Institucional de la Dirección Regional del SENAMHI, para el logro de los objetivos y/o metas.",
+      "- Brindar asesoramiento técnico especializado en meteorología, hidrología, agrometeorología y medio ambiente a instituciones o especialistas para facilitar el desarrollo de estudios, proyectos y/o investigaciones.",
+      "- Actualizar el maestro de estaciones de la Dirección Regional del SENAMHI para mantener la información real de la jurisdicción.",
+      "- Otras funciones que le asigne el Director relacionadas con la misión y funciones del puesto.",
+      "13.- Asistente Hidrometeorológica – Dirección Regional de Tacna",
+      "- Realizar el control de calidad de la información meteorológica, hidrológica, agrometeorológica y ambiental, generada por los observadores en las diferentes estaciones de la Dirección Regional para mantener actualizado la base de datos hidrometeorológicos.",
+      "- Monitorear las condiciones hidrometeorológicas y elaborar boletines, reportes, fichas técnicas y pronósticos para realizar su función.",
+      "- Transmitir la información a las Direcciones de Línea u otros órganos institucionales para apoyar en la elaboración de pronósticos, estudios, proyectos y/o investigaciones.",
+      "- Realizar en el mantenimiento preventivo del instrumental, equipo y accesorios meteorológicos, hidrológicos o ambientales, así como informar sobre su estado para su reparación, calibración, cambio y/o solicitar su reemplazo.",
+      "- Controlar el cumplimiento y caducidad de los convenios específicos de cooperación técnica, ejecutados por la Dirección Regional para la toma de decisiones.",
+      "- Participar en la formulación y ejecución de proyectos, estudios e investigaciones en el campo de la meteorología, hidrología, agrometeorología y medio ambiente para lograr los objetivos trazados.",
+      "- Apoyar en aspectos técnicos y de carácter operativo de la Dirección Regional para que se dé cumplimiento al Plan Operativo Institucional (POI).",
+      "- Brindar asesoramiento técnico en hidrometeorología a instituciones públicas y privadas de la jurisdicción Regional para satisfacer los requerimientos de los usuarios.",
+      "- Otras funciones que le asigne la Directora relacionadas con la misión y funciones del puesto."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "lines": [
+      "- Secretaria – Oficina de Contabilidad y Tesorería"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título de Secretariado Ejecutivo"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años como secretaria o asistente administrativo en áreas de contabilidad y/o tesorería en el sector público."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Proactividad",
+      "- Responsabilidad",
+      "- Autoorganización",
+      "- Confidencialidad",
+      "- Tolerancia para trabajar bajo presión"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de SIAF",
+      "- Curso de SIGA"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Contabilidad - Básico"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel intermedio (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "lines": [
+      "- Asistente Administrativo – Oficina de Trámite Documentario y Archivo"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Técnico Titulado en Administración, Computación, Archivística o Secretariado Ejecutivo."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia como asistente administrativo en el sector público."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Proactividad",
+      "- Confidencialidad",
+      "- Tolerancia para trabajar bajo presión"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Archivística"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en Procesos Archivísticos",
+      "- Conocimiento en Procesos de Trámite Documentario",
+      "- Conocimiento de SIAF"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel avanzado (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "lines": [
+      "- Asistente Hidrometeorológico – Dirección Regional de Ica"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Agronomía, Meteorología o Ambiental"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia en manejo de cultivos agrícolas"
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Confidencialidad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Manejo de Cultivos",
+      "- Curso de Cambio Climático"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en Modelos Agrometeorológicos de Producción Primaria",
+      "- Conocimiento en Estadísticas Agrícolas",
+      "- Conocimiento en SIG y CROPWAT aplicada a agrometeorología"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel básico (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "lines": [
+      "- Técnico en Archivo III – Oficina de Estadística"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Técnico Titulado en Administración, Computación o Archivística"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general",
+      "- 02 años de experiencia en labores de archivo, digitación o administrativo en el sector público."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Autoorganización",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Archivística"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en Legislación Archivística"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel básico (Word y Excel)"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Servicio Jurídico – Oficina de Asesoría Jurídica"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Abogado, colegiado y habilitado.",
+      "- Egresado de Maestría en Administración del Trabajo y Relaciones Laborales."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general",
+      "- 05 años de experiencia como abogado o especialista legal o desempeñando funciones similares.",
+      "- 03 años de experiencia como abogado o especialista legal o desempeñando funciones similares en el sector público."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Autoorganización",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Diplomado en Contrataciones del Estado",
+      "- Diplomado en Gestión Pública",
+      "- Curso de Derecho Laboral",
+      "- Curso de Derecho Civil"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Normas de Control Interno para el Sector Público",
+      "- Conocimiento en Derecho Administrativo y/o Sancionador",
+      "- Conocimiento en Derecho Ambiental"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel intermedio (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Meteorología – Dirección de Investigación Científica"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Meteorólogo o Lic. en Física, colegiado y habilitado."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general",
+      "- 03 años de experiencia en funciones relacionadas a actividades meteorológicas o geofísica ambiental."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Lenguaje de Programación Matlab o Fortran",
+      "- Curso de Sistemas de Información Geográfica"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en Manejo de Base de Datos",
+      "- Conocimiento de Análisis exploratorio de datos y Software Libre"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel básico (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Meteorología – Dirección de Proyectos de Desarrollo y Medio Ambiente"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Meteorólogo o Lic. en Física, colegiado y habilitado."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general",
+      "- 03 años de experiencia en funciones relacionadas a actividades meteorológicas."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Lenguaje de Programación Fortran, C ++ o Matlab"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en Meteorología o Geografía Física",
+      "- Conocimiento de elaboración de mapas con el uso del programa ArcGIS",
+      "- Conocimiento de Sistema Operativo Linux",
+      "- Conocimiento de Estadística Aplicada"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel básico (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Meteorología – Dirección de Meteorología Aplicada"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Meteorólogo"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general.",
+      "- 03 años de experiencia en funciones relacionadas a meteorología."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Estadística Orientado a Aplicaciones Meteorológicas",
+      "- Curso de Visualizador Gráfico Grads.",
+      "- Curso de Lenguaje de Programación en Matlab, R o Fortran"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Modelamiento Numérico del Clima y/o Tiempo, Cambio Climático, Meteorología."
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Hidrología – Dirección de Hidrología Operativa"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Agrícola o Ing. Mecánico de Fluido"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 04 años de experiencia general.",
+      "- 03 años de experiencia en trabajos de hidrología superficial o estudios ambientales."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Sistema de Información Geográfica",
+      "- Curso de Modelamiento Hidrológico y/o Hidráulico",
+      "- Curso de Programación en Matlab, Python o “R”"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Estadística Avanzada",
+      "- Conocimiento de Programación",
+      "- Conocimiento de Aplicación de Modelos Hidrológicos"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel intermedio (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Climatología – Dirección de Climatología"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Meteorólogo."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 04 años de experiencia general.",
+      "- 03 años de experiencia en funciones relacionadas a actividades meteorológicas."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso en lenguaje de programación Fortran o C++",
+      "- Curso en lenguaje de programación GRADS",
+      "- Curso en lenguaje de programación R",
+      "- Curso de manejo y uso de Matlab",
+      "- Curso de modelos meteorológicos"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en elaboración de mapas con el uso del programa ArcGIS",
+      "- Conocimiento de Software visualizadores de data climática (GRADS, GMT; PCGRIDS, entre otros)",
+      "- Conocimiento operativo Linux",
+      "- Conocimiento de estadística aplicada"
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista en Sistemas de Información – Oficina de Informática"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. de Sistemas, Informático o Computación, colegiado y habilitado."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 04 años de experiencia general.",
+      "- 03 años de experiencia como analista de sistemas de información y/o administrador de redes informáticas."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Desarrollo de Aplicaciones Informáticas en Lenguajes de Programación como Java, PHP ó NET",
+      "- Curso de Certificación de Redes CCNA",
+      "- Curso de Seguridad Informática",
+      "- Curso de Sistemas Operativo Windows Server",
+      "- Curso de Sistemas Operativo Linux"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de Estándares de Desarrollo de Software",
+      "- Conocimiento de Redes Informáticas",
+      "- Conocimiento de Centro de Datos (Datacenter)"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel intermedio (Word, Excel y Powerpoint)"
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Inglés nivel básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Especialista Hidrometeorológico – Dirección Regional de Arequipa"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Título Profesional de Ing. Agrónomo, Agrícola, Geofísico, Meteorólogo, Ambiental o Biólogo, colegiado y habilitado."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 05 años de experiencia general.",
+      "- 03 años de experiencia en actividades ambientales de los cuales 02 años en el sector público."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso en Gestión Ambiental"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento en Operación y Mantenimiento de Red de Estaciones Hidrometeorológicas."
+     ]
+    },
+    {
+     "lines": [
+      "- Asistente Hidrometeorológico – Dirección Regional de Tacna"
+     ]
+    },
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "- Bachiller en Agronomía, Ambiental, Meteorología o Agrícolas."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- 03 años de experiencia general.",
+      "- 01 año de experiencia en manejo de cultivos agrícolas."
+     ]
+    },
+    {
+     "label": "Habilidades y Competencias",
+     "lines": [
+      "- Responsabilidad",
+      "- Innovación y Creatividad",
+      "- Tolerancia para trabajar bajo presión",
+      "- Habilidad para interrelacionarse a todo nivel",
+      "- Adaptabilidad"
+     ]
+    },
+    {
+     "label": "Capacitación (debidamente acreditados) en: Cursos (no menos de 24 horas de capacitación) y/o Diplomados (no menos de 90 horas",
+     "lines": [
+      "- Curso de Cultivos",
+      "- Curso de Cambio Climático"
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto (No requieren documentación sustentatoría).",
+     "lines": [
+      "- Conocimiento de imágenes satelitales",
+      "- Conocimiento del Sistema de Información Geográfica - SIG",
+      "- Conocimiento en Hidrología"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del servicio",
+     "lines": [
+      "Sede Central",
+      "Dirección Regional de Ica Dirección Regional de Tacna Dirección Regional de Arequipa"
+     ]
+    },
+    {
+     "label": "Remuneración mensual",
+     "lines": [
+      "- Servicio de un (01) Secretaria – Oficina de Contabilidad y Tesorería",
+      "S/. 2,200 (Dos Mil Doscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Asistente Administrativo – Oficina de Trámite Documentario y Archivo",
+      "S/. 2,200 (Dos Mil Doscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Asistente Hidrometeorológico – Dirección Regional de Ica",
+      "S/. 2,200 (Dos Mil Doscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Técnico en Archivo III – Oficina de Estadística",
+      "S/. 2,200 (Dos Mil Doscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Servicio Jurídico – Oficina de Asesoría Jurídica",
+      "S/. 4,100 (Cuatro Mil Cien y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología – Dirección de Investigación Científica",
+      "S/. 4,100 (Cuatro Mil Cien y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología – Dirección de Proyecto de Desarrollo y Medio Ambiente",
+      "S/. 4,100 (Cuatro Mil Cien y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Meteorología – Dirección de Meteorología Aplicada",
+      "S/. 4,100 (Cuatro Mil Cien y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Hidrología – Dirección de Hidrología Operativa",
+      "S/. 3,600 (Tres Mil Seiscientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Climatología – Dirección de Climatología",
+      "S/. 3,300 (Tres Mil Trescientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista en Sistemas de Información",
+      "- Oficina de Informática",
+      "S/. 3,300 (Tres Mil Trescientos y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Especialista Hidrometeorológico – Dirección Regional de Arequipa",
+      "S/. 3,000 (Tres Mil y 00/100 nuevos Soles)",
+      "- Servicio de un (01) Asistente Hidrometeorológico – Dirección Regional de Tacna",
+      "S/. 2,200 (Dos Mil Doscientos y 00/100 nuevos Soles) Incluyen los montos y afiliaciones de ley así como toda la deducción aplicable al trabajador."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qué presentar",
+   "blocks": [
+    {
+     "lines": [
+      "Empleo):",
+      "- Para la Evaluación Curricular",
+      "Los documentos a presentar son los siguientes:",
+      "- Solicitud del Postulante firmada (Anexo 3)",
+      "- Copia del documento de identidad",
+      "- Formato Resumen Hoja de Vida (Anexo 4). Es el mismo formato que se envió vía correo electrónico durante el registro de postulantes; en este caso deberán presentarlo nuevamente indicando el número de folio de los documentos que sustenten.",
+      "- Copia simple de los documentos que sustentan la información de la ficha resumen (requisitos mínimos y otros documentos adicionales), ordenados cronológicamente y foliados.",
+      "- Declaraciones Juradas firmadas (Anexos 5, 6,7 y 8)",
+      "El sobre deberá ser rotulado de la siguiente manera:",
+      "Señores",
+      "SENAMHI",
+      "CONCURSO PUBLICO DE MÉRITOS Nº ………..-……..-",
+      "SENAMHI",
+      "CARGO: (Denominación del cargo)",
+      "POSTULANTE: (Apellidos y Nombres)",
+      "- Para la Suscripción del Contrato",
+      "La persona que resulte ganadora del proceso de selección y que a la fecha de publicación de los resultados finales mantenga vínculo laboral con el Estado, deberá presentar carta de renuncia o de licencia sin goce de haber en la que solicite a su Oficina de Recursos Humanos o la que haga sus veces, darle de baja a su registro en el Módulo de Recursos Humanos del MEF.",
+      "Para la suscripción del contrato, el postulante ganador deberá presentar a la Oficina de Personal los documentos siguientes:",
+      "- Copia del DNI vigente.",
+      "- Partida de nacimiento, original con una antiguedad no mayor a 3 meses.",
+      "- Certificado de Salud, expedida por el Área de Salud (Original).",
+      "- Hoja de Vida simple (firmada y fechada), así como los originales de los documentos presentados en la Convocatoria que sustentaron en el Formato Resumen de Hoja de Vida (Título Profesional, Grado Académico, certificados de estúdios, certificados de trabajo, etc.), a efectos de realizar la verificación y fedateo respectivo.",
+      "- Dos fotografías tamaño carnet a color en fondo blanco.",
+      "- Certificado de Antecedentes Policiales.",
+      "La presentación de esta documentación constituye el requisito mínimo necesario para la suscripción del contrato; la omisión de algunos de los documentos señalados en el literal “i” generará la no suscripción del mismo."
+     ]
+    }
+   ]
+  }
+ ]
+}

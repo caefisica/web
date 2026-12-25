@@ -12,6 +12,23 @@
   answer:
     El amperímetro ideal no tiene resistencia y la bombilla recibe toda la
     tensión. El voltímetro ideal no deja pasar corriente.
+- page: /unmsm/pregrado/plan-2018/CFO402/examen-parcial-2022-II
+  course: Física Experimental I
+  scene: rizo
+  question: Una bolita rueda hacia un rizo. ¿Hasta dónde llega?
+  detail:
+    La sueltas a la altura del punto más alto del rizo. Es maciza y rueda sin
+    deslizar.
+  options:
+    [
+      Llega justo arriba,
+      Se despega antes de llegar arriba,
+      Da la vuelta completa,
+    ]
+  right: 1
+  answer:
+    Para seguir pegada al riel arriba, tendría que llegar con velocidad. No le
+    alcanza y se despega 36° por encima del centro.
 - page: /unmsm/pregrado/plan-2018/CFO303/examen-parcial-2-salazar-2021-I
   course: Física Molecular
   scene: tres-bloques
@@ -23,6 +40,17 @@
   answer:
     El empuje depende del agua que desplaza cada bloque, no de la profundidad.
     Arrastra uno fuera del agua y mira qué pasa.
+- page: /unmsm/pregrado/plan-2018/CFO805/practica-2-guevara-2022-II
+  course: Astronomía y Astrofísica
+  scene: cruz-del-sur
+  question: ¿Desde dónde se puede ver completa la Cruz del Sur?
+  detail: Su extremo más austral está a 26° del polo sur del cielo.
+  options:
+    [Solo desde el hemisferio sur, Hasta los 26° norte, Desde toda la Tierra]
+  right: 1
+  answer:
+    También se ve desde Cuba. Más al norte de los 26°, una parte ya no sale
+    nunca del horizonte.
 - page: /unmsm/pregrado/plan-2018/CFO501/examen-parcial-2021-I
   course: Óptica
   scene: polarizadores
@@ -35,3 +63,85 @@
   answer:
     El del medio gira la polarización de la luz, y así una parte cruza el
     último. Gíralo y mira cuánta pasa.
+- page: /unmsm/pregrado/plan-2018/CFO803/examen-final-flores-2022-II
+  course: Física Nuclear I
+  scene: momia
+  question:
+    Una momia conserva tres cuartas partes de su carbono 14. ¿Qué edad tiene?
+  detail: Cada 5570 años se pierde la mitad del que queda.
+  options: [Unos 1400 años, Unos 2300 años, Unos 2800 años, Unos 4200 años]
+  right: 1
+  answer:
+    No es la mitad de 5570, porque al comienzo se pierde más rápido. El primer
+    cuarto se va en unos 2300 años.
+- page: /unmsm/pregrado/plan-2018/CFO804/examen-parcial-2022-II
+  course: Geofísica General
+  scene: tsunami
+  question: ¿Qué le pasa a un tsunami cuando se acerca a la costa?
+  detail: Supón que la ola no pierde energía. El dibujo no está a escala.
+  options:
+    [
+      Frena y crece,
+      Acelera y crece,
+      Frena y se achica,
+      Llega igual que en altamar,
+    ]
+  right: 0
+  answer:
+    Con menos agua debajo, la ola va más lento. La misma energía queda en menos
+    espacio y la ola sube.
+- page: /unmsm/pregrado/plan-2018/CFO303/examen-parcial-4-salazar-2021-I
+  course: Física Molecular
+  scene: gas
+  question: "Calientas un gas de 20\_°C a 40\_°C. ¿Cuánto crece su volumen?"
+  detail: Es un gas ideal y el pistón mantiene constante la presión.
+  options: [Se duplica, Crece un 7 %, No cambia]
+  right: 1
+  answer:
+    El volumen sigue a la temperatura absoluta, que pasa de 293 K a 313 K. Para
+    duplicarlo hay que llegar a 313 °C.
+- page: /unmsm/pregrado/plan-2018/CFO501/examen-parcial-2020-I
+  course: Óptica
+  scene: franjas
+  question: ¿Adónde va la energía de las franjas oscuras?
+  detail: La luz de las dos rendijas llega ahí, pero las ondas se cancelan.
+  options: [Se vuelve calor, Se destruye, Va a las franjas brillantes]
+  right: 2
+  answer:
+    A las brillantes llega el doble del promedio y a las oscuras, nada. La
+    interferencia reparte la energía, no la destruye.
+- page: /unmsm/pregrado/plan-2018/CFO505/examen-parcial-2022-I
+  course: Física Moderna I
+  scene: estrellas
+  question:
+    Dos estrellas irradian la misma energía. ¿Cuánto más caliente es la pequeña?
+  detail:
+    Son cuerpos negros ideales y la fría tiene 3 veces el diámetro de la otra.
+  options: ["1,7 veces", 3 veces, 9 veces]
+  right: 0
+  answer:
+    La fría tiene 9 veces la superficie de la otra. La energía crece con la
+    cuarta potencia de la temperatura, y la raíz cuarta de 9 es 1,7.
+- page: /unmsm/pregrado/plan-2018/CFO405/examen-parcial-2020-II
+  course: Mecánica Clásica I
+  scene: caida
+  question:
+    Si sueltas una partícula del doble de lejos, ¿cuánto tarda en caer al
+    centro?
+  detail: La fuerza hacia el centro crece con la distancia, como en un resorte.
+  options: [El doble, Lo mismo, Cuatro veces más]
+  right: 1
+  answer:
+    Tiene el doble de camino, pero también el doble de fuerza. Las dos llegan a
+    la vez.
+- page: /unmsm/pregrado/plan-2018/CFO603/examen-parcial-2022-II
+  course: Mecánica Cuántica I
+  scene: espines
+  question:
+    Un imán separa átomos de espín 3/2 en cuatro haces. ¿Cómo se reparten?
+  detail:
+    Vienen de otro imán, orientado en x, con espín +ħ/2. Este los separa en z.
+  options:
+    [Los cuatro por igual, Más en los del medio, Más en los de los extremos]
+  right: 2
+  answer: De cada 8 átomos, 3 van a cada extremo y 1 a cada haz del medio.
