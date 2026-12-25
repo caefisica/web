@@ -37,12 +37,16 @@ function play(id: string): void {
   }
 }
 
-// A topic page links to the lesson it needs, as #clase-<video>.
+// A topic page links to the lesson it needs, as #clase-<video>. No element has
+// that id: the browser's own jump would leave the player under the header.
 function playLinked(): void {
-  const linked = lessons.find((link) => `#${link.id}` === location.hash);
-  if (!linked?.id || !linked.dataset.video || !player) return;
+  const linked = lessons.find(
+    (link) => `#clase-${link.dataset.video}` === location.hash,
+  );
+  if (!linked?.dataset.video || !player) return;
   play(linked.dataset.video);
-  player.scrollIntoView({ block: "center" });
+  linked.scrollIntoView({ behavior: "instant", block: "start" });
+  player.scrollIntoView({ behavior: "instant", block: "center" });
 }
 
 addEventListener("load", playLinked);

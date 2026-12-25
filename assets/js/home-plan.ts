@@ -29,7 +29,7 @@ const SVG = "http://www.w3.org/2000/svg";
 const HOVER_INTENT_MS = 70;
 const STEP_MS = 90;
 const DRAW_MS = 450;
-const CORNER = 7;
+const CORNER = 8;
 /** From a row of dots up to the lowest line that crosses above it, and from a dot to the nearest line that passes at its left. */
 const CROSS_ABOVE = 13;
 const PASS_BESIDE = 10;
@@ -51,19 +51,30 @@ function start(root: HTMLElement, board: HTMLElement) {
   const lines = makeLines(canvas, courses);
   let chosen = "";
 
-  function choose(id: string) {
+  /** The opening path is drawn down the plan from its first cycle; every other one grows outwards from the chosen course. */
+  function choose(id: string, isOpening = false) {
     if (id === chosen) return;
     chosen = id;
     const reached = reach(courses, id);
 
     for (const course of courses.values()) {
       const state = reached.get(course.id);
+      const step = isOpening ? course.row : (state?.distance ?? 0);
       course.link.dataset.role = state?.role ?? "";
-      course.link.style.setProperty("--step", String(state?.distance ?? 0));
+      course.link.style.setProperty("--step", String(step));
     }
     const fresh = lines.filter((line) => light(line, reached));
+    // Where lines join, the ones that touch the chosen course stay on top.
+    const near = lines.filter((line) => "near" in line.path.dataset);
+    canvas.append(...near.map((line) => line.path));
     placeLit();
-    if (!calm.matches) for (const line of fresh) draw(line, reached);
+
+    if (!calm.matches) {
+      for (const line of fresh) {
+        if (isOpening) draw(line, "forwards", line.from.row);
+        else drawOutwards(line, reached);
+      }
+    }
     for (const card of cards) {
       card.classList.toggle("is-on", card.dataset.card === id);
     }
@@ -83,7 +94,7 @@ function start(root: HTMLElement, board: HTMLElement) {
     (entries) => {
       if (!entries.some((entry) => entry.isIntersecting)) return;
       seen.disconnect();
-      if (!chosen) choose(root.dataset.first ?? "");
+      if (!chosen) choose(root.dataset.first ?? "", true);
     },
     { rootMargin: "0px 0px -35% 0px" },
   );
@@ -162,14 +173,18 @@ function light(line: Line, reached: Map<string, Reached>): boolean {
   return isFresh;
 }
 
-/** Draws a line outwards from the chosen course. */
-function draw(line: Line, reached: Map<string, Reached>) {
-  const role = line.path.dataset.role;
+/** Draws a line away from the chosen course: up to what it needs, or down to what it opens. */
+function drawOutwards(line: Line, reached: Map<string, Reached>) {
+  const isBefore = line.path.dataset.role === "before";
+  const start = reached.get(isBefore ? line.to.id : line.from.id);
+  draw(line, isBefore ? "backwards" : "forwards", start?.distance ?? 0);
+}
+
+function draw(line: Line, direction: "forwards" | "backwards", step: number) {
   const length = line.path.getTotalLength();
-  const near = reached.get(role === "before" ? line.to.id : line.from.id);
   // A path runs from the earlier course to the later one, so a negative offset
   // draws it from its end.
-  const hidden = role === "before" ? -length : length;
+  const hidden = direction === "backwards" ? -length : length;
   line.path.animate(
     [
       { strokeDasharray: `${length} ${length}`, strokeDashoffset: hidden },
@@ -177,40 +192,45 @@ function draw(line: Line, reached: Map<string, Reached>) {
     ],
     {
       duration: DRAW_MS,
-      delay: (near?.distance ?? 0) * STEP_MS,
+      delay: step * STEP_MS,
       easing: "cubic-bezier(0.23, 1, 0.32, 1)",
       fill: "backwards",
     },
   );
 }
 
+/** Lines that leave the same course or reach the same one may run as one line. */
+const canJoin = (a: Line, b: Line) => a.from === b.from || a.to === b.to;
+
 /**
- * Hands out parallel tracks. The lines of one course share a track and lines of
- * different courses never overlap, so each line can be followed by eye.
+ * Hands out parallel tracks. Lines that can join share a track and other lines
+ * never overlap, so each line can be followed by eye.
  */
 class Tracks {
   private readonly used = new Map<
     string,
-    { owner: string; track: number; start: number; end: number }[]
+    { line: Line; track: number; start: number; end: number }[]
   >();
 
-  take(strip: string, owner: string, from: number, to: number): number {
+  take(strip: string, line: Line, from: number, to: number): number {
     const start = Math.min(from, to);
     const end = Math.max(from, to);
     const others = this.used.get(strip) ?? [];
-    const own = others.find((other) => other.owner === owner);
     const isBusy = (track: number) =>
       others.some(
         (other) =>
-          other.owner !== owner &&
+          !canJoin(other.line, line) &&
           other.track === track &&
-          other.start <= end &&
-          other.end >= start,
+          other.start < end &&
+          other.end > start,
       );
 
-    let track = own?.track ?? 0;
+    const joined = others
+      .filter((other) => canJoin(other.line, line) && !isBusy(other.track))
+      .map((other) => other.track);
+    let track = joined.length ? Math.min(...joined) : 0;
     while (isBusy(track)) track += 1;
-    this.used.set(strip, [...others, { owner, track, start, end }]);
+    this.used.set(strip, [...others, { line, track, start, end }]);
     return track;
   }
 }
@@ -224,10 +244,7 @@ function place(
   const taken = new Set([...courses.values()].map((c) => `${c.lane},${c.row}`));
   const crossings = new Tracks();
   const passes = new Tracks();
-  const columns = new Map<
-    number,
-    { owner: string; from: number; to: number }[]
-  >();
+  const columns = new Map<number, Line[]>();
 
   const dot = (course: Course) => {
     const box = course.link.getBoundingClientRect();
@@ -249,62 +266,62 @@ function place(
     [...courses.values()].map((course) => [course.row, dot(course).y]),
   );
   /** The height of a line that crosses above a row, from one lane to another. */
-  const crossing = (row: number, owner: string, from: number, to: number) =>
+  const crossing = (row: number, line: Line, from: number, to: number) =>
     (rows.get(row) ?? 0) -
     CROSS_ABOVE -
-    crossings.take(String(row), owner, from, to) * TRACK;
+    crossings.take(String(row), line, from, to) * TRACK;
 
-  /** Whether a line can go down a lane, through no other course and over no other course's line. */
-  const isFree = (lane: number, from: number, to: number, owner: string) => {
-    for (let row = from + 1; row < to; row += 1) {
+  /** Whether a line can go down a lane, through no other course and over no line it cannot join. */
+  const isFree = (lane: number, line: Line) => {
+    for (let row = line.from.row + 1; row < line.to.row; row += 1) {
       if (taken.has(`${lane},${row}`)) return false;
     }
     return !(columns.get(lane) ?? []).some(
-      (other) => other.owner !== owner && other.from < to && other.to > from,
+      (other) =>
+        !canJoin(other, line) &&
+        other.from.row < line.to.row &&
+        other.to.row > line.from.row,
     );
   };
-  const occupy = (lane: number, from: number, to: number, owner: string) =>
-    columns.set(lane, [...(columns.get(lane) ?? []), { owner, from, to }]);
+  const occupy = (lane: number, line: Line) =>
+    columns.set(lane, [...(columns.get(lane) ?? []), line]);
 
-  const route = ({ from, to }: Line) => {
+  const route = (line: Line) => {
+    const { from, to } = line;
     const a = dot(from);
     const b = dot(to);
-    const owner = from.id;
     const isSameLane = from.lane === to.lane;
 
-    if (isFree(from.lane, from.row, to.row, owner)) {
-      occupy(from.lane, from.row, to.row, owner);
+    if (isFree(from.lane, line)) {
+      occupy(from.lane, line);
       if (isSameLane) return [a, b];
-      const y = crossing(to.row, owner, a.x, b.x);
+      const y = crossing(to.row, line, a.x, b.x);
       return [a, { x: a.x, y }, { x: b.x, y }, b];
     }
 
     const next = from.row + 1;
-    if (isFree(to.lane, from.row, to.row, owner)) {
-      occupy(to.lane, from.row, to.row, owner);
-      const y = crossing(next, owner, a.x, b.x);
+    if (isFree(to.lane, line)) {
+      occupy(to.lane, line);
+      const y = crossing(next, line, a.x, b.x);
       return [a, { x: a.x, y }, { x: b.x, y }, b];
     }
 
-    // Both lanes are taken, so the line goes down at the left of the end's lane.
-    const track = passes.take(String(to.lane), owner, from.row, to.row);
+    // Both lanes are taken, so the line goes down at the left of the end's lane and enters the dot from its side.
+    const track = passes.take(String(to.lane), line, from.row, to.row);
     const x = b.x - PASS_BESIDE - track * TRACK;
-    const top = crossing(next, owner, a.x, x);
-    const bottom = crossing(to.row, owner, x, b.x);
-    return [
-      a,
-      { x: a.x, y: top },
-      { x, y: top },
-      { x, y: bottom },
-      { x: b.x, y: bottom },
-      b,
-    ];
+    if (isSameLane) return [a, { x, y: a.y }, { x, y: b.y }, b];
+    const y = crossing(next, line, a.x, x);
+    return [a, { x: a.x, y }, { x, y }, { x, y: b.y }, b];
   };
 
-  // Short lines first: they get the straight ways, and long ones go around.
+  // The lines of the chosen course get the straight ways, and then the short ones. The rest go around.
+  const isFar = ({ path }: Line) => Number(!("near" in path.dataset));
   const reachOf = ({ from, to }: Line) =>
     (to.row - from.row) * 10 + Math.abs(to.lane - from.lane);
-  for (const line of [...lines].sort((a, b) => reachOf(a) - reachOf(b))) {
+  const inOrder = [...lines].sort(
+    (a, b) => isFar(a) - isFar(b) || reachOf(a) - reachOf(b),
+  );
+  for (const line of inOrder) {
     line.path.setAttribute("d", rounded(route(line)));
   }
 }
@@ -323,7 +340,10 @@ function rounded(points: { x: number; y: number }[]): string {
     const lengthIn = Math.hypot(point.x - before.x, point.y - before.y);
     const lengthOut = Math.hypot(after.x - point.x, after.y - point.y);
     if (!lengthIn || !lengthOut) return;
-    const radius = Math.min(CORNER, lengthIn / 2, lengthOut / 2);
+    // Two corners share the stretch between them; the first and last stretches have one corner each.
+    const roomIn = index === 0 ? lengthIn : lengthIn / 2;
+    const roomOut = index === rest.length - 2 ? lengthOut : lengthOut / 2;
+    const radius = Math.min(CORNER, roomIn, roomOut);
     const towards = (end: { x: number; y: number }, length: number) =>
       `${point.x + ((end.x - point.x) / length) * radius} ${point.y + ((end.y - point.y) / length) * radius}`;
     parts.push(
