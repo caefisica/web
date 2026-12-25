@@ -1,0 +1,26 @@
+{{- /* One meal of data/menu.yaml: its photo, which opens in full, then the meal and the dish. Context: dict with date (YYYY-MM-DD), meal (a key of the day), dish, and optional dated, which names the day beside the meal. */ -}}
+{{- $names := dict "breakfast" "Desayuno" "lunch" "Almuerzo" "dinner" "Cena" "both" "Almuerzo y cena" -}}
+{{- $name := index $names .meal -}}
+{{- $day := partial "comedor/day.html" .date -}}
+{{- $photo := resources.Get (printf "menu/%s-%s.webp" .date .meal) -}}
+{{- if not $photo }}{{ errorf "data/menu.yaml has %s of %s, but assets/menu/ has no photo of it" .meal .date }}{{ end -}}
+{{- $small := $photo.Resize "400x" -}}
+{{- $large := $photo.Resize "800x" -}}
+<figure class="meal">
+	<a href="{{ $photo.RelPermalink }}">
+		<img
+			loading="lazy"
+			decoding="async"
+			src="{{ $small.RelPermalink }}"
+			srcset="{{ $small.RelPermalink }} 400w, {{ $large.RelPermalink }} 800w"
+			sizes="auto, 50vw"
+			width="{{ $small.Width }}"
+			height="{{ $small.Height }}"
+			alt="{{ $name }} del {{ $day }}">
+	</a>
+	<figcaption>
+		<small>{{ $name }}{{ if .dated }}, {{ $day }}{{ end }}</small>
+		{{ .dish }}
+	</figcaption>
+</figure>
+{{- /**/ -}}

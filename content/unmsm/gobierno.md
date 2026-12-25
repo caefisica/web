@@ -119,7 +119,9 @@ material para estudiar y no representa a los estudiantes ante la Facultad.
 
 Hay otros dos gremios para temas concretos: el de
 [comensales]({{< relref "/unmsm/comedor#si-algo-sale-mal" >}}) y el de
-[residentes externos](https://www.facebook.com/ResidentesExternosUNMSM).
+[residentes externos](https://www.facebook.com/ResidentesExternosUNMSM), que la
+universidad [reconoció en
+2024]({{< relref "/unmsm/comedor#domingos-feriados-y-días-de-cierre" >}}).
 
 ## Quiénes estuvieron antes
 

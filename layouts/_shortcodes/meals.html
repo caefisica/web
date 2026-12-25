@@ -1,0 +1,39 @@
+{{- /*
+The trays of the dining hall, from data/menu.yaml.
+  {{< meals last="4" >}}          the last lunches and dinners
+  {{% meals %}}                   every lunch and dinner by week
+  {{< meals breakfast="true" >}}  every breakfast
+The weeks are Markdown headings, so the page outline lists them: that form needs the percent signs, and its HTML may hold no blank line.
+*/ -}}
+{{- if or (.Get "last") (.Get "breakfast") -}}
+	{{- $meals := cond (eq (.Get "breakfast") "true") (slice "breakfast") (slice "lunch" "dinner" "both") -}}
+	{{- $trays := slice -}}
+	{{- range $day := hugo.Data.menu -}}
+		{{- range $meal := $meals }}{{ with index $day $meal }}{{ $trays = $trays | append (dict "date" $day.date "meal" $meal "dish" . "dated" true) }}{{ end }}{{ end -}}
+	{{- end -}}
+	{{- with .Get "last" }}{{ $trays = first (int .) $trays }}{{ end -}}
+	<div class="meals">
+		{{- range $trays }}{{ partial "comedor/meal.html" . }}{{ end }}
+	</div>
+{{- else -}}
+	{{- $week := "" -}}
+	{{- range $day := hugo.Data.menu -}}
+		{{- $date := time.AsTime .date -}}
+		{{- $monday := $date.AddDate 0 0 (sub 0 (mod (add (int $date.Weekday) 6) 7)) -}}
+		{{- $trays := slice -}}
+		{{- range $meal := slice "lunch" "dinner" "both" }}{{ with index $day $meal }}{{ $trays = $trays | append (dict "date" $day.date "meal" $meal "dish" .) }}{{ end }}{{ end -}}
+		{{- if ne $week ($monday.Format "2006-01-02") -}}
+			{{- $week = $monday.Format "2006-01-02" -}}
+			{{- printf "\n\n## Semana del %d de %s\n\n" $monday.Day (index hugo.Data.fixes.months (printf "%d" $monday.Month)) -}}
+		{{- end -}}
+		{{- with $trays -}}
+			<section class="meal-day">
+				<h3>{{ partial "comedor/day.html" $day.date | strings.FirstUpper }}</h3>
+				<div class="meals">
+					{{- range . }}{{ partial "comedor/meal.html" . }}{{ end }}
+				</div>
+			</section>
+		{{- end -}}
+	{{- end -}}
+	{{- "\n\n" -}}
+{{- end -}}

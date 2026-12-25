@@ -1,0 +1,78 @@
+# What the dining hall served, newest day first (layouts/_shortcodes/meals.html).
+# Each meal is a photo of the WhatsApp channel "Foto Comida UNMSM", saved as
+# assets/menu/<date>-<meal>.webp, with the dish in a few words.
+# "both" is a Sunday or a holiday, when lunch comes with a boxed dinner.
+- date: 2026-12-19
+  lunch: Arverja partida con pollo frito y arroz
+  dinner: Pollo al horno con papa y arroz
+- date: 2026-12-18
+  lunch: Pallares con pollo, arroz y salsa criolla
+  dinner: Arroz amarillo con pollo
+- date: 2026-12-17
+  lunch: Frejoles con chuleta y arroz
+  dinner: Tallarines rojos con pollo y sopa
+- date: 2026-12-16
+  lunch: Arroz con pollo y ensalada de fideos
+  dinner: Arverja partida con carne guisada y arroz
+- date: 2026-12-15
+  lunch: Pollo guisado con papa, arroz y crema
+  dinner: Tallarines verdes con bistec
+- date: 2026-12-14
+  lunch: Garbanzos con chancho, arroz y salsa criolla
+  dinner: Chuleta guisada con papa y arroz
+- date: 2026-12-13
+  both: Pollo frito con papas y arroz
+- date: 2026-12-12
+  lunch: Pollo guisado con papa, arroz y sopa
+  dinner: Guiso con papa y arroz
+- date: 2026-12-11
+  breakfast: "Por Navidad: panetón, yogur, chocolate y mandarina"
+  lunch: "Por Navidad: pavo y chancho al horno, con panetón"
+- date: 2026-12-10
+  breakfast: Pan con aceituna, pan con queso y café con leche
+  lunch: Guiso de pollo con arroz y ensalada
+  dinner: Tallarines rojos con pollo
+- date: 2026-12-09
+  both: Pollo frito con papa, arroz y salsa criolla
+- date: 2026-12-08
+  both: Guiso con papa, arroz y ensalada de fideos
+- date: 2026-12-07
+  breakfast: Pan con huevo y pan con aceituna
+  lunch: Arverja partida con guiso, arroz y sopa
+  dinner: Vainitas guisadas con arroz
+- date: 2026-12-06
+  both: Pollo guisado con papa, arroz y sopa
+- date: 2026-12-05
+  lunch: Frejoles con pollo, arroz y sopa de fideos
+  dinner: Guiso con papa y arroz
+- date: 2026-12-04
+  breakfast: Pan con lomo y mermelada de piña
+  lunch: Pollo con papa, arroz y sopa de fideos
+  dinner: Lentejas con chancho al horno y arroz
+- date: 2026-12-03
+  lunch: Arverja partida con guiso, arroz y sopa
+  dinner: Pollo al horno con papa y arroz
+- date: 2026-12-02
+  lunch: Garbanzos con pescado frito, arroz y sopa
+  dinner: Pollo guisado con papa y arroz
+- date: 2026-12-01
+  lunch: Pollo guisado con papa, arroz y crema
+  dinner: Saltado de pollo con papa y arroz
+- date: 2026-11-30
+  breakfast: Pan con pollo y mermelada
+  lunch: Lentejas con chancho al horno, arroz y sopa de pollo
+  dinner: Saltado de atún con arroz
+- date: 2026-11-28
+  breakfast: Choclo con queso
+  lunch: Arverja partida con pollo, arroz y sopa de fideos
+  dinner: Pollo guisado con papa y arroz
+- date: 2026-11-27
+  breakfast: Pan con embutido
+  lunch: Pollo con papa, arroz y sopa de fideos
+  dinner: Garbanzos con carne encebollada y arroz
+- date: 2026-11-26
+  breakfast: Pan con queso, pan con aceituna y maca con leche
+  lunch: Lentejas con pollo, arroz y crema
+  dinner: Guiso de pollo con papa y arroz
+- date: 2026-11-25
+  dinner: Arverja partida con guiso y arroz

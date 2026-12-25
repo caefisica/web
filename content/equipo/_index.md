@@ -3,10 +3,10 @@ title: "Equipo"
 description:
   "Quiénes llevan el Centro de Apoyo al Estudiante de Física y quiénes
   escribieron sus guías."
-headline: "Las guías las escriben estudiantes"
+headline: "Las guías las escriben estudiantes y egresados"
 lead:
-  "Estudiamos Física en San Marcos. Escribimos las guías, revisamos el material
-  y llevamos las redes del centro."
+  "Estudiamos Física en San Marcos, y varios ya terminamos y trabajamos.
+  Escribimos las guías, revisamos el material y llevamos las redes del centro."
 principles_intro:
   "Publicamos datos de personas reales, así que seguimos cuatro reglas."
 principles:

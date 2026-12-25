@@ -212,7 +212,6 @@ faculty = "Facultad de Ciencias Físicas"
 [[people]]
 slug = "alvaro-siesquen"
 name = "Alvaro Siesquen"
-about = "Estudiante de física"
 
 [[people]]
 slug = "andrea-palacios"
@@ -221,7 +220,7 @@ name = "Andrea Palacios"
 [[people]]
 slug = "david-duran"
 name = "David Durán"
-about = "Desarrollador de software y estudiante de física"
+about = "Desarrollador de software"
 
 [[people]]
 slug = "israel-santana"
@@ -238,7 +237,6 @@ name = "Karla Torres"
 [[people]]
 slug = "liuba-ramos"
 name = "Liuba Ramos"
-about = "Estudiante de física"
 
 [[people]]
 slug = "nelson-noa"
@@ -248,13 +246,12 @@ about = "Exdelegado de la Base 20"
 [[people]]
 slug = "richard-avalos"
 name = "Richard Avalos"
-about = "Estudiante de física"
 
 [[people]]
 slug = "sergio-cordero"
 name = "Sergio Cordero"
-about = "Estudiante de física"
 
 [[people]]
 slug = "victor-tello"
 name = "Victor Tello"
+about = "Bachiller en Física"

@@ -6,10 +6,16 @@
 	{{- range $t.authors }}{{ if intersect .slugs $slug }}{{ $own = $own | append $t }}{{ end }}{{ end -}}
 	{{- range $t.advisors }}{{ if intersect .slugs $slug }}{{ $advised = $advised | append $t }}{{ end }}{{ end -}}
 {{- end -}}
-{{- with $own }}
-	<h2 id="tesis">Tesis <span class="count">{{ len . }}</span></h2>
+{{- /* A defence stands for its thesis until Cybertesis publishes it. */ -}}
+{{- $defended := slice -}}
+{{- range hugo.Data.defences.defences -}}
+	{{- if and (not .thesis) (intersect .candidate.slugs $slug) }}{{ $defended = $defended | append . }}{{ end -}}
+{{- end -}}
+{{- if or $own $defended }}
+	<h2 id="tesis">Tesis <span class="count">{{ add (len $own) (len $defended) }}</span></h2>
 	<ul class="rows">
-		{{- range . }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
+		{{- range $defended }}{{ partial "tesis/defence-row.html" (dict "defence" .) }}{{ end }}
+		{{- range $own }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
 	</ul>
 {{- end }}
 {{- with $advised }}

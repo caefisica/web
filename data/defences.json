@@ -2,6 +2,33 @@
   "fetched": "2026-11-01",
   "defences": [
     {
+      "id": "1KnSJ5yxQ9",
+      "candidate": {
+        "name": "Víctor Tello Marca",
+        "slugs": ["victor-tello-marca", "victor-tello"]
+      },
+      "degree": "Licenciatura en Física",
+      "title": "Caracterización radiológica de la laguna Morococha (Junín-Perú) con detectores Geiger-Müller y NaI(Tl) para evaluar dosis equivalente ambiental, radionúclidos y riesgo radiológico preliminar",
+      "date": "2026-12-17",
+      "month": "2026-12",
+      "jury": [
+        {
+          "name": "Eduardo Gonzalo Villarreyes Peña",
+          "slugs": [
+            "eduardo-gonzalo-villarreyes-pena",
+            "eduardo-villarreyes-pena",
+            "eduardo-gonzalo-villarreyes",
+            "eduardo-villarreyes",
+            "eduardo-gonzalo"
+          ],
+          "honorific": "Mg",
+          "role": "Asesor"
+        }
+      ],
+      "thesis": null,
+      "url": "https://www.facebook.com/FCFUNMSM/posts/pfbid02U5tzyKsSeQRgC3WsgLPRykBunpAikbyMxKjLYA3T5khot7foXiF9Ngvjqu7Abc7yl"
+    },
+    {
       "id": "1457209436423229",
       "candidate": {
         "name": "Cesar Gualberto Victoria Barros",
