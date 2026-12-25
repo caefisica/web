@@ -1,0 +1,34 @@
+/* One of several panels at a time, chosen by a native radio: each item holds its tab and its panel. The panels share a grid cell, so the box keeps the height of the tallest. */
+@layer components {
+  .home-tabs {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    & > li {
+      display: contents;
+    }
+
+    & > li:not(:has(> .home-tab :checked)) > .home-panel {
+      visibility: hidden;
+    }
+  }
+
+  .home-tab {
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+
+    & input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    &:has(:focus-visible) {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+  }
+}
