@@ -1,0 +1,31 @@
+/* Panels in one place, one shown at a time. The box keeps the height of the tallest, and the one that enters follows the one that leaves. */
+@layer components {
+  .home-stack {
+    display: grid;
+
+    & > * {
+      grid-area: 1 / 1;
+      min-width: 0;
+      visibility: hidden;
+      opacity: 0;
+      transition:
+        opacity 100ms ease-out,
+        filter 100ms ease-out,
+        visibility 0s 100ms;
+
+      @media (prefers-reduced-motion: no-preference) {
+        filter: blur(3px);
+      }
+    }
+
+    & > .is-on {
+      visibility: visible;
+      opacity: 1;
+      filter: none;
+      transition:
+        opacity 220ms ease-out 80ms,
+        filter 220ms ease-out 80ms,
+        visibility 0s;
+    }
+  }
+}

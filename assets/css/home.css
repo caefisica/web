@@ -8,8 +8,11 @@
 @import "./components/mark-tip.css";
 @import "./components/home-section.css";
 @import "./components/home-tabs.css";
-@import "./components/home-cycles.css";
+@import "./components/home-stack.css";
+@import "./components/home-plan.css";
 @import "./components/home-problems.css";
+@import "./components/home-scenes.css";
+@import "./components/area-drawing.css";
 @import "./components/home-research.css";
 @import "./components/outline.css";
 @import "./components/home-abroad.css";

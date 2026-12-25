@@ -1,25 +1,41 @@
-{{- /* Problems from real exams (data/home-problems.yaml), one at a time, each with its answer folded. home-tabs.css switches them. */ -}}
-<ul class="home-tabs home-problems">
-	{{- range $i, $problem := index hugo.Data "home-problems" }}
-		{{- $exam := site.GetPage .page }}
-		{{- if not $exam }}{{ errorf "data/home-problems.yaml: no page %q" .page }}{{ end }}
-		{{- $figure := resources.Get (printf "figuras%s/%s.svg" .page .figure) }}
-		{{- if not $figure }}{{ errorf "data/home-problems.yaml: no figure %q in %q" .figure .page }}{{ end }}
-		<li>
-			<label class="home-tab"><input type="radio" name="problema"{{ if not $i }} checked{{ end }}>{{ .course }}</label>
-			<div class="home-panel home-problem">
+{{- /*
+Problems from real exams (data/home-problems.yaml), one at a time. The reader picks an option and the experiment runs:
+home-problems.css starts it when an option is checked. home-tabs.ts switches the problems.
+*/ -}}
+{{- $problems := index hugo.Data "home-problems" -}}
+<div class="home-problems" data-tabs>
+	<div class="home-tablist" role="radiogroup" aria-label="Problema">
+		<span class="home-tab-mark" aria-hidden="true"></span>
+		{{- range $i, $problem := $problems }}
+			<label class="home-tab"><input type="radio" name="problema" autocomplete="off"{{ if not $i }} checked{{ end }}>{{ .course }}</label>
+		{{- end }}
+	</div>
+	<div class="home-stack">
+		{{- range $i, $problem := $problems }}
+			{{- $exam := site.GetPage .page }}
+			{{- if not $exam }}{{ errorf "data/home-problems.yaml: no page %q" .page }}{{ end }}
+			<div class="home-problem{{ if not $i }} is-on{{ end }}" data-panel>
 				<div class="home-problem-text">
-					<h3>{{ .question }}</h3>
+					<h3 id="problema-{{ .scene }}">{{ .question }}</h3>
 					<p>{{ .detail }}</p>
-					<details>
-						<summary>Ver la respuesta</summary>
+					<div class="home-options" role="radiogroup" aria-labelledby="problema-{{ .scene }}">
+						{{- range $n, $option := .options }}
+							{{- $isRight := eq $n $problem.right }}
+							<label{{ if $isRight }} class="is-right"{{ end }}>
+								<input type="radio" name="{{ $problem.scene }}" autocomplete="off">
+								{{ $option }}
+								{{ partial "ui/icon.html" (cond $isRight "check" "x") }}
+							</label>
+						{{- end }}
+					</div>
+					<div class="home-answer" role="status">
 						<p>{{ .answer }}</p>
-					</details>
-					<a class="home-go" href="{{ $exam.RelPermalink }}">Todo el examen{{ partial "ui/icon.html" "arrow-right" }}</a>
+						<a class="home-go" href="{{ $exam.RelPermalink }}">Todo el examen{{ partial "ui/icon.html" "arrow-right" }}</a>
+					</div>
 				</div>
-				<div class="home-problem-figure" role="img" aria-label="{{ .alt }}">{{ $figure.Content | safeHTML }}</div>
+				<div class="home-scene scene-{{ .scene }}">{{ partial (printf "home/scene/%s.html" .scene) . }}</div>
 			</div>
-		</li>
-	{{- end }}
-</ul>
+		{{- end }}
+	</div>
+</div>
 {{- /**/ -}}

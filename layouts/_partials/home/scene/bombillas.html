@@ -1,0 +1,31 @@
+{{- /* Four lamps, each in series with a battery and an ideal meter. V stops the current and A lets it all pass. */ -}}
+{{- $circuits := slice
+	(dict "name" "(a)" "x" 30 "y" 50 "meter" "V" "meterX" 50 "lampX" 130)
+	(dict "name" "(b)" "x" 280 "y" 50 "meter" "A" "meterX" 50 "lampX" 130)
+	(dict "name" "(c)" "x" 30 "y" 235 "meter" "A" "meterX" 130 "lampX" 50)
+	(dict "name" "(d)" "x" 280 "y" 235 "meter" "V" "meterX" 130 "lampX" 50)
+-}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Cuatro circuitos en serie con una batería, una bombilla y un medidor. En (a) y (d) el medidor es un voltímetro, y en (b) y (c), un amperímetro">
+	<defs>
+		<radialGradient id="glow"><stop offset="0.2" stop-color="var(--figure-warm)" stop-opacity="0.75" /><stop offset="1" stop-color="var(--figure-warm)" stop-opacity="0" /></radialGradient>
+	</defs>
+	{{- range $circuits }}
+		<g transform="translate({{ .x }} {{ .y }})"{{ if eq .meter "A" }} class="has-current"{{ end }}>
+			<path class="wire" d="M85 0H0V96H180V0H95M85 -13V13M95 -7V7" />
+			<path class="current" d="M85 0H0V96H180V0H95" />
+			<text x="0" y="-16">{{ .name }}</text>
+			<g transform="translate({{ .lampX }} 96)">
+				<circle class="glow" r="58" fill="url(#glow)" />
+				<circle class="part lamp" r="18" />
+				<path class="wire" d="M-12.7 -12.7L12.7 12.7M12.7 -12.7L-12.7 12.7" />
+			</g>
+			<g transform="translate({{ .meterX }} 96)">
+				<circle class="part" r="21" />
+				<path class="dial" d="M-11.3 -7.3A14 14 0 0 1 11.3 -7.3" />
+				<path class="needle" d="M0 3V-13" />
+				<text class="meter" y="15">{{ .meter }}</text>
+			</g>
+		</g>
+	{{- end }}
+</svg>
+{{- /**/ -}}

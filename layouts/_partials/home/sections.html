@@ -2,9 +2,10 @@
 {{- $calls := sort (partial "oportunidades/open.html" .) "closes" -}}
 {{- $places := len hugo.Data.abroad.institutions -}}
 {{- $physicists := len hugo.Data.physicists.people -}}
+{{- .Store.Set "home" (slice "home-plan" "home-tabs" "home-problems") }}
 <div class="mx-auto w-full max-w-page px-gutter">
-	{{- partial "home/section.html" (dict "title" "Qué se estudia en San Marcos." "note" "Diez ciclos, con apuntes, exámenes y videos." "body" (partial "home/cycles.html" .) "label" "Todos los cursos" "page" "/unmsm") }}
-	{{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Intenta uno antes de ver la respuesta." "body" (partial "home/problems.html" .)) }}
+	{{- partial "home/section.html" (dict "title" "Cada curso abre otro." "note" "Elige uno y mira qué necesitas antes." "body" (partial "home/plan.html" .) "label" "Todos los cursos" "page" "/unmsm") }}
+	{{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Responde y mira el experimento." "body" (partial "home/problems.html" .)) }}
 	{{- partial "home/section.html" (dict "title" "Qué se investiga hoy." "note" "Tesis, artículos y charlas del Perú, por área." "body" (partial "home/research.html" .)) }}
 	{{- partial "home/section.html" (dict "title" "Dónde seguir estudiando." "note" (printf "%d lugares en %d países." $places (len (partialCached "posgrado/countries.html" ""))) "body" (partial "home/abroad.html" .) "label" "Comparar lugares" "page" "/posgrado") }}
 	{{- with $calls }}

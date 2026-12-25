@@ -1,0 +1,18 @@
+{{- /* The material a course has: a list of dicts with url and text. Context: the course page. */ -}}
+{{- $material := .GetPage "material" -}}
+{{- $links := slice -}}
+
+{{- if partial "data/course-notes.html" . -}}
+	{{- $links = $links | append (dict "url" (printf "%s#apuntes" $material.RelPermalink) "text" "Apuntes") -}}
+{{- end -}}
+{{- with partial "docs/exam-count.html" . -}}
+	{{- $links = $links | append (dict "url" ($.GetPage "examenes").RelPermalink "text" .) -}}
+{{- end -}}
+{{- with $material -}}
+	{{- with partial "data/course-playlists.html" . -}}
+		{{- $count := printf "%d %s" (len .) (cond (eq (len .) 1) "curso en video" "cursos en video") -}}
+		{{- $links = $links | append (dict "url" (printf "%s#videos" $material.RelPermalink) "text" $count) -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return $links -}}
