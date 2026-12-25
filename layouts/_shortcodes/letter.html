@@ -1,0 +1,33 @@
+{{- /*
+A request to copy, with its blanks to fill in the page (letter.ts). Usage: {{< letter to="eapfis@unmsm.edu.pe" >}}…{{< /letter >}}
+  to     the address that receives it
+  Inner  plain paragraphs. [nombre completo] is a blank, and blanks with the same name fill together. [[motivos]] is a blank of several lines.
+Without scripts the blanks still take text, and the button copies the letter with them empty.
+*/ -}}
+{{- .Page.Store.Set "copy" true -}}
+{{- .Page.Store.Set "letter" true -}}
+{{- $complete := dict "nombre completo" "name" "celular" "tel" -}}
+{{- $text := trim (replaceRE `\r` "" .Inner) "\n " -}}
+{{- $paragraphs := slice -}}
+{{- range split (replaceRE `\n\s*\n+` "\n\n" $text) "\n\n" }}{{ $paragraphs = $paragraphs | append (replaceRE `\s*\n\s*` " " .) }}{{ end -}}
+{{- $plain := delimit $paragraphs "\n\n" | replaceRE `\[\[([^\]]+)\]\]` "[$1]" -}}
+<div class="letter">
+	<div class="letter-body">
+		{{- range $paragraphs }}
+			{{- $html := . | htmlEscape -}}
+			{{- range uniq (findRESubmatch `\[\[([^\]]+)\]\]` $html) }}
+				{{- $name := index . 1 -}}
+				{{- $html = replace $html (index . 0) (printf `<textarea name="%s" aria-label="%s" placeholder="%s" rows="2"></textarea>` $name $name $name) -}}
+			{{- end }}
+			{{- range uniq (findRESubmatch `\[([^\]]+)\]` $html) }}
+				{{- $name := index . 1 -}}
+				{{- $html = replace $html (index . 0) (printf `<input name="%s" aria-label="%s" placeholder="%s" size="%d" autocomplete="%s">` $name $name $name (strings.RuneCount $name) (index $complete $name | default "off")) -}}
+			{{- end }}
+			<p>{{ $html | safeHTML }}</p>
+		{{- end }}
+	</div>
+	<div class="letter-foot">
+		<span>Para <a href="mailto:{{ .Get "to" }}">{{ .Get "to" }}</a></span>
+		<button class="doc-btn copy-link" type="button" data-clipboard-text="{{ $plain }}" data-copied="Solicitud copiada">Copiar</button>
+	</div>
+</div>

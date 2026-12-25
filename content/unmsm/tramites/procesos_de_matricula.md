@@ -1,119 +1,116 @@
 ---
-title: "Procesos de matrícula"
+title: "Matrícula"
+headline: "Cómo matricularte"
 description:
-  "Tipos de matrícula y pasos para matricularse en el SUM, según el Reglamento
-  General de Matrícula."
+  "Pasos para matricularte en el SUM, cuántos créditos puedes llevar y qué hacer
+  si desapruebas, dejas un ciclo o quieres cambiar un curso."
 lead:
-  "Los tipos de matrícula que reconoce el Reglamento General de Matrícula y los
-  pasos para matricularse en el SUM."
+  "Los pasos en el SUM y las reglas del Reglamento General de Matrícula que San
+  Marcos aprobó en febrero de 2026."
 date: 2023-01-08T08:00:45+00:00
+lastmod: 2026-12-25T00:00:00-05:00
 draft: false
 images: []
 weight: 1010
 contributors: ["nelson-noa"]
 ---
 
-{{< pdf file="Reglamento-General-de-Matrícula.pdf" title="Resolución que modifica el Reglamento General de Matrícula" >}}
+## Los pasos en el SUM
 
-## Matrícula
+1. **Revisa tu reporte de prematrícula.** Está en la sección Reportes del
+   [SUM](https://sum.unmsm.edu.pe/). Comprueba que aparezcan los cursos que te
+   tocan.
+2. **Mira la programación de cursos.** Ahí están las secciones, los docentes y
+   los horarios del ciclo.
+3. **Arma tu horario sin cruces.** El SUM no te deja matricularte en dos cursos
+   a la misma hora.
+4. **Matricúlate el día que te corresponde**, en «Matrícula vía internet».
+5. **Descarga tu reporte de matrícula.** Con el sello del Vicedecanato
+   Académico, es el único documento que vale para un reclamo.
 
-Según el Reglamento General de Matrícula, en el artículo 13, existen 3 tipos de
-matrícula:
+Las fechas salen en el cronograma de actividades académicas de cada año. No
+debes tener deudas con la Facultad, y una vez al año piden un certificado de
+salud.
 
-### Regular
+## Cuántos créditos puedes llevar
 
-Es el proceso mediante cual el estudiante hace su matrícula en las asignaturas
-correspondientes a su plan de estudio y ciclo al cual pertenece, este se hace
-dentro de las fechas programas en el semestre correspondiente del Cronograma de
-Actividades Académicas de Pregrado en el año correspondiente. Está matriculada
-lo hacen los estudiantes que no tengan ninguna asignatura desaprobada o a lo
-mucho una asignatura o varias con una sola repitencia.
+Entre 12 y 26 por ciclo. Puedes llevar menos de 12 solo si es lo que te falta
+para terminar la carrera. En verano, el máximo es 11.
 
-Proceso:
+Si desaprobaste un curso, ese va primero en tu matrícula.
 
-1. El estudiante debe ingresar a la plataforma de SUM dentro de la fecha de
-   prematricula y revisar si ya se generó su reporte de prematricula. Esta se
-   encuentra en la sección de REPORTES, en el caso de que ya ha sido generada el
-   reporte de Prematricula el estudiante debe de verificar que las asignaturas
-   que aparecen en el reporte de prematricula pertenezcan al ciclo, al cual se
-   va a matricular.
-2. Luego revisar la programación de cursos que se encuentran dentro de la
-   sección de matrícula. Donde observará las asignaturas abiertas para el
-   presente siglo, además de los docentes a dictar y los horarios
-   correspondientes.
-3. El estudiante debe armar su horario con la información obtenida en la
-   programación de cursos, para que no tengan cruces de horario y asi poder
-   matricularse de manera correcta. En caso de cruce de horario la plataforma de
-   SUM no le dejara hacer la matricula.
-4. En la fecha de matrícula el estudiante debe ingresar a la plataforma de SUM y
-   entrar a la sección de matrícula vía Internet luego seleccionara las
-   asignaturas en las cuales se matriculara.
-5. Una vez hecha su matrícula el estudiante, debe descargar su reporte de
-   matrícula.
+## Si desapruebas un curso
 
-### Extemporánea
+| Veces que lo desaprobaste | Qué pasa                                                          |
+| ------------------------- | ----------------------------------------------------------------- |
+| Una                       | Lo vuelves a llevar.                                              |
+| Dos                       | Lo llevas con tutoría obligatoria.                                |
+| Tres                      | Te separan un año. Al volver, llevas solo ese curso, con tutoría. |
+| Cuatro                    | Te separan de la universidad y no puedes volver.                  |
 
-Es aquel proceso mediante el cual el estudiante hace su matrícula fuera de la
-fecha de matrícula programada en el cronograma de actividades académicas del
-presente año. En este proceso no se puede hacer matrícula de asignaturas a la
-cual el estudiante no logro matricularse en la Matricula Regular, ya que es
-exclusivamente para estudiantes que no se matricularon en la Matricula Regular.
+Si al volver el curso no se dicta ese ciclo, puedes pedir autorización para
+llevar hasta 12 créditos de otros.
 
-Proceso:
+Volver a llevar un curso se paga. Los precios están en [Pagos y
+tarifas]({{< relref "/unmsm/tramites/pagos" >}}).
 
-1. Para esto, el estudiante debe revisar las plataformas de la facultad ya sea
-   el Facebook o la web. Donde buscara el instructivo correspondiente para este
-   tipo de matrícula.
-2. En caso de no encontrar el instructivo, el estudiante deberá escribirle a la
-   Unidad de Matricula Facultad de Fisicas al correo: matriculafis@unmsm.edu.pe,
-   solicitándole la matricula extemporánea.
-3. La Unidad de Matricula de la Facultad de Fisica le responderá con el formato
-   de matricula extemporánea, en la cual el estudiante deberá rellenarlo de
-   manera cuidadosa y poniendo sus datos correctos.
-4. En dicho formato de Matricula Extemporánea el estudiante debe colocar las
-   asignaturas, codigo de la asignatura, sección y el N° de creditos
-   correspondiente a la asignatura, en caso de haber cruce de horario su
-   matricula no procederá.
-5. Este Formato de Matricula Extemporánea debe ser adjuntado junto a su Reporte
-   de Prematricula, la cual descargar de la plataforma de SUM. Y luego enviarlo
-   a la Unidad de Matricula para que realicen el proceso de Matricula.
-6. Una vez realizada la matricula, el estudiante deberá verificar su reporte de
-   Matricula y se verifiquen las asignaturas a la cual ha solicitado su
-   matrícula.
+## Si se te pasó la fecha
 
-### Condicionada
+La **matrícula extemporánea** tiene sus propias fechas en el cronograma, y la
+autoriza el vicedecano académico. Escribe a la Unidad de Matrícula,
+<matriculafis@unmsm.edu.pe>, y adjunta tu reporte de prematrícula. Pon los
+cursos con su código, sección y créditos, sin cruces de horario.
 
-Esa cara el proceso en la cual el estudiante ha tenido más de 2 repitencias en
-uno o más asignaturas.
+## Si quieres cambiar un curso
 
-Proceso:
+La **rectificación** sirve para agregar o retirar cursos después de la matrícula
+regular. Se pide dentro de las fechas del cronograma.
 
-1. El estudiante deberá hacer este proceso dentro de la fecha programada en el
-   Cronograma de Actividades Académicas del presente año.
-2. El estudiante deberá revisar la página de Facebook de la facultad o la web,
-   donde se publicará el instructivo correspondiente para dicha matrícula.
-3. En este instructivo. Encontrará el formulario correspondiente a la escuela a
-   la cual pertenece, En este formulario, el estudiante deberá subir su
-   solicitud de matrícula condicionada, voucher de pago por matrícula
-   condicionada, escaneado y su reporte de Prematricula.
+- Los cursos nuevos no pueden cruzarse con los que ya tienes.
+- No puedes bajar de 12 créditos.
 
-## Rectificación de Matricula
+Presenta la
+[solicitud]({{< relref "/unmsm/tramites/formato#rectificación-de-matrícula" >}})
+al vicedecano académico con tu reporte de matrícula. Se envía por el
+[MAT](https://tramiteonline.unmsm.edu.pe/sgdfd/mat/login). Cuando la acepten,
+revisa en el SUM que el cambio figure.
 
-Es el proceso mediante el cual el estudiante puede matricularse o retirarse de
-uno o más asignaturas. Este proceso no podrán realizarlo en asignaturas con
-matrícula condicionada.
+## Si vas a dejar un ciclo
 
-Proceso:
+- **Antes de matricularte:** pide la **reserva de matrícula** en las fechas del
+  cronograma. Puedes reservar hasta tres años en total.
+- **Ya matriculado:** pide la **anulación de matrícula** con un motivo que
+  puedas probar. La Unidad de Bienestar evalúa tu caso. El plazo cierra 45 días
+  antes del fin de clases.
+- **Para volver:** pide la **reactualización de matrícula** antes de que empiece
+  la matrícula regular. Vuelves con el plan de estudios vigente.
 
-1. El estudiante deberá realizar este proceso dentro de la fecha programada en
-   el cronograma de actividades académicas del presente año.
-2. El estudiante deberá revisar la página de Facebook de la facultad o la web,
-   donde se publicará el instructivo correspondiente para dicha matrícula
-3. En caso de que no se encuentre el instructivo, la rectificación de matricula
-   se realizara mediante la plataforma de MAT donde subiera una solicitud
-   simple, reporte de matricula y sus documentos sustentatorios o justificación.
-4. Realizar el seguimiento en caso la Solicitud de Rectificación de Matricula
-   sea negada u observada, para luego ser subsanada.
-5. Una vez aceptada la Solicitud de Rectificación de Matricula el estudiante
-   deberá revisar en el SUM, su reporte de matricula verificando lo pedido en la
-   Solicitud de Rectificación de Matrícula.
+Los ingresantes no pueden reservar ni anular.
+
+**No dejes de matricularte sin pedir la reserva.** Si juntas tres años sin
+matrícula, seguidos o no, te separan por abandono. Solo te pueden readmitir una
+vez.
+
+## Si te faltan pocos cursos para terminar
+
+Puedes dar un examen con **jurado ad hoc** si te faltan tres cursos o menos. Es
+después de tu última matrícula y hay una sola oportunidad. Si desapruebas,
+tienes que llevar el curso en el ciclo siguiente. La Escuela decide qué cursos
+no se pueden evaluar así, por ser prácticos.
+
+La solicitud y la declaración jurada son los anexos 02 y 03 del reglamento.
+
+## Tercio, quinto y décimo superior
+
+Se calculan con tu promedio ponderado: multiplica cada nota por los créditos del
+curso, suma todo y divide entre el total de créditos. Si repetiste un curso,
+cuenta la última nota. El resultado figura en el SUM.
+
+## El reglamento completo
+
+{{< pdf file="reglamento-matricula-2026.pdf" title="Reglamento General de Matrícula de Pregrado 2026" >}}
+
+Lo aprobó la Resolución Rectoral 002642-2026-R, del 25 de febrero de 2026, y
+está en
+[gob.pe](https://www.gob.pe/institucion/unmsm/informes-publicaciones/7072215-reglamento-general-de-matricula-de-pregrado).
+Revisado el 25 de diciembre de 2026.

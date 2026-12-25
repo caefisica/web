@@ -10,7 +10,9 @@ Dónde va cada archivo de `content/` y cómo se nombra.
 content/
 ├── unmsm/
 │   ├── pregrado/plan-2018/<CÓDIGO>/   guías de curso
-│   └── tramites/                      matrícula, plan de estudios y formatos
+│   ├── tramites/                      matrícula, pagos, solicitudes y directorio
+│   ├── comedor.md                     horarios y tickets del comedor
+│   └── vivienda/                      la residencia y sus formatos
 ├── investigacion/_index.md            lo que hay en Investigación
 ├── investigacion/_content.gotmpl      una página por área de data/areas.yaml
 ├── investigacion/<guía>.md            buscar publicaciones, fondos y RENACYT
