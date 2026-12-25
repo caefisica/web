@@ -1,5 +1,6 @@
 {{- /*
 The video courses of a course, read from the playlists.yaml of its material/ folder: one row each, with what it covers. Each has a page under /videos/, made from the same file, and a list without lessons opens where it lives.
+A description that ends by naming its language, "En inglés.", gives it to the line of facts, where a clamped description cannot hide it.
 Context: the page.
 */ -}}
 <ul class="rows rows-tight playlists">
@@ -8,6 +9,11 @@ Context: the page.
 		{{- $meta := slice }}
 		{{- with partial "videos/byline.html" . }}{{ $meta = $meta | append . }}{{ end }}
 		{{- if $lessons }}{{ $meta = $meta | append (partial "videos/length.html" .) }}{{ else }}{{ $meta = $meta | append (strings.TrimPrefix "www." (urls.Parse .Params.url).Host) }}{{ end }}
+		{{- $summary := strings.TrimSpace .Plain }}
+		{{- with findRESubmatch `(?s)^(.*\.)\s+En (\p{L}+)\.$` $summary 1 }}
+			{{- $summary = index . 0 1 }}
+			{{- $meta = $meta | append (printf "en&nbsp;%s" (index . 0 2)) }}
+		{{- end }}
 		<li>
 			<span class="playlist-thumb">
 				{{- if $lessons }}{{ partial "videos/thumb.html" (dict "list" .) }}{{ else }}{{ partial "ui/icon.html" (dict "name" "filled/player-play" "size" 24) }}{{ end -}}
@@ -15,7 +21,7 @@ Context: the page.
 			<div class="row-main">
 				<a class="card-link" href="{{ cond (gt (len $lessons) 0) .RelPermalink .Params.url }}">{{ .Title }}</a>
 				<p>{{ delimit $meta " · " | safeHTML }}</p>
-				{{- with .Plain }}<p class="row-summary">{{ . }}</p>{{ end }}
+				{{- with $summary }}<p class="row-summary">{{ . }}</p>{{ end }}
 			</div>
 		</li>
 	{{- end }}

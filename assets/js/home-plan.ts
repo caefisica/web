@@ -34,7 +34,7 @@ const CORNER = 8;
 const CROSS_ABOVE = 13;
 const PASS_BESIDE = 10;
 /** Between two lines that run side by side. */
-const TRACK = 5;
+const TRACK = 6;
 
 const plan = document.querySelector<HTMLElement>(".home-plan");
 const map = plan?.querySelector<HTMLElement>(".home-plan-map");

@@ -1,7 +1,7 @@
 @layer components {
   /*
-   * The hover fill reaches 24px past the column, and the hairlines on either side of the hovered
-   * row hide so the fill reads as one shape.
+   * The hover fill reaches 24px past the column, or 8px on a phone, where it must stop short of the
+   * screen's edge. The hairlines on either side of the hovered row hide so the fill reads as one shape.
    */
   .rows {
     isolation: isolate;
@@ -24,7 +24,7 @@
       &::after {
         position: absolute;
         z-index: -1;
-        inset: -1px -1rem;
+        inset: -1px -0.5rem;
         border-radius: 0.75rem;
         background: var(--hover);
         content: "";

@@ -186,14 +186,15 @@ layout: "offering"
 ```
 
 `professor` es el slug de una persona (ver [personas](contenido.md#personas)).
-Sin `professor` el sílabo no muestra la fila «Docente». La página del sílabo
-muestra el semestre, el docente y cada archivo `silabo*.pdf` en un visor. Sin
-PDF muestra «No hay sílabo disponible para este semestre».
+Sin `professor` el sílabo no nombra al docente. La página se titula «Sílabo
+2022-I» y muestra el docente y cada archivo `silabo*.pdf` en un visor. Sin PDF
+muestra «No hay sílabo disponible para este semestre».
 
 Si dos docentes dictaron el curso ese semestre, cada PDF se llama
-`silabo_<apellido>.pdf` y la página lo titula «Sílabo de Apellido». Antes de
-publicar un sílabo, quita del PDF los correos personales, también los que quedan
-en enlaces y metadatos.
+`silabo_<apellido>.pdf`, con el apellido en minúsculas y sin tildes. La página
+titula cada uno «Sílabo de» y el nombre completo del docente, que busca en los
+sílabos y exámenes del curso. Antes de publicar un sílabo, quita del PDF los
+correos personales, también los que quedan en enlaces y metadatos.
 
 La página de la persona lista los cursos de los sílabos que la nombran en
 `professor`, con un enlace por semestre, y los exámenes que la nombran en

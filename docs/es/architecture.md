@@ -76,9 +76,12 @@ sus páginas. `single.html` llama a
   pone la fecha del último commit y el enlace «Edita esta página».
 - El sílabo `2022-I/index.md` usa `layout: "offering"`:
   [`layouts/docs/offering.html`](../../layouts/docs/offering.html) pasa a
-  `docs/layout.html` el cuerpo de `docs/offering.html`, que muestra el docente
-  con `docs/offering-info.html` y cada `silabo*.pdf` del bundle como documento
+  `docs/layout.html` el docente, de `docs/offering-lead.html`, y el cuerpo de
+  `docs/offering.html`, que muestra cada `silabo*.pdf` del bundle como documento
   (`media/document.html`, ver el visor de PDF más abajo).
+- El título de un sílabo o un examen no repite el curso en pantalla
+  (`docs/short-title.html`). Al imprimir, en la pestaña y en el buscador sale el
+  título completo.
 - El examen `examen-parcial-2022-II/index.md` usa `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) pasa el cuerpo de
   `docs/exam.html`, que muestra los datos, el enunciado y el aviso de autoría.

@@ -16,6 +16,21 @@
       border-bottom-left-radius: 0;
       border-bottom-right-radius: 0;
     }
+
+    /* A phone has no room for a box: the row stands in the column between hairlines, and the page takes the whole screen. */
+    @media (width < 48rem) {
+      border-inline: 0;
+      border-radius: 0;
+
+      & > .doc-head {
+        flex-wrap: nowrap;
+        padding-inline: 0;
+      }
+
+      & > .doc-view {
+        margin-inline: -1rem;
+      }
+    }
   }
 
   /* Books and playlists of a course: document rows joined into one bordered list. */
@@ -122,6 +137,8 @@
   /* The line under the row is the stage's, inside the clipped disclosure body: on the body it would keep 1px of the closed viewer open. */
   .doc-stage {
     display: grid;
+    /* Turning a page scrolls to its top, under the header. */
+    scroll-margin-top: 4rem;
     border-top: 1px solid var(--line);
     background: var(--surface);
 
@@ -200,6 +217,11 @@
     .doc:not([data-state="ready"]) & > :not(.doc-open) {
       visibility: hidden;
     }
+
+    /* A document of one page has none to turn. */
+    .doc[data-pages="1"] & > :not(.doc-open) {
+      display: none;
+    }
   }
 
   .doc-count {
@@ -210,6 +232,8 @@
     display: inline-flex;
     gap: 0.25rem;
     align-items: center;
+    min-height: 2.5rem;
     margin-left: auto;
+    padding-inline: 0.25rem;
   }
 }

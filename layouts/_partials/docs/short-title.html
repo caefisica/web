@@ -1,0 +1,5 @@
+{{- /* The title of an exam or a syllabus without its course, which the section menu and the trail above it already name, or "" for any other page. Context: the page. */ -}}
+{{- $short := "" -}}
+{{- if eq .Layout "exam" }}{{ $short = printf "%s, %s" .Params.exam .Params.semester }}{{ end -}}
+{{- if eq .Layout "offering" }}{{ $short = printf "Sílabo %s" .Params.semester }}{{ end -}}
+{{- return $short -}}
