@@ -45,18 +45,14 @@
 			<dd>{{ delimit . ", " " y " }}</dd>
 		</div>
 	{{- end }}
-	{{- with .works }}
+	{{- $count := $p.works_count }}
+	{{- $citations := $p.cited_by }}
+	{{- with .works }}{{ $count = .works }}{{ $citations = .citations }}{{ end }}
+	{{- with $count }}
 		<div>
 			<dt>Obra</dt>
-			<dd>{{ lang.FormatNumber 0 .works }} trabajos, {{ lang.FormatNumber 0 .citations }} citas</dd>
+			<dd>{{ lang.FormatNumber 0 . }} {{ cond (eq . 1) "trabajo" "trabajos" }}, {{ lang.FormatNumber 0 $citations }} {{ cond (eq $citations 1) "cita" "citas" }}</dd>
 		</div>
-	{{- else }}
-		{{- with $p.works_count }}
-			<div>
-				<dt>Obra</dt>
-				<dd>{{ lang.FormatNumber 0 . }} trabajos, {{ lang.FormatNumber 0 $p.cited_by }} citas</dd>
-			</div>
-		{{- end }}
 	{{- end }}
 	<div>
 		<dt>Fichas</dt>
