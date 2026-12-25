@@ -109,7 +109,7 @@ which does `Get` on the YAML inside the bundle and unmarshals it with
     (`build.buildStats.enable`) and `app.css` reads it with `@source`: only the
     utilities the templates use are emitted.
   - [`assets/css/home.css`](../../assets/css/home.css), for the home page,
-    imports only `site.css` and the components its tiles draw, and takes the
+    imports only `site.css` and the components its sections draw, and takes the
     utilities of the templates the home page paints, so the stylesheet that
     blocks its first paint is small. A rule the home page does not use goes in
     its component's file.

@@ -1,0 +1,30 @@
+/* The research areas by name (home/areas.html). */
+@layer components {
+  .home-areas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    column-gap: 3rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    user-select: none;
+
+    & > li {
+      border-top: 1px solid var(--edge);
+    }
+
+    & a {
+      display: block;
+      padding-block: 1.125rem;
+      color: var(--fg);
+      font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+      transition: color 150ms ease;
+
+      &:hover {
+        color: var(--link);
+      }
+    }
+  }
+}

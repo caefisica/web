@@ -1,12 +1,9 @@
 {{- /* The cycles of the study plan, each a link to its courses in /unmsm. */ -}}
 {{- $courses := partial "docs/children.html" (site.GetPage "/unmsm/pregrado/plan-2018") -}}
 {{- $list := (site.GetPage "/unmsm").RelPermalink -}}
-<div>
-	<p class="home-ask" id="home-cycles">¿En qué ciclo estás?</p>
-	<ul class="home-cycles" aria-labelledby="home-cycles">
-		{{- range partial "docs/semesters.html" $courses }}
-			<li><a href="{{ $list }}#ciclo-{{ . }}" aria-label="Ciclo {{ . }}">{{ . }}</a></li>
-		{{- end }}
-	</ul>
-</div>
+<ul class="home-cycles">
+	{{- range partial "docs/semesters.html" $courses }}
+		<li><a href="{{ $list }}#ciclo-{{ . }}" aria-label="Ciclo {{ . }}">{{ . }}</a></li>
+	{{- end }}
+</ul>
 {{- /**/ -}}

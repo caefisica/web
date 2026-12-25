@@ -1,4 +1,4 @@
-{{- /* The three newest talks, open physics postings and physics grants. A grant can start after the build, so talks and grants keep only dates up to the build day; oportunidades/open.html decides which postings are open. */ -}}
+{{- /* The three newest talks and physics grants. A grant can start after the build, so both keep only dates up to the build day. */ -}}
 {{- $now := now.Format "2006-01-02" -}}
 {{- $talks := slice -}}
 {{- range first 3 (sort (where (where hugo.Data.recordings.recordings "host" "ne" "Invitación") "date" "le" $now) "date" "desc") -}}
@@ -6,14 +6,6 @@
 	{{- with site.GetPage (printf "/grabaciones/%s/%s" .series (lower .id)) | default (site.GetPage (printf "/grabaciones/%s" (lower .id))) }}{{ $url = .RelPermalink }}{{ end -}}
 	{{- $series := index (where hugo.Data.recordings.series "id" .series) 0 -}}
 	{{- $talks = $talks | append (dict "date" .date "title" .title "url" $url "note" $series.name) -}}
-{{- end -}}
-{{- $jobs := slice -}}
-{{- range first 3 (partial "oportunidades/open.html" .) -}}
-	{{- $url := .url -}}
-	{{- $employer := .employer -}}
-	{{- $id := .id -}}
-	{{- with site.GetPage (printf "/oportunidades/%s" (urlize .employer)) }}{{ $url = printf "%s#%s" .RelPermalink $id }}{{ $employer = .LinkTitle }}{{ end -}}
-	{{- $jobs = $jobs | append (dict "date" .published "title" .title "url" $url "note" $employer) -}}
 {{- end -}}
 {{- $grants := slice -}}
 {{- range first 3 (sort (where (where (where hugo.Data.grants "physics_area" true) "start" "ne" "") "start" "le" $now) "start" "desc") -}}
@@ -27,7 +19,6 @@
 		<div class="news">
 			{{- range slice
 				(dict "title" "Charlas grabadas" "section" "/grabaciones" "items" $talks)
-				(dict "title" "Convocatorias abiertas" "section" "/oportunidades" "items" $jobs)
 				(dict "title" "Proyectos financiados" "section" "/proyectos" "items" $grants)
 			}}
 				<div class="reveal">
