@@ -11,7 +11,7 @@ content/
 ├── unmsm/
 │   ├── pregrado/plan-2018/<CÓDIGO>/   guías de curso
 │   ├── tramites/                      matrícula, pagos, solicitudes y directorio
-│   ├── comedor.md                     horarios y tickets del comedor
+│   ├── comedor/                       horarios, tickets y bandejas del comedor
 │   ├── gobierno.md                    consejos, elecciones y gremios
 │   └── vivienda/                      la residencia y sus formatos
 ├── investigacion/_index.md            lo que hay en Investigación

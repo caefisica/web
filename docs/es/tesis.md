@@ -63,7 +63,9 @@ física.
 
 La página de una tesis enlazada muestra su jurado por rol, la fecha y la
 invitación. El perfil de cada jurado lista sus sustentaciones en «Jurado de
-sustentaciones», sin las que asesoró, que ya salen en «Tesis asesoradas».
+sustentaciones», sin las que asesoró, que ya salen en «Tesis asesoradas». El
+perfil de quien sustentó muestra la invitación en «Tesis» mientras la tesis no
+esté en Cybertesis.
 
 ## Vistas
 

@@ -12,7 +12,8 @@ lastmod: 2026-12-25T00:00:00-05:00
 ---
 
 Hay dos residencias: una en la Ciudad Universitaria y la Julio C. Tello, en la
-avenida Grau 1190, La Victoria.
+avenida Grau 1190, La Victoria. La Julio C. Tello es para las carreras de salud,
+así que a Física le toca la de la Ciudad Universitaria.
 
 ## Quién puede postular
 
@@ -23,6 +24,11 @@ avenida Grau 1190, La Victoria.
 
 Si no cumples con la matrícula o con la edad, puedes presentar una
 justificación.
+
+La beca se renueva cada año con los mismos documentos. **Si pierdes el apoyo de
+tu familia a mitad de año**, por ejemplo porque fallece uno de tus padres,
+escribe a la asistente social de la Facultad: según los residentes, hay ingresos
+extraordinarios fuera de la convocatoria.
 
 ## Qué documentos piden
 
@@ -42,6 +48,22 @@ consigues tú:
 
 **Empieza por el certificado de salud y los ingresos de tu familia**, porque
 dependen de otras personas.
+
+## Qué pesa en la evaluación
+
+Lo que más cuenta es tu situación económica y qué tan lejos vive tu familia.
+Esto recomiendan estudiantes que ya pasaron por el proceso:
+
+- **Revisa tu clasificación en el SISFOH** antes de la convocatoria y adjunta la
+  constancia. Figurar como hogar pobre ayuda mucho. Si está desactualizada, pide
+  el cambio con tiempo y explícalo en tu solicitud.
+- **Prueba lo que cuentas.** Sirven fotos de tu casa, recibos y papeles médicos.
+- **Explica lo que no encaja.** Si tu DNI tiene una dirección de Lima pero tu
+  familia vive en otra región, dilo en la solicitud y adjunta pruebas.
+- **Vivir en Lima no te descarta.** Han entrado estudiantes de Lima que
+  demostraron que lo necesitaban.
+- **Prepara la entrevista.** La hace la asistente social y pregunta por lo que
+  escribiste: en qué trabajan tus padres, cuánto ganan y en qué se va el dinero.
 
 ## Dónde se entrega
 
@@ -65,6 +87,15 @@ Para consultas: <bienestarfis@unmsm.edu.pe>.
 marzo. El resultado tarda más de cuatro meses, así que vas a necesitar dónde
 vivir durante el primer ciclo.
 
+Entrega antes del último día. Si falta algo, la asistente social te lo devuelve
+para que lo corrijas, pero solo mientras dure el plazo.
+
+## Cómo es vivir ahí
+
+El cuarto viene con cama, colchón, almohada, mesa y ropero. Lleva tu ropa y una
+frazada. Puedes salir cuando quieras y viajar a ver a tu familia unas semanas.
+Las visitas no entran a los cuartos: hay una sala de espera para recibirlas.
+
 ## Mientras tanto
 
 Si alquilas un cuarto, puedes pedir que te reconozcan como [residente
@@ -73,5 +104,6 @@ para comer en el comedor también los domingos y feriados.
 
 Las fechas son las del
 [cronograma modificado de la OGBU](https://contabilidad.unmsm.edu.pe/wp-content/uploads/2026/06/CRONOGRAMA-MODIFICADO-BECA-DE-VIVIENDA-2026.pdf).
-Los requisitos y formatos son los de la convocatoria de 2026, revisados el 25 de
-diciembre de 2026.
+Los requisitos y formatos son los de la convocatoria de 2026. Los consejos son
+de estudiantes que ya vivían en la residencia. Revisado el 25 de diciembre
+de 2026.

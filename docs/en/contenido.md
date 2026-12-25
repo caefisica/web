@@ -11,7 +11,7 @@ content/
 ├── unmsm/
 │   ├── pregrado/plan-2018/<CODE>/     course guides
 │   ├── tramites/                      enrolment, payments, requests and directory
-│   ├── comedor.md                     hours and tickets of the dining hall
+│   ├── comedor/                       hours, tickets and trays of the dining hall
 │   ├── gobierno.md                    councils, elections and student unions
 │   └── vivienda/                      the residence and its forms
 ├── investigacion/_index.md            what Investigación holds

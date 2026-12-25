@@ -85,6 +85,25 @@ Mi nombre es [nombre completo]. Solicito la apertura del curso [curso].
 {{< /letter >}}
 ```
 
+## `meals`
+
+Las bandejas del comedor, de `data/menu.yaml`. Cada comida tiene su foto en
+`assets/menu/<fecha>-<comida>.webp`, de 1200 × 675 píxeles; si falta, el sitio
+no se construye. El canal de WhatsApp de donde salen solo guarda 30 días, así
+que hay que copiar las nuevas a mano antes de que se borren.
+
+```markdown
+{{% meals %}}
+{{< meals last="4" >}}
+{{< meals breakfast="true" >}}
+```
+
+| Parámetro   | Valores                                                |
+| ----------- | ------------------------------------------------------ |
+| ninguno     | Todos los almuerzos y cenas, por semana.               |
+| `last`      | Cuántos almuerzos y cenas mostrar, desde el último.    |
+| `breakfast` | `true` muestra los desayunos en lugar de las bandejas. |
+
 ## `img` e `img-simple`
 
 Imagen de la carpeta de la página. `src` se busca como fragmento del nombre de

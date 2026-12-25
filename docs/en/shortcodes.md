@@ -84,6 +84,25 @@ Mi nombre es [nombre completo]. Solicito la apertura del curso [curso].
 {{< /letter >}}
 ```
 
+## `meals`
+
+The trays of the dining hall, from `data/menu.yaml`. Each meal has its photo at
+`assets/menu/<date>-<meal>.webp`, 1200 × 675 pixels; without it the build fails.
+The WhatsApp channel they come from keeps only 30 days, so new ones have to be
+copied by hand before they are deleted.
+
+```markdown
+{{% meals %}}
+{{< meals last="4" >}}
+{{< meals breakfast="true" >}}
+```
+
+| Parameter   | Values                                                 |
+| ----------- | ------------------------------------------------------ |
+| none        | Every lunch and dinner, by week.                       |
+| `last`      | How many lunches and dinners to show, from the latest. |
+| `breakfast` | `true` shows the breakfasts instead of the trays.      |
+
 ## `img` and `img-simple`
 
 An image from the page's folder. `src` is matched as a fragment of the file

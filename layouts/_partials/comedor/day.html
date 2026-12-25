@@ -1,0 +1,4 @@
+{{- /* A day as "sábado 19 de diciembre". Context: the date as YYYY-MM-DD. */ -}}
+{{- $weekdays := slice "domingo" "lunes" "martes" "miércoles" "jueves" "viernes" "sábado" -}}
+{{- $date := time.AsTime . -}}
+{{- return printf "%s %d de %s" (index $weekdays (int $date.Weekday)) $date.Day (index hugo.Data.fixes.months (printf "%d" $date.Month)) -}}

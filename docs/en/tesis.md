@@ -64,7 +64,8 @@ collections.
 The page of a linked thesis shows its jury by role, the date and the invitation.
 Each jury member's profile lists their defences under "Jurado de
 sustentaciones", without those they advised, which already appear under "Tesis
-asesoradas".
+asesoradas". The candidate's profile shows the invitation under "Tesis" until
+the thesis is in Cybertesis.
 
 ## Views
 
