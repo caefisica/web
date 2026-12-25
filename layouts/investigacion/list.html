@@ -31,6 +31,11 @@
 		}}
 	</section>
 
+	{{- $guides := slice }}
+	{{- range (index (where site.Menus.main "Identifier" "investigacion") 0).Children }}
+		{{- if .Params.guide }}{{ $guides = $guides | append (dict "title" .Name "url" .URL "note" .Params.description) }}{{ end }}
+	{{- end }}
+	{{ partial "ui/link-groups.html" (slice (dict "group" "Para investigar" "links" $guides)) }}
 	{{ partial "ui/link-groups.html" .Params.links }}
 </div>
 {{ end }}

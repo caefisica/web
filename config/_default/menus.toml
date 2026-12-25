@@ -2,6 +2,7 @@
 # Internal entries use pageRef so a moved page fails the build instead of leaving a dead link.
 # params.description says what a page holds, wherever its name is listed.
 # params.quiet leaves the entry out of the cards of its section, which names it at the end instead.
+# params.guide lists the entry under "Para investigar" on /investigacion/.
 # params.suggest puts the entry in the search suggestions.
 
 [[main]]
@@ -112,6 +113,33 @@ parent = "investigacion"
 weight = 60
 [main.params]
 description = "Dónde publican los físicos del Perú y qué nivel tiene cada revista"
+
+[[main]]
+name = "Buscar publicaciones"
+pageRef = "/investigacion/buscar"
+parent = "investigacion"
+weight = 70
+[main.params]
+description = "Qué buscador usar para cada tema y cómo leer revistas de pago con tu correo de San Marcos"
+guide = true
+
+[[main]]
+name = "Fondos para investigar"
+pageRef = "/investigacion/fondos"
+parent = "investigacion"
+weight = 80
+[main.params]
+description = "Los concursos de CONCYTEC que pagan tesis y proyectos: quién puede postular y qué piden"
+guide = true
+
+[[main]]
+name = "RENACYT"
+pageRef = "/investigacion/renacyt"
+parent = "investigacion"
+weight = 90
+[main.params]
+description = "El registro de investigadores: cuántos puntos tienes, qué nivel te toca y cómo entrar"
+guide = true
 
 [[main]]
 name = "Posgrado"

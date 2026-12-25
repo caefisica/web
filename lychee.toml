@@ -13,10 +13,20 @@ accept_timeouts = true
 # A connection reset on one request should not fail the weekly scan.
 retry_wait_time = 5
 
-# Sites that block bots answer 401, 403, 409 and 429, and a server down for the
-# day answers 503, or 522 behind Cloudflare. Those statuses do not mean a dead
-# page.
-accept = ["100..=103", "200..=299", "401", "403", "409", "429", "503", "522"]
+# Sites that block bots answer 401, 403, 405 (a CAPTCHA of Amazon's firewall),
+# 409 and 429, and a server down for the day answers 503, or 522 behind
+# Cloudflare. Those statuses do not mean a dead page.
+accept = [
+  "100..=103",
+  "200..=299",
+  "401",
+  "403",
+  "405",
+  "409",
+  "429",
+  "503",
+  "522",
+]
 
 exclude = [
   # Accepting 401 above would pass a Drive file that turned private.
