@@ -17,9 +17,18 @@ Context: dict with
 	{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end -}}
 	{{- $countries = merge $countries (dict .country ($areas | uniq)) -}}
 {{- end -}}
+{{- $others := slice -}}
+{{- range hugo.Data.abroad.institutions -}}
+	{{- if not (isset $countries .country) }}{{ $others = $others | append .country }}{{ end -}}
+{{- end -}}
+{{- $others = $others | uniq -}}
 <div class="place-map" aria-hidden="true">
 	<svg viewBox="0 0 150 102">
 		<use href="{{ $land }}#land" />
+		{{- /* #land leaves out every country that has its own shape. */ -}}
+		{{- range $others }}
+			<use href="{{ $land }}#{{ . }}" />
+		{{- end }}
 		{{- range $code, $areas := $countries }}
 			<use class="place-country" href="{{ $land }}#{{ $code }}" data-pair="{{ $code }}" data-areas="{{ delimit $areas " " }}" />
 		{{- end }}
