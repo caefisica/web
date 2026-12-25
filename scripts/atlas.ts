@@ -16,8 +16,22 @@ const COUNTRY_NUMBERS: Record<string, string> = {
   IT: "380",
   MX: "484",
   NL: "528",
+  PE: "604",
   PR: "630",
   US: "840",
+};
+
+// Overseas lands and far islands would shrink a country to a corner of its
+// frame. A country is framed inside [west, south, east, north].
+export const REACH: Record<string, [number, number, number, number]> = {
+  BR: [-75, -34, -34, 6],
+  CA: [-142, 41, -52, 75],
+  CL: [-77, -56, -66, -17],
+  CO: [-80, -5, -66, 13],
+  ES: [-10, 35, 5, 44],
+  FR: [-5.5, 41, 10, 51.5],
+  NL: [3, 50, 8, 54],
+  US: [-126, 24, -66, 50],
 };
 
 export interface Geometry {

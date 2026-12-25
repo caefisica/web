@@ -169,30 +169,38 @@ iniciales del nombre y del primer apellido.
 
 Cuando el JSON gana una institución fuera del Perú, corre `bun run landmask`.
 Reescribe `assets/maps/land.bin` con la costa detallada alrededor de cada
-institución. También escribe `assets/maps/land-dots.svg`, el mapa plano de la
-página de cada área y de cada institución del extranjero. Cuando
-`data/abroad.yaml` gane un país, agrégalo a `COUNTRY_NUMBERS` en
-`scripts/atlas.ts` y corre `bun run landmask` y `bun run outlines`, que escribe
-el contorno de cada país en `data/outlines.json` para `/posgrado/` y la portada.
-El globo dibuja sus primeros puntos a cerca de 1° de distancia, así que 0,2°
-mantiene suave la costa. Con zoom, el Perú y la caja alrededor de cada
+institución y con el territorio de cada país de `data/abroad.yaml`. Cuando ese
+archivo gane un país, agrégalo a `COUNTRY_NUMBERS` en `scripts/atlas.ts` y su
+capital a `data/capitals.yaml`, y corre `bun run landmask` y `bun run outlines`,
+que escribe el contorno de cada país en `data/outlines.json` para `/posgrado/` y
+la portada. El globo dibuja sus primeros puntos a cerca de 1° de distancia, así
+que 0,2° mantiene suave la costa. Con zoom, el Perú y la caja alrededor de cada
 institución en el extranjero pasan a 0,01°, cerca de un kilómetro.
+
+### El globo en otras páginas
+
+Todos los mapas del sitio son el mismo globo, `assets/js/globe.ts`, así que los
+puntos, las marcas y los nombres coinciden. `physicists-map.ts` agrega el panel,
+el buscador y las trayectorias de `/fisicos/`. `place-map.ts` pone el globo
+junto a una lista de lugares, con `layouts/_partials/ui/place-map.html`: en la
+portada, en cada área y en cada institución del extranjero. Ese ilumina los
+países de la lista y nombra sus capitales.
 
 ### Formato de `land.bin`
 
-`assets/js/physicists-map.ts` dibuja el globo con estas máscaras de tierra. El
-archivo es little-endian:
+`assets/js/globe.ts` dibuja el globo con estas máscaras de tierra. El archivo es
+little-endian:
 
-| Campo        | Tipo  | Contenido                                     |
-| ------------ | ----- | --------------------------------------------- |
-| cantidad     | `u8`  | Número de máscaras.                           |
-| `kind`       | `u8`  | `0` tierra, `1` territorio del Perú.          |
-| sur y oeste  | `i32` | Bordes de la máscara, en centésimas de grado. |
-| celdas       | `u16` | Celdas por grado.                             |
-| ancho y alto | `u16` | Tamaño de la máscara en celdas.               |
-| longitud     | `u32` | Bytes que ocupan sus filas.                   |
-| filas        | —     | Del sur al norte; ver abajo.                  |
+| Campo        | Tipo     | Contenido                                               |
+| ------------ | -------- | ------------------------------------------------------- |
+| cantidad     | `u8`     | Número de máscaras.                                     |
+| `country`    | 2 × `u8` | Su código de dos letras; dos ceros para toda la tierra. |
+| sur y oeste  | `i32`    | Bordes de la máscara, en centésimas de grado.           |
+| celdas       | `u16`    | Celdas por grado.                                       |
+| ancho y alto | `u16`    | Tamaño de la máscara en celdas.                         |
+| longitud     | `u32`    | Bytes que ocupan sus filas.                             |
+| filas        | —        | Del sur al norte; ver abajo.                            |
 
-Cada máscara repite los campos desde `kind`. Una fila es una serie de enteros
+Cada máscara repite los campos desde `country`. Una fila es una serie de enteros
 LEB128: largos alternos de tramo fuera y dentro, que empieza fuera y suma el
 ancho. Una celda está dentro cuando su centro cae dentro de los polígonos.

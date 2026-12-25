@@ -40,6 +40,7 @@
 	(partial "personas/exams.html" $exams)
 	(partial "videos/person.html" $slug)
 	(partial "personas/works.html" $works)
+	(partial "revistas/person.html" $slug)
 	(partial "revista/person.html" $slug)
 	(partial "tesis/person.html" (dict "slugs" (slice $slug | append ($p.aka | default slice))))
 	(partial "grupos/person-groups.html" $slug)

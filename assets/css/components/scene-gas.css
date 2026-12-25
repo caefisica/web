@@ -11,6 +11,24 @@
       transform-origin: bottom;
     }
 
+    /* A molecule crosses the room in 100 steps and comes back in 100 more. --x and --y say at which step it rests. */
+    & .molecule {
+      --left: 37px;
+      --right: 173px;
+      --floor: 324px;
+      --roof: calc(216px + var(--rise));
+
+      cx: calc(
+        var(--left) + (var(--right) - var(--left)) *
+          min(var(--x), 200 - var(--x)) / 100
+      );
+      cy: calc(
+        var(--floor) + (var(--roof) - var(--floor)) *
+          min(var(--y), 200 - var(--y)) / 100
+      );
+      fill: var(--figure-warm);
+    }
+
     & .piston {
       transform: translateY(var(--rise));
     }
@@ -58,6 +76,38 @@
       & .mark {
         opacity: 1;
       }
+    }
+  }
+
+  /* The molecules bounce between the walls and between the bottom and the piston. A negative delay starts each one where it rests. */
+  @media (prefers-reduced-motion: no-preference) {
+    .is-seen .scene-gas .molecule {
+      animation:
+        home-molecule-x var(--pace-x) linear infinite alternate,
+        home-molecule-y var(--pace-y) linear infinite alternate;
+      animation-delay:
+        calc(var(--pace-x) * var(--x) / -100),
+        calc(var(--pace-y) * var(--y) / -100);
+    }
+  }
+
+  @keyframes home-molecule-x {
+    from {
+      cx: var(--left);
+    }
+
+    to {
+      cx: var(--right);
+    }
+  }
+
+  @keyframes home-molecule-y {
+    from {
+      cy: var(--floor);
+    }
+
+    to {
+      cy: var(--roof);
     }
   }
 }

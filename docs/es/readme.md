@@ -22,6 +22,8 @@
   universidades de fuera, su admisión y sus becas.
 - [Revista de Investigación de Física](revista.md): los artículos de la revista
   desde 1998, de Crossref y del archivo de sisbib.
+- [Revistas científicas](revistas.md): dónde publican los físicos del Perú y qué
+  nivel tiene cada revista.
 - [Tesis](tesis.md): la copia de Cybertesis, sus vistas y cómo un nombre enlaza
   su perfil.
 - [Oportunidades](oportunidades.md): el archivo de convocatorias, sus fuentes,

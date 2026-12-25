@@ -3,12 +3,13 @@
 {{- $call := .Params.call -}}
 {{- $employer := partial "oportunidades/employer-label.html" $call.employer -}}
 {{- $page := site.GetPage (printf "/oportunidades/%s" (urlize $call.employer)) -}}
+{{- $organization := partialCached "oportunidades/organization.html" $call.employer $call.employer -}}
 {{- $status := partial "oportunidades/status.html" $call -}}
 {{- $isAd := eq $call.source "bumeran" -}}
 {{- $isPdf := strings.HasSuffix (lower $call.url) ".pdf" -}}
 {{- $online := ne $call.state "retirado" -}}
 <article class="story py-page">
-	<p class="call-employer">{{ if $page }}<a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>{{ else }}{{ $employer }}{{ end }}</p>
+	<p class="call-employer">{{ with $organization | default $page }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ $employer }}{{ end }}</p>
 	<h1 class="call-title">{{ .Title }}</h1>
 	<div class="story-rule" aria-hidden="true"></div>
 	<div class="story-body">
@@ -21,7 +22,7 @@
 				<p>No tenemos su fecha de cierre. Mira en las bases si todavía recibe postulaciones.</p>
 			{{- end }}
 			{{- if $online }}
-				<a class="btn {{ cond (eq $status "closed") "btn-outline" "btn-solid" }}" href="{{ $call.url }}" target="_blank" rel="noopener">{{ if $isAd }}Ver el aviso en Bumeran{{ else if $isPdf }}Ver las bases en PDF{{ else }}Ver las bases{{ end }}</a>
+				<a class="btn" href="{{ $call.url }}" target="_blank" rel="noopener">{{ if $isAd }}Ver el aviso en Bumeran{{ else if $isPdf }}Ver las bases en PDF{{ else }}Ver las bases{{ end }}{{ partial "ui/icon.html" (dict "name" "arrow-up-right" "size" 16) }}</a>
 			{{- end }}
 		</div>
 		<dl class="story-info">

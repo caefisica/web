@@ -1,0 +1,24 @@
+{{- /* The calls of an organisation that accept physics. One with its own page under /oportunidades/ gets its latest five and a link to it. Context: the place. */ -}}
+{{- $calls := slice -}}
+{{- $employer := "" -}}
+{{- if eq .country "PE" -}}
+	{{- range where hugo.Data.opportunities "physics" true -}}
+		{{- $name := partialCached "oportunidades/employer-label.html" .employer .employer -}}
+		{{- if in (slice $.short $.name) $name -}}
+			{{- $calls = $calls | append . -}}
+			{{- $employer = .employer -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+{{- with sort $calls "published" "desc" }}
+	<h2 id="convocatorias">Convocatorias <span class="count">{{ len . }}</span></h2>
+	{{- $shown := . }}
+	{{- with site.GetPage (printf "/oportunidades/%s" (urlize $employer)) }}
+		{{- $shown = first 5 $shown }}
+		<p class="text-muted">Las más recientes que aceptan física. <a href="{{ .RelPermalink }}">Ver todas y cómo es el proceso</a>.</p>
+	{{- end }}
+	<ul class="rows">
+		{{- range $shown }}{{ partial "oportunidades/past-row.html" . }}{{ end }}
+	</ul>
+{{- end }}
+{{- /**/ -}}

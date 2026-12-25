@@ -16,7 +16,7 @@
 					<span>{{ partial "research/title.html" (dict "page" page "title" .title) }}</span>
 				{{- end }}
 				<p>{{ delimit $names ", " | safeHTML }}{{ if gt $more 0 }} y {{ $more }} más{{ end }}</p>
-				<p>{{ .year }}{{ with .venue }} · {{ . }}{{ end }}</p>
+				<p>{{ .year }}{{ if .venue }} · {{ partial "revistas/venue.html" (dict "name" .venue "work" .id) }}{{ end }}</p>
 			</div>
 		</li>
 	{{- end }}

@@ -1,0 +1,6 @@
+{{- /* Returns the id in data/venues.json of each journal, by its name in lower case without punctuation, for the lists that only carry a name. Call it with partialCached. */ -}}
+{{- $ids := newScratch -}}
+{{- range $id, $venue := hugo.Data.venues.venues -}}
+	{{- $ids.Set (anchorize (replace $venue.name ":" "")) $id -}}
+{{- end -}}
+{{- return $ids.Values -}}

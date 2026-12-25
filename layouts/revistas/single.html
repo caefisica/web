@@ -1,0 +1,88 @@
+{{ define "main" }}
+{{- $data := hugo.Data.venues -}}
+{{- $id := .Params.venue -}}
+{{- $v := index $data.venues $id -}}
+{{- $level := index (where (partialCached "revistas/levels.html" "") "id" $v.level) 0 -}}
+{{- .Store.Set "more" true -}}
+{{- $intro := "Revista científica" -}}
+{{- with $v.publisher }}{{ $intro = printf "%s de %s" $intro . }}{{ end -}}
+{{- with $v.country }}{{ $intro = printf "%s, %s" $intro (partial "fisicos/country.html" .) }}{{ end -}}
+<article class="story py-page">
+	{{ partial "article/breadcrumbs.html" . }}
+	<h1>{{ .Title }}</h1>
+	<div class="story-rule" aria-hidden="true"></div>
+	<div class="story-body">
+		<div class="story-lead">
+			<p class="story-intro">{{ strings.TrimSuffix "." $intro }}.{{ with $v.last }} OpenAlex no registra artículos después de {{ . }}.{{ end }}</p>
+			<dl class="story-info">
+				<div>
+					<dt>Nivel</dt>
+					<dd>
+						{{- if $v.level }}{{ partial "revistas/level.html" $v.level }}, {{ $level.short }}{{ else }}Sin nivel: el panel no la evaluó o no le dio uno{{ end }}. <a href="{{ .Parent.RelPermalink }}#niveles">Qué significa</a>
+					</dd>
+				</div>
+				{{- if not $v.last }}
+					<div>
+						<dt>Citas</dt>
+						<dd>{{ lang.FormatNumber 1 $v.cites }} por artículo, en promedio, a los dos años</dd>
+					</div>
+				{{- end }}
+				<div>
+					<dt>Acceso</dt>
+					<dd>
+						{{- if $v.open }}Abierto: cualquiera la lee gratis{{ else }}Por suscripción{{ end }}
+						{{- with $v.fee }}. {{ if $v.open }}Publicar cuesta{{ else }}Publicar en abierto cuesta{{ end }} unos US$ {{ lang.FormatNumber 0 . }}{{ end -}}
+					</dd>
+				</div>
+				{{- with $v.indexes }}
+					<div>
+						<dt>Figura en</dt>
+						<dd>{{ delimit . ", " " y " }}</dd>
+					</div>
+				{{- end }}
+				{{- with $v.issn }}
+					<div>
+						<dt>ISSN</dt>
+						<dd>{{ . }}</dd>
+					</div>
+				{{- end }}
+				{{- /* The one journal whose articles the site lists. */}}
+				{{- if eq $v.issn "1605-7724" }}
+					<div>
+						<dt>En el sitio</dt>
+						<dd><a href="{{ (site.GetPage "/revista").RelPermalink }}">Todos sus artículos</a></dd>
+					</div>
+				{{- end }}
+				<div>
+					<dt>Fichas</dt>
+					<dd>{{ with $v.url }}<a href="{{ . }}">Sitio oficial</a> · {{ end }}<a href="https://openalex.org/{{ $id }}">OpenAlex</a></dd>
+				</div>
+			</dl>
+		</div>
+		{{- with $v.people }}
+			<h2 id="personas">Quiénes han publicado aquí <span class="count">{{ len . }}</span></h2>
+			<ul class="rows">
+				{{- range . }}
+					{{- $n := index . 1 }}
+					{{- $profile := site.GetPage (printf "/personas/%s" (index . 0)) }}
+					<li class="group">
+						<div class="row-main"><a class="card-link" href="{{ $profile.RelPermalink }}">{{ $profile.Title }}</a></div>
+						<span class="row-meta">{{ $n }} {{ cond (eq $n 1) "publicación" "publicaciones" }}</span>
+					</li>
+				{{- end }}
+			</ul>
+		{{- end }}
+		{{- with index (partialCached "revistas/works-of.html" "") $id }}
+			<h2 id="publicaciones">Publicaciones recientes del Perú <span class="count">{{ len . }}</span></h2>
+			{{- /* The page is the journal, so its works do not name it again. */}}
+			{{- $works := slice }}
+			{{- range sort . "year" "desc" }}{{ $works = $works | append (merge . (dict "venue" "")) }}{{ end }}
+			{{ partial "research/works.html" $works }}
+		{{- end }}
+		<p class="person-note text-muted">
+			Datos de <a href="https://openalex.org/{{ $id }}">OpenAlex</a> al {{ time.AsTime $data.fetched | time.Format ":date_long" }}; el nivel es del <a href="https://julkaisufoorumi.fi/en">Foro de Publicaciones de Finlandia</a>. No se cuentan los trabajos de más de {{ $data.team }} autores. Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+		</p>
+		{{ partial "article/page-footer.html" . }}
+	</div>
+</article>
+{{ end }}

@@ -37,7 +37,10 @@ add a new page there. The cards of the course list (`ui/section-links.html`)
 also show its `description`. An entry with `quiet` is left out of the cards; the
 course list names it at the end. The home page does not read the menu:
 `home/sections.html` writes its sections one by one, and the exam problems it
-shows are chosen by hand in `data/home-problems.yaml`.
+shows are chosen by hand in `data/home-problems.yaml`. A problem's drawing moves
+on its own only when the question is about something that moves, like a gas or a
+wave; the others move when someone answers. `data/careers.yaml` names the people
+of "Adónde llegaron otros", who need a doctorate and a job in physics today.
 
 ## Names
 

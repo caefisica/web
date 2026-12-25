@@ -5,7 +5,6 @@
 @source "layouts/_partials/{site,home,ui,search}";
 @import "./site.css";
 @import "./components/flag.css";
-@import "./components/mark-tip.css";
 @import "./components/home-section.css";
 @import "./components/home-tabs.css";
 @import "./components/home-stack.css";
@@ -27,8 +26,9 @@
 @import "./components/scene-espines.css";
 @import "./components/area-drawing.css";
 @import "./components/home-research.css";
-@import "./components/outline.css";
+@import "./components/globe.css";
+@import "./components/place-map.css";
 @import "./components/home-abroad.css";
 @import "./components/home-calls.css";
-@import "./components/home-faces.css";
+@import "./components/home-careers.css";
 @import "./landing.css";

@@ -1,0 +1,47 @@
+{{ define "main" }}
+{{- $data := hugo.Data.venues -}}
+{{- $levels := partial "revistas/levels.html" . -}}
+{{- $journals := slice -}}
+{{- range $data.venues }}{{ if .slug }}{{ $journals = $journals | append (merge . (dict "n" (len .people))) }}{{ end }}{{ end -}}
+{{- $journals = sort (sort $journals "name") "n" "desc" -}}
+{{- $options := slice -}}
+{{- range $levels }}{{ $options = $options | append (dict "id" .id "name" .name "n" (len (where $journals "level" .id))) }}{{ end -}}
+{{- .Store.Set "filter" true -}}
+<div class="py-page">
+	{{ partial "ui/index-head.html" (dict "page" .) }}
+	<section class="level-guide" id="niveles">
+		<p>Una lista larga de publicaciones dice poco si no se mira dónde salieron. El <a href="https://julkaisufoorumi.fi/en">Foro de Publicaciones de Finlandia</a>, un panel de científicos, le da a cada revista un nivel. Describe a la revista, no a cada artículo ni a quien lo firma.</p>
+		<dl>
+			{{- range $levels }}
+				<div>
+					<dt>{{ with .id }}{{ partial "revistas/level.html" . }}{{ else }}{{ .name }}{{ end }}</dt>
+					<dd>{{ .about }}</dd>
+				</div>
+			{{- end }}
+		</dl>
+	</section>
+	<div class="filtered" data-keep="30">
+		{{ partial "ui/list-tools.html" (dict
+			"placeholder" "Buscar por nombre, editorial o país"
+			"empty" "Ninguna revista coincide."
+			"menu" (dict "name" "nivel" "label" "Nivel de la revista" "all" "Todos los niveles" "options" $options)
+		)
+		}}
+		<section class="section-group">
+			<ul class="rows">
+				{{- range $journals }}
+					{{- $note := slice }}
+					{{- with .publisher }}{{ $note = $note | append . }}{{ end }}
+					{{- with .country }}{{ $note = $note | append (partial "fisicos/country.html" .) }}{{ end }}
+					{{- with .n }}{{ $note = $note | append (printf "%d %s del mapa" . (cond (eq . 1) "persona" "personas")) }}{{ end }}
+					{{ partial "revistas/row.html" (dict "venue" . "note" (delimit $note " · ") "menu" true) }}
+				{{- end }}
+			</ul>
+		</section>
+	</div>
+
+	<p class="person-note text-muted">
+		Están las revistas donde han publicado tres o más personas del <a href="{{ (site.GetPage "/fisicos").RelPermalink }}">mapa de físicos</a>, o con tres o más trabajos de física firmados desde el Perú a partir de {{ (time.AsTime $data.from).Year }}. No se cuentan los trabajos de más de {{ $data.team }} autores. Los datos y el nivel vienen de <a href="https://openalex.org/">OpenAlex</a>, al {{ time.AsTime $data.fetched | time.Format ":date_long" }}. Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+	</p>
+</div>
+{{ end }}

@@ -5,7 +5,6 @@
 {{- $items := partialCached "investigacion/items.html" $area $id -}}
 {{- $abroad := partial "investigacion/abroad.html" $id -}}
 {{- $keep := 3 -}}
-{{- .Store.Set "pairs" true -}}
 <div class="py-page">
 	<header class="area-head">
 		<div>
@@ -119,9 +118,9 @@
 	{{- end }}
 
 	{{- with $abroad }}
-		<section class="place-near" id="extranjero" data-pairs>
+		<section class="place-near" id="extranjero" data-map-list>
 			<h2>Dónde estudiarlo fuera</h2>
-			{{ partial "posgrado/map.html" (dict "institutions" . "area" $id "list" $.RelPermalink) }}
+			{{ partial "posgrado/map.html" (dict "page" $ "institutions" . "area" $id) }}
 			{{ partial "posgrado/list.html" (dict "institutions" . "area" $id) }}
 		</section>
 	{{- end }}

@@ -1,67 +1,5 @@
 @layer components {
-  /* The globe of /fisicos/. Its canvas reads the colour tokens, so it follows the theme. Below md the panel drops under the globe; from md it floats over the globe's right side. */
-  .map {
-    position: relative;
-    margin: 2rem 0 3rem;
-    overflow: hidden;
-    border: 1px solid var(--edge);
-    border-radius: 1rem;
-    scroll-margin-top: 4.5rem;
-    background: var(--bg);
-
-    @media (scripting: none) {
-      display: none;
-    }
-
-    & canvas {
-      display: block;
-      width: 100%;
-      height: clamp(24rem, 68vh, 42rem);
-      touch-action: none;
-      outline: none;
-    }
-
-    & canvas:focus-visible {
-      box-shadow: inset 0 0 0 2px var(--link);
-    }
-  }
-
-  .map-controls {
-    position: absolute;
-    top: 0.75rem;
-    left: 0.75rem;
-    display: flex;
-    gap: 0.125rem;
-    padding: 0.25rem;
-    border: 1px solid var(--edge);
-    border-radius: 0.625rem;
-    background: var(--glass);
-    box-shadow: var(--shadow-low);
-    backdrop-filter: blur(8px);
-  }
-
-  .map-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 2rem;
-    height: 2rem;
-    padding: 0 0.5rem;
-    border-radius: 0.4375rem;
-    color: var(--fg);
-    font-size: var(--text-sm);
-    font-weight: 500;
-
-    &:hover {
-      background: var(--hover);
-      color: var(--link);
-    }
-
-    &:focus-visible {
-      outline: 2px solid var(--link);
-    }
-  }
-
+  /* The panel of /fisicos/. Below md it drops under the globe; from md it floats over the globe's right side. */
   .map-panel {
     position: relative;
     display: flex;
@@ -282,25 +220,9 @@
     &[hidden] {
       display: none;
     }
-  }
 
-  .map-profile-link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.25rem;
-    height: 2.25rem;
-    border: 1px solid var(--edge);
-    border-radius: 0.5rem;
-    background: var(--bg);
-    color: var(--fg);
-    font-size: var(--text-sm);
-    font-weight: 500;
-    box-shadow: var(--shadow-low);
-
-    &:hover {
-      background: var(--hover);
-      text-decoration: none;
+    & .btn {
+      display: flex;
     }
   }
 }

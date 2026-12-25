@@ -1,0 +1,5 @@
+{{- /* A journal's level as two bars and its number; nothing for a journal without one. Context: the level, 0 to 2. */ -}}
+{{- if . -}}
+	<span class="level" data-level="{{ . }}"><i></i><i></i>Nivel {{ . }}</span>
+{{- end -}}
+{{- /**/ -}}

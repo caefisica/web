@@ -1,4 +1,4 @@
-/* Where physicists of Peru did a postgraduate degree (home/abroad.html): the rows at the left, one country's outline at the right. */
+/* Where physicists of Peru did a postgraduate degree (home/abroad.html): the rows at the left, the globe at the right. */
 @layer components {
   .home-abroad-count {
     margin: 0 0 1.5rem;
@@ -6,15 +6,16 @@
   }
 
   .home-abroad {
-    --outline: clamp(24rem, 38vw, 34rem);
-
-    position: relative;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-
     @media (width >= 62rem) {
-      padding-right: calc(var(--outline) + 3rem);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(24rem, 42vw, 36rem);
+      gap: 4rem;
+    }
+
+    & ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
     }
 
     & a {
@@ -66,25 +67,18 @@
       line-height: 1.35;
     }
 
-    & .country-outline {
-      display: none;
-      position: absolute;
-      inset-block: 0;
-      right: 0;
-      width: var(--outline);
-      height: 100%;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 150ms ease;
-
-      @media (width >= 62rem) {
-        display: block;
+    /* On a phone the rows say it all, and a map under the thumb would only slow the page. */
+    & .place-map {
+      @media (width < 62rem) {
+        display: none;
       }
     }
 
-    & li:is(:hover, :focus-within) .country-outline,
-    &:not(:has(li:is(:hover, :focus-within))) li:first-child .country-outline {
-      opacity: 1;
+    & canvas {
+      @media (width >= 62rem) {
+        height: 100%;
+        aspect-ratio: auto;
+      }
     }
   }
 }

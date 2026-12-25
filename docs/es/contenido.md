@@ -38,7 +38,10 @@ nueva se agrega ahí. Las tarjetas de la lista de cursos
 `quiet` no sale en las tarjetas; la lista de cursos la nombra al final. La
 portada no lee el menú: `home/sections.html` escribe sus secciones una por una,
 y los problemas de examen que muestra se eligen a mano en
-`data/home-problems.yaml`.
+`data/home-problems.yaml`. El dibujo de un problema se mueve solo cuando la
+pregunta trata de algo que se mueve, como un gas o una onda; los demás se mueven
+cuando alguien responde. `data/careers.yaml` nombra a las personas de «Adónde
+llegaron otros», que necesitan un doctorado y un trabajo en física hoy.
 
 ## Nombres
 

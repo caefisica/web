@@ -1,0 +1,16 @@
+{{- /* One journal in a list: its name, its publisher or a note, and its level. Context: dict with venue and optional note, meta (shown instead of the level, which then joins the note) and menu, true where the list has a menu of levels. */ -}}
+{{- $venue := .venue -}}
+<li class="group"{{ if .menu }} data-nivel="{{ $venue.level }}"{{ end }}>
+	<div class="row-main">
+		{{- with $venue.slug }}
+			<a class="card-link" href="{{ (site.GetPage (printf "/revistas/%s" .)).RelPermalink }}">{{ $venue.name }}</a>
+		{{- else }}
+			<span>{{ $venue.name }}</span>
+		{{- end }}
+		<p>
+			{{- if .meta }}{{ with $venue.level }}{{ partial "revistas/level.html" . }}{{ else }}Sin nivel{{ end }}{{ else }}{{ .note }}{{ end -}}
+		</p>
+	</div>
+	<span class="row-meta">{{ with .meta }}{{ . }}{{ else }}{{ with $venue.level }}{{ partial "revistas/level.html" . }}{{ else }}Sin nivel{{ end }}{{ end }}</span>
+</li>
+{{- /**/ -}}

@@ -1,4 +1,4 @@
-/* What the experiments of the exam problems share (home/scene). They stand still until the reader picks an option, then run. The styles of each one are in scene-<name>.css. */
+/* What the experiments of the exam problems share (home/scene). They run when the reader picks an option. Before that, only what the exam describes as already moving moves: light, atoms, a gas. Anything else would give the answer away. The styles of each one are in scene-<name>.css. */
 
 /* What the slider of a scene marks. It is registered so it can change little by little. */
 @property --value {

@@ -18,16 +18,21 @@ nombres.
 
 Un lugar del Perú que OpenAlex registra tiene además `research`:
 
-| Campo      | Contenido                                                                                      |
-| ---------- | ---------------------------------------------------------------------------------------------- |
-| `openalex` | La institución en OpenAlex. Sus sedes y laboratorios cuentan como suyos.                       |
-| `count`    | Trabajos desde `research_from` con un autor de la institución y tema principal de física.      |
-| `works`    | Los más recientes: título, DOI, año, revista y los primeros autores más los que tienen perfil. |
-| `authors`  | Los autores que más aparecen en esos trabajos, con `slug` si tienen perfil.                    |
+| Campo      | Contenido                                                                                                                                                  |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `openalex` | La institución en OpenAlex. Sus sedes y laboratorios cuentan como suyos.                                                                                   |
+| `count`    | Trabajos desde `research_from` con un autor de la institución y tema principal de física.                                                                  |
+| `works`    | Los más recientes: título, DOI, año, revista y los primeros autores más los que tienen perfil.                                                             |
+| `authors`  | Los autores que más aparecen en esos trabajos, con `slug` si tienen perfil. Los demás tienen `url` (ORCID u OpenAlex), y `country` y `at`, donde trabajan. |
 
 «Física» es el subcampo del tema principal: física y astronomía, geofísica,
 ciencias de la atmósfera, ciencias planetarias y radiología, donde cae la física
-médica. Los autores incluyen a los coautores de otras instituciones.
+médica.
+
+Los autores incluyen a coautores de otras instituciones, a menudo de fuera. No
+tienen página, porque el mapa reúne la física del Perú, así que
+`organizaciones/author-row.html` muestra la bandera y la institución de cada
+autor y enlaza su perfil en otro sitio.
 
 ## Personas
 
@@ -44,8 +49,10 @@ La página de una organización y la de un grupo de investigación siguen el
 contrato de la página de una persona (ver [personas](contenido.md#personas)):
 cada sección abre con un `h2` con su cantidad, y una lista de ocho filas o más
 muestra cinco y un botón con el resto. `organizaciones/sections.html` y
-`grupos/sections.html` arman las secciones. El `summary` de un grupo es el
-párrafo bajo su título.
+`grupos/sections.html` arman las secciones. Una organización con
+[convocatorias](oportunidades.md) para físicos las lista
+(`organizaciones/calls.html`). El `summary` de un grupo es el párrafo bajo su
+título.
 
 ## Actualizar
 

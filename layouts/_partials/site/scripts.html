@@ -52,6 +52,9 @@
 {{- if .Store.Get "video" -}}
 	{{- partial "site/script.html" (dict "src" "js/video.ts") -}}
 {{- end -}}
+{{- if .Store.Get "placeMap" -}}
+	{{- partial "site/script.html" (dict "src" "js/place-map.ts") -}}
+{{- end -}}
 {{- with .Store.Get "physicistsMap" -}}
 	{{- partial "site/script.html" (dict "src" "js/physicists-map.ts" "params" .) -}}
 {{- end -}}

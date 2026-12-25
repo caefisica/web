@@ -9,7 +9,7 @@
 			<li class="group">
 				<div class="row-main">
 					<a class="card-link" href="{{ .url }}">{{ partial "research/title.html" (dict "page" page "title" .title) }}</a>
-					<p>{{ .year }}{{ with .venue }} · {{ . }}{{ end }}</p>
+					<p>{{ .year }}{{ with .venue }} · {{ partial "revistas/venue.html" (dict "name" .) }}{{ end }}</p>
 				</div>
 				<span class="row-meta">{{ lang.FormatNumber 0 .citations }} citas</span>
 			</li>

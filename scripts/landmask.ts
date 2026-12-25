@@ -1,9 +1,9 @@
-// Writes assets/maps/land.bin, whose format is in docs/en/fisicos.md, and
-// assets/maps/land-dots.svg.
+// Writes assets/maps/land.bin, whose format is in docs/en/fisicos.md.
 import { YAML } from "bun";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import {
   countryShapes,
+  REACH,
   readCountries,
   readTopology,
   rings,
@@ -12,7 +12,6 @@ import {
 } from "./atlas";
 
 const LAND = "node_modules/world-atlas/land-10m.json";
-const PERU_ID = "604";
 const PLACES = "data/physicists.json";
 const OUT = "assets/maps/land.bin";
 
@@ -21,53 +20,15 @@ const DETAIL_RES = 100;
 const PERU = { south: -18.6, west: -81.6, north: 0.4, east: -68.4 };
 const PAD = 1;
 
-// The flat map of /posgrado/ is 150 by 102 units: the Americas, and Europe
-// enlarged beside them, without the ocean and Africa between. A frame puts the
-// point at `west` and `north` on (x, y) and gives a degree its size in units;
-// away from the equator a degree of latitude is longer than one of longitude.
-// layouts/_partials/posgrado/coordinates.html repeats these numbers.
-const DOTS_OUT = "assets/maps/land-dots.svg";
-const FRAMES: Frame[] = [
-  {
-    west: -128,
-    north: 57,
-    x: 0,
-    y: 0,
-    width: 94.5,
-    height: 102,
-    lon: 1,
-    lat: 1,
-  },
-  {
-    west: -10.5,
-    north: 59.4,
-    x: 97.5,
-    y: 15,
-    width: 52.5,
-    height: 60,
-    lon: 1.75,
-    lat: 2.625,
-  },
-];
-const DOT_STEP = 1.5;
+// The countries the globe can light, besides Peru.
 const ABROAD = "data/abroad.yaml";
+const COUNTRY_RES = 20;
 
 interface Box {
   south: number;
   west: number;
   north: number;
   east: number;
-}
-
-interface Frame {
-  west: number;
-  north: number;
-  x: number;
-  y: number;
-  width: number;
-  height: number;
-  lon: number;
-  lat: number;
 }
 
 type Edge = [number, number, number, number];
@@ -213,29 +174,48 @@ function detailBoxes(
       }
     }
   }
-  // Snap to the detail grid so the header can store the edges exactly.
-  return boxes.map((b) => ({
-    south: Math.floor(b.south * 10) / 10,
-    west: Math.floor(b.west * 10) / 10,
-    north: Math.ceil(b.north * 10) / 10,
-    east: Math.ceil(b.east * 10) / 10,
-  }));
+  return boxes.map(snap);
+}
+
+// Edges on tenths of a degree are what the header can store exactly.
+function snap(box: Box): Box {
+  return {
+    south: Math.floor(box.south * 10) / 10,
+    west: Math.floor(box.west * 10) / 10,
+    north: Math.ceil(box.north * 10) / 10,
+    east: Math.ceil(box.east * 10) / 10,
+  };
+}
+
+// The box of a country's own shape, inside its reach.
+function countryBox(code: string, all: Edge[]): Box {
+  const [west, south, east, north] = REACH[code] ?? [-180, -90, 180, 90];
+  const box = { south: north, west: east, north: south, east: west };
+  for (const [x, y] of all) {
+    if (x < west || x > east || y < south || y > north) continue;
+    box.west = Math.min(box.west, x);
+    box.east = Math.max(box.east, x);
+    box.south = Math.min(box.south, y);
+    box.north = Math.max(box.north, y);
+  }
+  return snap(box);
 }
 
 function header(
-  kind: number,
+  country: string,
   box: Box,
   res: number,
   length: number,
 ): Uint8Array {
-  const view = new DataView(new ArrayBuffer(19));
-  view.setUint8(0, kind);
-  view.setInt32(1, Math.round(box.south * 100), true);
-  view.setInt32(5, Math.round(box.west * 100), true);
-  view.setUint16(9, res, true);
-  view.setUint16(11, Math.round((box.east - box.west) * res), true);
-  view.setUint16(13, Math.round((box.north - box.south) * res), true);
-  view.setUint32(15, length, true);
+  const view = new DataView(new ArrayBuffer(20));
+  view.setUint8(0, country.charCodeAt(0) || 0);
+  view.setUint8(1, country.charCodeAt(1) || 0);
+  view.setInt32(2, Math.round(box.south * 100), true);
+  view.setInt32(6, Math.round(box.west * 100), true);
+  view.setUint16(10, res, true);
+  view.setUint16(12, Math.round((box.east - box.west) * res), true);
+  view.setUint16(14, Math.round((box.north - box.south) * res), true);
+  view.setUint32(16, length, true);
   return new Uint8Array(view.buffer);
 }
 
@@ -243,24 +223,32 @@ const land = await readTopology(LAND);
 const countries = await readCountries();
 const { places } = JSON.parse(await readFile(PLACES, "utf8"));
 const landEdges = edges(land, land.objects.land.geometries);
-const peruEdges = edges(
-  countries,
-  countries.objects.countries.geometries.filter((g) => g.id === PERU_ID),
-);
-const masks: [number, Edge[], Box, number][] = [
-  [0, landEdges, { south: -90, west: -180, north: 90, east: 180 }, WORLD_RES],
-  ...detailBoxes(places).map((b): [number, Edge[], Box, number] => [
-    0,
+const territory = (code: string) =>
+  edges(countries, countryShapes(countries, code));
+
+const { institutions } = YAML.parse(await readFile(ABROAD, "utf8")) as {
+  institutions: { country: string }[];
+};
+const abroad = [...new Set(institutions.map(({ country }) => country))].sort();
+
+const masks: [string, Edge[], Box, number][] = [
+  ["", landEdges, { south: -90, west: -180, north: 90, east: 180 }, WORLD_RES],
+  ...detailBoxes(places).map((b): [string, Edge[], Box, number] => [
+    "",
     landEdges,
     b,
     DETAIL_RES,
   ]),
-  [1, peruEdges, PERU, DETAIL_RES],
+  ["PE", territory("PE"), PERU, DETAIL_RES],
+  ...abroad.map((code): [string, Edge[], Box, number] => {
+    const all = territory(code);
+    return [code, all, countryBox(code, all), COUNTRY_RES];
+  }),
 ];
 const parts: Uint8Array[] = [Uint8Array.of(masks.length)];
-for (const [kind, all, box, res] of masks) {
+for (const [country, all, box, res] of masks) {
   const rows = rasterize(all, box, res);
-  parts.push(header(kind, box, res, rows.length), rows);
+  parts.push(header(country, box, res, rows.length), rows);
 }
 const out = new Uint8Array(parts.reduce((n, p) => n + p.length, 0));
 let at = 0;
@@ -268,76 +256,3 @@ for (const p of parts) out.set(p, (at += p.length) - p.length);
 await mkdir("assets/maps", { recursive: true });
 await writeFile(OUT, out);
 console.log(`${OUT}: ${masks.length} masks, ${out.length} bytes`);
-
-// A round dot on every cell of land in a frame, as path commands. The raster
-// counts upwards and the drawing downwards, so the frame is laid out at -y.
-function frameDots(all: Edge[], frame: Frame): string[] {
-  const toX = (lon: number) => frame.x + (lon - frame.west) * frame.lon;
-  const toUp = (lat: number) => (lat - frame.north) * frame.lat - frame.y;
-  const placed = all.map(([x1, y1, x2, y2]): Edge => [
-    toX(x1),
-    toUp(y1),
-    toX(x2),
-    toUp(y2),
-  ]);
-  const box = {
-    south: -frame.y - frame.height,
-    west: frame.x,
-    north: -frame.y,
-    east: frame.x + frame.width,
-  };
-  const width = Math.round(frame.width / DOT_STEP);
-  const height = Math.round(frame.height / DOT_STEP);
-  const runs = rasterize(placed, box, 1 / DOT_STEP);
-  let next = 0;
-  const readRun = () => {
-    let run = 0;
-    for (let shift = 0; ; shift += 7) {
-      const byte = runs[next++];
-      run |= (byte & 0x7f) << shift;
-      if (byte < 0x80) return run;
-    }
-  };
-
-  const dots: string[] = [];
-  for (let row = 0; row < height; row++) {
-    const y = -(box.south + (row + 0.5) * DOT_STEP);
-    let isLand = false;
-    for (let column = 0; column < width; isLand = !isLand) {
-      const end = column + readRun();
-      for (; column < end; column++)
-        if (isLand)
-          dots.push(`M${box.west + (column + 0.5) * DOT_STEP} ${y}h0`);
-    }
-  }
-  return dots;
-}
-
-function landDots(all: Edge[]): string[] {
-  return FRAMES.flatMap((frame) => frameDots(all, frame));
-}
-
-function countryDots(code: string): string[] {
-  return landDots(edges(countries, countryShapes(countries, code)));
-}
-
-// The flat map of /posgrado/: one path for each country with an institution,
-// which the page tints, and one for the rest of the land.
-function dottedMap(codes: string[]): string {
-  const byCountry = codes.map((code) => [code, countryDots(code)] as const);
-  const taken = new Set(byCountry.flatMap(([, dots]) => dots));
-  const rest = landDots(landEdges).filter((dot) => !taken.has(dot));
-  const paths = [...byCountry, ["land", rest] as const].map(
-    ([id, dots]) => `<path id="${id}" d="${dots.join("")}"/>`,
-  );
-  return `<svg xmlns="http://www.w3.org/2000/svg">${paths.join("")}</svg>\n`;
-}
-
-const { institutions } = YAML.parse(await readFile(ABROAD, "utf8")) as {
-  institutions: { country: string }[];
-};
-const dotted = dottedMap(
-  [...new Set(institutions.map(({ country }) => country))].sort(),
-);
-await writeFile(DOTS_OUT, dotted);
-console.log(`${DOTS_OUT}: ${dotted.length} bytes`);

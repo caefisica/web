@@ -62,7 +62,7 @@ function startProblem(problem: HTMLElement) {
     if (wave) play(wave, crossSea(), 3200);
   });
 
-  // The loops of a drawing play only while it is on the screen.
+  // The loops of a drawing play only while its problem is on the screen.
   new IntersectionObserver(([entry]) =>
     problem.classList.toggle("is-seen", entry.isIntersecting),
   ).observe(problem);

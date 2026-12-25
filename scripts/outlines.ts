@@ -6,26 +6,19 @@
 // layouts/_partials/posgrado/outline.html repeats it.
 import { YAML } from "bun";
 import { readFile, writeFile } from "node:fs/promises";
-import { countryShapes, readCountries, rings, type Point } from "./atlas";
+import {
+  countryShapes,
+  REACH,
+  readCountries,
+  rings,
+  type Point,
+} from "./atlas";
 
 const OUT = "data/outlines.json";
 const SIZE = 240;
 const MARGIN = 10;
 /** Points closer than this, and islands smaller than its square, are dropped. */
 const DETAIL = 1.5;
-
-// Overseas lands and far islands would shrink the country to a corner of the
-// square. Only rings inside [west, south, east, north] are drawn.
-const REACH: Record<string, [number, number, number, number]> = {
-  BR: [-75, -34, -34, 6],
-  CA: [-142, 41, -52, 75],
-  CL: [-77, -56, -66, -17],
-  CO: [-80, -5, -66, 13],
-  ES: [-10, 35, 5, 44],
-  FR: [-5.5, 41, 10, 51.5],
-  NL: [3, 50, 8, 54],
-  US: [-126, 24, -66, 50],
-};
 
 const mercator = ([lon, lat]: Point): Point => [
   lon,

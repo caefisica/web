@@ -1,7 +1,6 @@
 {{- /* What the site holds, one section at a time, in the order of the main menu. */ -}}
 {{- $calls := sort (partial "oportunidades/open.html" .) "closes" -}}
 {{- $places := len hugo.Data.abroad.institutions -}}
-{{- $physicists := len hugo.Data.physicists.people -}}
 {{- .Store.Set "home" (slice "home-plan" "home-tabs" "home-gallery" "home-problems") }}
 <div class="mx-auto w-full max-w-page px-gutter">
 	{{- partial "home/section.html" (dict "title" "Los cursos de la carrera." "note" "Elige uno para ver qué cursos necesitas antes y cuáles podrás llevar después." "body" (partial "home/plan.html" .) "label" "Todos los cursos" "page" "/unmsm") }}
@@ -14,6 +13,6 @@
 		{{- $note := cond (eq (len .) 1) "Una convocatoria abierta." (printf "%d convocatorias abiertas. Estas cierran primero." (len .)) }}
 		{{- partial "home/section.html" (dict "title" "Quién contrata físicos." "note" $note "body" (partial "home/calls.html" .) "label" "Todas las convocatorias" "page" "/oportunidades") }}
 	{{- end }}
-	{{- partial "home/section.html" (dict "title" "Adónde llegaron otros." "note" (printf "%d físicos y el camino que siguieron." $physicists) "body" (partial "home/faces.html" .) "label" "Ver el mapa de físicos" "page" "/fisicos") }}
+	{{- partial "home/section.html" (dict "title" "Adónde llegaron otros." "note" "Empezaron en una universidad del Perú y siguieron una carrera en la física." "body" (partial "home/careers.html" .) "label" "Ver el mapa de físicos" "page" "/fisicos") }}
 </div>
 {{- /**/ -}}

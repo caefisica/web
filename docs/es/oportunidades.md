@@ -118,8 +118,10 @@ faltan. Las bases escaneadas y las tablas de una página no tienen copia.
 de física, en `/oportunidades/convocatoria/<id>/`.
 `layouts/oportunidades/call.html` la dibuja: si todavía recibe postulaciones,
 sus datos, la copia (`call-copy.html`), las etapas de la selección y otras
-convocatorias del empleador. Una convocatoria sin copia muestra sus `duties`,
-`knowledge` y `degrees`.
+convocatorias del empleador. El nombre del empleador enlaza su
+[página de organización](organizaciones.md) si la tiene
+(`oportunidades/organization.html`). Una convocatoria sin copia muestra sus
+`duties`, `knowledge` y `degrees`.
 
 `status.html` decide si una convocatoria está abierta, para estas páginas y para
 la lista de abiertas. Está cerrada la que el portal retiró o canceló, y la que

@@ -1,6 +1,11 @@
 {{- /* A gas under a loose piston and, beside it at the same height, the line of its volume. The volume is zero at −273 °C, so twice the degrees Celsius is not twice the volume. */ -}}
 <svg viewBox="0 0 490 370" role="img" aria-label="Un cilindro con gas y un pistón que sube al calentarse. Al lado, la recta del volumen según la temperatura, que llega a cero a los 273 grados bajo cero">
 	<rect class="gas" x="31" y="210" width="148" height="120" />
+	{{- range $n := seq 0 13 }}
+		{{- /* How far along its round trip each molecule starts, of 200. Even steps and only two speeds keep the gas spread out as it moves. */}}
+		{{- $odd := mod $n 2 }}
+		<circle class="molecule" style="--x: {{ mod (mul $n 157) 200 }}; --y: {{ mod (add (mul $n 15) 10) 200 }}; --pace-x: {{ cond (eq $odd 1) 2900 2100 }}ms; --pace-y: {{ cond (eq $odd 1) 1800 2500 }}ms" r="3.5" />
+	{{- end }}
 	<path class="wire" d="M30 60V331H180V60" />
 	<g class="piston">
 		<path class="wire" d="M105 198V150M85 150H125" />

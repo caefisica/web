@@ -1,50 +1,26 @@
 {{- /*
-The institutions on a dotted map: their countries tinted, and one dot per city, larger when the city has more. A dot opens its institution, or the list of its country when the city has several. The list beside the map holds the same links, so assistive technology skips the map.
+Institutions abroad on the globe, with their countries lit. A marker opens its institution.
 Context: dict with
+  page          the page
   institutions  the entries of data/abroad.yaml to show
   area          optional id of the area each institution opens at
-  list          the page that lists them by country, /posgrado/ by default
 */ -}}
-{{- $land := (resources.Get "maps/land-dots.svg" | fingerprint).RelPermalink -}}
-{{- $list := .list | default "/posgrado/" -}}
 {{- $hash := "" -}}
 {{- with .area }}{{ $hash = printf "#%s" . }}{{ end -}}
-{{- $cities := dict -}}
-{{- $countries := dict -}}
+{{- $places := slice -}}
+{{- $lit := slice -}}
 {{- range .institutions -}}
-	{{- $cities = merge $cities (dict .city (index $cities .city | default slice | append .)) -}}
-	{{- $areas := index $countries .country | default slice -}}
-	{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end -}}
-	{{- $countries = merge $countries (dict .country ($areas | uniq)) -}}
+	{{- $spot := partial "posgrado/spot.html" . -}}
+	{{- $places = $places | append (dict
+		"id" .id "name" .name "short" (.short | default .name) "country" (partial "fisicos/country.html" .country)
+		"url" (printf "%s%s" (site.GetPage (printf "/posgrado/%s" .id)).RelPermalink $hash)
+		"lat" $spot.lat "lon" $spot.lon "n" 1
+	)
+	-}}
+	{{- $lit = $lit | append .country -}}
 {{- end -}}
-{{- $others := slice -}}
-{{- range hugo.Data.abroad.institutions -}}
-	{{- if not (isset $countries .country) }}{{ $others = $others | append .country }}{{ end -}}
-{{- end -}}
-{{- $others = $others | uniq -}}
-<div class="place-map" aria-hidden="true">
-	<svg viewBox="0 0 150 102">
-		<use href="{{ $land }}#land" />
-		{{- /* #land leaves out every country that has its own shape. */ -}}
-		{{- range $others }}
-			<use href="{{ $land }}#{{ . }}" />
-		{{- end }}
-		{{- range $code, $areas := $countries }}
-			<use class="place-country" href="{{ $land }}#{{ $code }}" data-pair="{{ $code }}" data-areas="{{ delimit $areas " " }}" />
-		{{- end }}
-	</svg>
-	{{- range $city, $here := $cities }}
-		{{- $first := index $here 0 }}
-		{{- $spot := partial "posgrado/coordinates.html" $first }}
-		{{- $url := printf "%s%s" (site.GetPage (printf "/posgrado/%s" $first.id)).RelPermalink $hash }}
-		{{- if gt (len $here) 1 }}{{ $url = printf "%s#pais-%s" $list (lower $first.country) }}{{ end }}
-		{{- $areas := slice }}
-		{{- $names := slice }}
-		{{- range $here }}
-			{{- $names = $names | append .short }}
-			{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end }}
-		{{- end }}
-		<a class="place-dot" href="{{ $url }}" tabindex="-1" data-pair="{{ urlize $city }}" data-areas="{{ delimit ($areas | uniq) " " }}" style="left: {{ printf "%.2f" $spot.x }}%; top: {{ printf "%.2f" $spot.y }}%; --size: {{ printf "%.2f" (math.Sqrt (float (len $here))) }}"><span class="mark-tip {{ cond (lt $spot.x 33.0) "mark-tip-start" (cond (gt $spot.x 66.0) "mark-tip-end" "") }}">{{ $city }}{{ with delimit $names ", " }}{{ if ne . $city }}<small>{{ . }}</small>{{ end }}{{ end }}</span></a>
-	{{- end }}
-</div>
-{{- /**/ -}}
+{{- partial "ui/place-map.html" (dict
+	"page" .page "places" $places "lit" (uniq $lit) "opensOn" (cond (eq (len $places) 1) "country" "places")
+	"label" "Mapa de las instituciones de esta página"
+)
+-}}

@@ -4,6 +4,12 @@
     min-width: 0;
   }
 
+  /* The tone of a lit country on the globe (globe.ts). */
+  .travel-dots {
+    position: absolute;
+    fill: color-mix(in oklab, var(--fg) 62%, transparent);
+  }
+
   .travel-order {
     margin: 0 0 1.75rem;
     color: var(--muted);
