@@ -181,7 +181,9 @@ institución en el extranjero pasan a 0,01°, cerca de un kilómetro.
 ### El globo en otras páginas
 
 Todos los mapas del sitio son el mismo globo, `layouts/_partials/ui/globe.ts`,
-así que los puntos, las marcas y los nombres coinciden.
+así que los puntos, las marcas y los nombres coinciden. Sus partes están en
+`ui/globe/`, un archivo para cada una: la esfera, la vista, las máscaras, los
+puntos, las rutas, las marcas, los nombres y los gestos.
 `layouts/fisicos/list.ts` agrega el buscador, las trayectorias y el panel
 (`_partials/fisicos/map-panel.ts`) de `/fisicos/`. `ui/place-map.ts` pone el
 globo junto a una lista de lugares, con `layouts/_partials/ui/place-map.html`:
