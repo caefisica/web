@@ -190,7 +190,9 @@
     background: #fff3;
     backdrop-filter: blur(8px);
     transform: translateX(-50%);
-    visibility: hidden;
+    /* Not visibility, which would keep Tab from reaching the slider. */
+    opacity: 0;
+    pointer-events: none;
 
     &::before {
       content: "";
@@ -201,9 +203,10 @@
   }
 
   .video-sound:hover .video-volume,
-  .video-volume:focus-within,
+  .video-sound:has(:focus-visible) .video-volume,
   .video-volume:has([data-state]) {
-    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
   }
 
   .video-volume-track {

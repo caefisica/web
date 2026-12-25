@@ -182,12 +182,13 @@ institución en el extranjero pasan a 0,01°, cerca de un kilómetro.
 
 Todos los mapas del sitio son el mismo globo, `layouts/_partials/ui/globe.ts`,
 así que los puntos, las marcas y los nombres coinciden.
-`layouts/fisicos/list.ts` agrega el panel, el buscador y las trayectorias de
-`/fisicos/`. `ui/place-map.ts` pone el globo junto a una lista de lugares, con
-`layouts/_partials/ui/place-map.html`: en la portada, en cada área y en cada
-institución del extranjero. Ese ilumina los países de la lista y nombra sus
-capitales. Un lugar con `code` se muestra solo mientras su país está iluminado:
-así, la portada enseña las instituciones de un país a la vez.
+`layouts/fisicos/list.ts` agrega el buscador, las trayectorias y el panel
+(`_partials/fisicos/map-panel.ts`) de `/fisicos/`. `ui/place-map.ts` pone el
+globo junto a una lista de lugares, con `layouts/_partials/ui/place-map.html`:
+en la portada, en cada área y en cada institución del extranjero. Ese ilumina
+los países de la lista y nombra sus capitales. Un lugar con `code` se muestra
+solo mientras su país está iluminado: así, la portada enseña las instituciones
+de un país a la vez.
 
 ### Formato de `land.bin`
 
