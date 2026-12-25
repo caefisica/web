@@ -4,8 +4,16 @@
 # about: one line on who they are, shown under the name.
 
 [[people]]
+slug = "aldo-arquimedes-salinas-encinas"
+name = "Aldo Arquimedes Salinas Encinas"
+
+[[people]]
 slug = "alfredo-sotelo-pejerrey"
 name = "Alfredo Sotelo Pejerrey"
+
+[[people]]
+slug = "angel-guillermo-bustamante-dominguez"
+name = "Ángel Guillermo Bustamante Domínguez"
 
 [[people]]
 slug = "armando-marcelino-taco-llave"
@@ -54,6 +62,10 @@ name = "José Saldaña Tovar"
 [[people]]
 slug = "juan-pedro-arguelles-torres"
 name = "Juan Pedro Argüelles Torres"
+
+[[people]]
+slug = "lito-bocanegra"
+name = "Lito E. Bocanegra R."
 
 [[people]]
 slug = "luis-alberto-macha-collotupa"
@@ -106,6 +118,10 @@ name = "Sofía Irena Durán Quiñones"
 [[people]]
 slug = "soledad-ramirez-carrasco"
 name = "Soledad Ramírez Carrasco"
+
+[[people]]
+slug = "walter-flores-vega"
+name = "Walter Flores Vega"
 
 [[people]]
 slug = "wilfredo-mendoza-quispe"

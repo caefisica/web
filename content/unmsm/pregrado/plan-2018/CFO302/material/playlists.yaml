@@ -1,8 +1,27 @@
 - title: Ecuaciones diferenciales
   channel: 1a con Berni
   lecturer: Bernardo Acevedo
-  videos: "336"
-  url: https://www.youtube.com/c/1aconBerni/playlists?view=50&sort=dd&shelf_id=7
+  url: https://www.youtube.com/@1aconBerni/playlists
+  lists:
+    - PLCY1BPxILEJXq1M3cwlfbQrGolaeZ5ofb: Introducción
+    - PLCY1BPxILEJXbf9TTje5nzztwTMfC9u0z: Separación de variables
+    - PLCY1BPxILEJVUSTh4r73e_ZITIDpkCZ3f: Aplicaciones
+    - PLCY1BPxILEJURZcI92Kglv9lBU0g5i7L9: Ecuaciones homogéneas
+    - PLCY1BPxILEJUOMsfQkK0JzchQ2ERoL_NW: Trayectorias ortogonales
+    - PLCY1BPxILEJUsdo7A6-oiWhiaP6yTTxr6: Ecuaciones exactas
+    - PLCY1BPxILEJUgvrWptmIfNRk8ygOf6ngd: Ecuaciones de orden n
+    - PLCY1BPxILEJWTMD3dZsNA8h41-xXdPWkQ: Coeficientes indeterminados
+    - PLCY1BPxILEJWHzrdrNxc3MowKLFY7K-uh: Método del operador
+    - PLCY1BPxILEJXhptSBsY9gwEwMyjRxHt-J: Método del anulador
+    - PLCY1BPxILEJVzMGurhrD7-zUfblvK5ZGR: Variación de parámetros
+    - PLCY1BPxILEJVSGXD-rUucUO1lIZRzfxpv: Ecuación de Cauchy
+    - PLCY1BPxILEJVGSmXK80O7iCDnb8VzusIL: Ecuaciones no lineales
+    - PLCY1BPxILEJUaAC-4-eimAYwFI1D0I_zx: Soluciones en series
+    - PLCY1BPxILEJX1uZPXsIunu87CNY4pqgck: Sistemas de ecuaciones lineales
+  description: >-
+    El curso completo en quince temas, con muchos ejercicios resueltos: métodos
+    de primer orden y sus aplicaciones, ecuaciones de orden superior, soluciones
+    en series y sistemas lineales. En español.
 - title: Differential Equations
   channel: Professor Leonard
   lecturer: Brandon Leonard
@@ -16,5 +35,21 @@
 - title: Differential Equations
   channel: I Lecture Online
   lecturer: Michel van Biezen
-  videos: "137"
-  url: https://www.youtube.com/@MichelvanBiezen/search?query=differential%20equations
+  url: https://www.youtube.com/@MichelvanBiezen
+  lists:
+    - PLX2gX-ftPVXV10J9jL1Lb46pPQVgBbL4Q: Introduction
+    - PLX2gX-ftPVXUcwDhc9unNKXn5AhzcbNvO: "First order: separation of variables"
+    - PLX2gX-ftPVXV68ugQ9PnNUgN8YZw27ZHw:
+        "First order: reduce to separable form"
+    - PLX2gX-ftPVXXS4wywDK3WdJWC14SzE2cO: "First order: exact differentials"
+    - PLX2gX-ftPVXW8f3hICdZniTzZoGD6OcrL: "First order: integrating factor"
+    - PLX2gX-ftPVXVC2p1psHMDdBv_lRB0V197: "First order: linear equations"
+    - PLX2gX-ftPVXVwKGoPCqQbJtqtMhiAHWeZ: "First order: variation of parameters"
+    - PLX2gX-ftPVXVzRjaOrcMtEB1Lf3dGLXh5: "First order: circuit equations"
+    - PLX2gX-ftPVXX9PoSeRk4YtbCvzt5U4F99: "Second order: introduction"
+    - PLX2gX-ftPVXX2xN04R1jxRlnPsOrcmipT: Laplace transform
+    - PLX2gX-ftPVXVQkHNzmZGsdSaZt7GExpmC: "Second order: a complete overview"
+  description: >-
+    Videos cortos, casi siempre de un ejemplo cada uno: ecuaciones separables,
+    exactas y lineales de primer orden, circuitos, ecuaciones de segundo orden y
+    la transformada de Laplace. En inglés.

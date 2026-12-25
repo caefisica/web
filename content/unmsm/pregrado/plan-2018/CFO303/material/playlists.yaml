@@ -15,16 +15,31 @@
     Las diez experiencias del laboratorio de Física III de la Facultad de
     Ciencias Físicas de la UNMSM, una por video, grabadas en 2020 con RTV San
     Marcos. En español.
-- title: Varios
-  channel: ""
+- title: "Física II: elasticidad, fluidos y ondas"
   lecturer: Cesar A. Izquierdo Merlo
-  videos: "28"
   url: https://www.youtube.com/user/IzquierdoCesar/playlists
-- title: Física Universitaria de Sears-Zemansky
-  channel: ""
+  lists:
+    - PLgeh_RfSoZhKFNfGzKY_luz9tRlFxLtuJ: Elasticidad
+    - PLgeh_RfSoZhI8jkChMIdSVtcsuE6WSXtA: Oscilaciones
+    - PLgeh_RfSoZhJxatZ3XQLdmPnDIzXnGXSi: Gravitación
+    - PLgeh_RfSoZhKuk_KEevX-L8Wg5SPdt0Ae: Fluidos
+    - PLgeh_RfSoZhLYxrYOefcOtAQRAshnm73Y: Ondas
+  description: >-
+    Teoría y problemas resueltos de elasticidad, oscilaciones, gravitación,
+    fluidos y movimiento ondulatorio. En español.
+- title: "Física Universitaria de Sears-Zemansky, capítulos 11 a 16"
   lecturer: Rodolfo Fransó C.
-  videos: "93"
   url: https://www.youtube.com/@rodolfofransocordon9537/playlists
+  lists:
+    - PLHqOzjbY4BYoBTvai7MQgAJvfAcTc1mdk: Equilibrio y elasticidad
+    - PLHqOzjbY4BYpnjLqg1sm0A6CyVHyR_AVU: Mecánica de los fluidos
+    - PLHqOzjbY4BYqaQaAropwjJ5WMAzyqQZtP: Gravitación
+    - PLHqOzjbY4BYr36s3s2I25mbKr90WzjaMK: Movimiento periódico
+    - PLHqOzjbY4BYpHPmlKeBA2BEKz4rCeQZwH: Ondas mecánicas
+    - PLHqOzjbY4BYrIFm9xbJBtKRgz3h0Kkyoh: Sonido
+  description: >-
+    Teoría y ejercicios resueltos del libro, capítulo por capítulo: elasticidad,
+    fluidos, gravitación, oscilaciones, ondas y sonido. En español.
 - title: "PHYS 102: ondas, fluidos y termodinámica"
   channel: ""
   lecturer: Özhan Özatay

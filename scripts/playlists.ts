@@ -5,7 +5,7 @@ const COURSES = "content/unmsm/pregrado/plan-2018/*/material/playlists.yaml";
 const DATA_DIR = "data/playlists";
 
 // The same keys as layouts/_partials/videos/list-id.html, which finds the data a list's page
-// reads.
+// reads. A course joined from several YouTube playlists goes under the first of them.
 const YOUTUBE_LIST = (url: URL) => url.searchParams.get("list");
 const DRIVE_FOLDER = (url: URL) =>
   url.hostname === "drive.google.com"
@@ -46,8 +46,22 @@ interface Playlist {
   entries: Entry[];
 }
 
+// One YouTube playlist of a course that joins several.
+interface Part {
+  id: string;
+  title: string;
+}
+
+interface Item {
+  url: string;
+  lists?: Record<string, string>[];
+  sections?: string[];
+  skip?: string[];
+}
+
 interface Listed {
   url: URL;
+  parts: Part[];
   sections: string[];
   skip: Set<string>;
 }
@@ -55,17 +69,18 @@ interface Listed {
 async function listed(): Promise<Listed[]> {
   const lists = new Map<string, Listed>();
   for await (const path of new Bun.Glob(COURSES).scan()) {
-    const items = Bun.YAML.parse(await Bun.file(path).text()) as {
-      url: string;
-      sections?: string[];
-      skip?: string[];
-    }[];
-    for (const item of items)
-      lists.set(item.url, {
+    const items = Bun.YAML.parse(await Bun.file(path).text()) as Item[];
+    for (const item of items) {
+      const parts = (item.lists ?? [])
+        .flatMap((part) => Object.entries(part))
+        .map(([id, title]) => ({ id, title }));
+      lists.set(parts[0]?.id ?? item.url, {
         url: new URL(item.url),
+        parts,
         sections: item.sections ?? [],
         skip: new Set(item.skip ?? []),
       });
+    }
   }
   return [...lists.values()];
 }
@@ -124,11 +139,15 @@ function playable(e: Entry): e is Entry & { duration: number } {
 }
 
 async function youtube(id: string): Promise<Data> {
-  const playlist = await fetchPlaylist(id, "en");
+  const [playlist, spanish, basque] = await Promise.all([
+    fetchPlaylist(id, "en"),
+    fetchPlaylist(id, "es"),
+    fetchPlaylist(id, "eu"),
+  ]);
   const titles = originalTitles(
     playlist.entries,
-    (await fetchPlaylist(id, "es")).entries,
-    (await fetchPlaylist(id, "eu")).entries,
+    spanish.entries,
+    basque.entries,
   );
   return {
     host: "youtube",
@@ -145,6 +164,29 @@ async function youtube(id: string): Promise<Data> {
       duration: e.duration,
     })),
   };
+}
+
+// A lecturer who keeps one playlist per topic has the whole course only as a set of them. Each
+// becomes a section. A video that two of them hold stays in the first.
+async function joined(parts: Part[]): Promise<Data> {
+  const seen = new Set<string>();
+  const lessons: Lesson[] = [];
+  let updated: string | undefined;
+  let channel: string | undefined;
+
+  for (const { id, title } of parts) {
+    const data = await youtube(id);
+    channel ??= data.channel;
+    if (data.updated && data.updated > (updated ?? "")) updated = data.updated;
+
+    for (const lesson of data.lessons) {
+      if (seen.has(lesson.id)) continue;
+      seen.add(lesson.id);
+      lessons.push({ ...lesson, section: title });
+    }
+  }
+
+  return { host: "youtube", channel, updated, lessons };
 }
 
 function tidy(title: string): string {
@@ -336,15 +378,16 @@ async function drive(folder: string, sections: string[]): Promise<Data> {
 // `bun run playlists ID…` refreshes only those lists.
 const only = new Set(Bun.argv.slice(2));
 await mkdir(DATA_DIR, { recursive: true });
-for (const { url, sections, skip } of await listed()) {
+for (const { url, parts, sections, skip } of await listed()) {
   const list = YOUTUBE_LIST(url);
   const folder = DRIVE_FOLDER(url);
   const course = NPTEL_COURSE(url);
-  const id = list ?? folder ?? (course && `nptel-${course}`);
+  const id = parts[0]?.id ?? list ?? folder ?? (course && `nptel-${course}`);
   if (!id || (only.size > 0 && !only.has(id))) continue;
   let data: Data;
   try {
-    if (list) data = await youtube(list);
+    if (parts.length) data = await joined(parts);
+    else if (list) data = await youtube(list);
     else if (course) data = await nptel(id, course);
     else data = await drive(id, sections);
   } catch (error) {

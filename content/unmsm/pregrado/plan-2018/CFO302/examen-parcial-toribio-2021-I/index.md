@@ -3,6 +3,7 @@ title: "Física Matemática I: examen parcial 2021-I (Toribio)"
 layout: "exam"
 exam: "Examen parcial (Toribio)"
 semester: "2021-I"
+author: "richard-saul-toribio-saavedra"
 original: "https://drive.google.com/file/d/1gLEuHO2Ix1hF3PJEJqn89ALtwavAw7iz/view"
 date: 2026-12-22
 draft: false

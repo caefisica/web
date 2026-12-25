@@ -1,0 +1,1040 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "Marcelino Jesús Barrio Escrich",
+  "updated": "2019-02-11",
+  "lessons": [
+    {
+      "id": "L0JUKJp-Fl4",
+      "title": "1 1 Carga electrica",
+      "duration": 2259,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "xlmZd3Nj7rk",
+      "title": "1 2 Ley de Coulomb",
+      "duration": 903,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "F31K4kMiMS0",
+      "title": "1 3 Principio de superposición",
+      "duration": 74,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "Xgl3ASADlxw",
+      "title": "1 4 Campo eléctrico",
+      "duration": 422,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "_-lrmMxoOoA",
+      "title": "1 5 Campo de varias cargas puntuales",
+      "duration": 113,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "VU1sAjTGGP0",
+      "title": "1 6 Campo de una distribución continua de carga",
+      "duration": 299,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "LEuXBM0010I",
+      "title": "1 7 Ejemplo de cálculo de campo",
+      "duration": 1162,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "5J-N22-OmB0",
+      "title": "1 8 Ejemplo de cálculo de campo",
+      "duration": 1206,
+      "section": "Campo eléctrico"
+    },
+    {
+      "id": "7bIif6RWcsc",
+      "title": "2 1 Flujo del campo eléctrico",
+      "duration": 242,
+      "section": "Ley de Gauss"
+    },
+    {
+      "id": "ycph77PY0KY",
+      "title": "2 2 Ley de Gauss",
+      "duration": 1744,
+      "section": "Ley de Gauss"
+    },
+    {
+      "id": "x3oGXL9Wkfw",
+      "title": "2 2 1 Aplicación a de la ley de Gauss",
+      "duration": 1213,
+      "section": "Ley de Gauss"
+    },
+    {
+      "id": "qK_sL1LW64s",
+      "title": "2 2 2 Aplicación b de la ley de Gauss",
+      "duration": 332,
+      "section": "Ley de Gauss"
+    },
+    {
+      "id": "CufuPoQMHmY",
+      "title": "2 2 3 Aplicación c de la ley de Gauss",
+      "duration": 453,
+      "section": "Ley de Gauss"
+    },
+    {
+      "id": "6Bjj9r4U3zY",
+      "title": "3 1 Trabajo en un campo eléctrico",
+      "duration": 1144,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "HY1U61zATXo",
+      "title": "3 2 Diferencia de potencial y potencial electrostático",
+      "duration": 955,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "7hMD-eAJuRY",
+      "title": "3 3 Cálculo del campo a partir del potencial",
+      "duration": 372,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "d3F0GU0E1h0",
+      "title": "3 4 Ejemplo a de cálculo de potencial",
+      "duration": 296,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "Sm5D81BN8G0",
+      "title": "3 5 Ejemplo b de cálculo de potencial",
+      "duration": 1444,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "PCfeaULf0nE",
+      "title": "3 6 Ejemplo c de cálculo de potencial",
+      "duration": 1680,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "dB_JA623qCk",
+      "title": "3 7 Superficies equipotenciales",
+      "duration": 391,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "QHkNkRuLHak",
+      "title": "3 8 Ecuaciones de Poisson y Lapace",
+      "duration": 283,
+      "section": "Trabajo y potencial"
+    },
+    {
+      "id": "b_Le82V2dKA",
+      "title": "4 1 Campo electrostático en un conductor",
+      "duration": 1528,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "3RmaLybOn9M",
+      "title": "4 2 Conductor con una cavidad vacía",
+      "duration": 272,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "nDJc7IMOY2Q",
+      "title": "4 3 Inducción electrostática",
+      "duration": 147,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "v8dutweI_RQ",
+      "title": "4 4 Teorema de los elementos correspondientes",
+      "duration": 364,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "gMD8UYnEIOo",
+      "title": "4 5 Conductor con una cavidad con carga",
+      "duration": 138,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "TwXnaD4dwSY",
+      "title": "4 6 Capacidad de un conductor",
+      "duration": 187,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "xxfjLVwwjKs",
+      "title": "4 7 Capacidad de un condensador",
+      "duration": 378,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "NueKTlq8-Tw",
+      "title": "4 8 Capacidad de condensadores en serie",
+      "duration": 539,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "c0mACPhnr1s",
+      "title": "4 9 Capacidad de condensadores en paralelo",
+      "duration": 301,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "sozMYdBEdNc",
+      "title": "4 10 Capacidad de un condensador cilíndrico",
+      "duration": 749,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "CH2ayG7_QlE",
+      "title": "4 11 Coeficientes de potencial",
+      "duration": 450,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "p2UHhGv4Cl4",
+      "title": "4 12 Coeficientes de capacidad",
+      "duration": 1065,
+      "section": "Campo y potencial en conductores"
+    },
+    {
+      "id": "28kVyvzuZsM",
+      "title": "5 1 Energía electrostática de una distribución de carga",
+      "duration": 1099,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "YgOW55OcXjg",
+      "title": "5 2 Cálculo de la energía de un sistema de cargas puntuales",
+      "duration": 468,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "JIyaGF9dcjw",
+      "title": "5 3 Cálculo de la energía de un sistema continuo de carga",
+      "duration": 1230,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "aYF60xn7ncY",
+      "title": "5 4 Energía en función del campo electrostático",
+      "duration": 863,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "KZP6akfwxXw",
+      "title": "5 5 Energía de una carga esférica en función del campo",
+      "duration": 1354,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "LXzECcldHws",
+      "title": "5 6 Energía de un condensador",
+      "duration": 581,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "k4sqahvw_ks",
+      "title": "5 7 Fuerzas y momentos",
+      "duration": 1506,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "Bj8fUZ8hcec",
+      "title": "5 8 Ejemplo a de cálculo de fuerza",
+      "duration": 1758,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "3ngc0xZZDEQ",
+      "title": "5 9 Ejemplo b de cálculo de fuerza",
+      "duration": 2004,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "YDepPyxprlM",
+      "title": "5 10 Ejemplo c de aplicación de la energía",
+      "duration": 1955,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "DcdviSB8VGY",
+      "title": "5 11 Ejemplo d de cálculo de un momento",
+      "duration": 500,
+      "section": "Energía electrostática"
+    },
+    {
+      "id": "8IUd9TYpACQ",
+      "title": "6 1 Introducción Polarización",
+      "duration": 878,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "AeI8BZjLcEw",
+      "title": "6 2 Distribución de la carga de polarización",
+      "duration": 2272,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "4IbAsa01F6I",
+      "title": "6 3 Potencial y campo debidos a la polarización",
+      "duration": 230,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "pcWdjKWSOnI",
+      "title": "6 4 Campo en un dieléctrico Vector desplazamiento",
+      "duration": 1492,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "kGJvwhpmkaI",
+      "title": "6 5 Permitividades y susceptibilidades Dieléctricos de clase A",
+      "duration": 486,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "9mhJtGHtRVs",
+      "title": "6 6 Divergencia del campo eléctrico y distribución de carga en diel A",
+      "duration": 248,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "D3PGvOysulc",
+      "title": "6 7 Ejemplo de cálculo de campos y cargas en diel A",
+      "duration": 1115,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "dAyhGoQ9bBI",
+      "title": "6 8 Condiciones de contorno en dieléctricos",
+      "duration": 1336,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "Shb8F3MVdZ8",
+      "title": "6 9 Energía electrostática en dieléctricos",
+      "duration": 1062,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "euPHjYqMv9c",
+      "title": "6 10 Fuerzas y momentos con dieléctricos",
+      "duration": 246,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "KaDs5aSattc",
+      "title": "6 11 Ejemplo a de cálculo con dieléctricos",
+      "duration": 533,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "EZjf2XDwWEs",
+      "title": "6 12 Ejemplo b de cálculo con dieléctricos",
+      "duration": 1149,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "BfDJH7WJ9D8",
+      "title": "6 13 Ejemplo c de cálculo con dieléctricos",
+      "duration": 678,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "DLnDLXU3Z38",
+      "title": "6 14 Ejemplo d de cálculo con dieléctricos",
+      "duration": 1358,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "Hsz8jQ5wso4",
+      "title": "6 15 Ejemplo e de cálculo con dieléctricos",
+      "duration": 737,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "J5lCzNZ5VsI",
+      "title": "6 16 Ejemplo f de cálculo con dieléctricos",
+      "duration": 612,
+      "section": "Medios dieléctricos"
+    },
+    {
+      "id": "LCZ9hVCbHmU",
+      "title": "7 1 Corriente eléctrica Introducción",
+      "duration": 745,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "F4qfvbN9kHU",
+      "title": "7 2 Intensidad y densidad de corriente",
+      "duration": 965,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "hPSPkzRwN20",
+      "title": "7 3 Ecuación de continuidad",
+      "duration": 457,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "YzQAvhtlj6k",
+      "title": "7 4 Ley de Ohm de la resistencia eléctrica",
+      "duration": 851,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "nKgYUMNc7vo",
+      "title": "7 5 Fuerza electromotriz",
+      "duration": 1195,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "wNkanZSodso",
+      "title": "7 6 Potencia y energía",
+      "duration": 664,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "NeBysy5YCYY",
+      "title": "7 7 Redes de corriente continua",
+      "duration": 226,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "J72DqITTBf4",
+      "title": "7 8 Primer lema de Kirchhoff",
+      "duration": 327,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "0PyQmiRJcc4",
+      "title": "7 9 Segundo lema de Kirchhoff",
+      "duration": 1627,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "s5m6fcbm9PU",
+      "title": "7 10 Resistencias en serie y en paralelo",
+      "duration": 688,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "F1PxrbOWod0",
+      "title": "7 11 Fuentes de tensión e intensidad",
+      "duration": 962,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "kqyTP077bxQ",
+      "title": "7 12 Principio de superposición",
+      "duration": 661,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "dNG61fyaOU0",
+      "title": "7 13 Método de las mallas",
+      "duration": 1440,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "6-LecqjFGJo",
+      "title": "7 14 Método de los nudos",
+      "duration": 1816,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "ExZjBmKwMKA",
+      "title": "7 15 Teorema de Thévenin",
+      "duration": 1484,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "iS9_hNNh7Jw",
+      "title": "7 16 Teorema de Norton",
+      "duration": 754,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "uZQitDpUydU",
+      "title": "7 17 Problema a de corriente eléctrica",
+      "duration": 629,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "b72vqKmKDek",
+      "title": "7 18 Problema b de corriente eléctrica",
+      "duration": 792,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "jxHnWZZJ-Zc",
+      "title": "7 19 Problema c de corriente eléctrica",
+      "duration": 422,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "KR00J8l6ueM",
+      "title": "7 20 Problema d de corriente eléctrica",
+      "duration": 873,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "VDIyrEBlPfM",
+      "title": "7 21 Problema e de corriente eléctrica",
+      "duration": 520,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "YgOUP5nGaY0",
+      "title": "7 22 Problema f de corriente eléctrica",
+      "duration": 1768,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "Svs_tJJudNI",
+      "title": "7 23 Problema g de corriente eléctrica",
+      "duration": 476,
+      "section": "Corriente eléctrica"
+    },
+    {
+      "id": "3J18TgFe3Qg",
+      "title": "8 1 Campo magnético Fuerza de Lorentz",
+      "duration": 705,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "tqvfNd0N69E",
+      "title": "8 2 Circuito cerrado en un campo magnético",
+      "duration": 2784,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "m_ZJuuZ9F1w",
+      "title": "8 3 Ley de Biot y Savart",
+      "duration": 772,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "7IZg73E7e74",
+      "title": "8 4 Ejemplo de cálculo de campo magnético",
+      "duration": 841,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "QiCOEAXzty4",
+      "title": "8 5 Divergencia de un campo magnético",
+      "duration": 733,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "fpquKSIGAS0",
+      "title": "8 6 Ley de Ampére",
+      "duration": 4740,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "yY_mxpOnQD0",
+      "title": "8 7 Rotacional de un campo magnético",
+      "duration": 434,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "5hQOZUlUwW4",
+      "title": "8 8 Potencial vector",
+      "duration": 1197,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "tnmjYoEtlic",
+      "title": "8 9 Potencial vector de un circuito alejado",
+      "duration": 1581,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "rS2GK2ohgKs",
+      "title": "8 10 Problema a de magnetismo en el vacío",
+      "duration": 752,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "gBdFnJN1Mh0",
+      "title": "8 11 Problema b de magnetismo en el vacío",
+      "duration": 609,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "qcl_L5vFAcI",
+      "title": "8 12 Problema c de magnetismo en el vacío",
+      "duration": 748,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "8wvE0_gPAak",
+      "title": "8 13 Problema d de magnetismo en el vacío",
+      "duration": 798,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "afKVmUQLn8o",
+      "title": "8 14 Problema e de magnetismo en el vacío",
+      "duration": 996,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "-JQ2sXdSlbU",
+      "title": "8 15 Problema f de magnetismo en el vacío",
+      "duration": 259,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "7B7ohqelNAE",
+      "title": "8 16 Problema g de magnetismo en el vacío",
+      "duration": 870,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "r9qE2GAA5ZY",
+      "title": "8 17 Problema h de magnetismo en el vacío",
+      "duration": 1220,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "W9abX0blGrI",
+      "title": "8 18 Relatividad y magnetismo I",
+      "duration": 2651,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "m-TtnSYHMSA",
+      "title": "8 18 Relatividad y magnetismo II",
+      "duration": 3938,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "wdZ3yWpXPrA",
+      "title": "8 18 Relatividad y magnetismo III",
+      "duration": 1553,
+      "section": "Campo magnético en el vacío"
+    },
+    {
+      "id": "8eNWfe0Iwr0",
+      "title": "9 1 Vector imanación o magnetización",
+      "duration": 394,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "EviENxKuM3Q",
+      "title": "9 2 Densidad de corriente de magnetización",
+      "duration": 1509,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "89XVjuN_WXQ",
+      "title": "9 3 Potencial vector de magnetización",
+      "duration": 1785,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "hujLNn_N70w",
+      "title": "9 4 Campo e intensidad magnéticos Ley de Ampére generalizada",
+      "duration": 661,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "F2ePNYq2S7o",
+      "title": "9 5 Susceptibilidad y permeabilidades magnéticas",
+      "duration": 447,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "fn-PZMWoOxs",
+      "title": "9 6 Materiales ferromagnéticos",
+      "duration": 679,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "T8HAFpdiF4A",
+      "title": "9 7 Condiciones de contorno de B y H",
+      "duration": 1766,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "IcGTj50nXPk",
+      "title": "9 8 Problema a de magnetismo en la materia",
+      "duration": 835,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "v9pnZZjGkIY",
+      "title": "9 9 Problema b de magnetismo en la materia",
+      "duration": 825,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "ed2qXqMsZi4",
+      "title": "9 10 Problema c de magnetismo en la materia",
+      "duration": 1202,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "8TUzy2ZfhqA",
+      "title": "9 11 Problema d de magnetismo en la materia",
+      "duration": 992,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "C9ejzxQJLAo",
+      "title": "9 12 Problema e de magnetismo en la materia",
+      "duration": 980,
+      "section": "Campo magnético en la materia"
+    },
+    {
+      "id": "R0kP62bgGhM",
+      "title": "10 1 Ley de Faraday de la inducción electromagnética",
+      "duration": 1166,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "CexWYcCS3eE",
+      "title": "10 2 Sentido de la corriente inducida",
+      "duration": 450,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "97x2z6cex-o",
+      "title": "10 3 El campo eléctrico inducido",
+      "duration": 646,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "kiD7CXAlOLs",
+      "title": "10 4 Circuito móvil en campo B permanente",
+      "duration": 1209,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "ohOES84cLq0",
+      "title": "10 5 Ley general de la inducción",
+      "duration": 681,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "CIMKxuxSscQ",
+      "title": "10 6 Fuerza sobre un conductor móvil",
+      "duration": 461,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "3NsFmP_Hd30",
+      "title": "10 7 Corriente de desplazamiento",
+      "duration": 1406,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "CoL8pQXY9G0",
+      "title": "10 8 Autoinductancia y f e m inducida",
+      "duration": 491,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "8m7IUnMYsfE",
+      "title": "10 9 Coeficiente de inducción mutua",
+      "duration": 1647,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "SOEjSBB602M",
+      "title": "10 10 Energía magnética de circuitos",
+      "duration": 1944,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "a9UvuUpNue4",
+      "title": "10 11 Energía magnética en el epacio",
+      "duration": 1618,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "sbfAMSm8ylw",
+      "title": "10 12 Circuito magético",
+      "duration": 2279,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "JNVm-VQgBF0",
+      "title": "10 13 Problema a de inducción electromagnética",
+      "duration": 1848,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "8CWmU5oylRA",
+      "title": "10 14 Problema b de inducción electromagnética",
+      "duration": 364,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "mfR6Bw5nepI",
+      "title": "10 15 Problema c de inducción electromagnética",
+      "duration": 984,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "OLHev31_J18",
+      "title": "10 16 Problema d de inducción electromagnética",
+      "duration": 541,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "eF0C64aHlxU",
+      "title": "10 17 Problema e de inducción electromagnética",
+      "duration": 946,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "7pBNTzFJn4Y",
+      "title": "10 18 Problema f de inducción electromagnética",
+      "duration": 825,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "GuuPRnzFuaU",
+      "title": "10 19 Problema g de inducción electromagnética",
+      "duration": 1840,
+      "section": "Inducción electromagnética"
+    },
+    {
+      "id": "hIsWFFMLF0E",
+      "title": "11 1 Introducción a las corrientes lentamente variables",
+      "duration": 694,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "CjIQCkMpjhI",
+      "title": "11 2 Ecuación fundamental de los circuitos",
+      "duration": 777,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "2q-6G9Rk7Eo",
+      "title": "11 3 Procesos transitorios y estacionarios",
+      "duration": 110,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "qB-7Ut2JGsk",
+      "title": "11 4 Procesos transitorios a y b",
+      "duration": 1363,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "r5Hp5OE3FoA",
+      "title": "11 5 Proceso transitorio c",
+      "duration": 3276,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "jmYGY6j6_YU",
+      "title": "11 6 Corriente alterna",
+      "duration": 285,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "vi3t3_nBx4I",
+      "title": "11 7 Valores medios de c a",
+      "duration": 579,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "yQVZKn8lCag",
+      "title": "11 8 Valores eficaces de c a",
+      "duration": 553,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "MJD30OHXaIg",
+      "title": "11 9 Resistencia con c a",
+      "duration": 452,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "rb5Cgf6dNwY",
+      "title": "11 10 Inductancia con c a",
+      "duration": 952,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "VKhaKb_Ue_k",
+      "title": "11 11 Capacitor con c a",
+      "duration": 729,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "VixtRbtr4u4",
+      "title": "11 12 Circuito R L C en serie con c a",
+      "duration": 922,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "xx82-ONKLnI",
+      "title": "11 13 Potencia en circuitos con c a",
+      "duration": 1011,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "ZHPBFKt-XOA",
+      "title": "11 14 Análisis de circuitos con c a Complejos",
+      "duration": 888,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "BffeD0DjaVA",
+      "title": "11 15 Aplicación de los complejos a la c a",
+      "duration": 1846,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "814rB0VKDxk",
+      "title": "11 16 Impedancias en serie y en paralelo",
+      "duration": 1413,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "1ehGR0gi7Wk",
+      "title": "11 17 Procedimientos de cálculo de redes con c a",
+      "duration": 1116,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "3kzY4x9JKTo",
+      "title": "11 18 Problema a de corriente alterna",
+      "duration": 1464,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "C3IOH_8Nm6c",
+      "title": "11 19 Problema b de corriente alterna",
+      "duration": 2214,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "JkjAJlqA6_Y",
+      "title": "11 20 Problema c de corriente alterna",
+      "duration": 867,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "Awb_P9RjzOY",
+      "title": "11 21 Problema d de corriente alterna",
+      "duration": 645,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "LuIw9yG20d8",
+      "title": "11 22 Problema e de corriente alterna",
+      "duration": 2171,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "x9aAS6qMuQs",
+      "title": "11 23 Problema f de corriente alterna",
+      "duration": 2477,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "ZnDi8Ixu6tc",
+      "title": "11 24 Problema g de corriente alterna",
+      "duration": 1329,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "_j5TvHmd7pw",
+      "title": "11 25 Problema h de corriente alterna",
+      "duration": 1095,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "Ua3TmlFQa8I",
+      "title": "11 26 Problema i de corriente alterna",
+      "duration": 1162,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "ydxFe-BH1aM",
+      "title": "11 27 Problema j de corriente alterna",
+      "duration": 1729,
+      "section": "Corrientes lentamente variables"
+    },
+    {
+      "id": "hNuMfbdCRnE",
+      "title": "12 1 Ondas Función de onda",
+      "duration": 1624,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "uEnltEqg-w0",
+      "title": "12 2 Ecuación de ondas planas",
+      "duration": 1268,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "RkkoAXiBGwk",
+      "title": "12 3 Ejemplo de onda plana",
+      "duration": 1116,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "r8p68rIl3XU",
+      "title": "12 4 Ecuaciones de Maxwell",
+      "duration": 855,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "oC-EHnryFGM",
+      "title": "12 5 Ondas electromagnéticas planas",
+      "duration": 1065,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "Lt_pvhkgzNc",
+      "title": "12 6 Transversalidad de las ondas",
+      "duration": 503,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "Yl5OlVX-dek",
+      "title": "12 7 Ortogonalidad de los campos E y B",
+      "duration": 850,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "5rh8aNP7g30",
+      "title": "12 8 Vector de Poynting",
+      "duration": 1139,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "23no-ARuyZY",
+      "title": "12 9 Problema a de vector de Poynting",
+      "duration": 480,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "xGRzkpDWasg",
+      "title": "12 10 Problema b de vector de Poynting",
+      "duration": 983,
+      "section": "Ondas electromagnéticas"
+    },
+    {
+      "id": "yqjv97U_1mc",
+      "title": "12 11 Problema c de vector de Poynting",
+      "duration": 1005,
+      "section": "Ondas electromagnéticas"
+    }
+  ]
+}

@@ -1,0 +1,5966 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "1a con Berni",
+  "updated": "2019-11-11",
+  "lessons": [
+    {
+      "id": "F4g174r0ANU",
+      "title": "Introducción al cálculo integral",
+      "duration": 313,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "oH9vj5JE11c",
+      "title": "La suma finita",
+      "duration": 409,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "0SfqMdZQpik",
+      "title": "La suma finita | Propiedad de linealidad y homogénea.",
+      "duration": 647,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "juaQY_jEPgw",
+      "title": "La suma finita | Propiedad telescópica.",
+      "duration": 675,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "A8INeQKHFrQ",
+      "title": "La suma finita | Propiedad de traslación.",
+      "duration": 681,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "etYc5e11d8k",
+      "title": "Cálculo del valor de una sumatoria | Ejemplo 1",
+      "duration": 494,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "fPpRSrezwvo",
+      "title": "Cálculo del valor de una sumatoria | Ejemplo 2",
+      "duration": 420,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "qEgNVTY-dmE",
+      "title": "Cálculo del valor de una sumatoria | Ejemplo 3",
+      "duration": 524,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "2IQBVS0nPQE",
+      "title": "Cálculo del valor de una sumatoria | Ejemplo 4",
+      "duration": 602,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "sxTrLYKUhMA",
+      "title": "Partición de un intervalo cerrado | Ejemplo 1",
+      "duration": 710,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "eRnpgB9K5Ao",
+      "title": "Partición de un intervalo cerrado | Ejemplo 2",
+      "duration": 584,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "8VGErZ0UVCM",
+      "title": "Masa de un alambre",
+      "duration": 1008,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "tYp8GccKqw0",
+      "title": "Área entre curvas | Ejemplo 1",
+      "duration": 1048,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "RK-ult5NGYk",
+      "title": "Área entre curvas | Ejemplo 2",
+      "duration": 547,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "OtlteF7M4zY",
+      "title": "Espacio recorrido por un móvil | Ejemplo 1",
+      "duration": 879,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "OkzDD6qkRFo",
+      "title": "Espacio recorrido por un móvil | Ejemplo 2",
+      "duration": 508,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "QE6scHO7Egg",
+      "title": "Integral definida | Definición",
+      "duration": 779,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "eHcYjHpLHCQ",
+      "title": "Cálculo de una integral definida | Ejemplo 1",
+      "duration": 353,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "Fqd_aO3dKoQ",
+      "title": "Cálculo de una integral definida | Ejemplo 2",
+      "duration": 614,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "YOBVewMGcQ4",
+      "title": "Cálculo de una integral definida | Ejemplo 3",
+      "duration": 555,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "bIuoPdpXsEI",
+      "title": "Cálculo de una integral definida | Ejemplo 4",
+      "duration": 748,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "gJhBFeCcdzk",
+      "title": "Cálculo de una integral definida | Ejemplo 5",
+      "duration": 750,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "rfATmtmHI3M",
+      "title": "Integral definida | Aplicación de la definición I",
+      "duration": 525,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "13elOySt_Z8",
+      "title": "Integral definida | Aplicación de la definición II",
+      "duration": 639,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "4fAw-Sk490c",
+      "title": "Integral definida | Aplicación de la definición III",
+      "duration": 370,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "VvECv6mOB68",
+      "title": "Integral definida | Aplicación de la definición IV",
+      "duration": 386,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "LWwtcHdNCkk",
+      "title": "Integral definida | Aplicación de la definición V",
+      "duration": 423,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "u9I4hjN0PVk",
+      "title": "Integral definida | Aplicación de la definición VI",
+      "duration": 415,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "tC_zf2fXNOE",
+      "title": "Existencia de la integral",
+      "duration": 643,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "-L-gx0zb4Qk",
+      "title": "Primitiva e integral indefinida",
+      "duration": 401,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "8A5JWGifL8A",
+      "title": "Propiedades de la integral 1",
+      "duration": 665,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "NNSQPagabUM",
+      "title": "Propiedades de la integral 2",
+      "duration": 386,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "m4X5JxsCYIc",
+      "title": "Propiedades de la integral 3",
+      "duration": 811,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "IK4CejEf9_w",
+      "title": "Propiedades de la integral 4",
+      "duration": 415,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "YVuoUZwxAik",
+      "title": "Propiedades de la integral 5",
+      "duration": 401,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "JdMXkId9d4Q",
+      "title": "Propiedades de la integral 6",
+      "duration": 292,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "vfIDjpAwbAw",
+      "title": "Aplicación de las propiedades de la integral definida I",
+      "duration": 438,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "kQ5RbNtxbQs",
+      "title": "Aplicación de las propiedades de la integral definida II",
+      "duration": 544,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "acMyl60vpJ0",
+      "title": "Integral de función par e impar",
+      "duration": 696,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "oKaFSzVXMXo",
+      "title": "Primer teorema fundamental del cálculo integral",
+      "duration": 548,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "nZS83vuAEfs",
+      "title": "Integrales definidas | Ejemplo 1",
+      "duration": 469,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "YNszX6EwIC8",
+      "title": "Integrales definidas | Ejemplo 2",
+      "duration": 502,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "8739yNVonxI",
+      "title": "Integrales definidas | Ejemplo 3",
+      "duration": 600,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "UHOzISBzkH4",
+      "title": "Integrales definidas | Ejemplo 4",
+      "duration": 514,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "8lhiON71W8k",
+      "title": "Integrales definidas | Ejemplo 5",
+      "duration": 360,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "cP4Kwdxo3rE",
+      "title": "Integral de la función parte entera de x",
+      "duration": 718,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "527EZIWlAII",
+      "title": "Integral definida de la parte entera de x/2",
+      "duration": 651,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "8DtmmfeeSFg",
+      "title": "Integral de la función parte entera",
+      "duration": 553,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "DqFc-drNPVU",
+      "title": "Integral definida de la parte entera de la raíz de x",
+      "duration": 415,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "B7Q4YA7vs84",
+      "title": "Integral en valor absoluto | Ejemplo 1",
+      "duration": 808,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "4jvQ809STl4",
+      "title": "Integral en valor absoluto | Ejemplo 2",
+      "duration": 869,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "BNRu_JfuUVA",
+      "title": "Integral en valor absoluto | Ejemplo 3",
+      "duration": 459,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "auCrWOt3z4w",
+      "title": "Integral en valor absoluto | Ejemplo 4",
+      "duration": 748,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "YHrBjw6IpnE",
+      "title": "Integral en valor absoluto | Ejemplo 5",
+      "duration": 498,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "Xk1tDMHWqTo",
+      "title": "Segundo teorema fundamental del cálculo integral",
+      "duration": 492,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "tZ_OMEh400A",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 1",
+      "duration": 448,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "QvsgfITgEjw",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 2",
+      "duration": 430,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "ZoeSWpAUOJc",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 3",
+      "duration": 425,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "HqcpmVw1L_w",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 4",
+      "duration": 326,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "uNT8UNFu-2Y",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 5",
+      "duration": 340,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "higxldV4X_c",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 6",
+      "duration": 442,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "CL05vG_Gi5s",
+      "title": "Segundo teorema fundamental del cálculo integral | Ejemplo 7",
+      "duration": 316,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "usi325YJJNI",
+      "title": "Segundo teorema fundamental del cálculo integral | Generalización",
+      "duration": 526,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "82pDhQrYeDM",
+      "title": "Segundo teorema fundamental del cálculo integral | Aplicación I",
+      "duration": 267,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "I3DobPu4gTI",
+      "title": "Segundo teorema fundamental del cálculo integral | Aplicación II",
+      "duration": 345,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "f1p-G0p4ozg",
+      "title": "Segundo teorema fundamental del cálculo integral | Aplicación III",
+      "duration": 366,
+      "section": "Integrales definidas e indefinidas"
+    },
+    {
+      "id": "VclbKts6TdE",
+      "title": "Método de sustitución para calcular integrales",
+      "duration": 954,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "EfDVmwujQvs",
+      "title": "Integrales por sustitución | Ejemplo 1",
+      "duration": 432,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "yo_hHePEgKY",
+      "title": "Integrales por sustitución | Ejemplo 2",
+      "duration": 390,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "hPZir0LnlGc",
+      "title": "Integrales por sustitución | Ejemplo 3",
+      "duration": 761,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "ehyxAXM4LB4",
+      "title": "Integrales por sustitución | Ejemplo 4",
+      "duration": 580,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "WaM_QIe0l4E",
+      "title": "Integrales por sustitución | Ejemplo 5",
+      "duration": 942,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "i0Mmr5xK-5g",
+      "title": "Integrales por sustitución | Ejemplo 6",
+      "duration": 497,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "tdqtJAPzBdk",
+      "title": "Integrales por sustitución | Ejemplo 7",
+      "duration": 552,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "KIHKVSopMZc",
+      "title": "Integrales por sustitución | Ejemplo 8",
+      "duration": 601,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "N6IL04D27pI",
+      "title": "Integrales por sustitución | Ejemplo 9",
+      "duration": 702,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "_WUfRsutudk",
+      "title": "Integrales por sustitución | Ejemplo 11",
+      "duration": 457,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "xfDuueevcs4",
+      "title": "Integrales por sustitución. Ejemplo 12",
+      "duration": 945,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "BTekfOfV26s",
+      "title": "Integrales por sustitución | Ejemplo 13",
+      "duration": 441,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "K14I_4s9Dfg",
+      "title": "Integrales por sustitución | Ejemplo 14",
+      "duration": 694,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "pGbFTZgXPcc",
+      "title": "Integrales por sustitución | Ejemplo 15",
+      "duration": 562,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "yCyXIiEEuk4",
+      "title": "Integrales por sustitución | Ejemplo 16",
+      "duration": 441,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "xspfI-HUxKw",
+      "title": "Integrales por sustitución | Ejemplo 17",
+      "duration": 419,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "objg9ZVxE1w",
+      "title": "Integrales por sustitución | Ejemplo 18",
+      "duration": 441,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "lzglVN_V-5U",
+      "title": "Integrales por sustitución | Ejemplo 19",
+      "duration": 237,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "0x-o_bQeFVE",
+      "title": "Integrales por sustitución | Ejemplo 20",
+      "duration": 280,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "sMmb0IMvCUs",
+      "title": "Integral del seno hiperbólico | Senh(x)",
+      "duration": 795,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "eqddWGKi8BU",
+      "title": "Integral del coseno hiperbólico | Cosh(x)",
+      "duration": 680,
+      "section": "Método de sustitución"
+    },
+    {
+      "id": "rN5yH2QwoK8",
+      "title": "Lista de integrales que se hacen por partes",
+      "duration": 817,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "qrn55cPh9xM",
+      "title": "Integración por partes | Ejemplo 1",
+      "duration": 989,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "E7iZsVwsas0",
+      "title": "Integración por partes | Ejemplo 2",
+      "duration": 871,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "R2bq2Uz4HhY",
+      "title": "Integración por partes | Ejemplo 3",
+      "duration": 909,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "kDUlQEfmMPY",
+      "title": "Integración por partes | Ejemplo 4",
+      "duration": 519,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "CuJGc417i8o",
+      "title": "Integración por partes | Ejemplo 5",
+      "duration": 427,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "A8h92QxLHXc",
+      "title": "Integración por partes | Ejemplo 6",
+      "duration": 459,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "6kb9Mr14mwY",
+      "title": "Integración por partes | Ejemplo 7",
+      "duration": 302,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "QB4DfRFG9Yo",
+      "title": "Integración por partes | Ejemplo 8",
+      "duration": 713,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "DyGiTPRD3TE",
+      "title": "Integración por partes | Ejemplo 9",
+      "duration": 810,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "iEy7CD636ss",
+      "title": "Integración por partes | Ejemplo 10",
+      "duration": 753,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "Xe5A0XrI0Q0",
+      "title": "Integración por partes | Ejemplo 11",
+      "duration": 769,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "uwJiedER6Sg",
+      "title": "Integración por partes | Ejemplo 12",
+      "duration": 590,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "9EOZqbxnN0Q",
+      "title": "Integración por partes | Ejemplo 13",
+      "duration": 376,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "RzQe1log-fs",
+      "title": "Integración por partes | Ejemplo 14",
+      "duration": 623,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "woR1JhDpig0",
+      "title": "Integración por partes | Ejemplo 15",
+      "duration": 588,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "uoTERgBRkGc",
+      "title": "Integración por partes | Ejemplo 16",
+      "duration": 911,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "dqX2h7AIw6E",
+      "title": "Integración por partes | Ejemplo 17",
+      "duration": 686,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "EG7-kKiuFnA",
+      "title": "Integración por partes | Ejemplo 18",
+      "duration": 320,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "b6bQb_257Vc",
+      "title": "Integración por partes | Ejemplo 19",
+      "duration": 488,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "_V_u6DzV8ls",
+      "title": "Integración por partes | Ejemplo 20",
+      "duration": 375,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "-slTDMAkQU8",
+      "title": "Integración por partes | Ejemplo 21",
+      "duration": 526,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "AxPqsneVOBU",
+      "title": "Integración por partes | Ejemplo 22",
+      "duration": 498,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "0QWnc_QwOtQ",
+      "title": "Integración por partes | Ejemplo 23",
+      "duration": 373,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "vTMtN0504x0",
+      "title": "Integración por partes | Ejemplo 24",
+      "duration": 410,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "F4p0BLdDwo8",
+      "title": "Integración por partes | Ejemplo 25",
+      "duration": 383,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "4GzsiBIIbWk",
+      "title": "Integración por partes | Ejemplo 26",
+      "duration": 344,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "mMt8fyvy554",
+      "title": "Integración por partes | Ejemplo 27",
+      "duration": 265,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "pqutElAA11Y",
+      "title": "Integración por partes | Ejemplo 28",
+      "duration": 584,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "wj9ex5km0YI",
+      "title": "Integración por partes | Ejemplo 29",
+      "duration": 441,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "MFsjjqzevtA",
+      "title": "Integración por partes | Ejemplo 30",
+      "duration": 511,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "DrDWpLVdEAU",
+      "title": "Integración por partes | Ejemplo 31",
+      "duration": 605,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "2qGJG2qn_eQ",
+      "title": "Deducción formula de reducción para calcular integrales por partes | Ejemplo 1",
+      "duration": 603,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "Xyl7GR5Y3wY",
+      "title": "Deducción formula de reducción para calcular integrales por partes | Ejemplo 2",
+      "duration": 694,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "0szYmvLBUwE",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 3",
+      "duration": 699,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "U_M8zubNURU",
+      "title": "Deducción formula de reducción para calcular integrales por partes | Ejemplo 4",
+      "duration": 452,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "NUP8y8elrD8",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 5",
+      "duration": 680,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "AhWu1S8460o",
+      "title": "Deducción formula de reducción para calcular integrales por partes | Ejemplo 6",
+      "duration": 685,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "_WLy5XzPhfE",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 7",
+      "duration": 893,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "RgJAQNCZZ8c",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 8",
+      "duration": 656,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "U-khTpm_mQw",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 9",
+      "duration": 557,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "DtRfnjniBo8",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 10",
+      "duration": 524,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "K9iVGy0g4jA",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 11",
+      "duration": 892,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "V_3IUlJsznQ",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 12",
+      "duration": 589,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "wiZU8AIA95Y",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 13",
+      "duration": 360,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "ps3BtGYtF7o",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 14",
+      "duration": 916,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "ouzMgmAH8IU",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 15",
+      "duration": 750,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "XT8fLLYWQTo",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 16",
+      "duration": 509,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "gS9bwuSF7nw",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 17",
+      "duration": 595,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "cr-gJS2r69w",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 18",
+      "duration": 977,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "wqHofx3WaPI",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 19",
+      "duration": 865,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "FFHprrvyhLY",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 20",
+      "duration": 707,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "f992kpGuKME",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 21",
+      "duration": 683,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "VX1IrniQ7m4",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 22",
+      "duration": 565,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "Ach1TUw3MHM",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 23",
+      "duration": 575,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "fahTB2UJN0k",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 24",
+      "duration": 314,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "3FsxdFLj-mo",
+      "title": "Deducción fórmula de reducción para calcular integrales por partes | Ejemplo 25",
+      "duration": 912,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "0ki61FgyOyk",
+      "title": "Fórmula extendida por partes",
+      "duration": 1026,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "1zuAE24TJsk",
+      "title": "Fórmula extendida por partes | Ejemplo 1",
+      "duration": 490,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "sVgkA-PzFdc",
+      "title": "Fórmula extendida por partes | Ejemplo 2",
+      "duration": 1031,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "clxtecnE6NE",
+      "title": "Fórmula extendida por partes | Ejemplo 3",
+      "duration": 355,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "bAA-nJYMogs",
+      "title": "Fórmula extendida por partes | Ejemplo 4",
+      "duration": 502,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "YmvKf5R_l3Q",
+      "title": "Fórmula extendida por partes | Ejemplo 5",
+      "duration": 486,
+      "section": "Integración por partes"
+    },
+    {
+      "id": "cLCZG033RJI",
+      "title": "Sustitución trigonométrica con seno o coseno",
+      "duration": 1160,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "tboOqXDbrwI",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 1",
+      "duration": 594,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "fJv1aCplbas",
+      "title": "Sustitución triconométrica con coseno | Ejemplo 2",
+      "duration": 512,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "P4P82B_PbfI",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 3",
+      "duration": 573,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "CkCq-uaikGw",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 4",
+      "duration": 645,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "b4FdqUbSOZQ",
+      "title": "Sustitución trigonométrica con coseno | Ejemplo 5",
+      "duration": 662,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "NqaZPQpwYbI",
+      "title": "Sustitución trigonométrica con coseno | Ejemplo 6",
+      "duration": 618,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "gekGwJNBXjE",
+      "title": "Sustitución trigonométrica con coseno | Ejemplo 7",
+      "duration": 735,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "aH6AEtJBiMU",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 8",
+      "duration": 804,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "VL9bd9OQBSU",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 9",
+      "duration": 836,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "dYnGsYlBd8Y",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 10",
+      "duration": 690,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "JR429EcimHM",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 11",
+      "duration": 531,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "mX8QT-8M9mE",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 12",
+      "duration": 315,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "0ldnCVNrMX0",
+      "title": "Sustitución con coseno hiperbólico | Ejemplo 13",
+      "duration": 877,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "GoZQWwAyo-c",
+      "title": "Sustitución con coseno hiperbólico | Ejemplo 14",
+      "duration": 701,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "sV6EbytBi00",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 15",
+      "duration": 979,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "jfa89uA1KZ0",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 16",
+      "duration": 1451,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "her9xU38DAs",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 17",
+      "duration": 668,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "xYXBBdzdJdg",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 18",
+      "duration": 708,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "9dEVNko5T_U",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 19",
+      "duration": 602,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "huxUfim7Fc0",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 20",
+      "duration": 658,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "qBRAit6yR_E",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 21",
+      "duration": 599,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "DrIOarIE1BY",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 22",
+      "duration": 363,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "0DHBVjs-4fc",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 23",
+      "duration": 633,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "Vgyze63KMFk",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 24",
+      "duration": 636,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "-Ifs3rRlCwo",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 25",
+      "duration": 534,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "3faoFpijNUI",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 26",
+      "duration": 549,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "XhT58qA_mZ8",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 27",
+      "duration": 982,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "myojgLUpz6M",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 28",
+      "duration": 464,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "uT4IbzVjFNY",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 29",
+      "duration": 620,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "Ry3-e1xV_h0",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 30",
+      "duration": 236,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "oLWz3aktuwg",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 31",
+      "duration": 735,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "yYpVuwqInsQ",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 32",
+      "duration": 575,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "O7Rkib7FRGo",
+      "title": "Sustitución trigonométrica con seno | Ejemplo 33",
+      "duration": 531,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "PtGRCzc2I3o",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 34",
+      "duration": 978,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "WLc6MCu6Rfc",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 35",
+      "duration": 838,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "g0yjkWmwZVM",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 36",
+      "duration": 767,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "y4RVLC9OxQA",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 37",
+      "duration": 729,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "oYpVuwuceQs",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 38",
+      "duration": 758,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "tU0CJCipfO0",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 39",
+      "duration": 532,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "6Bn0RLKzKX4",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 40",
+      "duration": 649,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "70Y9UYxdGv8",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 41",
+      "duration": 931,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "DhY2r9vf2_4",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 42",
+      "duration": 1092,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "3Pi_H-fZhLE",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 43",
+      "duration": 814,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "jNSYDKOTI9k",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 44",
+      "duration": 414,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "ifiI8O6D6Mo",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 45",
+      "duration": 857,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "blwwQ5j5yqc",
+      "title": "Sustitución con seno hiperbólico | Ejemplo 46",
+      "duration": 688,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "QDOQGKD2SqM",
+      "title": "Sustitución trigonométrica con tangente | Ejemplo 47",
+      "duration": 624,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "6Qi5xdu6gfA",
+      "title": "Sustitución con coseno hiperbólico | Ejemplo 49",
+      "duration": 609,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "2zQW2keNEYE",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 50",
+      "duration": 571,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "cfAn_DlWbR4",
+      "title": "Sustitución con coseno hiperbólico | Ejemplo 51",
+      "duration": 806,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "fYZHo51UzYE",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 52",
+      "duration": 1242,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "WbjXAHJfiMI",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 53",
+      "duration": 782,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "bIeKi9OYMmw",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 54",
+      "duration": 1280,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "8YErEZBplwQ",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 55",
+      "duration": 809,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "g6oVTM8_zWo",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 56",
+      "duration": 627,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "lLpGUZurUjU",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 57",
+      "duration": 701,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "62yhs2lB5nY",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 58",
+      "duration": 693,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "ktQ8MrxcF9I",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 59",
+      "duration": 693,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "LHWohECw10E",
+      "title": "Sustitución con coseno hiperbólico | Ejemplo 60",
+      "duration": 541,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "DOG3dNGr28A",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 61",
+      "duration": 615,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "12hrjgI1vPk",
+      "title": "Sustitución con coseno hiperbólico | Ejemplo 62",
+      "duration": 912,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "Qjs9eixiwCY",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 63",
+      "duration": 519,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "28pO2T5MSso",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 64",
+      "duration": 582,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "1Qf1QhH3Y0U",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 66",
+      "duration": 655,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "kJ_PqcqXacI",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 67",
+      "duration": 937,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "6moz8uVjJT8",
+      "title": "Sustitución trigonométrica con secante | Ejemplo 68",
+      "duration": 319,
+      "section": "Sustituciones trigonométricas"
+    },
+    {
+      "id": "Nfz6SOp1UNE",
+      "title": "Integración por fracciones parciales | Ejemplo 1",
+      "duration": 1148,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "MmxV2PM9HvE",
+      "title": "Integración por fracciones parciales | Ejemplo 2",
+      "duration": 570,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "kw8pvBaY7EY",
+      "title": "Integración por fracciones parciales | Ejemplo 3",
+      "duration": 577,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "w75tVxQWXPY",
+      "title": "Integración por fracciones parciales | Ejemplo 4",
+      "duration": 510,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "jXi-1yXmb8Q",
+      "title": "Integración por fracciones parciales | Ejemplo 5",
+      "duration": 746,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "7v3vg-wVm2c",
+      "title": "Integración por fracciones parciales | Ejemplo 6",
+      "duration": 1199,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "RO2-ITNYpVY",
+      "title": "Integración por fracciones parciales | Ejemplo 7",
+      "duration": 967,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "g4FknoTcHnA",
+      "title": "Integración por fracciones parciales | Ejemplo 8",
+      "duration": 878,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "KZ27J7mNzsc",
+      "title": "Integración por fracciones parciales | Ejemplo 9",
+      "duration": 690,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "W5f_vlxUVQo",
+      "title": "Integración por fracciones parciales | Ejemplo 10",
+      "duration": 840,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "A_pQDhY8ij0",
+      "title": "Integración por fracciones parciales | Ejemplo 11",
+      "duration": 981,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "9t8cUj_zBEg",
+      "title": "Integración por fracciones parciales | Ejemplo 12",
+      "duration": 886,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "zllkTlE73Zg",
+      "title": "Integración por fracciones parciales | Ejemplo 13",
+      "duration": 987,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "Vca5KQOFs9A",
+      "title": "Integración por fracciones parciales | Ejemplo 14",
+      "duration": 909,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "KhuTsLOtyvI",
+      "title": "Integración por fracciones parciales | Ejemplo 15",
+      "duration": 1561,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "kPDG8ODpDak",
+      "title": "Integración por fracciones parciales | Ejemplo 16",
+      "duration": 1030,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "GOdB3g-1NLc",
+      "title": "Integración por fracciones parciales | Ejemplo 17",
+      "duration": 993,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "6KG9b14eh70",
+      "title": "Integración por fracciones parciales | Ejemplo 18",
+      "duration": 439,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "9dlBU4P_BPs",
+      "title": "Integración por fracciones parciales | Ejemplo 19",
+      "duration": 628,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "ZJ0bPc0l4hY",
+      "title": "Integración por fracciones parciales | Ejemplo 20",
+      "duration": 619,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "4bTtovcBDQA",
+      "title": "Integración por fracciones parciales | Ejemplo 21",
+      "duration": 1078,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "VidKE_Hgvxk",
+      "title": "Integración por fracciones parciales | Ejemplo 22",
+      "duration": 695,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "4pCt9JCOsGM",
+      "title": "Integración por fracciones parciales | Ejemplo 23",
+      "duration": 813,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "YxzYcrt9ObA",
+      "title": "Integración por fracciones parciales | Ejemplo 24",
+      "duration": 876,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "ulpuSTDxJQU",
+      "title": "Integración por fracciones parciales | Ejemplo 25",
+      "duration": 477,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "mDqXsDiACM8",
+      "title": "Integración por fracciones parciales | Ejemplo 26",
+      "duration": 522,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "fUlsz9WkVHc",
+      "title": "Integración por fracciones parciales | Ejemplo 27",
+      "duration": 727,
+      "section": "Fracciones parciales"
+    },
+    {
+      "id": "gWeO9mya4Ys",
+      "title": "Sustituciones para calcular integrales de funciones racionales",
+      "duration": 789,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "og0qxsKecVQ",
+      "title": "Integral de una función racional | Ejemplo 1",
+      "duration": 453,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "BCFKSUQaQqA",
+      "title": "Integral de una función racional | Ejemplo 2",
+      "duration": 528,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "_lCygsZpFYA",
+      "title": "Integral de una función racional | Ejemplo 3",
+      "duration": 450,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "v9-nvYl3IT4",
+      "title": "Integral de una función racional | Ejemplo 4",
+      "duration": 559,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "e0jiop3uk7w",
+      "title": "Integral de una función racional | Ejemplo 5",
+      "duration": 613,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "A9ElVZJtZXA",
+      "title": "Integral de una función racional | Ejemplo 6",
+      "duration": 477,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "lKzPJqRwzQU",
+      "title": "Integral de una función racional | Ejemplo 7",
+      "duration": 1437,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "r2z6Cvd4x58",
+      "title": "Integral de una función racional | Ejemplo 8",
+      "duration": 1100,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "-dvY-gXXU3c",
+      "title": "Integral de una función racional | Ejemplo 9",
+      "duration": 1054,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "qhys-i7AKx8",
+      "title": "Integral de una función racional | Ejemplo 10",
+      "duration": 810,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "09cZQM2J__8",
+      "title": "Integral de una función racional | Ejemplo 11",
+      "duration": 493,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "dOjfkIkohp8",
+      "title": "Integral de una función racional | Ejemplo 12",
+      "duration": 435,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "8cav1162J0c",
+      "title": "Integral de una función racional | Ejemplo 13",
+      "duration": 494,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "Lo62uuevHBs",
+      "title": "Integral de una función racional | Ejemplo 14",
+      "duration": 943,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "Aoa0bZ8PeTI",
+      "title": "Integral de una función racional | Ejemplo 15",
+      "duration": 583,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "UJPi4tq-R7E",
+      "title": "Integral de una función racional | Ejemplo 16",
+      "duration": 709,
+      "section": "Funciones racionales de senos y cosenos"
+    },
+    {
+      "id": "FDsGCEZhbPs",
+      "title": "Integral de una función irracional | Ejemplo 1",
+      "duration": 501,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "BHOGBkIzg6g",
+      "title": "Integral de una función irracional | Ejemplo 2",
+      "duration": 611,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "C-mkPkQiPFo",
+      "title": "Integral de una función racional | Ejemplo 3",
+      "duration": 259,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "zDYY0BnS3Kc",
+      "title": "Integral de una función irracional | Ejemplo 4",
+      "duration": 213,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "O1KJ-dZqa38",
+      "title": "Integral de una función irracional | Ejemplo 5",
+      "duration": 556,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "Nnl0Ox5IbYU",
+      "title": "Integral de una función irracional | Ejemplo 6",
+      "duration": 695,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "HlzyD8M9ObI",
+      "title": "Integral de una función irracional | Ejemplo 7",
+      "duration": 228,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "7ZUfj1OyyFk",
+      "title": "Integral de una función irracional | Ejemplo 8",
+      "duration": 422,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "GJF5kcFWaaM",
+      "title": "Integral de una función irracional | Ejemplo 9",
+      "duration": 272,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "CiBTX5ItCvw",
+      "title": "Integral de una función irracional | Ejemplo 10",
+      "duration": 958,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "FjF9uz5Af3A",
+      "title": "Integral de una función irracional | Ejemplo 11",
+      "duration": 473,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "CtRNh5H2jXk",
+      "title": "Integral de una función irracional | Ejemplo 12",
+      "duration": 298,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "tt36TMf3uLk",
+      "title": "Integral de una función irracional | Ejemplo 13",
+      "duration": 319,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "2oj544hUboA",
+      "title": "Integral de una función irracional | Ejemplo 14",
+      "duration": 322,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "h9yf9vx-S48",
+      "title": "Integral de una función irracional | Ejemplo 15",
+      "duration": 1080,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "x4mRZ-_-224",
+      "title": "Integral de una función irracional | Ejemplo 16",
+      "duration": 342,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "Tay-U9ywcxA",
+      "title": "Integral de una función irracional | Ejemplo 17",
+      "duration": 399,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "28yBgH4nQuo",
+      "title": "Integral de una función irracional | Ejemplo 18",
+      "duration": 538,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "eB-ETbShqI8",
+      "title": "Integral de una función irracional | Ejemplo 19",
+      "duration": 607,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "6oUov5rbbAU",
+      "title": "Integral de una función irracional | Ejemplo 20",
+      "duration": 1051,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "_lvfxAzTbaE",
+      "title": "Integral de una función irracional | Ejemplo 21",
+      "duration": 954,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "xoLAEVrVoXg",
+      "title": "Integral de una función irracional | Ejemplo 22",
+      "duration": 698,
+      "section": "Funciones irracionales"
+    },
+    {
+      "id": "aa481z3Gz7A",
+      "title": "Integrales impropias | Introducción",
+      "duration": 1117,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "krhcnVVuFT4",
+      "title": "Integral impropia de primera especie | Ejemplo 1",
+      "duration": 1151,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "k7m6UgQwJjo",
+      "title": "Integral impropia de primera especie | Ejemplo 2",
+      "duration": 560,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "dSlT7thkEjM",
+      "title": "Integral impropia de primera especie | Ejemplo 3",
+      "duration": 669,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "gVbV9_7XGdc",
+      "title": "Integral impropia de primera especie | Ejemplo 4",
+      "duration": 410,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "wNts3JRDpQc",
+      "title": "Integral impropia de primera especie | Ejemplo 5",
+      "duration": 927,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "891O9LD93RE",
+      "title": "Integral impropia de primera especie | Ejemplo 6",
+      "duration": 731,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "_sf9wZ0wVoY",
+      "title": "Integral impropia de primera especie | Ejemplo 7",
+      "duration": 424,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "O5mpT_tSBbs",
+      "title": "Integral impropia de primera especie | Ejemplo 8",
+      "duration": 432,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "lnSRjwgbiWc",
+      "title": "Integral impropia de primera especie | Ejemplo 9",
+      "duration": 591,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "HvZAxSngusE",
+      "title": "Integral impropia de primera especie | Ejemplo 10",
+      "duration": 794,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "mffQw-sY-U0",
+      "title": "Integral impropia de primera especie | Ejemplo 11",
+      "duration": 748,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "p1IBtS0q6nw",
+      "title": "Propiedades de la integral impropia de primera especie | Ejemplo 12",
+      "duration": 992,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "kT-ZYSxsnQ8",
+      "title": "Integral impropia de primera especie | Ejemplo 13",
+      "duration": 690,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "X6kP2uwxjOw",
+      "title": "Integral impropia de primera especie | Ejemplo 14",
+      "duration": 760,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "_5DXS8mDBKU",
+      "title": "Integral impropia de primera especie | Ejemplo 15",
+      "duration": 532,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "vPtcSyzpL3k",
+      "title": "Integral impropia de primera especie | Ejemplo 16",
+      "duration": 515,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "kJYwPiWP4Sk",
+      "title": "Integral impropia de primera especie | Ejemplo 17",
+      "duration": 386,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "xpgq6jza1HY",
+      "title": "Integral impropia de primera especie | Ejemplo 18",
+      "duration": 583,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "cNaoSgXpOWc",
+      "title": "Integral impropia de primera especie | Criterio de comparación 1",
+      "duration": 836,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "7YyM96W0xio",
+      "title": "Integral impropia de primera especie | Criterio de comparación 2",
+      "duration": 309,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "czqdnUxxgHU",
+      "title": "Integral impropia de primera especie | Criterio de comparación 3",
+      "duration": 383,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "OiItLAdTYl0",
+      "title": "Integral impropia de primera especie | Criterio de comparación 4",
+      "duration": 522,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "gvy7YMn-9-8",
+      "title": "Integral impropia de primera especie | Criterio de comparación 5",
+      "duration": 389,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "AhEeUlqy0Ao",
+      "title": "Integral impropia de primera especie | Criterio de comparación 6",
+      "duration": 255,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "jLriPLD7ij0",
+      "title": "Integral impropia de primera especie | Criterio de comparación 7",
+      "duration": 484,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "GcJk8X8tdN4",
+      "title": "Integral impropia de primera especie | Criterio de comparación 8",
+      "duration": 391,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "ICzG8-ABpUo",
+      "title": "Integral impropia de primera especie | Criterio de comparación 9",
+      "duration": 192,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "K5k2Zp_JzCU",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 1",
+      "duration": 440,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "dquB9o_Jggo",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 2",
+      "duration": 563,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "1usPQL5g5lo",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 3",
+      "duration": 507,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "TWflf1PW8HE",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 4",
+      "duration": 355,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "Sff3c06jiVM",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 5",
+      "duration": 305,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "fc2atcGbGzI",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 6",
+      "duration": 228,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "TT0fxwCWz54",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 7",
+      "duration": 361,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "W_2wt7DIsh0",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 8",
+      "duration": 358,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "RCJlzExyzt4",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 9",
+      "duration": 216,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "knopZRt4u9U",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 10",
+      "duration": 353,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "Nh9bif8r_7I",
+      "title": "Integral impropia de primera especie | Criterio de paso al límite 11",
+      "duration": 518,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "WcxuWqnqaO8",
+      "title": "Integral impropia de primera especie | Criterio de paso al limite 12",
+      "duration": 1055,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "qARUXOc5kzQ",
+      "title": "Integral impropia de primera especie | Criterio asintótico 1",
+      "duration": 607,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "kMM5nj3CKuI",
+      "title": "Integral impropia de primera especie | Criterio asintótico 2",
+      "duration": 279,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "Uo4BUsFyxvU",
+      "title": "Integral impropia de primera especie | Criterio asintótico 3",
+      "duration": 228,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "4fgw5Bo-TQU",
+      "title": "Integral impropia de primera especie | Criterio asintótico 4",
+      "duration": 259,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "dnisBjPpNBE",
+      "title": "Integral impropia de primera especie | Criterio de la raíz enésima",
+      "duration": 387,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "cWUYcrXWcgY",
+      "title": "Integral impropia de primera especie | Criterio de convergencia absoluta",
+      "duration": 423,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "AoTy5KtVzSQ",
+      "title": "Integral impropia de primera especie | Valor de convergencia 1",
+      "duration": 663,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "o_1ay1XYmJ4",
+      "title": "Integral impropia de primera especie | Valor de convergencia 2",
+      "duration": 1012,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "YsX3SVVJdqs",
+      "title": "Integral impropia de primera especie | Valor de convergencia 3",
+      "duration": 817,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "Y7lnKQ6Ec0Y",
+      "title": "Los tipos de integral impropia de segunda especie",
+      "duration": 834,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "6Ic6TRXNThk",
+      "title": "Integral impropia de segunda especie | Ejemplo 1",
+      "duration": 440,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "9Hhtjh25-iU",
+      "title": "Integral impropia de segunda especie | Ejemplo 2",
+      "duration": 739,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "z9u1Ad8OxNY",
+      "title": "Integral impropia de segunda especie | Ejemplo 3",
+      "duration": 433,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "BgtWDkf16cw",
+      "title": "Integral impropia de segunda especie | Ejemplo 4",
+      "duration": 463,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "jvrPHx7gMDs",
+      "title": "Integral impropia de segunda especie | Ejemplo 5",
+      "duration": 669,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "Kvlx30UdsLU",
+      "title": "Integral impropia de segunda especie | Ejemplo 6",
+      "duration": 1468,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "4VMrwytU7Gc",
+      "title": "Integral impropia de segunda especie | Ejemplo 7",
+      "duration": 651,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "T9GSewRNLfA",
+      "title": "Integral impropia de segunda especie | Criterio de comparación 1",
+      "duration": 530,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "DCYQ84VgVck",
+      "title": "Integral impropia de segunda especie | Criterio de comparación 2",
+      "duration": 707,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "EF4kcTr06ok",
+      "title": "Integral impropia de segunda especie | Criterio de comparación 3",
+      "duration": 411,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "z2d-a5juNgM",
+      "title": "Integral impropia de segunda especie | Criterio de paso al límite",
+      "duration": 1005,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "ZSsjek_aVVc",
+      "title": "Integral impropia de tercera especie | Ejemplo 1",
+      "duration": 459,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "1oL0b-IoNA4",
+      "title": "Integral impropia de tercera especie | Ejemplo 2",
+      "duration": 395,
+      "section": "Integrales impropias"
+    },
+    {
+      "id": "wkNUKqzMOQs",
+      "title": "Función gamma | Definición",
+      "duration": 820,
+      "section": "Función gamma"
+    },
+    {
+      "id": "Dd4VWLhPVKs",
+      "title": "Función gamma | Aplicación 1",
+      "duration": 384,
+      "section": "Función gamma"
+    },
+    {
+      "id": "rO1y5cuIjYc",
+      "title": "Cálculo de gamma de un medio",
+      "duration": 810,
+      "section": "Función gamma"
+    },
+    {
+      "id": "hI8nnwjudD4",
+      "title": "Función gamma | Gráfico",
+      "duration": 1120,
+      "section": "Función gamma"
+    },
+    {
+      "id": "IW0aQAG-LmA",
+      "title": "Función gamma | Aplicación 2",
+      "duration": 433,
+      "section": "Función gamma"
+    },
+    {
+      "id": "V7XZnk7Wbmc",
+      "title": "Función gamma | Aplicación 3",
+      "duration": 329,
+      "section": "Función gamma"
+    },
+    {
+      "id": "bkDdW5_3s0Q",
+      "title": "Función gamma | Aplicación 4",
+      "duration": 394,
+      "section": "Función gamma"
+    },
+    {
+      "id": "HaHZE9NoGns",
+      "title": "Función gamma | Aplicación 5",
+      "duration": 554,
+      "section": "Función gamma"
+    },
+    {
+      "id": "In803f5z758",
+      "title": "Función gamma | Aplicación 6",
+      "duration": 260,
+      "section": "Función gamma"
+    },
+    {
+      "id": "UTbDh8ftOFQ",
+      "title": "Función gamma | Aplicación 7",
+      "duration": 309,
+      "section": "Función gamma"
+    },
+    {
+      "id": "vIrJjcuv1zU",
+      "title": "Función gamma | Aplicación 8",
+      "duration": 300,
+      "section": "Función gamma"
+    },
+    {
+      "id": "u617sZtBqFQ",
+      "title": "Función gamma | Aplicación 9",
+      "duration": 317,
+      "section": "Función gamma"
+    },
+    {
+      "id": "SB4uNVzZKk0",
+      "title": "Función gamma | Aplicación 10",
+      "duration": 411,
+      "section": "Función gamma"
+    },
+    {
+      "id": "iifWzLifoDk",
+      "title": "Función gamma | Aplicación 11",
+      "duration": 277,
+      "section": "Función gamma"
+    },
+    {
+      "id": "LghFHjFlGbY",
+      "title": "Función gamma | Aplicación 12",
+      "duration": 543,
+      "section": "Función gamma"
+    },
+    {
+      "id": "13MFg-howdQ",
+      "title": "Función gamma | Aplicación 13",
+      "duration": 411,
+      "section": "Función gamma"
+    },
+    {
+      "id": "reK0fpmxj5o",
+      "title": "Función gamma | Aplicación 14",
+      "duration": 311,
+      "section": "Función gamma"
+    },
+    {
+      "id": "wAF1vYhXNMU",
+      "title": "Función Beta | Definición",
+      "duration": 662,
+      "section": "Función beta"
+    },
+    {
+      "id": "uKf8t9suOc4",
+      "title": "Función Beta | Definición 2",
+      "duration": 784,
+      "section": "Función beta"
+    },
+    {
+      "id": "i5cs-_Pi8gE",
+      "title": "Función Beta | Definición 3",
+      "duration": 921,
+      "section": "Función beta"
+    },
+    {
+      "id": "CSkqfIzk5gA",
+      "title": "Función Beta | Aplicación 1",
+      "duration": 760,
+      "section": "Función beta"
+    },
+    {
+      "id": "AL2T4IXtkLE",
+      "title": "Función Beta | Aplicación 2",
+      "duration": 423,
+      "section": "Función beta"
+    },
+    {
+      "id": "e_OhmPLsNnM",
+      "title": "Función Beta | Aplicación 3",
+      "duration": 281,
+      "section": "Función beta"
+    },
+    {
+      "id": "O7X4slIjdhU",
+      "title": "Función Beta | Aplicación 4",
+      "duration": 357,
+      "section": "Función beta"
+    },
+    {
+      "id": "lE7wykhFSiU",
+      "title": "Función Beta | Aplicación 5",
+      "duration": 441,
+      "section": "Función beta"
+    },
+    {
+      "id": "WTQSajFDDl4",
+      "title": "Función Beta | Aplicación 6",
+      "duration": 497,
+      "section": "Función beta"
+    },
+    {
+      "id": "AlpK6NcNR6M",
+      "title": "Función Beta | Aplicación 7",
+      "duration": 472,
+      "section": "Función beta"
+    },
+    {
+      "id": "Q0c6fC8ka64",
+      "title": "Función Beta | Aplicación 8",
+      "duration": 384,
+      "section": "Función beta"
+    },
+    {
+      "id": "M1MJSf8aPWI",
+      "title": "Función Beta | Aplicación 9",
+      "duration": 362,
+      "section": "Función beta"
+    },
+    {
+      "id": "e1B_3ZLWK1E",
+      "title": "Función Beta | Aplicación 10",
+      "duration": 319,
+      "section": "Función beta"
+    },
+    {
+      "id": "dox77MXQz6o",
+      "title": "Función Beta | Aplicación 11",
+      "duration": 576,
+      "section": "Función beta"
+    },
+    {
+      "id": "Ua8ilIxdF4Q",
+      "title": "Función Beta | Aplicación 12",
+      "duration": 462,
+      "section": "Función beta"
+    },
+    {
+      "id": "uJwJrR7WN_0",
+      "title": "Función Beta | Aplicación 13",
+      "duration": 460,
+      "section": "Función beta"
+    },
+    {
+      "id": "BB3upXjlYeU",
+      "title": "Función Beta | Definición 4",
+      "duration": 699,
+      "section": "Función beta"
+    },
+    {
+      "id": "BcZYUNa0si4",
+      "title": "Función Beta | Aplicación 14",
+      "duration": 524,
+      "section": "Función beta"
+    },
+    {
+      "id": "vKM4UJu_ry4",
+      "title": "Función Beta | Aplicación 15",
+      "duration": 305,
+      "section": "Función beta"
+    },
+    {
+      "id": "OD5osG8PcZQ",
+      "title": "Función Beta | Aplicación 16",
+      "duration": 376,
+      "section": "Función beta"
+    },
+    {
+      "id": "o1aM8DjVxN0",
+      "title": "Función Beta | Aplicación 17",
+      "duration": 229,
+      "section": "Función beta"
+    },
+    {
+      "id": "uoFFqfaG3u0",
+      "title": "Función Beta | Aplicación 18",
+      "duration": 493,
+      "section": "Función beta"
+    },
+    {
+      "id": "54lwWdejdgY",
+      "title": "Función Beta | Definición 5",
+      "duration": 456,
+      "section": "Función beta"
+    },
+    {
+      "id": "4QwH5RmU_Fc",
+      "title": "Función Beta | Aplicación 19",
+      "duration": 434,
+      "section": "Función beta"
+    },
+    {
+      "id": "MBADQF9riFA",
+      "title": "Función Beta | Aplicación 20",
+      "duration": 411,
+      "section": "Función beta"
+    },
+    {
+      "id": "Cc4Ao92IYJo",
+      "title": "Función Beta | Aplicación 21",
+      "duration": 315,
+      "section": "Función beta"
+    },
+    {
+      "id": "ZZZkgw-0QsM",
+      "title": "Función Beta | Aplicación 22",
+      "duration": 284,
+      "section": "Función beta"
+    },
+    {
+      "id": "IMUDwLbDHbk",
+      "title": "Función Beta | Aplicación 23",
+      "duration": 425,
+      "section": "Función beta"
+    },
+    {
+      "id": "QzBQqYcPqyQ",
+      "title": "Función Beta | Aplicación 24",
+      "duration": 250,
+      "section": "Función beta"
+    },
+    {
+      "id": "5xySnltwyFk",
+      "title": "Función Beta | Aplicación 25",
+      "duration": 770,
+      "section": "Función beta"
+    },
+    {
+      "id": "fYl2k-Q54TI",
+      "title": "Función Beta | Aplicación 26",
+      "duration": 349,
+      "section": "Función beta"
+    },
+    {
+      "id": "hgYQh5-8-1Y",
+      "title": "Teorema clásico para calcular integrales impropias",
+      "duration": 549,
+      "section": "Función beta"
+    },
+    {
+      "id": "f6aRRXMzMJc",
+      "title": "Función Beta | Valor de la integral impropia 1",
+      "duration": 170,
+      "section": "Función beta"
+    },
+    {
+      "id": "qzVgDOh6OcA",
+      "title": "Función Beta | Valor de la integral impropia 2",
+      "duration": 258,
+      "section": "Función beta"
+    },
+    {
+      "id": "7vahE-ieavI",
+      "title": "Función Beta | Valor de la integral impropia 3",
+      "duration": 248,
+      "section": "Función beta"
+    },
+    {
+      "id": "E_vMcHJ0tic",
+      "title": "Función Beta | Valor de la integral impropia 4",
+      "duration": 236,
+      "section": "Función beta"
+    },
+    {
+      "id": "Bxwb7xqhkj8",
+      "title": "Función Beta | Valor de la integral impropia 5",
+      "duration": 247,
+      "section": "Función beta"
+    },
+    {
+      "id": "s9lLQcsDE3k",
+      "title": "Función Beta | Valor de la integral impropia 6",
+      "duration": 270,
+      "section": "Función beta"
+    },
+    {
+      "id": "cWRi660ofPw",
+      "title": "Función Beta | Valor de la integral impropia 7",
+      "duration": 564,
+      "section": "Función beta"
+    },
+    {
+      "id": "dKFy4t3pdZ4",
+      "title": "Función Beta | Valor de la integral impropia 8",
+      "duration": 347,
+      "section": "Función beta"
+    },
+    {
+      "id": "twanncSGIQ8",
+      "title": "Función Beta | Demostración de el teorema de la relación entre Gamma y Beta",
+      "duration": 809,
+      "section": "Función beta"
+    },
+    {
+      "id": "7QXzn2Lt2Tg",
+      "title": "Teorema para el cálculo de integrales impropias 1",
+      "duration": 673,
+      "section": "Función beta"
+    },
+    {
+      "id": "VZY9DUjyavo",
+      "title": "Área entre curvas | Ejemplo 1",
+      "duration": 483,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "We1NtBbkrto",
+      "title": "Área entre curvas | Ejemplo 2",
+      "duration": 350,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "wU9lOIT3ADU",
+      "title": "Área entre curvas | Ejemplo 3",
+      "duration": 742,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "6tOmg7jC4S4",
+      "title": "Área entre curvas | Ejemplo 4",
+      "duration": 767,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "-9lj9Jl2uI8",
+      "title": "Área entre curvas | Ejemplo 5",
+      "duration": 438,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "BLI26PskSLs",
+      "title": "Área entre curvas | Ejemplo 6",
+      "duration": 252,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "H5K17O2_P2I",
+      "title": "Área entre curvas | Ejemplo 7",
+      "duration": 303,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "VYX07_qfFCw",
+      "title": "Área entre curvas | Ejemplo 8",
+      "duration": 651,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "qzFeLQ8s_RE",
+      "title": "Área entre curvas | Ejemplo 9",
+      "duration": 320,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "zAB11Z8xMzQ",
+      "title": "Área entre curvas | Ejemplo 10",
+      "duration": 668,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "t78R3xwRa_8",
+      "title": "Área entre curvas | Ejemplo 11",
+      "duration": 610,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "mmzw9nkz2TA",
+      "title": "Área entre curvas | Ejemplo 12",
+      "duration": 487,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "TXP34gOmLeQ",
+      "title": "Área entre curvas | Ejemplo 13",
+      "duration": 414,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "bWUUKCvn7xY",
+      "title": "Área entre curvas | Ejemplo 14",
+      "duration": 450,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "yeMY05iR0LE",
+      "title": "Área entre curvas | Ejemplo 15",
+      "duration": 638,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "fmOospHOMi4",
+      "title": "Área entre curvas | Ejemplo 16",
+      "duration": 485,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "cSYotth2dz4",
+      "title": "Área entre curvas | Ejemplo 17",
+      "duration": 692,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "FvehO1N8ogg",
+      "title": "Área entre curvas | Ejemplo 18",
+      "duration": 387,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "9Y8hWe22YQQ",
+      "title": "Área entre curvas | Ejemplo 19",
+      "duration": 474,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "7DqX25inm64",
+      "title": "Área entre curvas | Ejemplo 20",
+      "duration": 376,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "7oIIPkwzazY",
+      "title": "Área entre curvas | Ejemplo 21",
+      "duration": 374,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "LIOKggcHaKY",
+      "title": "Área entre curvas | Ejemplo 22",
+      "duration": 244,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "38NWDeJPyz8",
+      "title": "Área entre curvas | Ejemplo 23",
+      "duration": 282,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "UI8Y9sWBDvI",
+      "title": "Área entre curvas | Ejemplo 24",
+      "duration": 341,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "epcHKXr1jWQ",
+      "title": "Área entre curvas | Ejemplo 25",
+      "duration": 515,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "NfLhzXwVuCE",
+      "title": "Área entre curvas | Ejemplo 26",
+      "duration": 700,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "KBeJJgSKdCM",
+      "title": "Área entre curvas | Ejemplo 27",
+      "duration": 648,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "fl4KZIrXxRk",
+      "title": "Área entre curvas | Ejemplo 28",
+      "duration": 645,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "BIvhAe9_MSA",
+      "title": "Área entre curvas | Ejemplo 29",
+      "duration": 515,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "sSWdZtcId7c",
+      "title": "Área entre curvas | Ejemplo 30",
+      "duration": 584,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "PpFPj_o8S1w",
+      "title": "Área entre curvas | Ejemplo 31",
+      "duration": 515,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "2Sz2RYdlfwM",
+      "title": "Área entre curvas | Ejemplo 32",
+      "duration": 755,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "uqjMYL4eFDw",
+      "title": "Área entre curvas | Ejemplo 33",
+      "duration": 671,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "mxRi7bWOq2E",
+      "title": "Área entre curvas | Ejemplo 34",
+      "duration": 672,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "eviUbA5Vq9Y",
+      "title": "Área entre curvas | Ejemplo 35",
+      "duration": 602,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "DPwclWTL8FA",
+      "title": "Área entre curvas | Ejemplo 36",
+      "duration": 914,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "8Ij1a_aA1C8",
+      "title": "Área entre curvas | Ejemplo 37",
+      "duration": 645,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "D_lABXketEM",
+      "title": "Área entre curvas | Ejemplo 38",
+      "duration": 610,
+      "section": "Áreas en coordenadas cartesianas"
+    },
+    {
+      "id": "6d7wO3KExp8",
+      "title": "Introducción a las coordenadas polares",
+      "duration": 1107,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "qSi7Iaw3Ou4",
+      "title": "El plano polar 1",
+      "duration": 522,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "j6E3Qt1YHs4",
+      "title": "El plano polar 2",
+      "duration": 421,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "j3DXPsxPNu8",
+      "title": "Gráfica de puntos en polares 1",
+      "duration": 552,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "HfFpkTYwZP4",
+      "title": "Gráfica de puntos en polares 2",
+      "duration": 580,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "1Amrp4mhNLc",
+      "title": "Gráfica de puntos en polares 3",
+      "duration": 411,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "DIBTRyrFY2k",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 1",
+      "duration": 656,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "MMp3w_qJjxU",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 2",
+      "duration": 489,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "RHISbcV0fGY",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 3",
+      "duration": 534,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "Tu7wOU7jRmA",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 4",
+      "duration": 411,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "ZIQRyWQqKz8",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 5",
+      "duration": 811,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "WTdjsBCocBs",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 6",
+      "duration": 611,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "93zbEp7ioPo",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 7",
+      "duration": 319,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "PMvlm4zMtQw",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 8",
+      "duration": 593,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "qUYedfCQTgI",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 9",
+      "duration": 328,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "Tz5vrIZINUo",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 10",
+      "duration": 691,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "rpT8lt52Xeg",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 11",
+      "duration": 355,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "iN6wBDmgb4E",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 12",
+      "duration": 581,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "DVNcjLfDADQ",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 13",
+      "duration": 358,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "bmXKIpL-wuo",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 14",
+      "duration": 569,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "Ocgo6dtXT5Q",
+      "title": "Pasar un punto de cartesianas a polares y viceversa 15",
+      "duration": 462,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "hnblEibQUy8",
+      "title": "Cómo hallar theta en polares 1",
+      "duration": 420,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "JMNS9RRjeiI",
+      "title": "Cómo hallar theta en polares 2",
+      "duration": 470,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "njB4SjWo9fc",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 1",
+      "duration": 350,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "6TUZWmWG9Hc",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 2",
+      "duration": 255,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "1BkEcSA3VFc",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 3",
+      "duration": 342,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "k-TRYu6L19g",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 4",
+      "duration": 305,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "bC5rwWg1gKs",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 5",
+      "duration": 413,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "tavksDfCRxs",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 6",
+      "duration": 378,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "-1D7jvUMZZY",
+      "title": "Pasar una ecuación de cartesianas a polares y viceversa 7",
+      "duration": 268,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "wXsOyG60YJ0",
+      "title": "Deducción de la ecuación de la recta en polares",
+      "duration": 732,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "lT3SEIMydGQ",
+      "title": "Deducción de la ecuación de la circunferencia en polares 1",
+      "duration": 551,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "7wlaFV5wYCg",
+      "title": "Deducción de la ecuación de la circunferencia en polares 2",
+      "duration": 640,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "7YuvuP-PqOE",
+      "title": "Gráfica en coordenadas polares | r=a",
+      "duration": 326,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "6b0ZmWrEwME",
+      "title": "Gráfica en coordenadas polares | r=senθ",
+      "duration": 541,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "F2VVKq6jhyY",
+      "title": "Gráfica en coordenadas polares | r=-2senθ",
+      "duration": 401,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "kBTYWvct4is",
+      "title": "Gráfica en polares y cartesianas | r=2cosθ",
+      "duration": 500,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "R0UDxDLyanw",
+      "title": "Gráfica en polares y cartesianas | r=-2cosθ",
+      "duration": 338,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "LtiPpsIVqJQ",
+      "title": "Gráfica en coordenadas polares | r=1-cosθ",
+      "duration": 627,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "rIzZk90kvRk",
+      "title": "Gráfica en coordenadas polares | r=1+senθ",
+      "duration": 449,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "-xke3zRWMaM",
+      "title": "Gráfica en coordenadas polares | r=1+cosθ",
+      "duration": 624,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "8d3yp4CfBjY",
+      "title": "Gráfica en coordenadas polares | r=1+cosθ/2",
+      "duration": 504,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "EDJr3dOviM4",
+      "title": "Gráfica en coordenadas polares | r=1-sen2θ",
+      "duration": 570,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "Tw3YuNRiHb0",
+      "title": "Gráfica en coordenadas polares | x=-3",
+      "duration": 292,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "2ejjzI47MJU",
+      "title": "Gráfica en cartesianas y polares | x=2",
+      "duration": 448,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "5ZieVQjRaZI",
+      "title": "Gráfica en cartesianas y polares | y=1",
+      "duration": 342,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "Yn9M5GfFFZc",
+      "title": "Gráfica en cartesianas y polares | y=-1",
+      "duration": 363,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "5B08FRukk_M",
+      "title": "Gráfico de la ecuación de una parábola en polares",
+      "duration": 554,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "-ojVKYWUpJk",
+      "title": "Deducción de la fórmula para calcular áreas en coordenadas polares",
+      "duration": 460,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "_80Mx03nxWY",
+      "title": "Área encerrada por el gráfico de una circunferencia en polares",
+      "duration": 371,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "qiLLnX6M6Ao",
+      "title": "Área encerrada por el gráfico de un sector circular en polares",
+      "duration": 285,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "b_LwWrdF9dI",
+      "title": "Área de un sector circular en polares",
+      "duration": 334,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "NGwBgpWya9s",
+      "title": "Área de un semicírculo en polares",
+      "duration": 343,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "MfbMY9Ixy4E",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1-cosθ",
+      "duration": 594,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "TrplnAcJFoM",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+senθ",
+      "duration": 411,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "I7ZZ5dM6VGk",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+cosθ",
+      "duration": 634,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "tqFbcwbyNIg",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=2cosθ",
+      "duration": 599,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "22bCMD-yC8A",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=2senθ",
+      "duration": 418,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "KTPrQ9dFIkc",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=2+senθ",
+      "duration": 492,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "SZ5DTxNVQuU",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+sen2θ",
+      "duration": 669,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "3MNFS9rw_-Y",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+cosθ/2",
+      "duration": 522,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "2qzB1KqeTUQ",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=cosθ/2",
+      "duration": 763,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "EALoM9hm7gg",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1-cosθ/2",
+      "duration": 782,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "a4SIRxNryMc",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1-senθ/2",
+      "duration": 539,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "7j7PZj9Rxys",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+senθ/2",
+      "duration": 706,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "k_APKVJyORo",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+cosθ/2",
+      "duration": 730,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "I-EcBPvWJ5I",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=cos2θ",
+      "duration": 649,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "3sWOsqgAebs",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r= - cos2θ",
+      "duration": 684,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "i5WUO-oT_JQ",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=sen2θ",
+      "duration": 828,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "ESDVPJWUBZ4",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=-sen2θ",
+      "duration": 698,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "woD4FJksBg4",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=sen3θ",
+      "duration": 724,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "LDNNexLRnT8",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=-sen3θ",
+      "duration": 636,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "rx3yrprxbq0",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=cos3θ",
+      "duration": 977,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "2nuNYuUY6xg",
+      "title": "Área encerrada por el gráfico de una ecuación en polares r= |cos2θ|",
+      "duration": 371,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "_KPE9In6Olc",
+      "title": "Área encerrada por el gráfico de una ecuación en polares r= |sen2θ|",
+      "duration": 619,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "hsYPeIc1YxA",
+      "title": "Área encerrada por el gráfico de una ecuación en polares r= |cos3θ|",
+      "duration": 515,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "BLPGdELcybU",
+      "title": "Área encerrada por el gráfico de una ecuación en polares r= |sen3θ|",
+      "duration": 612,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "zZMo2UrorXw",
+      "title": "Área encerrada por el gráfico de un trapecio en polares",
+      "duration": 352,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "nInA0K4eUV4",
+      "title": "Área encerrada por el gráfico de un triángulo en polares",
+      "duration": 196,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "6f0fRqXF_T0",
+      "title": "Área encerrada por el gráfico de un rombo en polares",
+      "duration": 482,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "sjJ3OPeDN-8",
+      "title": "Área encerrada por el gráfico de dos ecuaciones en polares",
+      "duration": 449,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "Z-b3m90Nu0c",
+      "title": "Área encerrada por el gráfico de dos circunferencias",
+      "duration": 564,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "EHL4KNA3fDE",
+      "title": "Área encerrada por el gráfico de dos parábolas en polares",
+      "duration": 457,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "48_avIU_gt0",
+      "title": "Área encerrada por el gráfico de una circunferencia y una parábola en polares",
+      "duration": 320,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "IPZ9abZ53-A",
+      "title": "Área encerrada por el gráfico de dos circunferencias en polares",
+      "duration": 614,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "6h739cqBnzA",
+      "title": "Área encerrada entre una cardioide y una circunferencia en polares",
+      "duration": 640,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "bvXOKp3hhdA",
+      "title": "Área encerrada por el gráfico de una rosa y una circunferencia",
+      "duration": 793,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "abqb1ZUUltk",
+      "title": "Área encerrada por el gráfico de la cardioide y la circunferencia",
+      "duration": 764,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "OhbUUNttnNw",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r^2=cos2θ",
+      "duration": 693,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "90CdPrB-TVI",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r^2=-cos2θ",
+      "duration": 344,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "KA4sCJclQSw",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r^2=sen2θ",
+      "duration": 604,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "NJd8c-0kE7w",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r^2=-sen2θ",
+      "duration": 376,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "ytrhluufBD4",
+      "title": "Área entre dos curvas en polares",
+      "duration": 748,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "2Hefk6eZcDQ",
+      "title": "Área encerrada por dos curvas en polares",
+      "duration": 479,
+      "section": "Coordenadas polares"
+    },
+    {
+      "id": "93zINiFYsHs",
+      "title": "Coordenadas polares generalizadas",
+      "duration": 765,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "hNkvr6bLWoA",
+      "title": "Gráfico de puntos en polares con radio negativo | Ejercicio 1",
+      "duration": 709,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "bySs5Q2AaDQ",
+      "title": "Gráfico de puntos en polares con radio negativo | Ejercicio 2",
+      "duration": 357,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "RFU9JS1px9o",
+      "title": "Gráfico de puntos en polares con radio negativo | Ejercicio 3",
+      "duration": 512,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "eOIg5GqUYkY",
+      "title": "Gráfico de una ecuación en polares con radio negativo | r=senθ",
+      "duration": 649,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "Q_FwPoldvT0",
+      "title": "Gráfico de una ecuación en coordenadas polares | r=cos (θ/2)",
+      "duration": 699,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "Lh4ssQKSqgs",
+      "title": "Gráfico de una ecuación en coordenadas polares | r=sen (θ/2)",
+      "duration": 496,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "nykKZwleoak",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=(senθ).(senθ)",
+      "duration": 370,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "PkrXkZKuaLo",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=2senθ",
+      "duration": 1100,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "8Vk39GK04Jw",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=2cosθ",
+      "duration": 768,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "0mAmC_9r4WM",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=-2cosθ",
+      "duration": 666,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "a2gjXISbBTU",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=-2+senθ",
+      "duration": 836,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "tWqebIiWKyQ",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+2senθ",
+      "duration": 785,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "S7yJkc50YJo",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1-2senθ",
+      "duration": 750,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "q3WT64c0lZc",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1+2cosθ",
+      "duration": 926,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "gpyfVp_wF5k",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=1-2cosθ",
+      "duration": 798,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "hUu8gfRQwXE",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=cos2θ",
+      "duration": 653,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "hv6Ra5DJrXA",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=sen2θ",
+      "duration": 586,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "UZIX-RCWO9c",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=cos(θ/2)",
+      "duration": 763,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "MvgLNMGiiTw",
+      "title": "Área encerrada por el gráfico de una ecuación en polares | r=sen(θ/2)",
+      "duration": 745,
+      "section": "Coordenadas polares generalizadas"
+    },
+    {
+      "id": "OMEBBMsGHks",
+      "title": "1. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 828,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "rPIx8B8jEtU",
+      "title": "2. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 381,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "N4ZoHE3rL8I",
+      "title": "3. Volumen de un sólido de revolución | Método del disco",
+      "duration": 383,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "aJP_dJ56UYI",
+      "title": "4. Sólidos de revolución | Método de la corteza y el disco",
+      "duration": 423,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "mc1ZWWxr3pE",
+      "title": "5. Sólido de revolución | Método del disco",
+      "duration": 228,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "cYh9fnnq_0o",
+      "title": "6. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 390,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "P5BEBqpXHsc",
+      "title": "7. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 487,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "b4U7LfB7drg",
+      "title": "8. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 318,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "6JVV04LDfjI",
+      "title": "9. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 372,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "W9_Mqz564Ck",
+      "title": "10. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 404,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "5-7rNVqRlZU",
+      "title": "11. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 337,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "1qhV3CPKZmQ",
+      "title": "12. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 247,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "4Hi4XWjvFn0",
+      "title": "13. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 269,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "NuQPhpjfKi0",
+      "title": "14. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 206,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "srEHW-UyBKA",
+      "title": "15. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 364,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "5KJixXJXPos",
+      "title": "16. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 194,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "KsnaUqncyhs",
+      "title": "17. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 452,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "BMg8WRzQz1I",
+      "title": "18. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 369,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "RcABcjBTlpY",
+      "title": "19. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 367,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "2maCj4ZLrUs",
+      "title": "20. Volumen de un sólido de revolución | Método del disco",
+      "duration": 471,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "YxilBAT__ug",
+      "title": "21. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 546,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "-Sr75Qjbx-M",
+      "title": "22. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 458,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "llnnKzrMpug",
+      "title": "23. Volumen de un sólido de revolución | Método del disco",
+      "duration": 623,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "DWe4UzYs_T8",
+      "title": "24. Volumen de un sólido de revolución | Método del disco",
+      "duration": 358,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "F2M-tWGfnfk",
+      "title": "25. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 256,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "Exj8nUAVURU",
+      "title": "26. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 356,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "Rrsf4rQB5VM",
+      "title": "27. Volumen de un sólido de revolución | Método del disco",
+      "duration": 304,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "WVUD_iCmOto",
+      "title": "28. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 282,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "DcqXfRbGkbM",
+      "title": "29. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 308,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "KV5ifJZJiec",
+      "title": "30. Volumen de un sólido de revolución | Método del disco",
+      "duration": 314,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "8btsocYi164",
+      "title": "31. Volumen de un sólido de revolución | Método de la corteza y el disco",
+      "duration": 408,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "5lT4q2rpg4E",
+      "title": "32. Volumen de un sólido de revolución | Método de la corteza",
+      "duration": 506,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "LebaPKDQqsc",
+      "title": "33. Volumen de un sólido de revolución | Método del disco",
+      "duration": 467,
+      "section": "Sólidos de revolución"
+    },
+    {
+      "id": "Y9TkXHy8DtE",
+      "title": "Parametrización de una curva",
+      "duration": 619,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "gWD7U_RtuRE",
+      "title": "Parametrización de una recta",
+      "duration": 482,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "Pnv6bRGX7eY",
+      "title": "Parametrización de un segmento de recta | Ejercicio 1",
+      "duration": 411,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "UggHSxR5hWM",
+      "title": "Parametrización de un segmento de recta | Ejercicio 2",
+      "duration": 436,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "RqUp3tiNwAE",
+      "title": "Parametrización de un trozo de parábola | Ejercicio 1",
+      "duration": 360,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "ErjHiOhYdRk",
+      "title": "Parametrización de un trozo de parábola | Ejercicio 2",
+      "duration": 413,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "Q9ThPenAeTM",
+      "title": "Parametrización de un trozo de parábola | Ejercicio 3",
+      "duration": 415,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "rFkpl1ug2n0",
+      "title": "Parametrización del gráfico de una ecuación cúbica",
+      "duration": 327,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "hGStFWJAuns",
+      "title": "Parametrización del gráfico | y=2",
+      "duration": 331,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "6OmC5iPmFYU",
+      "title": "Parametrización del gráfico de x=f(y)",
+      "duration": 372,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "NcgUo8RNOLE",
+      "title": "Parametrización de un segmento de recta | Ejercicio 3",
+      "duration": 323,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "pyCw8l2wXjU",
+      "title": "Parametrización de un segmento de curva",
+      "duration": 470,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "U4pqau9d-x0",
+      "title": "Parametrización de un trozo de curva del gráfico de una parábola",
+      "duration": 554,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "I3dR_fdnwAg",
+      "title": "Parametrización de un segmento de recta | Ejercicio 4",
+      "duration": 556,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "9VfpETzAenI",
+      "title": "Parametrización de un segmento de recta | Ejercicio 5",
+      "duration": 356,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "uCm3HvF-EtQ",
+      "title": "Pasar una ecuación paramétrica a cartesiana",
+      "duration": 291,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "OGYIHwkveZ8",
+      "title": "Parametrización de la elipse general",
+      "duration": 755,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "ZUrSE6cvXYk",
+      "title": "Parametrización de la elipse particular",
+      "duration": 621,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "HY-N6hTu3t8",
+      "title": "Parametrización de un segmento de elipse",
+      "duration": 510,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "Nz8JVcH7z3s",
+      "title": "Parametrización de la circunferencia de radio 2",
+      "duration": 422,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "iTDMuDwp_AQ",
+      "title": "Parametrización de un segmento de circunferencia",
+      "duration": 444,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "O4A_4ZsJhUk",
+      "title": "Parametrización de la circunferencia de radio 4",
+      "duration": 401,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "y0V6tS_ijFA",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 1",
+      "duration": 501,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "sSUOa4EX4OY",
+      "title": "Parametrización de una curva cerrada y regular a trozos | Ejercicio 2",
+      "duration": 368,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "i5r9GsucR10",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 3",
+      "duration": 322,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "NJ3EzZy5r78",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 4",
+      "duration": 401,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "reuUrRecXq8",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 5",
+      "duration": 441,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "BccfIy31bO8",
+      "title": "Parametrización de una curva cerrada regular a trozos | Ejercicio 6",
+      "duration": 471,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "Oib03kpJJ5Q",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 7",
+      "duration": 425,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "04OKRSyRQc4",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 8",
+      "duration": 616,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "t2iuCsh52CM",
+      "title": "Parametrización de una curva cerrada regular a trozos | Ejercicio 9",
+      "duration": 404,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "bBmBts9n2fE",
+      "title": "Parametrización de una curva cerrada regular a trozos | Ejercicio 10",
+      "duration": 391,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "0Mox4dDghY0",
+      "title": "Parametrización de una curva regular a trozos | Ejercicio 11",
+      "duration": 577,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "Bb41C9SUFB0",
+      "title": "Parametrización de una circunferencia trasladada | Ejercicio 12",
+      "duration": 417,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "5wsPbme4984",
+      "title": "Parametrización de una curva cerrada regular a trozos | Ejercicio 13",
+      "duration": 444,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "0sFNpbrKZ2A",
+      "title": "Parametrización de una curva en el espacio",
+      "duration": 276,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "ZDR7bSJv5Aw",
+      "title": "Parametrización de la curva frontera de un trozo de plano",
+      "duration": 439,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "xs0VOymQU-U",
+      "title": "Parametrización de una parábola en el espacio",
+      "duration": 256,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "j3RAGbbCgdw",
+      "title": "Parametrización de una curva en el espacio 1",
+      "duration": 289,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "gM4TajDwccA",
+      "title": "Parametrización de una curva en el espacio 2",
+      "duration": 445,
+      "section": "Parametrización de curvas"
+    },
+    {
+      "id": "lBlX5EUVlbA",
+      "title": "Contenido I Introducción sucesiones y series",
+      "duration": 214,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "kZvxsxtLQOs",
+      "title": "Introducción al concepto de sucesiones",
+      "duration": 588,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "vsW6-uXeP40",
+      "title": "Hallar los términos de una sucesión 1",
+      "duration": 192,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "IgOe69C03QA",
+      "title": "Hallar los términos de una sucesión 2",
+      "duration": 234,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "apzqWlnJCBY",
+      "title": "Definición I Sucesión",
+      "duration": 295,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "zgJLzVoSpyk",
+      "title": "La sucesión y el termino enesimo",
+      "duration": 345,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "QfUR0kHiIQs",
+      "title": "Hallar el termino enesimo de una sucesión I Ejemplo 1",
+      "duration": 233,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "z63dVZif8K8",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 2",
+      "duration": 227,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "II40dAK3rWo",
+      "title": "Hallar el termino enesimo de una sucesión I Ejemplo 3",
+      "duration": 247,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "Pc4TuKgAtOI",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 4",
+      "duration": 368,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "rZlmHg55VuI",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 5",
+      "duration": 334,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "MhC4eiKnM8E",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 6",
+      "duration": 327,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "CwEe1DMipuc",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 7",
+      "duration": 269,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "CpXecXwdVs8",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 8",
+      "duration": 285,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "n5_9TAY-mcs",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 9",
+      "duration": 342,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "qMe4aM9-dvA",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 10",
+      "duration": 338,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "U3O9HoGfhKU",
+      "title": "Hallar el termino enesimo de una sucesión I Ejemplo 11",
+      "duration": 416,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "_MLpYu4ldEo",
+      "title": "Hallar el término enesimo de una sucesión I Ejemplo 12",
+      "duration": 657,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "OVBYcbvqmOo",
+      "title": "Hallar los dos términos que siguen en una sucesión 1",
+      "duration": 400,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "LXO34vYpleg",
+      "title": "Hallar los dos términos que siguen en una sucesión 2",
+      "duration": 278,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "OVpGaeKIWyo",
+      "title": "Gráfico de una sucesión 1",
+      "duration": 332,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "Jbvj92Q8Vfw",
+      "title": "Gráfico de una sucesión 2",
+      "duration": 531,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "pZ3Pjyw0zOA",
+      "title": "Operaciones con sucesiones",
+      "duration": 365,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "OE1IXQcq20w",
+      "title": "Sucesión constante",
+      "duration": 208,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "3l_Z2any9ug",
+      "title": "Sucesión creciente I Definición",
+      "duration": 340,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "49cQtzROorw",
+      "title": "Sucesión creciente I Ejemplo 1",
+      "duration": 188,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "MLJse8KkMg4",
+      "title": "Sucesión creciente I Ejemplo 2",
+      "duration": 297,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "_neDI1n7bpI",
+      "title": "Sucesión creciente I Ejemplo 3",
+      "duration": 194,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "oLY_UtMCiiI",
+      "title": "Sucesión creciente I Ejemplo 4",
+      "duration": 279,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "oLfwUlxN8n8",
+      "title": "Sucesión creciente I Ejemplo 5",
+      "duration": 330,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "oBp6dcUkPnY",
+      "title": "Sucesión creciente I Ejemplo 6",
+      "duration": 225,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "CiTKJjxjoug",
+      "title": "Sucesión creciente I Ejemplo 7",
+      "duration": 352,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "ie_ezC4kzzM",
+      "title": "Sucesión creciente I Ejemplo 8",
+      "duration": 238,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "NGGndgzFzPA",
+      "title": "Sucesión creciente I Ejemplo 9",
+      "duration": 307,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "FaSSCVGD4F4",
+      "title": "Sucesión creciente I Ejemplo 10",
+      "duration": 203,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "3yoGK4Gzctg",
+      "title": "Sucesión creciente I Ejemplo 11",
+      "duration": 614,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "4ogEfWt1NS8",
+      "title": "Sucesión decreciente I Definición",
+      "duration": 224,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "NpkB7D0hvSI",
+      "title": "Sucesión decreciente I Ejemplo 1",
+      "duration": 166,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "bywb_NuU-1M",
+      "title": "Sucesión decreciente I Ejemplo 2",
+      "duration": 377,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "PR4q0NA_WRU",
+      "title": "Sucesión decreciente I Ejemplo 3",
+      "duration": 245,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "Iwst7qKn2ZA",
+      "title": "Sucesión decreciente I Ejemplo 4",
+      "duration": 270,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "R7tsYGRYPHA",
+      "title": "Sucesión decreciente I Ejemplo 5",
+      "duration": 184,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "5gd3S89eYhg",
+      "title": "Sucesión decreciente I Ejemplo 6",
+      "duration": 202,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "lGPItRAnqlY",
+      "title": "Sucesión decreciente I Ejemplo 7",
+      "duration": 462,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "HWlrG9NYaG0",
+      "title": "Sucesión decreciente I Ejemplo 8",
+      "duration": 212,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "I03RqdpJIDI",
+      "title": "Sucesión monótona",
+      "duration": 205,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "-5aMVjPPsSY",
+      "title": "Sucesión acotada 1",
+      "duration": 618,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "OobCWxsS5LU",
+      "title": "Sucesión acotada 2",
+      "duration": 232,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "fr3IAjOuaK8",
+      "title": "Sucesión oscilante",
+      "duration": 342,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "gah28Lqrrdc",
+      "title": "Sucesión aritmética",
+      "duration": 321,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "Zd6-1KGwl2U",
+      "title": "Sucesión geométrica",
+      "duration": 190,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "A0zq0Vdqb4U",
+      "title": "Sucesión de Perrin",
+      "duration": 266,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "Vy97SMC-qLA",
+      "title": "Sucesión de Padovan",
+      "duration": 241,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "ANLKoSNl4uk",
+      "title": "Sucesión de Fibonacci",
+      "duration": 181,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "QD_Km_6Cogs",
+      "title": "Sucesión convergente y divergente",
+      "duration": 171,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "wwutX3O2iXI",
+      "title": "Sucesión de Cauchy",
+      "duration": 194,
+      "section": "Sucesiones y series: introducción"
+    },
+    {
+      "id": "xJOeWz_skPk",
+      "title": "Límite de una sucesión I Definición",
+      "duration": 370,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "Sayr8sf3v78",
+      "title": "Límite de una sucesión I Ejemplo 1",
+      "duration": 342,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "t0s0cnDiK0w",
+      "title": "Límite se una sucesión I Ejemplo 2",
+      "duration": 402,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "XqCfLA4otYI",
+      "title": "Límite de una sucesión I Ejemplo 3",
+      "duration": 346,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "f9gxgqpDoMs",
+      "title": "Límite de una sucesión I Ejemplo 4",
+      "duration": 347,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "9odbw_wEk04",
+      "title": "Límite de una sucesión I Ejemplo 5",
+      "duration": 409,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "AXQWDwVrBYg",
+      "title": "Subsucesión I Definición",
+      "duration": 410,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "pM2OOR1qNPs",
+      "title": "Sucesión divergente a +infinito I Ejemplo 1",
+      "duration": 265,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "9sUMI5no3aA",
+      "title": "Sucesión divergente a +infinito I Ejemplo 2",
+      "duration": 231,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "7dzSFVJCYxs",
+      "title": "Sucesión divergente a +infinito I Ejemplo 3",
+      "duration": 278,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "DGurBNO7cQM",
+      "title": "Sucesión divergente a +infinito I Ejemplo 4",
+      "duration": 222,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "OP343ObQkzk",
+      "title": "Reglas para operar con los simbolos +infinito y infinito",
+      "duration": 421,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "ONC8feUcr_4",
+      "title": "Propiedades 1 y 2 I Límites de sucesiones",
+      "duration": 175,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "QoFJpXhjD3I",
+      "title": "Propiedades 3 y 4 I Límites de sucesiones",
+      "duration": 326,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "g53uyOkqvmM",
+      "title": "Propiedades 5 y 6 I Límites de sucesiones",
+      "duration": 365,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "KWLmemRgHXg",
+      "title": "Propiedad 7 I Límites de sucesiones",
+      "duration": 284,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "NHMGORQkxCE",
+      "title": "Propiedad 8 I Llímites de sucesiones",
+      "duration": 191,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "USxroa2MpIc",
+      "title": "Propiedad 9 I Límites de sucesiones",
+      "duration": 250,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "fIwpZwqI43k",
+      "title": "Propiedad 10 I Límites de sucesiones",
+      "duration": 387,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "djWk7rrmDPQ",
+      "title": "Propiedad 11 I Límites de sucesiones",
+      "duration": 232,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "qoGzEp54gaM",
+      "title": "Sucesión convergente 1",
+      "duration": 426,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "BxmcctsmLag",
+      "title": "Sucesión convergente 2",
+      "duration": 377,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "IgZ4WT079PM",
+      "title": "Sucesión convergente 3",
+      "duration": 961,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "bfAab9Jj68c",
+      "title": "Propiedad 12 I Límites de sucesiones",
+      "duration": 206,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "osBosyxXr7U",
+      "title": "Propiedad 13 I Teorema del emparedado",
+      "duration": 355,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "UZpXLzXHxzk",
+      "title": "Teorema del emparedado I Aplicación 1",
+      "duration": 250,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "cjfLiihQszU",
+      "title": "Teorema del emparedado I Aplicación 2",
+      "duration": 288,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "1ehOQwyg66o",
+      "title": "Teorema del emparedado I Aplicación 3",
+      "duration": 199,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "DYxMIEJSu-o",
+      "title": "Teorema del emparedado I Aplicación 4",
+      "duration": 267,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "kNJfpeTOvNg",
+      "title": "Teorema del emparedado I Aplicación 5",
+      "duration": 260,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "2CpEhXfzhMs",
+      "title": "Teorema del emparedado I Aplicación 6",
+      "duration": 673,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "hHNQGVTA2eY",
+      "title": "Propiedad 14 I Límites de sucesiones",
+      "duration": 418,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "Q6-QpgXE07Y",
+      "title": "Propiedad 15 I Límites de sucesiones",
+      "duration": 393,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "Zn3ZB2hSXUU",
+      "title": "Propiedad 16 I Límites de sucesiones",
+      "duration": 464,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "-goxetu99-g",
+      "title": "Propiedad 17 I Límites de sucesiones",
+      "duration": 228,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "EY5HcvCpeOY",
+      "title": "Propiedad 18 I Límites de sucesiones",
+      "duration": 824,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "0P3Kyxdyjgk",
+      "title": "Límite de una sucesión 1",
+      "duration": 409,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "uyHr1F8F2EA",
+      "title": "Límite de una sucesión 2",
+      "duration": 391,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "lsiOoGPufQM",
+      "title": "Límite de una sucesión 3",
+      "duration": 406,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "bzgYnlA1KlM",
+      "title": "Sucesiones equivalentes I Definición",
+      "duration": 334,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "YYdo2Oj6uyk",
+      "title": "Propiedad 19 I Sucesiones equivalentes",
+      "duration": 526,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "jztJCKLAjTc",
+      "title": "Límite de sucesiones equivalentes 1",
+      "duration": 230,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "iUd4vt6cNlQ",
+      "title": "Límite de sucesiones equivalentes 2",
+      "duration": 346,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "OkgX96KRWwk",
+      "title": "Límite de sucesiones equivalentes 3",
+      "duration": 529,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "2Mhw6ZbAsB4",
+      "title": "Límite de sucesiones equivalentes 4",
+      "duration": 632,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "uFCuHjCjG7k",
+      "title": "Límite de sucesiones equivalentes 5",
+      "duration": 486,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "vSktg9DgPXc",
+      "title": "Suma geométrica",
+      "duration": 268,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "lEMhXOq4Hwk",
+      "title": "Suma geométrica I Límite de una sucesión 1",
+      "duration": 236,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "PZR5D7Y5nL8",
+      "title": "Suma geométrica I Límite de una sucesión 2",
+      "duration": 304,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "Dzk7bIaUb5k",
+      "title": "Suma geométrica I Límite de una sucesión 3",
+      "duration": 330,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "gLjD9n5WeeQ",
+      "title": "Suma geométrica I Límite de una sucesión 4",
+      "duration": 357,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "oYwSHAUwel0",
+      "title": "Suma geométrica I Límite de una sucesión 5",
+      "duration": 253,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "g5bO2rcIqfg",
+      "title": "Suma geométrica I Límite de una sucesión 6",
+      "duration": 493,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "iqonUR6xNbY",
+      "title": "Suma telescópica",
+      "duration": 259,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "YafsFsb0WUA",
+      "title": "Suma telescópica I Límite de una sucesión 1",
+      "duration": 338,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "54hPcDOxerM",
+      "title": "Suma telecópica I Límite de una sucesión 2",
+      "duration": 194,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "oH0sG7PWy5s",
+      "title": "Suma telescópica I Límite de una sucesión 3",
+      "duration": 224,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "ouZvEd23dXc",
+      "title": "Suma telescópica I Límite de una sucesión 4",
+      "duration": 312,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "2Jq4HaTduAY",
+      "title": "Suma telescópica I Límite de una sucesión 5",
+      "duration": 217,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "IySn-dGiHuU",
+      "title": "El número e",
+      "duration": 1178,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "8LNKtN8aeqg",
+      "title": "Límite de una sucesión I Ejemplo 1",
+      "duration": 332,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "rAb2YHVn530",
+      "title": "Límite de una sucesión I Ejemplo 2",
+      "duration": 298,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "u0ox9eW4fpI",
+      "title": "Límite de una sucesión I Ejemplo 3",
+      "duration": 353,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "MYGSRq2qNXQ",
+      "title": "Límite de una sucesión I Ejemplo 4",
+      "duration": 361,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "smU-m3bCvII",
+      "title": "Límite de una sucesión I Ejemplo 5",
+      "duration": 351,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "Tln3KcGpr9o",
+      "title": "Propiedad 20 I Límite de sucesiones",
+      "duration": 411,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "xnVL_04TLfo",
+      "title": "Límite de una sucesión I Ejemplo 6",
+      "duration": 440,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "ttfCK6lCkgI",
+      "title": "Límite de una sucesión I Ejemplo 7",
+      "duration": 273,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "BMssySTf9WQ",
+      "title": "Límite de una sucesión I Ejemplo 8",
+      "duration": 263,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "47P3W7LFqBY",
+      "title": "Límite de una sucesión I Ejemplo 9",
+      "duration": 375,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "kOb8df4b4MA",
+      "title": "Límite de una sucesión I Ejemplo 10",
+      "duration": 232,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "uclLNgssORc",
+      "title": "Límite de una sucesión I Ejemplo 11",
+      "duration": 262,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "2AQiGG9ee3Q",
+      "title": "Límite de una sucesión I Ejemplo 12",
+      "duration": 141,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "33tyKbVnI0k",
+      "title": "Límite de una sucesión I Ejemplo 13",
+      "duration": 365,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "YqssgnYqkC0",
+      "title": "Límite de una sucesión I Ejemplo 14",
+      "duration": 194,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "dlU-Wuth5T0",
+      "title": "Límite de una sucesión I Ejemplo 15",
+      "duration": 134,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "-CjSxsvQy7Y",
+      "title": "Límite de una sucesión I Ejemplo 16",
+      "duration": 143,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "MGYC3-wtU_s",
+      "title": "Límite de una sucesión I Ejemplo 17",
+      "duration": 242,
+      "section": "Límites de sucesiones"
+    },
+    {
+      "id": "ZjkZ6BaukRg",
+      "title": "Indeterminada cero sobre cero I Ejemplo 1",
+      "duration": 280,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "tFoncvjbpSU",
+      "title": "Indeterminada cero sobre cero I Ejemplo 2",
+      "duration": 361,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "3I4OsTduUP4",
+      "title": "Indeterminada cero sobre cero I Ejemplo 3",
+      "duration": 292,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "icGxpUf5M3Y",
+      "title": "Indeterminada cero sobre cero I Ejemplo 4",
+      "duration": 209,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "HRfnSVZ5k3s",
+      "title": "Indeterminada cero sobre cero I Ejemplo 5",
+      "duration": 257,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "e2B6KCzGZWg",
+      "title": "Indeterminada cero sobre cero I Ejemplo 6",
+      "duration": 169,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "mOIWNI9Czss",
+      "title": "Indeterminada cero sobre cero I Ejemplo 7",
+      "duration": 381,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "mvkh3tKtn2A",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 1",
+      "duration": 284,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "xAk2WC_hZWI",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 2",
+      "duration": 256,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "bpYR_zWKeT0",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 3",
+      "duration": 255,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "4O_Rn-DfNjs",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 4",
+      "duration": 261,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "WjKTBbv6hpQ",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 5",
+      "duration": 320,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "yoXjriex8Sc",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 6",
+      "duration": 372,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "nMAcW4iFT0c",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 7",
+      "duration": 299,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "7hggfyUlqQg",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 8",
+      "duration": 240,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "6JKBE4f8F5o",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 9",
+      "duration": 507,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "5LJlZYOZ91I",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 10",
+      "duration": 217,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "BOSbg87AZEc",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 11",
+      "duration": 300,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "9f9wsE4XtZw",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 12",
+      "duration": 254,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "6imNK6DzUE0",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 13",
+      "duration": 280,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "Uj-iNvjRX0k",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 14",
+      "duration": 500,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "ykEycrQba_Q",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 15",
+      "duration": 263,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "nlLtj3kYf58",
+      "title": "Indeterminada infinito sobre infinito I Ejemplo 16",
+      "duration": 177,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "HR7zMzTUHSc",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 1",
+      "duration": 323,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "pWBXePFXYX8",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 2",
+      "duration": 238,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "aSpWR2VKmOo",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 3",
+      "duration": 250,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "nJhkL5nkKIw",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 4",
+      "duration": 460,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "srQTJ_1HrWg",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 5",
+      "duration": 293,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "J39nKHscatU",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 6",
+      "duration": 477,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "W3rmTloPgVQ",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 7",
+      "duration": 240,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "EES5Yc-ORT8",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 8",
+      "duration": 289,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "LdROTRSBJNI",
+      "title": "Indeterminada infinito menos infinito I Ejemplo 9",
+      "duration": 232,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "yR_oMAupoyc",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 1",
+      "duration": 354,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "0LzLpNQqcVw",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 2",
+      "duration": 231,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "t4pP0ru2sTI",
+      "title": "Indeterminada 1 elevada a la infinito I Ejemplo 3",
+      "duration": 247,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "7oc7Zgxwz98",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 4",
+      "duration": 221,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "wGHUOabbiXc",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 5",
+      "duration": 311,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "Pu8TOR7gcAw",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 6",
+      "duration": 265,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "9cB4Gm3RN6U",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 7",
+      "duration": 228,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "mZOdr5saVlM",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 8",
+      "duration": 298,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "27AYBoKLC9Q",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 9",
+      "duration": 203,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "mg52PgglsTk",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 10",
+      "duration": 205,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "ZoJB5Eef9yI",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 11",
+      "duration": 321,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "TYgp1ySmlqI",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 12",
+      "duration": 243,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "TlGqVfBBs0M",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 13",
+      "duration": 279,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "PA3i8Ur1D8Y",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 14",
+      "duration": 389,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "3Dv7fpljG1w",
+      "title": "Indeterminada 1 elevado a la infinito I Ejemplo 15",
+      "duration": 326,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "TjSkTx7A9FI",
+      "title": "Indeterminada infinito por cero I Ejemplo 1",
+      "duration": 344,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "QAv-CUPSmag",
+      "title": "Indeterminada infinito por cero I Ejemplo 2",
+      "duration": 384,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "GLjueVyKUUQ",
+      "title": "Indeterminada infinito por cero I Ejemplo 3",
+      "duration": 467,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "8dKcPVZegcU",
+      "title": "Indeterminada infinito por cero I Ejemplo 4",
+      "duration": 357,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "-u8WFTd3KeY",
+      "title": "Indeterminada infinito por cero I Ejemplo 5",
+      "duration": 353,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "hfxRnAA6jJQ",
+      "title": "Indeterminada infinito por infinito I Ejemplo 6",
+      "duration": 406,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "fddsIB50fY8",
+      "title": "Indeterminada infinito por cero I Ejemplo 6",
+      "duration": 356,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "jisLz-HFvC0",
+      "title": "Indeterminada infinito elevado a la cero I Ejemplo 1",
+      "duration": 473,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "NKVIivgNgXw",
+      "title": "Indeterminada infinito elevado a la cero I Ejemplo 2",
+      "duration": 196,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "cqw_gB7iars",
+      "title": "Indeterminada infinito elevado a la cero I Ejemplo 3",
+      "duration": 184,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "aZgnfqLj20c",
+      "title": "Indeterminada infinito elevado a la cero I Ejemplo 4",
+      "duration": 197,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "fP90clg3Gjo",
+      "title": "Indeterminada cero elevado a la cero I Ejemplo 1",
+      "duration": 270,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "ihLEDpHr9Do",
+      "title": "Límite de una sucesión I Ejemplo 1",
+      "duration": 598,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "_yTuOuHzxuM",
+      "title": "Límite de una sucesión I Ejemplo 2",
+      "duration": 548,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "urUOL4RYzxE",
+      "title": "Límite de una sucesión I Ejemplo 3",
+      "duration": 466,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "DfNAcMck1fk",
+      "title": "Límite de una sucesión I Ejemplo 4",
+      "duration": 502,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "MczkzDLgct0",
+      "title": "Límite de una sucesión I Ejemplo 5",
+      "duration": 282,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "uQoqCvMh0u0",
+      "title": "Límite de una sucesión I Ejemplo 6",
+      "duration": 337,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "zTai7rMB3mg",
+      "title": "Límite de una sucesión I Ejemplo 7",
+      "duration": 271,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "Yk9miZ87BSo",
+      "title": "Límite de una sucesión I Ejemplo 8",
+      "duration": 219,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "5upgceIl6cs",
+      "title": "Límite de una sucesión I Ejemplo 9",
+      "duration": 317,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "0unmTdNNQ_I",
+      "title": "Límite de una sucesión I Ejemplo 10",
+      "duration": 235,
+      "section": "Formas indeterminadas en sucesiones"
+    },
+    {
+      "id": "1GCgSkZrZWk",
+      "title": "Serie I Definición",
+      "duration": 687,
+      "section": "Series"
+    },
+    {
+      "id": "BxVagYPa31A",
+      "title": "Valor de convergencia de una serie 1",
+      "duration": 281,
+      "section": "Series"
+    },
+    {
+      "id": "MVcFbRw4Q_8",
+      "title": "Valor de convergencia de una serie 2",
+      "duration": 300,
+      "section": "Series"
+    },
+    {
+      "id": "2V9LVX4xWVk",
+      "title": "Valor de convergencia de una serie 3",
+      "duration": 457,
+      "section": "Series"
+    },
+    {
+      "id": "CoyTdqZ9IZk",
+      "title": "Valor de convergencia de una serie 4",
+      "duration": 611,
+      "section": "Series"
+    },
+    {
+      "id": "o5_sHeDtjmU",
+      "title": "Valor de convergencia de una serie 5",
+      "duration": 335,
+      "section": "Series"
+    },
+    {
+      "id": "mxLAItNYqQo",
+      "title": "Valor de convergencia de una serie 6",
+      "duration": 382,
+      "section": "Series"
+    },
+    {
+      "id": "QIlcTTp_RzA",
+      "title": "Series divergentes 1",
+      "duration": 285,
+      "section": "Series"
+    },
+    {
+      "id": "54UXF6ptB-k",
+      "title": "Serie geométrica",
+      "duration": 467,
+      "section": "Series"
+    },
+    {
+      "id": "3Bmwk3AdYww",
+      "title": "Series divergentes 2",
+      "duration": 279,
+      "section": "Series"
+    },
+    {
+      "id": "dCGfo3A5ak8",
+      "title": "Series divergentes 3",
+      "duration": 226,
+      "section": "Series"
+    },
+    {
+      "id": "1pPM1017M_w",
+      "title": "Series divergentes 4",
+      "duration": 344,
+      "section": "Series"
+    },
+    {
+      "id": "iaF_NJRzGRU",
+      "title": "Series divergentes 5",
+      "duration": 175,
+      "section": "Series"
+    },
+    {
+      "id": "EdRuJbPQWqQ",
+      "title": "Series I Propiedad 1",
+      "duration": 583,
+      "section": "Series"
+    },
+    {
+      "id": "21BnWfS5t60",
+      "title": "Series I Propiedad 2 y 3",
+      "duration": 508,
+      "section": "Series"
+    },
+    {
+      "id": "w1ZRvpBmh2Y",
+      "title": "Series I Propiedad 4",
+      "duration": 318,
+      "section": "Series"
+    },
+    {
+      "id": "UoBH0H04fsE",
+      "title": "Series I Propiedad 5",
+      "duration": 215,
+      "section": "Series"
+    },
+    {
+      "id": "O_-NfgqMOF8",
+      "title": "Series I Propiedad 6",
+      "duration": 233,
+      "section": "Series"
+    },
+    {
+      "id": "hC8APeKBlXE",
+      "title": "Criterio del termino enesimo 1",
+      "duration": 524,
+      "section": "Series"
+    },
+    {
+      "id": "1xrPmu2h45k",
+      "title": "Criterio del termino enesimo 2",
+      "duration": 328,
+      "section": "Series"
+    },
+    {
+      "id": "gtHGF_ewhnM",
+      "title": "Criterio del termino enesimo 3",
+      "duration": 389,
+      "section": "Series"
+    },
+    {
+      "id": "i3sqP0acACk",
+      "title": "Criterio del termino enesimo 4",
+      "duration": 270,
+      "section": "Series"
+    },
+    {
+      "id": "VZBqMLrduhs",
+      "title": "Criterio del termino enesimo 5",
+      "duration": 362,
+      "section": "Series"
+    },
+    {
+      "id": "9UEpgUw_dGM",
+      "title": "Criterio del termino enesimo 6",
+      "duration": 306,
+      "section": "Series"
+    },
+    {
+      "id": "VYVIvUCn5ZI",
+      "title": "Criterio de comparación 1",
+      "duration": 355,
+      "section": "Series"
+    },
+    {
+      "id": "GH7BLSuzqY4",
+      "title": "Criterio de comparación 2",
+      "duration": 251,
+      "section": "Series"
+    },
+    {
+      "id": "lqCvu_ByBac",
+      "title": "Criterio de comparación 3",
+      "duration": 250,
+      "section": "Series"
+    },
+    {
+      "id": "fEDQP45Ya_g",
+      "title": "Criterio de comparación 4",
+      "duration": 219,
+      "section": "Series"
+    },
+    {
+      "id": "hyWjPRc1mR4",
+      "title": "Criterio de comparación 5",
+      "duration": 286,
+      "section": "Series"
+    },
+    {
+      "id": "QGoGpQhZYr8",
+      "title": "Criterio de comparación 6",
+      "duration": 348,
+      "section": "Series"
+    },
+    {
+      "id": "g3PcDK5irMc",
+      "title": "Criterio de comparación 7",
+      "duration": 166,
+      "section": "Series"
+    },
+    {
+      "id": "6SsUt0Gw3-c",
+      "title": "Criterio de la integral 1",
+      "duration": 478,
+      "section": "Series"
+    },
+    {
+      "id": "u0K9i2v2UjQ",
+      "title": "Criterio de la integral 2",
+      "duration": 538,
+      "section": "Series"
+    },
+    {
+      "id": "BJGcbXVFtjU",
+      "title": "Criterio de la integral 3",
+      "duration": 213,
+      "section": "Series"
+    },
+    {
+      "id": "LmsHojWXfDw",
+      "title": "Criterio de la integral 4",
+      "duration": 297,
+      "section": "Series"
+    },
+    {
+      "id": "43vR0-W5nis",
+      "title": "Criterio de la integral 5",
+      "duration": 401,
+      "section": "Series"
+    },
+    {
+      "id": "kIpIYvrgz1Y",
+      "title": "Criterio de la integral 6",
+      "duration": 416,
+      "section": "Series"
+    },
+    {
+      "id": "jTMx2afkbcc",
+      "title": "Criterio de comparación 8",
+      "duration": 249,
+      "section": "Series"
+    },
+    {
+      "id": "IDWfCJyIAFk",
+      "title": "Series divergentes 6",
+      "duration": 159,
+      "section": "Series"
+    },
+    {
+      "id": "SD_GXOI25tU",
+      "title": "Criterio del resto",
+      "duration": 536,
+      "section": "Series"
+    },
+    {
+      "id": "jzzeGXNjIao",
+      "title": "Criterio asintotico 1",
+      "duration": 429,
+      "section": "Series"
+    },
+    {
+      "id": "Xhy6EWGs8vc",
+      "title": "Criterio asintotico 2",
+      "duration": 388,
+      "section": "Series"
+    },
+    {
+      "id": "5lqT38MMQ2U",
+      "title": "Criterio asintotico 3",
+      "duration": 363,
+      "section": "Series"
+    },
+    {
+      "id": "swEFp2fQV7Q",
+      "title": "Criterio asintotico 4",
+      "duration": 367,
+      "section": "Series"
+    },
+    {
+      "id": "2sfbx8L2iZk",
+      "title": "Criterio asintotico 5",
+      "duration": 441,
+      "section": "Series"
+    },
+    {
+      "id": "OnlWP0-a9bM",
+      "title": "Criterio asintotico 6",
+      "duration": 224,
+      "section": "Series"
+    },
+    {
+      "id": "jNripDxzpF0",
+      "title": "Criterio de paso al límite 1",
+      "duration": 528,
+      "section": "Series"
+    },
+    {
+      "id": "1J6oINk0_yU",
+      "title": "Criterio de paso al límite 2",
+      "duration": 437,
+      "section": "Series"
+    },
+    {
+      "id": "T16Ei74R_Lc",
+      "title": "Criterio de paso al límite 3",
+      "duration": 418,
+      "section": "Series"
+    },
+    {
+      "id": "8687oOx4Ibw",
+      "title": "Criterio del paso al límite 4",
+      "duration": 243,
+      "section": "Series"
+    },
+    {
+      "id": "AKgqUxwZaV4",
+      "title": "Criterio de paso al límite 5",
+      "duration": 433,
+      "section": "Series"
+    },
+    {
+      "id": "bHAA_eHYWGM",
+      "title": "Criterio de paso al límite 6",
+      "duration": 532,
+      "section": "Series"
+    },
+    {
+      "id": "3MsGMASahj0",
+      "title": "Criterio de paso al límite 7",
+      "duration": 352,
+      "section": "Series"
+    },
+    {
+      "id": "LzhQYbS0wyM",
+      "title": "Criterio de paso al límite 8",
+      "duration": 253,
+      "section": "Series"
+    },
+    {
+      "id": "Mt7ONco88bU",
+      "title": "Criterio de paso al límite 9",
+      "duration": 584,
+      "section": "Series"
+    },
+    {
+      "id": "sJCMvGxAgJM",
+      "title": "Criterio del cociente o criterio de la razón 1",
+      "duration": 270,
+      "section": "Series"
+    },
+    {
+      "id": "GFAX1sWZ7YA",
+      "title": "Criterio del cociente o criterio de la razón 2",
+      "duration": 381,
+      "section": "Series"
+    },
+    {
+      "id": "6YxP-o-TTmo",
+      "title": "Criterio del cociente o criterio de la razón 3",
+      "duration": 346,
+      "section": "Series"
+    },
+    {
+      "id": "pkgXRhkLwj8",
+      "title": "Criterio del cociente o criterio de la razón 4",
+      "duration": 294,
+      "section": "Series"
+    },
+    {
+      "id": "O60eftMGA4s",
+      "title": "Criterio del cociente o criterio de la razón 5",
+      "duration": 396,
+      "section": "Series"
+    },
+    {
+      "id": "5dVhx3hGFWc",
+      "title": "Criterio del cociente o criterio de la razón 6",
+      "duration": 260,
+      "section": "Series"
+    },
+    {
+      "id": "cwiwF9neVBc",
+      "title": "Criterio del cociente o criterio de la razón 7",
+      "duration": 257,
+      "section": "Series"
+    },
+    {
+      "id": "6-S8FNfgPb8",
+      "title": "Criterio del cociente o criterio de la razón 8",
+      "duration": 304,
+      "section": "Series"
+    },
+    {
+      "id": "H6RluhFsukI",
+      "title": "Criterio del cociente o criterio de la razón 9",
+      "duration": 253,
+      "section": "Series"
+    },
+    {
+      "id": "_ZfZv1WYUyE",
+      "title": "Criterio de la raíz 1",
+      "duration": 297,
+      "section": "Series"
+    },
+    {
+      "id": "mWHbJurkskU",
+      "title": "Criterio de la raíz 2",
+      "duration": 433,
+      "section": "Series"
+    },
+    {
+      "id": "1N4F4X-oSzI",
+      "title": "Criterio de la raíz 3",
+      "duration": 258,
+      "section": "Series"
+    },
+    {
+      "id": "599-pvOEeIA",
+      "title": "Criterio de la raíz 4",
+      "duration": 226,
+      "section": "Series"
+    },
+    {
+      "id": "H_CkECFq2Sw",
+      "title": "Criterio de la raíz 5",
+      "duration": 218,
+      "section": "Series"
+    },
+    {
+      "id": "yTIXRm1z7-Y",
+      "title": "Criterio de la raíz 6",
+      "duration": 299,
+      "section": "Series"
+    },
+    {
+      "id": "cEjAPzYC88s",
+      "title": "Criterio de la raíz 7",
+      "duration": 518,
+      "section": "Series"
+    },
+    {
+      "id": "1FmOQukUu-w",
+      "title": "Criterio de la raíz 8",
+      "duration": 463,
+      "section": "Series"
+    },
+    {
+      "id": "BSdVhVIEsaw",
+      "title": "Criterio de Guss 1",
+      "duration": 654,
+      "section": "Series"
+    },
+    {
+      "id": "NuG7oQQXUC8",
+      "title": "Criterio de Gauss 2",
+      "duration": 598,
+      "section": "Series"
+    },
+    {
+      "id": "BzEuj_VGv3M",
+      "title": "Serie alternada 1",
+      "duration": 396,
+      "section": "Series"
+    },
+    {
+      "id": "-tgwSZlUsJU",
+      "title": "Serie alternada 2",
+      "duration": 364,
+      "section": "Series"
+    },
+    {
+      "id": "XiHk8GPTVVY",
+      "title": "Serie absolutamente convergente",
+      "duration": 396,
+      "section": "Series"
+    },
+    {
+      "id": "FP13jH05Ojk",
+      "title": "Convergencia condicional",
+      "duration": 296,
+      "section": "Series"
+    },
+    {
+      "id": "1_GAAtBm8-M",
+      "title": "Criterio de convergencia absoluta",
+      "duration": 401,
+      "section": "Series"
+    },
+    {
+      "id": "FKWiD2CCFOk",
+      "title": "Series alternadas divergentes",
+      "duration": 297,
+      "section": "Series"
+    },
+    {
+      "id": "GbOMcWlxBPo",
+      "title": "Convergencia absoluta 1",
+      "duration": 404,
+      "section": "Series"
+    },
+    {
+      "id": "jaxfo4TzNok",
+      "title": "Convergencia absoluta 2",
+      "duration": 493,
+      "section": "Series"
+    },
+    {
+      "id": "t1g_MJ0JSm4",
+      "title": "Convergencia absoluta 3",
+      "duration": 337,
+      "section": "Series"
+    },
+    {
+      "id": "3h92j1Qj1gQ",
+      "title": "Convergencia condicional 1",
+      "duration": 395,
+      "section": "Series"
+    },
+    {
+      "id": "zdqDrbnBY8k",
+      "title": "Convergencia condicional 2",
+      "duration": 412,
+      "section": "Series"
+    },
+    {
+      "id": "-oRTwasQUow",
+      "title": "Resumen I Convergencia absoluta y condicional de series",
+      "duration": 323,
+      "section": "Series"
+    },
+    {
+      "id": "21r8Phr3EWI",
+      "title": "Definición Series de Potencia",
+      "duration": 334,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "S0B3MoHUXrI",
+      "title": "Intervalo de convergencia de una serie de potencia 1",
+      "duration": 441,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Xqj5bsQdUEM",
+      "title": "Intervalo de convergencia de una serie de potencia 2",
+      "duration": 410,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "tTcEPxEA4Qs",
+      "title": "Intervalo de convergencia de una serie de potencia 3",
+      "duration": 267,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Zck67KetowI",
+      "title": "Intervalo de convergencia de una serie de potencia 4",
+      "duration": 420,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "uOzsyWtFpnE",
+      "title": "Intervalo de convergencia de una serie de potencia 5",
+      "duration": 262,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "dDh5ZKPRRf4",
+      "title": "Intervalo de convergencia de una serie de potencia 6",
+      "duration": 474,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "dQSvo7GfAFY",
+      "title": "Intervalo de convergencia de una serie de potencia 7",
+      "duration": 451,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "AK9G_7RK3jc",
+      "title": "Intervalo de convergencia de una serie de potencia 8",
+      "duration": 368,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "vgZDMefhWE4",
+      "title": "Intervalo de convergencia de una serie de potencia 9",
+      "duration": 536,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "WwEU0NKs6_I",
+      "title": "Intervalo de convergencia de una serie de potencia 10",
+      "duration": 551,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "L0KZGrKk5vY",
+      "title": "Intervalo de convergencia de una serie de potencia 11",
+      "duration": 493,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "7pGf8eK5F_I",
+      "title": "Intervalo de convergencia de una serie de potencia 12",
+      "duration": 386,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "9hNP3ED48Io",
+      "title": "Serie geométrica",
+      "duration": 602,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "SRC1ZD-u-0Q",
+      "title": "Intervalo de convergencia de una serie de potencia 13",
+      "duration": 448,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "2fw1Z6kdlWc",
+      "title": "Intervalo de convergencia de una serie de potencia 14",
+      "duration": 241,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "k_aGSYPalKM",
+      "title": "Intervalo de convergencia de una serie de potencia 15",
+      "duration": 207,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "92ihbQDZoeg",
+      "title": "Intervalo de convergencia de una serie de potencia 16",
+      "duration": 298,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Y9o6SNCocWc",
+      "title": "Intervalo de convergencia de una serie de potencia 17",
+      "duration": 231,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "0iL3j2nAui8",
+      "title": "Intervalo de convergencia de una serie de potencia 18",
+      "duration": 272,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "ZFaN4dS0avM",
+      "title": "Intervalo de convergencia de una serie de potencia 19",
+      "duration": 387,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "mEjjkVMBiNc",
+      "title": "Propiedades I Series de potencia",
+      "duration": 316,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "8eWYpcN6o7k",
+      "title": "Suma I Series de potencia",
+      "duration": 394,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "gT4VnGKhrzA",
+      "title": "Producto I Serie de potencia",
+      "duration": 299,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "tiS_f2Rp4dI",
+      "title": "Producto de dos series 1",
+      "duration": 293,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "F6qz86WQuUk",
+      "title": "Producto de dos series 2",
+      "duration": 540,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "SmgS0vbX3Ak",
+      "title": "División I Serie de potencia",
+      "duration": 521,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "l5wUpFUWnks",
+      "title": "Serie de Taylor",
+      "duration": 353,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "2dzo9lcfiLI",
+      "title": "Serie de Maclaurint para la función exponencial",
+      "duration": 497,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "xXlLjSWQnDI",
+      "title": "Valor de convergencia de series",
+      "duration": 218,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "0jaI4zEU2hY",
+      "title": "Aplicación I Serie exponencial 1",
+      "duration": 277,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "bjkx8i1t4aA",
+      "title": "Aplicación I Serie exponencial 2",
+      "duration": 331,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "hqoldBfG6lw",
+      "title": "Aplicación I Serie exponencial 3",
+      "duration": 316,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "McivNXR-Hoc",
+      "title": "Derivada I Serie de potencia",
+      "duration": 237,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Yo3w1wuPRkY",
+      "title": "Integral I Serie de potencia",
+      "duration": 222,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "ta7Z0plx_tU",
+      "title": "Función senx I Serie de potencia",
+      "duration": 540,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "UbKJhgVW-hQ",
+      "title": "Convergencia de la serie senx",
+      "duration": 365,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "hFJbrhMEudg",
+      "title": "Serie de potencia de senax",
+      "duration": 226,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "cDcesyDpbcA",
+      "title": "Aplicación I Serie de senx",
+      "duration": 218,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Wz2qab5ZHMo",
+      "title": "Integral I Serie senx",
+      "duration": 207,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "k05l2wZ-dlI",
+      "title": "Serie de potencia de la función cosx",
+      "duration": 200,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "kUG_iYPw-WI",
+      "title": "Aplicación I Serie de cosx 1",
+      "duration": 176,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Zp5x0Yv0_tU",
+      "title": "Aplicación I Serie de cosx 2",
+      "duration": 168,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "m1Cm2ymJc7w",
+      "title": "Serie de Taylor de senx",
+      "duration": 249,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "M5Sj3fQI-Ig",
+      "title": "Serie de Taylor de cosx",
+      "duration": 229,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "npnV5_TivSs",
+      "title": "Serie binomial",
+      "duration": 630,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "aVI9gO2ao6Y",
+      "title": "Serie geométrica",
+      "duration": 388,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "s74JmNAfhOY",
+      "title": "Aplicación de la serie geométrica derivando",
+      "duration": 162,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "OTCiChxfayw",
+      "title": "Serie de lnx+1",
+      "duration": 248,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "S3cNpmEySno",
+      "title": "Aplicación I Serie geométrica 1",
+      "duration": 220,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "jeMhhNBy40c",
+      "title": "Aplicación I Serie geométrica 2",
+      "duration": 164,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "-L_GHTaTLz0",
+      "title": "Serie de potencia de acrtanx",
+      "duration": 216,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "r88Q3w0GgLo",
+      "title": "Serie geométrica 2",
+      "duration": 347,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "8PElH2IaNdQ",
+      "title": "Aplicación de la serie geométrica 2",
+      "duration": 210,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "_9wczIE7JSA",
+      "title": "Serie de Taylor de una función 1",
+      "duration": 276,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "Oi3d36nzkG8",
+      "title": "Serie de Taylor de una función 2",
+      "duration": 506,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "S7FmUJ3mYSc",
+      "title": "Serie de Maclaurint de una función 1",
+      "duration": 456,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "aHPOIqmwaRc",
+      "title": "Serie de la función senh(x)",
+      "duration": 436,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "2-ejUUfqEQo",
+      "title": "Serie de Maclaurint de la función sen(x) al cuadrado",
+      "duration": 389,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "mLjod9USVJs",
+      "title": "Serie de Maclaurint de la función sen(x) al cubo",
+      "duration": 550,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "N8butsKs0Ic",
+      "title": "Serie de Maclaurint de una función 2",
+      "duration": 436,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "pU6ORFE0sv8",
+      "title": "Serie de Maclaurint de una función 3",
+      "duration": 522,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "XNHJTqFPR60",
+      "title": "Serie de Maclaurint de la función ln(x+1)",
+      "duration": 215,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "mmJ38mkO0Qk",
+      "title": "Serie de Maclaurint de la función arctan(x)",
+      "duration": 220,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "vuPIft-94nw",
+      "title": "Serie de Maclaurint de una función 4",
+      "duration": 327,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "GWdLvoDhxS4",
+      "title": "Valor de convergencia de una serie 1",
+      "duration": 256,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "QCDMYZhEZ1I",
+      "title": "Valor de convergencia de una serie 2",
+      "duration": 226,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "rBQGp1xuhws",
+      "title": "Valor de convergencia de una serie 3",
+      "duration": 328,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "G0jixe9017A",
+      "title": "Valor de convergencia de una serie 4",
+      "duration": 528,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "dfKe7EN_MaE",
+      "title": "Valor de convergencia de una serie 5",
+      "duration": 421,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "0qkRrCWGJpg",
+      "title": "Valor de convergencia de una serie 6",
+      "duration": 198,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "4fafiSjmAfA",
+      "title": "Serie de Maclaurint de una función 5",
+      "duration": 520,
+      "section": "Series de potencias"
+    },
+    {
+      "id": "MHeBfijWof8",
+      "title": "Serie de Taylor de una función",
+      "duration": 422,
+      "section": "Series de potencias"
+    }
+  ]
+}

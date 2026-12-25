@@ -1,0 +1,746 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "Marcelino Jesús Barrio Escrich",
+  "updated": "2018-04-29",
+  "lessons": [
+    {
+      "id": "EcpiC63jwUs",
+      "title": "1.2 Igualdad de vectores. Producto por un escalar Suma.",
+      "duration": 737,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "i2DndCcKL4M",
+      "title": "1.3 Componentes de un vector",
+      "duration": 566,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "qbWaoRVRG2Y",
+      "title": "1.4 Producto escalar",
+      "duration": 492,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "A50hr2R6GKc",
+      "title": "1.1 Escalares.Vectores.Clases de vectores",
+      "duration": 642,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "sBHSf4DZcNs",
+      "title": "1.7 Vectores deslizantes. Momento respecto de un punto",
+      "duration": 873,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "ZikG0rh9fvs",
+      "title": "1.8 Momento de un vector respecto de un eje",
+      "duration": 1157,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "nvFm9nPOSdI",
+      "title": "1.9 Sistemas de vectores deslizantes. Resultante Momento Equivalentes",
+      "duration": 737,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "rL6sBZU8HlY",
+      "title": "1.10 Momento míinimo. Eje central",
+      "duration": 963,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "CWqXG2RQGKQ",
+      "title": "1.11 Par de vectores. Sistema de vectores coplanarios",
+      "duration": 429,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "4ALrApKadAQ",
+      "title": "1.12 Sistemas de vectores deslizantes paralelos",
+      "duration": 1222,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "VsRieHJgqcA",
+      "title": "Presentación",
+      "duration": 764,
+      "section": "Álgebra vectorial"
+    },
+    {
+      "id": "goE-t6XQKWI",
+      "title": "2.1 Coordenadas polares",
+      "duration": 735,
+      "section": "Sistemas de coordenadas"
+    },
+    {
+      "id": "NuO580450Ig",
+      "title": "2.2 Coordenadas cilindricas",
+      "duration": 646,
+      "section": "Sistemas de coordenadas"
+    },
+    {
+      "id": "QoN3kJK3rg4",
+      "title": "2 3 Coordenadas esféricas",
+      "duration": 1357,
+      "section": "Sistemas de coordenadas"
+    },
+    {
+      "id": "RubQTB52x0Q",
+      "title": "4.1 Campo escalar. Campo vectorial",
+      "duration": 176,
+      "section": "Campos escalares y vectoriales"
+    },
+    {
+      "id": "Kw1mW35uP4o",
+      "title": "4.2 Gradiente de un campo escalar",
+      "duration": 935,
+      "section": "Campos escalares y vectoriales"
+    },
+    {
+      "id": "7o-mNexZbyU",
+      "title": "4.3 Divergencia de un campo vectorial",
+      "duration": 1713,
+      "section": "Campos escalares y vectoriales"
+    },
+    {
+      "id": "I54J0hS9clE",
+      "title": "4.4 Rotacional de un campo vectorial",
+      "duration": 2507,
+      "section": "Campos escalares y vectoriales"
+    },
+    {
+      "id": "mHvITNH2zvg",
+      "title": "5.2 Concepto de tensor cartesiano",
+      "duration": 2284,
+      "section": "Cálculo tensorial"
+    },
+    {
+      "id": "sq_SNS0G2lo",
+      "title": "5.1 Tensores cartesianos. Transformación de coordenadas",
+      "duration": 964,
+      "section": "Cálculo tensorial"
+    },
+    {
+      "id": "fMeauwMdqI4",
+      "title": "5.3 Tensores en general.Transformación de coordenadas curvilíneas",
+      "duration": 1989,
+      "section": "Cálculo tensorial"
+    },
+    {
+      "id": "jbOY-iWUgh8",
+      "title": "5.4 Generalización del concepto de tensor",
+      "duration": 2072,
+      "section": "Cálculo tensorial"
+    },
+    {
+      "id": "x2cILkqBefk",
+      "title": "6.1 Mecánica. Cinemática del punto",
+      "duration": 2434,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "ennx3EpBd8Q",
+      "title": "6.2 Clases de movimientos independientemente de la trayectoria",
+      "duration": 1625,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "bK6_hTaiyrM",
+      "title": "6.3 Estudio vectorial del movimiento de un punto",
+      "duration": 722,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "n7YzHi7jJgE",
+      "title": "6.4 Aceleración normal y tangencial",
+      "duration": 1113,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "gEoUJ_x-1iE",
+      "title": "6.5 Hodógrafa respecto de un punto",
+      "duration": 193,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "yJr-XACW1Gc",
+      "title": "6.6 Velocidad areolar",
+      "duration": 458,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "HaWsyg3DQ2g",
+      "title": "6.7 Movimiento circular",
+      "duration": 631,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "9Vc9c5NXlos",
+      "title": "6.8 Movimiento en polares y cilíndricas",
+      "duration": 982,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "L67UFobg-gI",
+      "title": "6.9 Movimiento en esféricas",
+      "duration": 1661,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "8yj2nFc5Hgs",
+      "title": "6.10 Movimientos centrales",
+      "duration": 454,
+      "section": "Cinemática del punto"
+    },
+    {
+      "id": "4x75sk5cX9U",
+      "title": "7.1 Sólido rígido. Grados de libertad",
+      "duration": 335,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "RRUOeppa6GM",
+      "title": "7.2 Movimientos elementales. Traslación y rotación",
+      "duration": 545,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "dT993XwUwvc",
+      "title": "7.3 Movimiento general instantáneo de un sólido",
+      "duration": 1079,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "Qk6uy3yVLQI",
+      "title": "7.4 Movimiento helicoidal equivalente",
+      "duration": 1318,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "s7Tpar2AXlw",
+      "title": "7.5 Aceleración de los puntos de un sólido",
+      "duration": 345,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "SabM_mAK58I",
+      "title": "7.6 Movimiento plano",
+      "duration": 1000,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "9YgJlWxhy_o",
+      "title": "7.7 Polares fija y móvil",
+      "duration": 1562,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "o2sXVpsHKM0",
+      "title": "7.8 Ejemplo de cálculo de polares",
+      "duration": 1496,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "gSqHxDW53IM",
+      "title": "7.9 Aceleración del movimiento plano",
+      "duration": 561,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "fyIwatLtaSY",
+      "title": "7.10 Moviento plano de rodadura",
+      "duration": 542,
+      "section": "Cinemática del sólido rígido"
+    },
+    {
+      "id": "2AHsNnHJYBI",
+      "title": "8.1 Movimientos absoluto, relativo y de arrastre",
+      "duration": 234,
+      "section": "Movimiento relativo del punto"
+    },
+    {
+      "id": "CScJi7oh_fE",
+      "title": "8.2 Derivada de un vector referido a un sistema móvil",
+      "duration": 952,
+      "section": "Movimiento relativo del punto"
+    },
+    {
+      "id": "EpjmVJ6Jef0",
+      "title": "8.3 Composición de velocidades",
+      "duration": 673,
+      "section": "Movimiento relativo del punto"
+    },
+    {
+      "id": "GYF2akkrD4w",
+      "title": "8.4 Aceleración. Teorema de Coriolis",
+      "duration": 560,
+      "section": "Movimiento relativo del punto"
+    },
+    {
+      "id": "qObxr6Tkwso",
+      "title": "9.1 Composición de traslaciones",
+      "duration": 102,
+      "section": "Movimiento relativo del sólido"
+    },
+    {
+      "id": "W8atlqK9IRk",
+      "title": "9.2 Composición de rotaciones",
+      "duration": 386,
+      "section": "Movimiento relativo del sólido"
+    },
+    {
+      "id": "0pWR2xQH8eU",
+      "title": "9 3 Aplicación al movimiento general del sólido",
+      "duration": 502,
+      "section": "Movimiento relativo del sólido"
+    },
+    {
+      "id": "rNr_leT7JnY",
+      "title": "10.1 Fuerzas. Principios de Newton",
+      "duration": 763,
+      "section": "Principios de la dinámica"
+    },
+    {
+      "id": "ZL7BjwwggNQ",
+      "title": "10.2 Masa. Peso. Unidades de fuerza",
+      "duration": 567,
+      "section": "Principios de la dinámica"
+    },
+    {
+      "id": "H03vn-I-TR4",
+      "title": "10.3 Fuerzas exteriores e interiores. Diagramas",
+      "duration": 1042,
+      "section": "Principios de la dinámica"
+    },
+    {
+      "id": "r2y2hQS1yzk",
+      "title": "10.4 Resistencias pasivas",
+      "duration": 793,
+      "section": "Principios de la dinámica"
+    },
+    {
+      "id": "va7M5X6xjjw",
+      "title": "11.1 Ecuación fundamental. Componentes",
+      "duration": 765,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "qimhTAJvTkM",
+      "title": "11.2 Principio de D'Alambert",
+      "duration": 100,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "0PrVxwlJ-rw",
+      "title": "11.3 Cantidad de movimiento. Impulso",
+      "duration": 385,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "J3ZFDd7ql2w",
+      "title": "11.4 Teorema del momento cinético",
+      "duration": 368,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "lC4xbBShoS8",
+      "title": "11.5 Teorema de las áreas",
+      "duration": 396,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "_3m7Jna2-Kk",
+      "title": "11.6 Campo de fuerzas",
+      "duration": 116,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "QUiatLNB6PY",
+      "title": "11.7 Trabajo",
+      "duration": 1815,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "MzEs6zrr_FA",
+      "title": "11.7.1 Fuerza y trayectoria función de un parámetro",
+      "duration": 355,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "MEEoec8dOSY",
+      "title": "11.7.2 Fuerzas paralelas a una dirección",
+      "duration": 373,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "uhITL3TjKQ4",
+      "title": "11.7.3 Campo de fuerzas conservativo",
+      "duration": 688,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "nBuLc53CyPE",
+      "title": "11.7.4 Campo de fuerzas centrales",
+      "duration": 1934,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "FqfEzq5NSI8",
+      "title": "11.7.5 Fuerzas de rozamiento",
+      "duration": 441,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "aIbcpiyP2PA",
+      "title": "11.7.6 Fuerzas de interacción",
+      "duration": 270,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "OfTHBWLWU2c",
+      "title": "11.8 Potencia",
+      "duration": 114,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "59SYn6sjYLw",
+      "title": "11.9 Teorema de la energía cinética",
+      "duration": 338,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "QE9dzw-xXng",
+      "title": "11.10 Teoremas del trabajo y la energía",
+      "duration": 586,
+      "section": "Dinámica de la partícula"
+    },
+    {
+      "id": "3gxwcKTUh9g",
+      "title": "12.1 Partícula libre",
+      "duration": 938,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "3C67c-muBZU",
+      "title": "12.2 Partícula vinculada a una curva",
+      "duration": 871,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "GoHv3JWv2vM",
+      "title": "12.3 Partícula vinculada a una superficie lisa",
+      "duration": 762,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "guYGmdKDle8",
+      "title": "12.4 Movimiento elástico o armónico simple",
+      "duration": 1018,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "0Ybm5LrkPmM",
+      "title": "12.5 Movimiento vertical de una partícula pesada",
+      "duration": 803,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "8v2-S3wPA0Y",
+      "title": "12.6 Proyectiles en el vacio",
+      "duration": 1544,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "DC7Ayind4hY",
+      "title": "12.7 Proyectiles en un medio resistente",
+      "duration": 1105,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "Ea5FV4YWDVI",
+      "title": "12.8 Movimientos centrales",
+      "duration": 1652,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "m_C7t2udQpY",
+      "title": "12.9 Movimiento en un plano inclinado",
+      "duration": 1232,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "7BqjIXChELg",
+      "title": "12.10 Péndulo simple",
+      "duration": 1527,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "TRyxe8Zqh0E",
+      "title": "12.11 Péndulo esférico",
+      "duration": 1711,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "6NY0xsJJZBE",
+      "title": "12.12 Rizo",
+      "duration": 1010,
+      "section": "Problemas de dinámica de la partícula"
+    },
+    {
+      "id": "69Z8BuWgnFQ",
+      "title": "13.1 Momentos de inercia",
+      "duration": 820,
+      "section": "Momentos y productos de inercia"
+    },
+    {
+      "id": "d3Kp5-UDHRc",
+      "title": "13.2 Productos de inercia",
+      "duration": 113,
+      "section": "Momentos y productos de inercia"
+    },
+    {
+      "id": "vijYxNvyJ6s",
+      "title": "13.3 Radio de giro",
+      "duration": 122,
+      "section": "Momentos y productos de inercia"
+    },
+    {
+      "id": "LzRE-p8HjxY",
+      "title": "13.4 Teorema de Steiner",
+      "duration": 469,
+      "section": "Momentos y productos de inercia"
+    },
+    {
+      "id": "F-KI3JUI0UY",
+      "title": "13.5 Elipsoide de inercia",
+      "duration": 1422,
+      "section": "Momentos y productos de inercia"
+    },
+    {
+      "id": "qe3x0C6XQhw",
+      "title": "14.1 Teorema de la cantidad de movimiento",
+      "duration": 361,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "FJp3qC37ilk",
+      "title": "14.2 Teoremas del centro de gravedad",
+      "duration": 247,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "11g0K_4zIlc",
+      "title": "14.3 Teorema de la energía cinética",
+      "duration": 242,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "vLvWhooNEEE",
+      "title": "14.4 Energías potencial y mecánica",
+      "duration": 456,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "5IliiwXlCjY",
+      "title": "14.6 Teorema de las áreas",
+      "duration": 581,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "qDAv9_Z809w",
+      "title": "14. 7 Sistema de referencia S' en el centro de grav. G",
+      "duration": 117,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "QjH-qwH43Ek",
+      "title": "14.8 Cantidad de movimiento desde S' en G",
+      "duration": 230,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "tElmhSvjq6g",
+      "title": "14.9 Energía cinética desde S' en G",
+      "duration": 525,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "49m9lRmokfE",
+      "title": "14.10 Momento cinético desde S' en G",
+      "duration": 1178,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "hNmPBRgIIuM",
+      "title": "14.11 Choque de dos partículas",
+      "duration": 385,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "sLJEAZyZzjc",
+      "title": "14. 12 Choque central",
+      "duration": 1048,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "8IY7PCwX7Ng",
+      "title": "14.13 Choque oblicuo",
+      "duration": 1096,
+      "section": "Dinámica de sistemas"
+    },
+    {
+      "id": "XESLJOWwNbo",
+      "title": "15.1 Momento cinético por giro sobre eje fijo",
+      "duration": 728,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "iMsNZGxdBPs",
+      "title": "15.2 Energía cinética por giro sobre eje fijo",
+      "duration": 199,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "lTQu2S0hXls",
+      "title": "15.3 Dinámica del movimiento general plano",
+      "duration": 984,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "rUa0fRX4uME",
+      "title": "15.4 Dinámica del movimiento general en el espacio",
+      "duration": 2061,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "i9EF6XRelNc",
+      "title": "15.5 Energía cinética en el movimiento plano",
+      "duration": 210,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "EuXoiNicDss",
+      "title": "15.6 Trabajo de las fuerzas exteriores en el movimiento plano",
+      "duration": 513,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "A6bgmMJabLE",
+      "title": "15.7 Péndulo compuesto",
+      "duration": 756,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "r39_GmovObo",
+      "title": "15.8 Movimiento plano de rodadura",
+      "duration": 1169,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "NwuL5dzOkQQ",
+      "title": "15.9 Aclaraciones sobre el trabajo de las fuerzas",
+      "duration": 440,
+      "section": "Dinámica del sólido rígido"
+    },
+    {
+      "id": "oWiVSc5-fA0",
+      "title": "16.1 Estática. Equilibrio de la partícula",
+      "duration": 137,
+      "section": "Equilibrio de la partícula"
+    },
+    {
+      "id": "n4HrOq-nhb8",
+      "title": "16.2 Equilibrio de la partícula libre",
+      "duration": 289,
+      "section": "Equilibrio de la partícula"
+    },
+    {
+      "id": "nqvaOCJIy_w",
+      "title": "16.3 Estabilidad del equilibrio",
+      "duration": 360,
+      "section": "Equilibrio de la partícula"
+    },
+    {
+      "id": "eZHHjaXgwt4",
+      "title": "16.4 Equilibrio de la partícula ligada a una superficie",
+      "duration": 960,
+      "section": "Equilibrio de la partícula"
+    },
+    {
+      "id": "TLk2A6Ffo2Q",
+      "title": "16.5 Equilibrio de la partícula ligada a una curva",
+      "duration": 1301,
+      "section": "Equilibrio de la partícula"
+    },
+    {
+      "id": "cUl_MuKGXEY",
+      "title": "17.1 Condiciones universales de equilibrio",
+      "duration": 945,
+      "section": "Equilibrio de sistemas de partículas"
+    },
+    {
+      "id": "5Tu1ZNvoJjA",
+      "title": "17.2 Teorema de los trabajos virtuales",
+      "duration": 1434,
+      "section": "Equilibrio de sistemas de partículas"
+    },
+    {
+      "id": "gFkOmOmB9iE",
+      "title": "18.1 Equilibrio del sólido libre",
+      "duration": 515,
+      "section": "Equilibrio del sólido rígido"
+    },
+    {
+      "id": "_C5Rfb6Ue3s",
+      "title": "18.2 Equilibrio del sólido no libre",
+      "duration": 2660,
+      "section": "Equilibrio del sólido rígido"
+    },
+    {
+      "id": "IHffaol0D1s",
+      "title": "19.1 Método de las reacciones",
+      "duration": 1491,
+      "section": "Equilibrio de sistemas de sólidos"
+    },
+    {
+      "id": "aayuUMiQvtw",
+      "title": "19.2 Método de los trabajos virtuales",
+      "duration": 396,
+      "section": "Equilibrio de sistemas de sólidos"
+    },
+    {
+      "id": "5OjxJ9J5Oz0",
+      "title": "19.3 Sistemas pesados",
+      "duration": 411,
+      "section": "Equilibrio de sistemas de sólidos"
+    },
+    {
+      "id": "D8nbfm2LiYc",
+      "title": "20.1 Ecuaciones generales de equilibrio",
+      "duration": 1249,
+      "section": "Equilibrio de los hilos"
+    },
+    {
+      "id": "qfxeradNhUs",
+      "title": "20.2 Cable de un puente colgante",
+      "duration": 813,
+      "section": "Equilibrio de los hilos"
+    },
+    {
+      "id": "wfqIVM6DsB0",
+      "title": "20.3 Catenaria",
+      "duration": 1105,
+      "section": "Equilibrio de los hilos"
+    },
+    {
+      "id": "TSw4yU8AiMw",
+      "title": "20.4 Hilo apoyado en una superficie",
+      "duration": 562,
+      "section": "Equilibrio de los hilos"
+    }
+  ]
+}

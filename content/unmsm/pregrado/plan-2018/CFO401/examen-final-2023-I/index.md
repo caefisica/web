@@ -3,6 +3,7 @@ title: "Electricidad y Magnetismo: examen final 2023-I (Supanta)"
 layout: "exam"
 exam: "Examen final (Supanta)"
 semester: "2023-I"
+author: "gustavo-cuba-supanta"
 original: "https://drive.google.com/file/d/1CjT-VEOZntu-rXEtCmxAAR3cECfh3mfM/view"
 date: 2026-12-22
 draft: false

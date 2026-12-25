@@ -32,7 +32,7 @@
 				{{- else }}
 					<div>
 						<dt>Canal</dt>
-						<dd><a href="https://www.youtube.com/playlist?list={{ .Params.playlist }}">{{ .Params.channel }}</a></dd>
+						<dd><a href="{{ if .Params.joined }}{{ .Params.url }}{{ else }}https://www.youtube.com/playlist?list={{ .Params.playlist }}{{ end }}">{{ .Params.channel }}</a></dd>
 					</div>
 				{{- end }}
 				<div>

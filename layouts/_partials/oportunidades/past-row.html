@@ -3,7 +3,7 @@
 {{- with .fields }}{{ $facts = $facts | append (delimit . ", ") }}{{ end -}}
 {{- with .stipend }}{{ $facts = $facts | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}
 {{- with .place }}{{ $facts = $facts | append (delimit (split (strings.TrimSuffix ", Peru" .) ", " | uniq) ", ") }}{{ end -}}
-<li class="group" id="{{ .id }}">
+<li class="group row-stack" id="{{ .id }}">
 	<div class="row-main">
 		<a class="card-link" href="{{ (site.GetPage (printf "/oportunidades/convocatoria/%s" .id)).RelPermalink }}">{{ .title | strings.FirstUpper }}</a>
 		<p>{{ delimit $facts " · " }}</p>

@@ -3,6 +3,7 @@ title: "Física Nuclear I: práctica calificada 2018-II (Bravo)"
 layout: "exam"
 exam: "Práctica calificada (Bravo)"
 semester: "2018-II"
+author: "jorge-aurelio-bravo-cabrejos"
 original: "https://drive.google.com/file/d/1Kyf2D4V7VgUSsk5JH6IfuYhif7Du3uAU/view"
 date: 2026-12-22
 draft: false

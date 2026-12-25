@@ -3,6 +3,7 @@ title: "Física Matemática I: examen parcial 2020-I (Toribio)"
 layout: "exam"
 exam: "Examen parcial (Toribio)"
 semester: "2020-I"
+author: "richard-saul-toribio-saavedra"
 original: "https://drive.google.com/file/d/11BYH86o90nwfKnOQXul8aiFsIXkEhZHJ/view"
 date: 2026-12-22
 draft: false

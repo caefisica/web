@@ -5,25 +5,24 @@
 	<p class="text-muted">
 		Exámenes y prácticas de sus cursos, transcritos. Si son tuyos, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregirlos o pedir que los retiremos</a>.
 	</p>
-	{{- range . }}
-		<div class="facts">
-			<h3><a href="{{ .course.RelPermalink }}">{{ .course.Title }}</a></h3>
-			<dl>
-				{{- $exams := .exams }}
-				{{- $semesters := slice }}{{ range $exams }}{{ $semesters = $semesters | append .Params.semester }}{{ end }}
-				{{- range $semester := $semesters | uniq }}
-					<div>
-						<dt>{{ $semester }}</dt>
-						<dd>
-							{{- range $i, $exam := where $exams "Params.semester" $semester -}}
-								{{- if $i }} · {{ end -}}
-								{{- /* The name in brackets is the person this page is about. */ -}}
+	<ul class="rows">
+		{{- range . }}
+			{{- $exams := .exams }}
+			{{- $semesters := slice }}{{ range $exams }}{{ $semesters = $semesters | append .Params.semester }}{{ end }}
+			<li class="group">
+				<div class="row-main">
+					<a class="card-link" href="{{ .course.RelPermalink }}">{{ .course.Title }}</a>
+					{{- range $semester := $semesters | uniq }}
+						<p class="row-links">
+							<span>{{ $semester }}</span>
+							{{- range where $exams "Params.semester" $semester }}
+								{{- /* The name in brackets is the person this page is about. */}}
 								<a href="{{ .RelPermalink }}">{{ replaceRE ` \([^)]*\)$` "" .Params.exam }}<span class="sr-only"> {{ $semester }}</span></a>
-							{{- end -}}
-						</dd>
-					</div>
-				{{- end }}
-			</dl>
-		</div>
-	{{- end }}
+							{{- end }}
+						</p>
+					{{- end }}
+				</div>
+			</li>
+		{{- end }}
+	</ul>
 {{- end }}

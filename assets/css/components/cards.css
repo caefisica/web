@@ -11,7 +11,8 @@
       content: "";
     }
 
-    :is(.card, .group, .person, .org-face):hover & {
+    /* In a row the fill already marks the hover, so its title keeps its colour. */
+    :is(.card, .org-face):hover & {
       color: var(--link);
     }
   }
@@ -172,7 +173,7 @@
       text-underline-offset: 0.175em;
     }
 
-    & > li:is(:hover, :focus-within) .card-link {
+    & > li:is(:hover, :has(:focus-visible)) .card-link {
       text-decoration-color: currentcolor;
     }
 

@@ -3,6 +3,7 @@ title: "Electromagnetismo II: examen final 2019-I (Bustamante)"
 layout: "exam"
 exam: "Examen final (Bustamante)"
 semester: "2019-I"
+author: "angel-guillermo-bustamante-dominguez"
 original: "https://drive.google.com/file/d/1_hMNTbAifrPq12qKNkpErpgx-e2miHYX/view"
 date: 2026-12-22
 draft: false

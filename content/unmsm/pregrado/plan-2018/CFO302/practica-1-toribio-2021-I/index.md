@@ -3,6 +3,7 @@ title: "Física Matemática I: práctica calificada 1, 2021-I (Toribio)"
 layout: "exam"
 exam: "Práctica calificada 1 (Toribio)"
 semester: "2021-I"
+author: "richard-saul-toribio-saavedra"
 original: "https://drive.google.com/file/d/1sZllEDdnvazPG3hc22PDaduLYFFUnVQM/view"
 date: 2026-12-22
 draft: false

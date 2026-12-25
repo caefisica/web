@@ -3,6 +3,7 @@ title: "Cálculo II: examen parcial 2021-II (Salinas)"
 layout: "exam"
 exam: "Examen parcial (Salinas)"
 semester: "2021-II"
+author: "aldo-arquimedes-salinas-encinas"
 original: "https://drive.google.com/file/d/19UwDHkgExAHP4KeqehUvhi9pD34FTJY8/view"
 date: 2026-12-22
 draft: false

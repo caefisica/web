@@ -146,6 +146,22 @@ de primer nivel no llevan número, `sections` las lista en el orden de la clase:
     - Cinemática
 ```
 
+Un canal que reparte un curso en una lista por tema se escribe como un solo
+elemento. `lists` nombra las listas en el orden del curso, cada una con el
+título de su sección, y `url` enlaza el canal:
+
+```yaml
+- title: "Física II: elasticidad, fluidos y ondas"
+  lecturer: Cesar A. Izquierdo Merlo
+  url: https://www.youtube.com/user/IzquierdoCesar/playlists
+  lists:
+    - PLgeh_RfSoZhKFNfGzKY_luz9tRlFxLtuJ: Elasticidad
+    - PLgeh_RfSoZhI8jkChMIdSVtcsuE6WSXtA: Oscilaciones
+```
+
+Su `<id>` es el de la primera lista. Un video repetido queda en la primera
+sección que lo tiene.
+
 Una carpeta que `sections` no nombra va después, por nombre. Una lista que
 varios cursos citan tiene una sola página, con el título y la descripción del
 primer curso. Cualquier otro enlace (un canal, una página con enlaces) se lista
@@ -226,7 +242,10 @@ layout: "exam"
 ```
 
 `author` es el slug del docente que lo tomó. No uses `professor`: ese campo
-marca un sílabo. `original` enlaza el archivo del que se transcribió. La pestaña
+marca un sílabo. Si `exam` nombra a un docente entre paréntesis y falta
+`author`, la compilación falla cuando alguien con ese apellido dictó el curso.
+Confirma el nombre en el original, porque dos docentes pueden compartir
+apellido. `original` enlaza el archivo del que se transcribió. La pestaña
 «Exámenes» los lista por semestre, del más reciente al más antiguo, y la lista
 de cursos dice cuántos tiene cada uno. En un semestre van primero el parcial y
 el final, y después las prácticas por número. Los enlaces «Anterior» y

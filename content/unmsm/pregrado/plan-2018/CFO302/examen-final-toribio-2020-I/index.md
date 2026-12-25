@@ -3,6 +3,7 @@ title: "Física Matemática I: examen final 2020-I (Toribio)"
 layout: "exam"
 exam: "Examen final (Toribio)"
 semester: "2020-I"
+author: "richard-saul-toribio-saavedra"
 original: "https://drive.google.com/file/d/1iiWRInQirGMzQrv6c_rfHy-sXoVH_UOe/view"
 date: 2026-12-22
 draft: false

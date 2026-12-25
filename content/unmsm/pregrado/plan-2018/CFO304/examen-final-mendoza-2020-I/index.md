@@ -3,6 +3,7 @@ title: "Álgebra Lineal: examen final 2020-I (Mendoza)"
 layout: "exam"
 exam: "Examen final (Mendoza)"
 semester: "2020-I"
+author: "wilfredo-mendoza-quispe"
 original: "https://drive.google.com/file/d/160HJ_0MRs3Z-F12mVI9y_R4yDeno8xhb/view"
 date: 2026-12-22
 draft: false

@@ -1,0 +1,446 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "Rodolfo Fransó Cordón",
+  "updated": "2026-07-08",
+  "lessons": [
+    {
+      "id": "bswSYpNlBVM",
+      "title": "Equilibrio y ejercicio 11.10 - Sears-Zemansky - Física Universitaria",
+      "duration": 634,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "LccwVR2BwWs",
+      "title": "Ejercicio 11.12 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 1102,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "W3ZUEXcfRug",
+      "title": "Ejercicio 11.20 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 425,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "ewZFaMqVBng",
+      "title": "Ejercicio 11.36 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 395,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "xceDZ16QTIc",
+      "title": "Esfuerzo y Deformación y ejercicio 11.40 - Sears-Zemansky - Física Universitaria",
+      "duration": 732,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "FHh-l2CA_ic",
+      "title": "Ejercicio 11.70 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 967,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "EnKlOolNmSE",
+      "title": "Ejercicio 11.72 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 757,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "41YFVCMhlYw",
+      "title": "Ejercicio 11.90 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 507,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "hAkFuoBskJ4",
+      "title": "Ejercicio 11.91 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 461,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "8FgmrnZeueU",
+      "title": "Ejercicio 11.94 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 656,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "ufn9w631vo4",
+      "title": "Ejercicio 11.78 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 1022,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "rmSzU9hmkfk",
+      "title": "Ejercicio 11.77 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 694,
+      "section": "Equilibrio y elasticidad"
+    },
+    {
+      "id": "gw16q6GnkOM",
+      "title": "Ejercicio 12.30 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 313,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "5VwD1nwWV58",
+      "title": "Ejercicio 12.16 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 317,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "Ngw6Gyevf58",
+      "title": "Ejercicio 12.59 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 335,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "rX7dBKUEbso",
+      "title": "Ejercicio 12.31 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 523,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "1-tsi6X3s4s",
+      "title": "Ejercicio 12.34 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 214,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "6YiXqyPZhtA",
+      "title": "Ejercicio 12.47 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 399,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "tKPMO9ZluMs",
+      "title": "Ejercicio 12.74 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 316,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "WooGpNxiTfs",
+      "title": "Ejercicio 12.76 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 293,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "jI0tuFmtOX8",
+      "title": "Ejercicio 12.94 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 468,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "AinYFOyGJEE",
+      "title": "Ejercicio 12.91 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 348,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "UT7UITNqiY8",
+      "title": "Ejercicio 14.58 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimosegunda Edición",
+      "duration": 417,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "me0mKam45Fc",
+      "title": "Velocidad Terminal con un caso particular",
+      "duration": 1660,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "R3Kj_hlS4D4",
+      "title": "Teorema de Bernoulli",
+      "duration": 1156,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "DhgMQJo2cmY",
+      "title": "Ejercicio 12.48 del libro Física Universitaria de Sears y Zemansky - 14° Edición",
+      "duration": 1062,
+      "section": "Mecánica de los fluidos"
+    },
+    {
+      "id": "x39v6zp19vg",
+      "title": "Leyes de Kepler y ejercicio 13.27 - Física Universitaria de Sears-Zemansky - Vol. 1 - 13° Ed.",
+      "duration": 1769,
+      "section": "Gravitación"
+    },
+    {
+      "id": "5Wn2ducJs7c",
+      "title": "Ley de Gravitación de Newton y aplicación práctica",
+      "duration": 1207,
+      "section": "Gravitación"
+    },
+    {
+      "id": "YHxkgjpDovM",
+      "title": "Newton y las Leyes de Kepler - Parte 1",
+      "duration": 2763,
+      "section": "Gravitación"
+    },
+    {
+      "id": "6EJ145jlQIg",
+      "title": "Newton y las Leyes de Kepler - Parte 2",
+      "duration": 1013,
+      "section": "Gravitación"
+    },
+    {
+      "id": "ntMrnA_JocY",
+      "title": "Gravitación cerca de la superficie terrestre y pregunta 13.21 Física Universitaria - Sears-Zemansky",
+      "duration": 1465,
+      "section": "Gravitación"
+    },
+    {
+      "id": "uZTD0He_HI8",
+      "title": "Energía Potencial Gravitacional y ejercicio 13.48 - Física Universitaria - Sears-Zemansky - 13 Ed.",
+      "duration": 1470,
+      "section": "Gravitación"
+    },
+    {
+      "id": "IPRuPRUSKJg",
+      "title": "Velocidad de Escape y ejercicio 13.67 - Física Universitaria - Sears-Zemansky - 13 Ed.",
+      "duration": 1480,
+      "section": "Gravitación"
+    },
+    {
+      "id": "rw_8brL2uwk",
+      "title": "Intensidad de Campo Gravitatorio y Potencial Gravitatorio con ejercicio 12.81 - Sears-Zemansky",
+      "duration": 962,
+      "section": "Gravitación"
+    },
+    {
+      "id": "bBVvvCvhuNs",
+      "title": "Distribución esférica de masa y ejercicio 13.68 - Física Universitaria - Sears-Zemansky - 13 Ed.",
+      "duration": 1568,
+      "section": "Gravitación"
+    },
+    {
+      "id": "rh6vGWGVXBI",
+      "title": "Oscilador Armónico Simple y ejercicio 14.13 - Sears-Zemansky - Física Universitaria",
+      "duration": 946,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "bMfWGpQBqbI",
+      "title": "Ejercicio 14.39 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 635,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "uDlFKYqsR5A",
+      "title": "Ejercicio 14.88 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 649,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "ImUjXLV4Oco",
+      "title": "Péndulo Simple y ejercicio 14.51 - Sears-Zemansky - Física Universitaria",
+      "duration": 557,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "8iXxza6CIeU",
+      "title": "Péndulo Físico y ejercicio 14.55 - Sears-Zemansky - Física Universitaria",
+      "duration": 544,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "Q7sBN8pOgwg",
+      "title": "Ejercicio 14.58- Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 427,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "sv_r5_55FaE",
+      "title": "Péndulo de Torsión Péndulo Físico y ejercicio 14.42 - Sears-Zemansky - Física Universitaria",
+      "duration": 493,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "sG-vXltFmBI",
+      "title": "Sobreaceleración y ejercicio 14.21 - Sears-Zemansky - Física Universitaria",
+      "duration": 519,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "0ZLLkE-vX5E",
+      "title": "Energía en el Movimiento Armónico Simple y ejercicio 14.27 - Sears-Zemansky - Física Universitaria",
+      "duration": 1013,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "Y_9oplrgTQw",
+      "title": "Movimiento Armónico Amortiguado y ejercicio 14.61 - Sears-Zemansky - Física Universitaria",
+      "duration": 2134,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "XRmpRyN_Zno",
+      "title": "Movimiento Periódico y aplicación práctica",
+      "duration": 1718,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "Qj1X-iHpHCM",
+      "title": "Movimiento Oscilatorio con aplicación práctica",
+      "duration": 1014,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "QBZdwOZhyVA",
+      "title": "Análisis de las Vibraciones con aplicación práctica",
+      "duration": 977,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "5skKyUi35O8",
+      "title": "Superposición de M.A.S. mediante versores - Parte 1",
+      "duration": 1417,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "tFMh6F0HdZE",
+      "title": "Superposición de M.A.S. mediante versores - Parte 2",
+      "duration": 817,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "BEUo1SQ3Ew4",
+      "title": "Osciladores Acoplados",
+      "duration": 1213,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "tAbSCRpGJh8",
+      "title": "Superposición de dos Movimientos Armónicos Simples con direcciones perpendiculares",
+      "duration": 1070,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "xGtiZNaGaaQ",
+      "title": "Superposición de dos M.A.S. en direcciones perpendiculares y con diferentes frecuencias",
+      "duration": 772,
+      "section": "Movimiento periódico"
+    },
+    {
+      "id": "-NDfz1rDYbo",
+      "title": "Ecuación de una Onda y ejercicio 15.65 - Sears-Zemansky - Física Universitaria",
+      "duration": 1487,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "lVM_aNFlh50",
+      "title": "Función de Onda y aplicación práctica - Parte 1",
+      "duration": 1345,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "3QY_Z0qu0R4",
+      "title": "Función de Onda y aplicación práctica - Parte 2",
+      "duration": 1346,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "DXUdvawEkaU",
+      "title": "Gráficas de la Función de Onda y aplicación práctica",
+      "duration": 1174,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "tfzqpDLSeFM",
+      "title": "Ejercicio 15.07 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 845,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "Q5bZSVPCXG8",
+      "title": "Potencia e Intensidad en el Movimiento Ondulatorio y aplicación práctica - Parte 1",
+      "duration": 1099,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "8Bopuryen3M",
+      "title": "Potencia e Intensidad en el Movimiento Ondulatorio y aplicación práctica - Parte 2",
+      "duration": 432,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "18ruyzUenrY",
+      "title": "Principio de Superposición y aplicación práctica",
+      "duration": 1094,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "u2_pk9AdNP8",
+      "title": "Ondas Estacionarias y aplicación práctica",
+      "duration": 904,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "ccmkdwE3GPs",
+      "title": "Modos normales en cuerdas y aplicación práctica",
+      "duration": 1042,
+      "section": "Ondas mecánicas"
+    },
+    {
+      "id": "9ZCLITy0F1g",
+      "title": "Ondas Sonoras y aplicación práctica - Parte 1",
+      "duration": 1043,
+      "section": "Sonido"
+    },
+    {
+      "id": "zJShii8burU",
+      "title": "Ondas Sonoras y aplicación práctica - Parte 2",
+      "duration": 1106,
+      "section": "Sonido"
+    },
+    {
+      "id": "E_YALwsLHZ0",
+      "title": "Rapidez del Sonido y aplicación práctica",
+      "duration": 932,
+      "section": "Sonido"
+    },
+    {
+      "id": "jCFuiv5H0I8",
+      "title": "Intensidad de Ondas Sonoras y aplicación práctica",
+      "duration": 1118,
+      "section": "Sonido"
+    },
+    {
+      "id": "E7l-ojBExpA",
+      "title": "Intensidad, Potencia y Presión Sonora y aplicación práctica",
+      "duration": 1018,
+      "section": "Sonido"
+    },
+    {
+      "id": "tepnLy0OjZ8",
+      "title": "Interferencias de Ondas Sonoras y aplicación práctica",
+      "duration": 666,
+      "section": "Sonido"
+    },
+    {
+      "id": "vnor5r-rqSk",
+      "title": "Ondas Estacionarias Longitudinales y aplicación práctica",
+      "duration": 922,
+      "section": "Sonido"
+    },
+    {
+      "id": "RwyHqDNrJBM",
+      "title": "Efecto Doppler y aplicación práctica",
+      "duration": 1450,
+      "section": "Sonido"
+    },
+    {
+      "id": "W4GDV_hmZ-Y",
+      "title": "Ejercicio 16.48 - Sears-Zemansky - Física Universitaria - Volumen 1 - Decimotercera Edición",
+      "duration": 304,
+      "section": "Sonido"
+    },
+    {
+      "id": "PvYe69DxWr4",
+      "title": "Pulsaciones y aplicación práctica",
+      "duration": 998,
+      "section": "Sonido"
+    }
+  ]
+}
