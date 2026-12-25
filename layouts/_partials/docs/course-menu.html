@@ -13,13 +13,7 @@
 	{{- $topics = printf "%s%s" $topics (partial "docs/course-menu-link.html" (dict "url" .RelPermalink "title" .Title "current" ($page.Eq .))) -}}
 {{- end -}}
 
-{{- $exams := "" -}}
-{{- range partial "docs/exam-order.html" $course -}}
-	{{- range .exams -}}
-		{{- $title := printf "%s, %s" .Params.exam .Params.semester -}}
-		{{- $exams = printf "%s%s" $exams (partial "docs/course-menu-link.html" (dict "url" .RelPermalink "title" $title "current" ($page.Eq .))) -}}
-	{{- end -}}
-{{- end -}}
+{{- $exams := strings.TrimSpace (partial "docs/exam-menu.html" (dict "course" $course "page" $page)) -}}
 
 {{- $onExams := in (slice "exam" "exams") $page.Layout -}}
 <ul class="nav-tree">

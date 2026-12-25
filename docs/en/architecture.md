@@ -58,7 +58,9 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
   [`docs/nav-node.html`](../../layouts/_partials/docs/nav-node.html). On the
   pages of a course,
   [`docs/course-menu.html`](../../layouts/_partials/docs/course-menu.html) shows
-  that course only: its topics and its exams.
+  that course only: its topics and its exams. `docs/exam-menu.html` groups the
+  exams by term and names them in few words (`docs/exam-name.html`), because the
+  title of the course is already above.
 - [`article/byline.html`](../../layouts/_partials/article/byline.html) resolves
   each slug of `contributors` to its page `/personas/<slug>/` with
   `data/person.html` and draws date, authors and reading time.
@@ -79,10 +81,12 @@ PDFs), `ui/` (icons, dates, avatars), and `home/` and `search/` for their pages.
 - The exam `examen-parcial-2022-II/index.md` uses `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) passes the body of
   `docs/exam.html`, which shows the facts, the statement and the authorship
-  notice. `docs/exams-list.html` lists the exams on the course's `examenes/`
-  page, and `docs/children.html` leaves them out of the other lists. The list of
-  courses ([`layouts/docs/courses.html`](../../layouts/docs/courses.html)) says
-  how many each one has.
+  notice. Its table of contents is the numbers of the problems
+  (`docs/exam-outline.html`). `docs/exams-list.html` lists the exams on the
+  course's `examenes/` page, and `docs/children.html` leaves them out of the
+  other lists. The list of courses
+  ([`layouts/docs/courses.html`](../../layouts/docs/courses.html)) says how many
+  each one has.
 
 - `material/index.md` uses `layout: "material"`: `docs/material.html` gathers
   the notes, the videos and the books. `docs/playlists.html` reads the

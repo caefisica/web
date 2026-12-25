@@ -28,7 +28,7 @@
       opacity: 0.75;
     }
 
-    :is(.is-lit, a:hover) > & {
+    :is(.is-lit, a:hover, a:focus-visible) > & {
       opacity: 1;
     }
 

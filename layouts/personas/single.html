@@ -120,7 +120,7 @@
 							{{- with $p.wikipedia }}{{ $links = $links | append (dict "url" . "title" "Wikipedia") }}{{ end -}}
 							{{- with $p.openalex }}{{ $links = $links | append (dict "url" (printf "https://openalex.org/authors/%s" .) "title" "OpenAlex") }}{{ end -}}
 							{{- $cited := slice }}{{ range $.Params.sources }}{{ $cited = $cited | append .url }}{{ end -}}
-							{{- range $i, $l := where $links "url" "not in" $cited }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end -}}
+							{{- range $i, $l := where $links "url" "not in" $cited }}{{ if $i }}&nbsp;· {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end -}}
 						</dd>
 					</div>
 					{{- $web := slice }}
@@ -132,7 +132,7 @@
 					{{- with $web }}
 						<div>
 							<dt>En la web</dt>
-							<dd>{{ range $i, $l := . }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end }}</dd>
+							<dd>{{ range $i, $l := . }}{{ if $i }}&nbsp;· {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end }}</dd>
 						</div>
 					{{- end }}
 				</dl>

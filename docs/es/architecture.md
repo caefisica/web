@@ -59,7 +59,9 @@ sus páginas. `single.html` llama a
   [`docs/nav-node.html`](../../layouts/_partials/docs/nav-node.html). En las
   páginas de un curso,
   [`docs/course-menu.html`](../../layouts/_partials/docs/course-menu.html)
-  muestra solo ese curso: sus temas y sus exámenes.
+  muestra solo ese curso: sus temas y sus exámenes. `docs/exam-menu.html` agrupa
+  los exámenes por semestre y los nombra con pocas palabras
+  (`docs/exam-name.html`), porque el título del curso ya está arriba.
 - [`article/byline.html`](../../layouts/_partials/article/byline.html) resuelve
   cada slug de `contributors` a su página `/personas/<slug>/` con
   `data/person.html` y dibuja fecha, autores y tiempo de lectura.
@@ -80,6 +82,7 @@ sus páginas. `single.html` llama a
 - El examen `examen-parcial-2022-II/index.md` usa `layout: "exam"`:
   [`layouts/docs/exam.html`](../../layouts/docs/exam.html) pasa el cuerpo de
   `docs/exam.html`, que muestra los datos, el enunciado y el aviso de autoría.
+  Su índice son los números de los problemas (`docs/exam-outline.html`).
   `docs/exams-list.html` lista los exámenes en la página `examenes/` del curso,
   y `docs/children.html` los deja fuera de las demás listas. La lista de cursos
   ([`layouts/docs/courses.html`](../../layouts/docs/courses.html)) dice cuántos

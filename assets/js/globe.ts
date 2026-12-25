@@ -5,6 +5,8 @@ export interface Place {
   name: string;
   short: string;
   country: string;
+  /** The country's code, on a globe that shows the places of one country at a time. */
+  code?: string;
   url: string;
   lat: number;
   lon: number;
@@ -766,10 +768,15 @@ export class Globe {
     ctx.globalAlpha = 1;
   }
 
+  private isShown(place: Place): boolean {
+    return place.code === undefined || this.lit.includes(place.code);
+  }
+
   // Places merge greedily, largest first, into the marker within reach.
   private cluster(): Cluster[] {
     const out: Cluster[] = [];
     for (const p of this.options.places) {
+      if (!this.isShown(p)) continue;
       const [x, y, cosc] = this.project(p.lat, p.lon);
       if (cosc <= 0.05) continue;
       const near = out.find((c) => Math.hypot(c.x - x, c.y - y) < CLUSTER_PX);
@@ -812,9 +819,9 @@ export class Globe {
     let moving = false;
     for (const [id, m] of this.markers) {
       const c = home.get(id);
-      // Its place went behind the globe.
       if (!c) {
-        this.markers.delete(id);
+        if (this.fadeOut(id, m, step)) moving = true;
+        else this.markers.delete(id);
         continue;
       }
 
@@ -839,6 +846,20 @@ export class Globe {
     this.leads.clear();
     for (const [id, c] of home) this.leads.set(id, c.places[0].id);
     return moving;
+  }
+
+  // Fades the marker of a country that is no longer lit where it stands. One
+  // that went behind the globe is gone at once. Returns whether any is left.
+  private fadeOut(id: string, m: Marker, step: number): boolean {
+    const place = this.byId.get(id);
+    if (!place || this.isShown(place)) return false;
+    const [x, y, cosc] = this.project(place.lat, place.lon);
+    if (cosc <= 0.05) return false;
+
+    m.x = x;
+    m.y = y;
+    m.alpha -= m.alpha * step;
+    return m.alpha > 0.02;
   }
 
   private paintMarkers(): void {

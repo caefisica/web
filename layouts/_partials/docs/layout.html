@@ -3,7 +3,7 @@ The frame of a docs page: the section menu, the article and, from xl, the table 
   page, body (the rendered article content),
   lead (optional; the default is the page's lead front matter),
   sidebar (optional dict for docs/sidebar.html without page; the default is the course's menu, or the section's tree),
-  outline (optional; the contents column, see article/toc.html),
+  outline and outlineTitle (optional; the contents column, see article/toc.html),
   view (optional; the output format of a chapter with an original, see docs/views.html).
 Front matter `toc: false` drops the table of contents. List pages of a taxonomy get no pager: their siblings are not a reading order.
 */ -}}
@@ -28,5 +28,5 @@ Front matter `toc: false` drops the table of contents. List pages of a taxonomy 
 		{{- if in (slice "page" "section") $page.Kind }}{{ partial "article/pager.html" $page }}{{ end }}
 		{{- if site.Params.giscus }}{{ partial "article/comments.html" $page }}{{ end }}
 	</article>
-	{{- if $toc }}{{ partial "article/toc.html" (dict "page" $page "outline" .outline) }}{{ end }}
+	{{- if $toc }}{{ partial "article/toc.html" (dict "page" $page "title" .outlineTitle "outline" .outline) }}{{ end }}
 </div>

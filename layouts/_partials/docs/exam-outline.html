@@ -1,0 +1,31 @@
+{{- /* The contents column of an exam: its problems as numbers under the name of their section, since every entry would say "Problema". Returns nothing for an exam with other headings, which keeps the usual list. Context: the exam page. */ -}}
+{{- $entries := slice -}}
+{{- range .Fragments.Headings -}}
+	{{- range .Headings -}}
+		{{- $entries = $entries | append (slice .) -}}
+		{{- range .Headings }}{{ $entries = $entries | append (slice .) }}{{ end -}}
+	{{- end -}}
+{{- end -}}
+
+{{- $html := "" -}}
+{{- $numbers := "" -}}
+{{- $isPlain := true -}}
+{{- $hasProblems := false -}}
+{{- range $entry := $entries -}}
+	{{- with findRESubmatch `^Problema (\d+)$` $entry.Title 1 -}}
+		{{- $hasProblems = true -}}
+		{{- $numbers = printf `%s<li><a href="#%s" aria-label="%s">%s</a></li>` $numbers $entry.ID (index . 0 0) (index . 0 1) -}}
+	{{- else -}}
+		{{- if ne $entry.Level 2 }}{{ $isPlain = false }}{{ end -}}
+		{{- with $numbers }}{{ $html = printf `%s<ol>%s</ol>` $html . }}{{ end -}}
+		{{- $numbers = "" -}}
+		{{- $html = printf `%s<p><a href="#%s">%s</a></p>` $html $entry.ID $entry.Title -}}
+	{{- end -}}
+{{- end -}}
+{{- with $numbers }}{{ $html = printf `%s<ol>%s</ol>` $html . }}{{ end -}}
+
+{{- $outline := "" -}}
+{{- if and $isPlain $hasProblems -}}
+	{{- $outline = printf `<nav id="TableOfContents" class="toc-numbers">%s</nav>` $html | safeHTML -}}
+{{- end -}}
+{{- return $outline -}}

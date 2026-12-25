@@ -41,7 +41,9 @@ y los problemas de examen que muestra se eligen a mano en
 `data/home-problems.yaml`. El dibujo de un problema se mueve solo cuando la
 pregunta trata de algo que se mueve, como un gas o una onda; los demás se mueven
 cuando alguien responde. `data/careers.yaml` nombra a las personas de «Adónde
-llegaron otros», que necesitan un doctorado y un trabajo en física hoy.
+llegaron otros», que necesitan un doctorado y un trabajo en física hoy. Los
+retratos que van debajo son de todos los que tienen foto en `data/photos.yaml`,
+también estudiantes.
 
 ## Nombres
 

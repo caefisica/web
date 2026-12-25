@@ -1,3 +1,7 @@
 {{ define "main" }}
-{{ partial "docs/layout.html" (dict "page" . "body" (partial "docs/exam.html" .)) }}
+{{- $layout := dict "page" . "body" (partial "docs/exam.html" .) }}
+{{- with partial "docs/exam-outline.html" . }}
+	{{- $layout = merge $layout (dict "outline" . "outlineTitle" "Problemas") }}
+{{- end }}
+{{ partial "docs/layout.html" $layout }}
 {{ end }}

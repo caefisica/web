@@ -1,0 +1,53 @@
+/* The exams in the sidebar of a course, by semester (docs/exam-menu.html). */
+@layer components {
+  .exam-term {
+    & > p {
+      margin: 0.75rem 0 0.125rem;
+      padding-left: 0.5rem;
+      color: var(--fg);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      line-height: 1.25rem;
+    }
+
+    &:first-child > p {
+      margin-top: 0.25rem;
+    }
+
+    & .nav-tree {
+      margin-left: 0;
+      padding-left: 0;
+      border: 0;
+    }
+
+    & small {
+      margin-left: 0.25rem;
+      font-size: 0.8125rem;
+      opacity: 0.8;
+    }
+  }
+
+  .exam-series {
+    & > p {
+      margin: 0;
+      padding: 0.3125rem 0.5rem 0;
+      color: var(--muted);
+      font-size: var(--text-sm);
+      line-height: 1.25rem;
+    }
+
+    & > ol {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    & .docs-link {
+      min-width: 1.75rem;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+}

@@ -184,7 +184,9 @@ puntos, las marcas y los nombres coinciden. `physicists-map.ts` agrega el panel,
 el buscador y las trayectorias de `/fisicos/`. `place-map.ts` pone el globo
 junto a una lista de lugares, con `layouts/_partials/ui/place-map.html`: en la
 portada, en cada área y en cada institución del extranjero. Ese ilumina los
-países de la lista y nombra sus capitales.
+países de la lista y nombra sus capitales. Un lugar con `code` se muestra solo
+mientras su país está iluminado: así, la portada enseña las instituciones de un
+país a la vez.
 
 ### Formato de `land.bin`
 

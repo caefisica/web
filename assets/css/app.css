@@ -10,6 +10,8 @@
 @import "./components/frame.css";
 @import "./components/menu.css";
 @import "./components/article.css";
+@import "./components/exam.css";
+@import "./components/exam-menu.css";
 @import "./components/cards.css";
 @import "./components/area-drawing.css";
 @import "./components/area-cards.css";

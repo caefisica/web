@@ -1,0 +1,17 @@
+{{- /* Everyone whose portrait we have, students too, each a link to their page. */ -}}
+<div class="home-faces">
+	<p id="faces-title">Físicos y estudiantes del Perú, cada uno con su página.</p>
+	<ul aria-labelledby="faces-title">
+		{{- range $slug, $_ := hugo.Data.photos }}
+			{{- with site.GetPage (printf "/personas/%s" $slug) }}
+				<li>
+					<a href="{{ .RelPermalink }}">
+						{{- partial "ui/avatar.html" (dict "page" . "size" 48) -}}
+						<span class="mark-tip">{{ .Title }}</span>
+					</a>
+				</li>
+			{{- end }}
+		{{- end }}
+	</ul>
+</div>
+{{- /**/ -}}
