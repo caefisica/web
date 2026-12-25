@@ -1,7 +1,7 @@
 {{- /* People with a long career: where each one started, did the doctorate and works today. data/careers.yaml picks them, and the build stops when one lacks a stop. */ -}}
 {{- $places := partialCached "fisicos/places.html" "" -}}
 <div class="careers">
-	<p class="careers-head" aria-hidden="true"><span></span><span>Empezó en</span><span>Se doctoró en</span><span>Hoy trabaja en</span></p>
+	<p>Dónde empezaron, dónde hicieron el doctorado y dónde trabajan hoy</p>
 	<ol>
 		{{- range $slug := hugo.Data.careers }}
 			{{- $person := index (where hugo.Data.physicists.people "slug" $slug) 0 }}
@@ -14,14 +14,13 @@
 				(dict "said" "Hoy trabaja en" "place" (index $person.works 0).place)
 			}}
 			<li>
-				<div>
-					<a href="{{ (site.GetPage (printf "/personas/%s" $slug)).RelPermalink }}">{{ $person.name }}</a>
-					<small>{{ $person.area }}</small>
-				</div>
-				{{- range $stops }}
-					{{- $place := index $places .place }}
-					<p><span class="sr-only">{{ .said }}</span> <span class="careers-short">{{ $place.short | default $place.name }}</span><span class="careers-full">{{ $place.name }}</span></p>
-				{{- end }}
+				<a href="{{ (site.GetPage (printf "/personas/%s" $slug)).RelPermalink }}">{{ $person.name }}</a>
+				<p>
+					{{- range $stops }}
+						{{- $place := index $places .place }}
+						<span><span class="sr-only">{{ .said }}</span> <abbr title="{{ $place.name }}">{{ $place.short | default $place.name }}</abbr></span>
+					{{- end }}
+				</p>
 			</li>
 		{{- end }}
 	</ol>

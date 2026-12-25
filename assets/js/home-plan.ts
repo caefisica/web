@@ -17,8 +17,7 @@ interface Course {
 interface Line {
   from: Course;
   to: Course;
-  quiet: SVGPathElement;
-  lit: SVGPathElement;
+  path: SVGPathElement;
 }
 
 interface Reached {
@@ -30,11 +29,12 @@ const SVG = "http://www.w3.org/2000/svg";
 const HOVER_INTENT_MS = 70;
 const STEP_MS = 90;
 const DRAW_MS = 450;
-const CORNER = 9;
-/** From a course's dot up to the space where lines change lane, and between two such lines. */
-const TURN_ABOVE = 15;
-const TRACK = 3.5;
-const CHANNEL = 12;
+const CORNER = 7;
+/** From a row of dots up to the lowest line that crosses above it, and from a dot to the nearest line that passes at its left. */
+const CROSS_ABOVE = 13;
+const PASS_BESIDE = 10;
+/** Between two lines that run side by side. */
+const TRACK = 5;
 
 const plan = document.querySelector<HTMLElement>(".home-plan");
 const map = plan?.querySelector<HTMLElement>(".home-plan-map");
@@ -61,13 +61,21 @@ function start(root: HTMLElement, board: HTMLElement) {
       course.link.dataset.role = state?.role ?? "";
       course.link.style.setProperty("--step", String(state?.distance ?? 0));
     }
-    for (const line of lines) light(line, reached, calm.matches);
+    const fresh = lines.filter((line) => light(line, reached));
+    placeLit();
+    if (!calm.matches) for (const line of fresh) draw(line, reached);
     for (const card of cards) {
       card.classList.toggle("is-on", card.dataset.card === id);
     }
   }
 
-  new ResizeObserver(() => place(lines, board, courses)).observe(board);
+  /** Only the lit lines take room, so a path never bends around lines nobody sees. */
+  function placeLit() {
+    const lit = lines.filter((line) => line.path.dataset.role);
+    place(lit, board, courses);
+  }
+
+  new ResizeObserver(placeLit).observe(board);
   listen(board, choose, () => chosen);
 
   // The first path draws itself when the map comes into view.
@@ -101,14 +109,10 @@ function makeLines(canvas: SVGElement, courses: Map<string, Course>): Line[] {
     for (const need of to.needs) {
       const from = courses.get(need);
       if (!from) continue;
-      const quiet = document.createElementNS(SVG, "path");
-      const lit = document.createElementNS(SVG, "path");
-      lit.classList.add("lit");
-      lines.push({ from, to, quiet, lit });
+      lines.push({ from, to, path: document.createElementNS(SVG, "path") });
     }
   }
-  canvas.append(...lines.map((line) => line.quiet));
-  canvas.append(...lines.map((line) => line.lit));
+  canvas.append(...lines.map((line) => line.path));
   return lines;
 }
 
@@ -140,24 +144,33 @@ function reach(courses: Map<string, Course>, id: string): Map<string, Reached> {
   return reached;
 }
 
-function light(line: Line, reached: Map<string, Reached>, calm: boolean) {
+/** Lights a line when it belongs to the chosen path, and says whether it has to be drawn. A line that stays lit stays drawn. */
+function light(line: Line, reached: Map<string, Reached>): boolean {
   const from = reached.get(line.from.id);
   const to = reached.get(line.to.id);
   const isBefore = from?.role === "before" && to && to.role !== "after";
   const isAfter = to?.role === "after" && from && from.role !== "before";
   const role = isBefore ? "before" : isAfter ? "after" : "";
 
-  // A line that stays lit stays drawn.
-  if (line.lit.dataset.role === role) return;
-  line.lit.dataset.role = role;
-  if (!role || calm) return;
+  line.path.toggleAttribute(
+    "data-near",
+    from?.role === "self" || to?.role === "self",
+  );
 
-  const length = line.lit.getTotalLength();
-  const near = role === "before" ? to : from;
+  const isFresh = role !== "" && line.path.dataset.role !== role;
+  line.path.dataset.role = role;
+  return isFresh;
+}
+
+/** Draws a line outwards from the chosen course. */
+function draw(line: Line, reached: Map<string, Reached>) {
+  const role = line.path.dataset.role;
+  const length = line.path.getTotalLength();
+  const near = reached.get(role === "before" ? line.to.id : line.from.id);
   // A path runs from the earlier course to the later one, so a negative offset
   // draws it from its end.
   const hidden = role === "before" ? -length : length;
-  line.lit.animate(
+  line.path.animate(
     [
       { strokeDasharray: `${length} ${length}`, strokeDashoffset: hidden },
       { strokeDasharray: `${length} ${length}`, strokeDashoffset: 0 },
@@ -171,6 +184,37 @@ function light(line: Line, reached: Map<string, Reached>, calm: boolean) {
   );
 }
 
+/**
+ * Hands out parallel tracks. The lines of one course share a track and lines of
+ * different courses never overlap, so each line can be followed by eye.
+ */
+class Tracks {
+  private readonly used = new Map<
+    string,
+    { owner: string; track: number; start: number; end: number }[]
+  >();
+
+  take(strip: string, owner: string, from: number, to: number): number {
+    const start = Math.min(from, to);
+    const end = Math.max(from, to);
+    const others = this.used.get(strip) ?? [];
+    const own = others.find((other) => other.owner === owner);
+    const isBusy = (track: number) =>
+      others.some(
+        (other) =>
+          other.owner !== owner &&
+          other.track === track &&
+          other.start <= end &&
+          other.end >= start,
+      );
+
+    let track = own?.track ?? 0;
+    while (isBusy(track)) track += 1;
+    this.used.set(strip, [...others, { owner, track, start, end }]);
+    return track;
+  }
+}
+
 function place(
   lines: Line[],
   board: HTMLElement,
@@ -178,6 +222,12 @@ function place(
 ) {
   const origin = board.getBoundingClientRect();
   const taken = new Set([...courses.values()].map((c) => `${c.lane},${c.row}`));
+  const crossings = new Tracks();
+  const passes = new Tracks();
+  const columns = new Map<
+    number,
+    { owner: string; from: number; to: number }[]
+  >();
 
   const dot = (course: Course) => {
     const box = course.link.getBoundingClientRect();
@@ -195,37 +245,67 @@ function place(
         parseFloat(style.height) / 2,
     };
   };
-  const isFree = (lane: number, from: number, to: number) => {
+  const rows = new Map(
+    [...courses.values()].map((course) => [course.row, dot(course).y]),
+  );
+  /** The height of a line that crosses above a row, from one lane to another. */
+  const crossing = (row: number, owner: string, from: number, to: number) =>
+    (rows.get(row) ?? 0) -
+    CROSS_ABOVE -
+    crossings.take(String(row), owner, from, to) * TRACK;
+
+  /** Whether a line can go down a lane, through no other course and over no other course's line. */
+  const isFree = (lane: number, from: number, to: number, owner: string) => {
     for (let row = from + 1; row < to; row += 1) {
       if (taken.has(`${lane},${row}`)) return false;
     }
-    return true;
+    return !(columns.get(lane) ?? []).some(
+      (other) => other.owner !== owner && other.from < to && other.to > from,
+    );
   };
+  const occupy = (lane: number, from: number, to: number, owner: string) =>
+    columns.set(lane, [...(columns.get(lane) ?? []), { owner, from, to }]);
 
-  for (const { from, to, quiet, lit } of lines) {
+  const route = ({ from, to }: Line) => {
     const a = dot(from);
     const b = dot(to);
-    const below = [...courses.values()].find((c) => c.row === from.row + 1);
-    const nextRow = below ? dot(below).y : b.y;
-    const shift = TURN_ABOVE + from.lane * TRACK;
+    const owner = from.id;
+    const isSameLane = from.lane === to.lane;
 
-    let points = [a, { x: a.x, y: b.y - shift }, { x: b.x, y: b.y - shift }, b];
-    if (!isFree(from.lane, from.row, to.row)) {
-      // The start's lane is taken, so the line changes lane at once, and runs
-      // beside the dots when the end's lane is taken too.
-      const x = isFree(to.lane, from.row, to.row) ? b.x : b.x - CHANNEL;
-      points = [
-        a,
-        { x: a.x, y: nextRow - shift },
-        { x, y: nextRow - shift },
-        { x, y: b.y - TURN_ABOVE },
-        { x: b.x, y: b.y - TURN_ABOVE },
-        b,
-      ];
+    if (isFree(from.lane, from.row, to.row, owner)) {
+      occupy(from.lane, from.row, to.row, owner);
+      if (isSameLane) return [a, b];
+      const y = crossing(to.row, owner, a.x, b.x);
+      return [a, { x: a.x, y }, { x: b.x, y }, b];
     }
-    const d = rounded(points);
-    quiet.setAttribute("d", d);
-    lit.setAttribute("d", d);
+
+    const next = from.row + 1;
+    if (isFree(to.lane, from.row, to.row, owner)) {
+      occupy(to.lane, from.row, to.row, owner);
+      const y = crossing(next, owner, a.x, b.x);
+      return [a, { x: a.x, y }, { x: b.x, y }, b];
+    }
+
+    // Both lanes are taken, so the line goes down at the left of the end's lane.
+    const track = passes.take(String(to.lane), owner, from.row, to.row);
+    const x = b.x - PASS_BESIDE - track * TRACK;
+    const top = crossing(next, owner, a.x, x);
+    const bottom = crossing(to.row, owner, x, b.x);
+    return [
+      a,
+      { x: a.x, y: top },
+      { x, y: top },
+      { x, y: bottom },
+      { x: b.x, y: bottom },
+      b,
+    ];
+  };
+
+  // Short lines first: they get the straight ways, and long ones go around.
+  const reachOf = ({ from, to }: Line) =>
+    (to.row - from.row) * 10 + Math.abs(to.lane - from.lane);
+  for (const line of [...lines].sort((a, b) => reachOf(a) - reachOf(b))) {
+    line.path.setAttribute("d", rounded(route(line)));
   }
 }
 

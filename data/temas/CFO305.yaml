@@ -58,7 +58,7 @@ topics:
       ]
     videos:
       'integral(es)?\b|integrals?\b|green|stokes|divergenc|\bflux\b|\bcurl\b|change
-      of variables|cambio de variables?|vector field|surface area'
+      of variables|vector field|surface area'
     notes: ["/apuntes/cálculo/2-vectorial"]
 exams:
   examen-final-2020-I: extremos*2 integrales*3

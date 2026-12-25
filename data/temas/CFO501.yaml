@@ -11,7 +11,7 @@ topics:
     lists: ["Curso de Óptica Geométrica"]
     videos:
       'optica
-      geometrica|\blentes?\b|espejo|snell|\blens(es)?\b|mirror|refraccion|geometrical|ray
+      geometrica|\blentes?\b|\bespejo|snell|\blens(es)?\b|mirror|refraccion|geometrical|ray
       tracing|fermat|prisma|thin
       lens|aberration|dioptr|reflexion|telescop|microscop'
     notes: ["/apuntes/óptica/2-óptica-geométrica"]

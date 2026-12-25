@@ -1,27 +1,36 @@
 {{- /*
-The video courses that cover a topic: a row links to each course, and the ones that cover it in part open to the lessons about it. A lesson's link starts it in the player of its course (assets/js/player.ts).
+The videos that cover a topic, a row per video course. A course about the topic from start to end opens at its page. Of any other, the row is the first lesson about the topic, and the rest of its lessons about it open below. A lesson's link starts it in the player of its course (assets/js/player.ts).
 Context: the topic's videos, from data/topic-videos.html.
 */ -}}
 <ul class="rows rows-tight playlists topic-videos">
 	{{- range . }}
 		{{- $page := .list }}
 		{{- $by := partial "videos/byline.html" $page }}
+		{{- $first := index .lessons 0 }}
 		<li>
-			<span class="playlist-thumb">{{ partial "videos/thumb.html" $page }}</span>
-			<div class="row-main">
-				<a class="card-link" href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
-				<p>{{ with $by }}{{ . }} · {{ end }}{{ partial "videos/length.html" $page }}</p>
-				{{- if not .whole }}
-					<details>
-						<summary>{{ len .lessons }} {{ cond (eq (len .lessons) 1) "clase" "clases" }} sobre este tema</summary>
-						<ol>
-							{{- range .lessons }}
-								<li><a href="{{ $page.RelPermalink }}#clase-{{ .id }}">{{ .title }}</a> <span class="lesson-time">{{ partial "ui/duration.html" (dict "seconds" .duration) }}</span></li>
-							{{- end }}
-						</ol>
-					</details>
-				{{- end }}
-			</div>
+			{{- if .whole }}
+				<span class="playlist-thumb">{{ partial "videos/thumb.html" (dict "list" $page) }}</span>
+				<div class="row-main">
+					<a class="card-link" href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
+					<p>{{ with $by }}{{ . }} · {{ end }}{{ partial "videos/length.html" $page }}</p>
+				</div>
+			{{- else }}
+				<span class="playlist-thumb">{{ partial "videos/thumb.html" (dict "list" $page "lesson" $first) }}</span>
+				<div class="row-main">
+					<a class="card-link" href="{{ $page.RelPermalink }}#clase-{{ $first.id }}">{{ $first.title }}</a>
+					<p>{{ $page.Title }}{{ with $by }} · {{ . }}{{ end }} · {{ partial "ui/duration.html" (dict "seconds" $first.duration "total" true) }}</p>
+					{{- with after 1 .lessons }}
+						<details>
+							<summary>{{ len . }} {{ cond (eq (len .) 1) "clase" "clases" }} más sobre este tema</summary>
+							<ol>
+								{{- range . }}
+									<li><a href="{{ $page.RelPermalink }}#clase-{{ .id }}">{{ .title }}</a> <span class="lesson-time">{{ partial "ui/duration.html" (dict "seconds" .duration) }}</span></li>
+								{{- end }}
+							</ol>
+						</details>
+					{{- end }}
+				</div>
+			{{- end }}
 		</li>
 	{{- end }}
 </ul>

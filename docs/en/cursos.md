@@ -277,7 +277,9 @@ exams:
   from start to end. `videos` is a regular expression, without lookahead, that
   picks single lessons of the other ones by section and title, in lowercase and
   without accents. Prefer missing a lesson to showing one about something else.
-  The build stops if either finds nothing.
+  The build stops if either finds nothing. A course from `lists` opens at its
+  first lesson. Any other course opens at the first lesson that matches, with
+  the rest of the matches below it.
 - `exams` is left out when the course has no exams. Otherwise it has one line
   per exam folder, with one word per problem in page order. `lagrange*2` is two
   problems in a row on the same topic and `lagrange+oscilaciones` one problem on

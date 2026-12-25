@@ -1,7 +1,7 @@
-{{- /* The picture of a playlist: its first lesson. Context: the playlist's page. */ -}}
-{{- $first := index .Params.lessons 0 -}}
-{{- if eq .Params.host "drive" -}}
-	{{- partial "ui/drive-thumb.html" $first.id -}}
+{{- /* The picture of a lesson. Context: dict with list, the playlist's page, and optional lesson (default: its first). */ -}}
+{{- $lesson := .lesson | default (index .list.Params.lessons 0) -}}
+{{- if eq .list.Params.host "drive" -}}
+	{{- partial "ui/drive-thumb.html" $lesson.id -}}
 {{- else -}}
-	<img src="https://i.ytimg.com/vi/{{ $first.id }}/hqdefault.jpg" alt="" width="480" height="360"/>
+	<img src="https://i.ytimg.com/vi/{{ $lesson.id }}/hqdefault.jpg" alt="" width="480" height="360"/>
 {{- end -}}

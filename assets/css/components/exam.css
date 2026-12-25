@@ -19,13 +19,22 @@
     }
 
     & > details {
+      position: relative;
       margin: 1rem 0 0;
       padding: 0;
       border: 0;
 
       &[open] {
         padding: 0 0 0 1.25rem;
-        border-left: 1px solid var(--line);
+
+        /* The line hangs from the middle of the chevron, which is 14px wide, and spans the text. */
+        &::after {
+          position: absolute;
+          inset: 2.25rem auto 0 calc(7px - 0.5px);
+          width: 1px;
+          background: var(--line);
+          content: "";
+        }
       }
 
       & > summary {

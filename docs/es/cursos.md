@@ -279,7 +279,8 @@ exams:
   ese tema. `videos` es una expresión regular, sin lookahead, que elige clases
   sueltas de los demás por sección y título, en minúsculas y sin tildes. Es
   mejor omitir una clase que mostrar una de otro tema. La compilación se detiene
-  si alguno no encuentra nada.
+  si alguno no encuentra nada. Un curso de `lists` abre en su primera clase. Los
+  demás abren en la primera clase que coincide, con las otras debajo.
 - `exams` falta si el curso no tiene exámenes. Si los tiene, lleva una línea por
   carpeta de examen, con una palabra por problema en el orden de la página.
   `lagrange*2` son dos problemas seguidos del mismo tema y

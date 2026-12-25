@@ -58,9 +58,13 @@
     /* An open solution reads as text set off by a rule, since a box breaks across pages. */
     .print-exam details[open]:not(.problem) {
       padding: 0 0 0 1rem;
+      border: solid var(--muted);
       border-width: 0 0 0 1px;
-      border-color: var(--muted);
       border-radius: 0;
+
+      &::after {
+        display: none;
+      }
     }
 
     .print-exam details[open]:not(.problem) > summary {
