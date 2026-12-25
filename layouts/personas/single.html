@@ -1,26 +1,25 @@
 {{ define "main" }}
 {{- /* A person page is either a data page from the content adapter or a written page at content/personas/<slug>/index.md. A person in data/physicists.json gets the record's facts and trajectory; a person in data/people.toml has only a name and a line. */ -}}
-{{- partial "css.html" (slice "/personas/single" "ui/markdown" "ui/person-note" "ui/rows-more" "ui/story" "ui/text-links") -}}
+{{- partial "css.html" (slice "/personas/single" "ui/markdown" "ui/rows-more" "ui/story" "ui/text-links") -}}
+{{- partial "js.html" "ui/rows-more" -}}
+
 {{- $slug := .Params.slug -}}
 {{- with .File }}{{ $slug = $slug | default .ContentBaseName }}{{ end -}}
-{{- $data := hugo.Data.physicists -}}
-{{- $p := index (where $data.people "slug" $slug) 0 -}}
+{{- $p := index (where hugo.Data.physicists.people "slug" $slug) 0 -}}
 {{- $row := index (where hugo.Data.people.people "slug" $slug) 0 -}}
 {{- if not (or $p $row) }}{{ errorf "%s: no person with slug %q in data/physicists.json or data/people.toml" .Path $slug }}{{ end -}}
-{{- $works := index hugo.Data.researchers $slug -}}
+
 {{- $credit := index hugo.Data.photos $slug -}}
 {{- if and .Params.images (not $credit) }}{{ errorf "%s: the photo of %q is not in data/photos.yaml" .Path $slug }}{{ end -}}
-{{- $places := partialCached "fisicos/places.html" . -}}
-{{- /* Research profiles join the source records under "Fichas"; any other link is a public channel under "En la web", named by its host when it is a site of its own. */ -}}
-{{- $research := dict "cti" "CTI Vitae" "renacyt" "RENACYT" "lattes" "Lattes" "scholar" "Google Académico" "inspire" "INSPIRE" "researchgate" "ResearchGate" "arxiv" "arXiv" "scopus" "Scopus" "wos" "Web of Science" -}}
-{{- $channels := dict "linkedin" "LinkedIn" "github" "GitHub" "youtube" "YouTube" -}}
-{{- $updated := slice -}}
 {{- $initials := substr .Title 0 1 -}}
-{{- with $p }}{{ $updated = split .updated "-" }}{{ $initials = .initials }}{{ end -}}
+{{- with $p }}{{ $initials = .initials }}{{ end -}}
+
+{{- $places := partialCached "fisicos/places.html" . -}}
+{{- $works := index hugo.Data.researchers $slug -}}
 {{- $courses := partial "data/person-courses.html" $slug -}}
 {{- $exams := partial "data/person-exams.html" $slug -}}
 {{- $post := index (partialCached "data/department-posts.html" "") $slug -}}
-{{- partial "js.html" "ui/rows-more" -}}
+
 {{- /* The intro is written copy only. A record's post and degree are facts, so they sit in the facts row. */ -}}
 {{- $lead := .Params.role -}}
 {{- if not (or $lead $p) -}}
@@ -31,14 +30,7 @@
 	{{- end -}}
 	{{- with $post }}{{ $lead = printf "Docente de la UNMSM, %s" . }}{{ end -}}
 {{- end -}}
-{{- $degree := "" -}}
-{{- with $p }}
-	{{ with .degree -}}
-		{{- $level := index (split . " ") 0 -}}
-		{{- $degree = . -}}
-		{{- range where $p.studied "level" $level }}{{ $degree = printf "%s, %s" $level (index $places .place).name }}{{ end -}}
-	{{- end }}
-{{ end -}}
+
 {{- /* The order puts what the person did before what the site holds about them. */ -}}
 {{- $trajectory := "" -}}
 {{- with $p }}{{ $trajectory = partial "personas/trajectory.html" (dict "page" $ "person" . "places" $places) }}{{ end -}}
@@ -59,6 +51,7 @@
 -}}
 {{- /* A link to this page inside its own sections, such as the person as an author, reads as plain text. */ -}}
 {{- $body := replaceRE (printf `<a href="%s">([^<]*)</a>` .RelPermalink) "$1" (delimit $blocks "") -}}
+
 <article class="story py-page">
 	{{ partial "article/breadcrumbs.html" . }}
 	{{ partial "ui/avatar.html" (dict "page" . "size" 72 "eager" true "initials" $initials) }}
@@ -67,88 +60,8 @@
 	<div class="story-body">
 		<div class="story-lead">
 			{{- with $lead }}<p class="story-intro">{{ strings.TrimSuffix "." . }}.</p>{{ end }}
-			{{- if $p }}
-				<dl class="story-info">
-					{{- with $degree }}
-						<div>
-							<dt>Grado más alto</dt>
-							<dd>{{ . }}</dd>
-						</div>
-					{{- end }}
-					{{- with or .Params.fields $p.fields }}
-						<div>
-							<dt>Campos</dt>
-							{{- /* Field names are common nouns, capitalised only to stand alone as tags. */}}
-							{{- $names := slice (index . 0) }}{{ range after 1 . }}{{ $names = $names | append (lower .) }}{{ end }}
-							<dd>{{ delimit $names ", " " y " }}</dd>
-						</div>
-					{{- else }}
-						{{- with $p.area }}
-							<div>
-								<dt>Área</dt>
-								<dd>{{ . }}</dd>
-							</div>
-						{{- end }}
-					{{- end }}
-					{{- with $p.works }}
-						<div>
-							<dt>Trabaja en</dt>
-							<dd>{{ range $i, $w := . }}{{ if $i }}; {{ end }}{{ with $w.role }}{{ . }}, {{ end }}{{ (index $places $w.place).name }}{{ end }}</dd>
-						</div>
-					{{- end }}
-					{{- with $post }}
-						<div>
-							<dt>En San Marcos</dt>
-							<dd>{{ . }}</dd>
-						</div>
-					{{- end }}
-					{{- with .Params.collaborations }}
-						<div>
-							<dt>Colaboraciones</dt>
-							<dd>{{ delimit . ", " " y " }}</dd>
-						</div>
-					{{- end }}
-					{{- with $works }}
-						<div>
-							<dt>Obra</dt>
-							<dd>{{ lang.FormatNumber 0 .works }} trabajos, {{ lang.FormatNumber 0 .citations }} citas</dd>
-						</div>
-					{{- else }}
-						{{- with $p.works_count }}
-							<div>
-								<dt>Obra</dt>
-								<dd>{{ lang.FormatNumber 0 . }} trabajos, {{ lang.FormatNumber 0 $p.cited_by }} citas</dd>
-							</div>
-						{{- end }}
-					{{- end }}
-					<div>
-						<dt>Fichas</dt>
-						<dd>
-							{{- $links := slice -}}
-							{{- if eq $p.source "ctivitae" }}{{ $links = $links | append (dict "url" $p.url "title" "CTI Vitae") }}{{ end -}}
-							{{- if eq $p.source "pucp" }}{{ $links = $links | append (dict "url" $p.url "title" "PUCP") }}{{ end -}}
-							{{- if and (eq $p.source "web") (ne $p.url (printf "https://orcid.org/%s" $p.orcid)) }}{{ $links = $links | append (dict "url" $p.url "title" $p.site) }}{{ end -}}
-							{{- with $p.orcid }}{{ $links = $links | append (dict "url" (printf "https://orcid.org/%s" .) "title" "ORCID") }}{{ end -}}
-							{{- range $l := $p.links }}{{ with index $research $l.kind }}{{ $links = $links | append (dict "url" $l.url "title" .) }}{{ end }}{{ end -}}
-							{{- with $p.wikipedia }}{{ $links = $links | append (dict "url" . "title" "Wikipedia") }}{{ end -}}
-							{{- with $p.openalex }}{{ $links = $links | append (dict "url" (printf "https://openalex.org/authors/%s" .) "title" "OpenAlex") }}{{ end -}}
-							{{- $cited := slice }}{{ range $.Params.sources }}{{ $cited = $cited | append .url }}{{ end -}}
-							{{- range $i, $l := where $links "url" "not in" $cited }}{{ if $i }}&nbsp;· {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end -}}
-						</dd>
-					</div>
-					{{- $web := slice }}
-					{{- range $p.links }}
-						{{- if not (or (index $research .kind) (eq .url $p.url)) }}
-							{{- $web = $web | append (dict "url" .url "title" (index $channels .kind | default (strings.TrimPrefix "www." (urls.Parse .url).Host))) }}
-						{{- end }}
-					{{- end }}
-					{{- with $web }}
-						<div>
-							<dt>En la web</dt>
-							<dd>{{ range $i, $l := . }}{{ if $i }}&nbsp;· {{ end }}<a href="{{ $l.url }}">{{ $l.title }}</a>{{ end }}</dd>
-						</div>
-					{{- end }}
-				</dl>
+			{{- with $p }}
+				{{ partial "personas/facts.html" (dict "page" $ "person" . "places" $places "post" $post "works" $works) }}
 			{{- end }}
 		</div>
 		<div class="markdown">
@@ -167,17 +80,7 @@
 				{{- end }}
 			</ol>
 		{{- end }}
-		{{- if not $p }}
-			<p class="person-note text-links">Si eres {{ .Title }} y quieres corregir algo o enviar una foto, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.</p>
-		{{- else }}
-			<p class="person-note text-links">
-				{{- if .Params.sources -}}
-					Cada dato enlaza su fuente pública. La ruta y la obra vienen de
-				{{- else -}}
-					Copia de
-				{{- end }} {{ if eq $p.source "ctivitae" }}su ficha de CTI Vitae, actualizada el {{ partial "ui/date.html" (time.AsTime (printf "%s-%s-%s" (index $updated 2) (index $updated 1) (index $updated 0))) }}, con grados de SUNEDU{{ else if eq $p.source "pucp" }}su página en el Portal del Profesorado de la PUCP, que no da los años{{ else if eq $p.source "web" }}su página en {{ $p.site }}{{ else }}su registro de ORCID{{ end }}{{ with $p.openalex }}, y de OpenAlex para el área y la obra{{ end }}. Si eres {{ .Title }} y quieres corregir algo, enviar una foto o salir del mapa, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
-			</p>
-		{{- end }}
+		{{ partial "personas/source-note.html" (dict "page" . "person" $p) }}
 		{{- with $credit }}
 			{{ if .author }}
 				<p class="photo-credit text-links">

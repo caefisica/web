@@ -1,0 +1,28 @@
+{{- /*
+The links of a person's record. Context: the person in data/physicists.json.
+Returns a dict of two slices of links, each with url and title: records (the source of the record and the research profiles) and web (the person's public channels, named by their host when they are a site of their own).
+*/ -}}
+{{- $research := dict "cti" "CTI Vitae" "renacyt" "RENACYT" "lattes" "Lattes" "scholar" "Google Académico" "inspire" "INSPIRE" "researchgate" "ResearchGate" "arxiv" "arXiv" "scopus" "Scopus" "wos" "Web of Science" -}}
+{{- $channels := dict "linkedin" "LinkedIn" "github" "GitHub" "youtube" "YouTube" -}}
+{{- $orcid := "" -}}
+{{- with .orcid }}{{ $orcid = printf "https://orcid.org/%s" . }}{{ end -}}
+
+{{- $records := slice -}}
+{{- if eq .source "ctivitae" }}{{ $records = $records | append (dict "url" .url "title" "CTI Vitae") }}{{ end -}}
+{{- if eq .source "pucp" }}{{ $records = $records | append (dict "url" .url "title" "PUCP") }}{{ end -}}
+{{- if and (eq .source "web") (ne .url $orcid) }}{{ $records = $records | append (dict "url" .url "title" .site) }}{{ end -}}
+{{- with $orcid }}{{ $records = $records | append (dict "url" . "title" "ORCID") }}{{ end -}}
+{{- range $link := .links }}{{ with index $research $link.kind }}{{ $records = $records | append (dict "url" $link.url "title" .) }}{{ end }}{{ end -}}
+{{- with .wikipedia }}{{ $records = $records | append (dict "url" . "title" "Wikipedia") }}{{ end -}}
+{{- with .openalex }}{{ $records = $records | append (dict "url" (printf "https://openalex.org/authors/%s" .) "title" "OpenAlex") }}{{ end -}}
+
+{{- $web := slice -}}
+{{- $source := .url -}}
+{{- range .links -}}
+	{{- if not (or (index $research .kind) (eq .url $source)) -}}
+		{{- $title := index $channels .kind | default (strings.TrimPrefix "www." (urls.Parse .url).Host) -}}
+		{{- $web = $web | append (dict "url" .url "title" $title) -}}
+	{{- end -}}
+{{- end -}}
+
+{{- return dict "records" $records "web" $web -}}
