@@ -1,0 +1,36 @@
+{{- /* Three polarizers in a beam and, below, how much light passes for each angle of the middle one: sin²(2θ)/8. --angle turns the disc, lights the beam and moves the dot. */ -}}
+{{- $curve := slice -}}
+{{- range $step := seq 0 90 }}
+	{{- $wave := math.Pow (math.Sin (math.Div (math.Mul $step math.Pi) 45.0)) 2 }}
+	{{- $curve = $curve | append (printf "%.1f %.1f" (add 45.0 (mul $step 4.4444)) (sub 330.0 (mul $wave 70))) }}
+{{- end -}}
+{{- $discs := slice (dict "x" 125 "label" "fijo") (dict "x" 245 "label" "" "turns" true) (dict "x" 365 "label" "fijo" "angle" 90) -}}
+<svg viewBox="0 0 490 370" role="img" aria-label="Un haz de luz cruza tres polarizadores. Los de los extremos están cruzados y el del centro gira. Debajo, la curva de la luz que pasa según el ángulo">
+	<path class="beam" d="M0 110H125" />
+	<path class="beam beam-1" d="M125 110H245" />
+	<path class="beam beam-2" d="M245 110H365" />
+	<path class="beam beam-3" d="M365 110H478" />
+	<ellipse class="spot" cx="480" cy="110" rx="9" ry="22" />
+	{{- range $discs }}
+		<g transform="translate({{ .x }} 110) scale(0.46 1)">
+			<g class="disc{{ if .turns }} is-loose{{ end }}"{{ with .angle }} transform="rotate({{ . }})"{{ end }}>
+				<circle class="part" r="66" />
+				<path class="slits" d="M-44 -46V46M-22 -60V60M22 -60V60M44 -46V46" />
+				<path class="axis" d="M0 -66V66" />
+			</g>
+		</g>
+		<text x="{{ .x }}" y="202">{{ .label }}</text>
+	{{- end }}
+	<path class="wire" d="M45 330H445" />
+	<path class="curve" pathLength="1" d="M{{ delimit $curve "L" }}" />
+	<circle class="mark" cx="45" cy="330" r="6" />
+	<text x="45" y="354">0°</text>
+	<text x="245" y="354">90°</text>
+	<text x="445" y="354">180°</text>
+</svg>
+<label class="scene-angle">
+	<span>Gira el del medio</span>
+	<output>45°: pasa el 12,5 %</output>
+	<input type="range" min="0" max="180" value="45" autocomplete="off">
+</label>
+{{- /**/ -}}

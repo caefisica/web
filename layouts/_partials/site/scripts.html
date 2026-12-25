@@ -43,6 +43,9 @@
 {{- if .Store.Get "finder" -}}
 	{{- partial "site/script.html" (dict "src" "js/place-finder.ts") -}}
 {{- end -}}
+{{- range .Store.Get "home" -}}
+	{{- partial "site/script.html" (dict "src" (printf "js/%s.ts" .)) -}}
+{{- end -}}
 {{- if .Store.Get "player" -}}
 	{{- partial "site/script.html" (dict "src" "js/player.ts" "params" (dict "driveIndex" site.Params.driveIndex)) -}}
 {{- end -}}

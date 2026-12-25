@@ -1,38 +1,37 @@
 # The exam problems on the home page, in order. The first one is shown first.
-# `page` is the exam, `figure` a .typ file in its folder without the extension.
+# `page` is the exam and `scene` the experiment in layouts/_partials/home/scene,
+# which runs once the reader picks an option. `right` counts options from 0.
 # The question and the answer are short versions of the ones in the exam.
 - page: /unmsm/pregrado/plan-2018/CFO401/examen-sustitutorio-2020-II
   course: Electricidad y Magnetismo
-  figure: bombillas
-  alt:
-    "Cuatro circuitos en serie con una batería, una bombilla y un medidor: en
-    (a) y (d) el medidor es un voltímetro, y en (b) y (c) un amperímetro"
+  scene: bombillas
   question: ¿En cuál de los circuitos brilla más la bombilla?
   detail: A es un amperímetro ideal y V, un voltímetro ideal.
+  options: [En (a), En (b), "En (b) y (c), igual", En todos igual]
+  right: 2
   answer:
-    En (b) y en (c), y brilla igual en los dos. El amperímetro ideal no tiene
-    resistencia, así que la bombilla recibe toda la tensión. El voltímetro ideal
-    no deja pasar corriente, así que en (a) y (d) la bombilla queda apagada.
+    El amperímetro ideal no tiene resistencia y la bombilla recibe toda la
+    tensión. El voltímetro ideal no deja pasar corriente.
 - page: /unmsm/pregrado/plan-2018/CFO303/examen-parcial-2-salazar-2021-I
   course: Física Molecular
-  figure: tres-bloques
-  alt:
-    Recipiente con agua y tres bloques iguales, A, B y C, sumergidos a
-    profundidades distintas
+  scene: tres-bloques
   question: ¿A cuál de los tres bloques lo empuja más el agua?
-  detail: Son idénticos y están suspendidos a distinta profundidad.
+  detail: Son idénticos y cuelgan a distinta profundidad.
+  options:
+    ["A, el de arriba", "B, el del medio", "C, el más hondo", A los tres igual]
+  right: 3
   answer:
-    A los tres igual. El empuje depende del volumen de agua que desplaza cada
-    bloque, no de la profundidad.
+    El empuje depende del agua que desplaza cada bloque, no de la profundidad.
+    Arrastra uno fuera del agua y mira qué pasa.
 - page: /unmsm/pregrado/plan-2018/CFO501/examen-parcial-2021-I
   course: Óptica
-  figure: polarizadores
-  alt:
-    Tres discos polarizadores. Los de los extremos están fijos, con ejes
-    perpendiculares, y el del centro gira un ángulo theta igual a omega t
+  scene: polarizadores
   question:
-    Dos polarizadores cruzados no dejan pasar luz. ¿Y si gira otro entre ellos?
+    Dos polarizadores cruzados no dejan pasar luz. ¿Y si pones otro a 45° entre
+    ellos?
   detail: Al primero le llega luz sin polarizar.
+  options: [Sigue sin pasar nada, Pasa la octava parte, Pasa la mitad]
+  right: 1
   answer:
-    Entonces sí pasa luz. Su intensidad sube y baja cuatro veces en cada vuelta
-    del disco, entre cero y la octava parte de la que entró.
+    El del medio gira la polarización de la luz, y así una parte cruza el
+    último. Gíralo y mira cuánta pasa.

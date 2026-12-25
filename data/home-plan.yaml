@@ -1,0 +1,13 @@
+# Where each course stands on the map of the study plan on the home page: one
+# row per cycle, five lanes, and ~ for an empty place. The order keeps the lines
+# between a course and its prerequisites short, with few crossings.
+- [CBO105, ~, CBE013, CBO104, CBO106]
+- [~, ~, CBO207, CBO204, CBO205]
+- [CFO304, CFO303, CFO302, CFO305, CFO306]
+- [CFO402, CFO401, CFO406, CFO405, ~]
+- [CFO501, CFO505, CFO504, CFO503, CFO502]
+- [CFO603, CFO605, CFO601, CFO602, CFO604]
+- [CFO703, CFO704, CFO701, CFO702, CFO705]
+- [CFO803, CFO802, CFO804, CFO805, CFO801]
+- [~, ~, CFE903A, ~, CFE911C]
+- [~, ~, ~, ~, CFE111B]

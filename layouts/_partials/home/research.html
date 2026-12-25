@@ -1,30 +1,41 @@
-{{- /* The newest works of each research area, one area at a time. home-tabs.css switches them. */ -}}
-<ul class="home-tabs home-research">
-	{{- range $i, $area := hugo.Data.areas }}
-		{{- $items := partialCached "investigacion/items.html" . .id }}
-		{{- $works := slice }}
-		{{- range first 2 $items.theses }}
-			{{- $works = $works | append (dict "kind" "Tesis" "title" .title "year" .year "url" (site.GetPage (printf "/tesis/%s" .id)).RelPermalink) }}
+{{- /* The newest works of each research area, one area at a time. home-tabs.ts switches them and follows the mouse over the list. */ -}}
+<div class="home-research" data-tabs="follow">
+	<div class="home-tablist" role="radiogroup" aria-label="Área">
+		<span class="home-tab-mark" aria-hidden="true"></span>
+		{{- range $i, $area := hugo.Data.areas }}
+			<label class="home-tab"><input type="radio" name="area" autocomplete="off"{{ if not $i }} checked{{ end }}>{{ .name }}</label>
 		{{- end }}
-		{{- range first 1 $items.articles }}
-			{{- $works = $works | append (dict "kind" "Artículo" "title" .article.title "year" .issue.year "url" .article.url) }}
-		{{- end }}
-		{{- range first 1 (where $items.talks "host" "ne" "Invitación") }}
-			{{- $page := site.GetPage (printf "/grabaciones/%s/%s" .series (lower .id)) | default (site.GetPage (printf "/grabaciones/%s" (lower .id))) }}
-			{{- $works = $works | append (dict "kind" "Charla" "title" .title "year" (substr .month 0 4) "url" $page.RelPermalink) }}
-		{{- end }}
-		<li>
-			<label class="home-tab"><input type="radio" name="area"{{ if not $i }} checked{{ end }}>{{ .name }}</label>
-			<div class="home-panel home-works">
-				<p>{{ .about }}</p>
+	</div>
+	<div class="home-stack">
+		{{- range $i, $area := hugo.Data.areas }}
+			{{- $items := partialCached "investigacion/items.html" . .id }}
+			{{- $works := slice }}
+			{{- range first 2 $items.theses }}
+				{{- $works = $works | append (dict "kind" "Tesis" "title" .title "year" .year "url" (site.GetPage (printf "/tesis/%s" .id)).RelPermalink) }}
+			{{- end }}
+			{{- range first 1 $items.articles }}
+				{{- $works = $works | append (dict "kind" "Artículo" "title" .article.title "year" .issue.year "url" .article.url) }}
+			{{- end }}
+			{{- range first 1 (where $items.talks "host" "ne" "Invitación") }}
+				{{- $page := site.GetPage (printf "/grabaciones/%s/%s" .series (lower .id)) | default (site.GetPage (printf "/grabaciones/%s" (lower .id))) }}
+				{{- $works = $works | append (dict "kind" "Charla" "title" .title "year" (substr .month 0 4) "url" $page.RelPermalink) }}
+			{{- end }}
+			<article class="home-area{{ if not $i }} is-on{{ end }}" data-panel>
+				<header>
+					<div>
+						<h3>{{ .name }}</h3>
+						<p>{{ .about }}</p>
+						<a class="home-go" href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">Ver el área{{ partial "ui/icon.html" "arrow-right" }}</a>
+					</div>
+					{{ partial "investigacion/drawing.html" .id }}
+				</header>
 				<ul>
-					{{- range $works }}
-						<li><a href="{{ .url }}"><small>{{ .kind }}, {{ .year }}</small><span>{{ .title }}</span></a></li>
+					{{- range $n, $work := $works }}
+						<li style="--n: {{ $n }}"><a href="{{ .url }}"><span>{{ .title }}</span><small>{{ .kind }}, {{ .year }}</small></a></li>
 					{{- end }}
 				</ul>
-				<a class="home-go" href="{{ (site.GetPage (printf "/investigacion/%s" .id)).RelPermalink }}">Todo sobre esta área{{ partial "ui/icon.html" "arrow-right" }}</a>
-			</div>
-		</li>
-	{{- end }}
-</ul>
+			</article>
+		{{- end }}
+	</div>
+</div>
 {{- /**/ -}}

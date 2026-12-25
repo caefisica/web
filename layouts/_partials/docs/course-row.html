@@ -1,26 +1,10 @@
 {{- /* A course in the list of courses: its name, code and credits, and a link to each kind of material it has. Context: the course page. */ -}}
-{{- $material := .GetPage "material" -}}
-{{- $links := slice -}}
-
-{{- if partial "data/course-notes.html" . -}}
-	{{- $links = $links | append (dict "url" (printf "%s#apuntes" $material.RelPermalink) "text" "Apuntes") -}}
-{{- end -}}
-{{- with partial "docs/exam-count.html" . -}}
-	{{- $links = $links | append (dict "url" ($.GetPage "examenes").RelPermalink "text" .) -}}
-{{- end -}}
-{{- with $material -}}
-	{{- with partial "data/course-playlists.html" . -}}
-		{{- $count := printf "%d %s" (len .) (cond (eq (len .) 1) "curso en video" "cursos en video") -}}
-		{{- $links = $links | append (dict "url" (printf "%s#videos" $material.RelPermalink) "text" $count) -}}
-	{{- end -}}
-{{- end -}}
-
 <li class="course-row">
 	<div class="row-main">
 		<a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
 		<p>{{ .Params.id }}{{ with .Params.credits }} · {{ . }} créditos{{ end }}</p>
 	</div>
-	{{- with $links }}
+	{{- with partial "docs/course-links.html" . }}
 		<ul class="course-has">
 			{{- range . }}
 				<li><a href="{{ .url }}">{{ .text }}</a></li>

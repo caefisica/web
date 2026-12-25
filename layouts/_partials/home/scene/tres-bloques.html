@@ -1,0 +1,20 @@
+{{- /* Three equal blocks hang in water. The arrow is the push of the water, and home-problems.ts lets the reader move each block. */ -}}
+{{- $surface := 120 -}}
+{{- $size := 64 -}}
+{{- $blocks := slice (dict "name" "A" "x" 115 "y" 178) (dict "name" "B" "x" 245 "y" 233) (dict "name" "C" "x" 375 "y" 288) -}}
+<svg viewBox="0 0 490 370" role="group" aria-label="Recipiente con agua y tres bloques iguales, A, B y C, que cuelgan a profundidades distintas">
+	<path class="water" d="M41 {{ $surface }}H449V327Q449 339 437 339H53Q41 339 41 327Z" />
+	<path class="wire" d="M40 70V328Q40 340 52 340H438Q450 340 450 328V70" />
+	<path class="surface" d="M41 {{ $surface }}H449" />
+	<path class="wire" d="M70 1H420" />
+	{{- range $blocks }}
+		<g class="scene-block" role="slider" tabindex="-1" aria-orientation="vertical" aria-label="Bloque {{ .name }}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-valuetext="100 % bajo el agua" data-start="{{ .y }}" data-top="80" data-bottom="300" data-surface="{{ $surface }}" data-size="{{ $size }}" style="--x: {{ .x }}px; --y: {{ .y }}px">
+			<path class="string" d="M-20 -32V-420M20 -32V-420" />
+			<rect class="part" x="-32" y="-32" width="64" height="64" rx="5" />
+			<text x="-22" y="23">{{ .name }}</text>
+			<g class="push"><path class="shaft" d="M0 0V-58" /><path class="head" d="M-7 -56L0 -69L7 -56Z" /></g>
+		</g>
+	{{- end }}
+</svg>
+<p class="scene-hint">Arrastra los bloques</p>
+{{- /**/ -}}
