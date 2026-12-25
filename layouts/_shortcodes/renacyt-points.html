@@ -1,0 +1,42 @@
+{{- /* The points of RENACYT as a form that adds them up (renacyt.ts). Without scripts it is still the table of points. */ -}}
+{{- $rules := hugo.Data.renacyt -}}
+{{- .Page.Store.Set "renacyt" $rules -}}
+<form class="renacyt" autocomplete="off">
+	<div class="renacyt-fields">
+		<fieldset>
+			<legend>Estudios <small>solo cuenta el grado más alto</small></legend>
+			<label>
+				<span class="sr-only">Tu grado</span>
+				<select name="grado">
+					{{- range $rules.degrees }}
+						<option value="{{ .id }}">{{ .name }}: {{ .points }} {{ cond (eq .points 1) "punto" "puntos" }}</option>
+					{{- end }}
+				</select>
+			</label>
+		</fieldset>
+		{{- range $rules.groups }}
+			<fieldset>
+				<legend>{{ .name }}{{ with .max }} <small>hasta {{ . }} puntos</small>{{ end }}</legend>
+				{{- range .items }}
+					<label>
+						<span>{{ .name }}</span>
+						<small>{{ lang.FormatNumber (cond (eq .points 0.5) 1 0) .points }} {{ cond (eq .points 1) "punto" "puntos" }}</small>
+						<input type="number" name="{{ .id }}" min="0" max="999" step="1" placeholder="0" inputmode="numeric" />
+					</label>
+				{{- end }}
+			</fieldset>
+		{{- end }}
+	</div>
+	<div class="renacyt-side">
+		<p class="renacyt-result" role="status" hidden>
+			<strong data-level></strong>
+			<span data-total></span>
+			<span data-hint></span>
+		</p>
+		<ol class="renacyt-levels" aria-label="Puntos que pide cada nivel">
+			{{- range collections.Reverse $rules.levels }}
+				<li data-step="{{ .name }}"><span>{{ .name }}</span> <span>{{ .from }}</span></li>
+			{{- end }}
+		</ol>
+	</div>
+</form>

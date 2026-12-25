@@ -50,3 +50,25 @@ Si una entrada está mal, agrega su id a `data/area-fixes.yaml` con las áreas
 correctas, o con una lista vacía para dejarla sin área. Si varias están mal por
 la misma palabra, cambia `titles` o `except` y revisa en las listas qué más se
 movió.
+
+## Guías
+
+Cada guía es una página de `content/investigacion/` y una entrada de
+`menus.toml` con `params.guide = true`: así aparece en la sección «Para
+investigar».
+
+| Página       | Qué responde                                                      |
+| ------------ | ----------------------------------------------------------------- |
+| `buscar.md`  | Qué buscador usar y cómo leer una revista de pago.                |
+| `fondos.md`  | Los concursos de ProCiencia: montos, requisitos y fechas.         |
+| `renacyt.md` | Cómo se entra al registro de investigadores y con cuántos puntos. |
+
+`buscar.md` guarda sus enlaces en `links`, por grupos. Un grupo puede llevar un
+`about` que explica cómo usarlo.
+
+Los puntos y niveles del RENACYT están en `data/renacyt.yaml`. El shortcode
+`renacyt-points` los muestra y la calculadora los suma, así que un cambio del
+reglamento se hace solo ahí. `bun run test:scripts` prueba la suma.
+
+ProCiencia publica bases nuevas cada año. Al actualizar `fondos.md`, cambia
+también la fecha de revisión del final de la página.

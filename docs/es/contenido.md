@@ -13,6 +13,7 @@ content/
 │   └── tramites/                      matrícula, plan de estudios y formatos
 ├── investigacion/_index.md            lo que hay en Investigación
 ├── investigacion/_content.gotmpl      una página por área de data/areas.yaml
+├── investigacion/<guía>.md            buscar publicaciones, fondos y RENACYT
 ├── posgrado/                          maestría y doctorado de San Marcos
 ├── apuntes/<tema>/                    apuntes por tema
 ├── blog/<NNN-nombre>/index.md         entradas del blog

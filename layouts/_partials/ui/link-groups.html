@@ -1,7 +1,8 @@
-{{- /* Links to other sites under headings. Context: list of dict group and links, each link with title, url and optional note. */ -}}
+{{- /* Links under headings. Context: list of dict group, links and optional about, a sentence over the links; each link has title, url and optional note. */ -}}
 {{- range . }}
 	<section class="section-group band">
 		<h2>{{ .group }}</h2>
+		{{- with .about }}<p class="band-about">{{ . }}</p>{{ end }}
 		<ul class="rows">
 			{{- range .links }}
 				<li class="group">

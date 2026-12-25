@@ -148,7 +148,25 @@
       & > .rows {
         margin: 0;
       }
+
+      &:has(> .band-about) > :is(h2, h3) {
+        grid-row: span 2;
+      }
+
+      & > .band-about {
+        margin: 0;
+        padding-block: 0.875rem 0.5rem;
+      }
+
+      & > .band-about + .rows {
+        grid-column: 2;
+      }
     }
+  }
+
+  .band-about {
+    max-width: 42rem;
+    text-wrap: pretty;
   }
 
   .section-cards {

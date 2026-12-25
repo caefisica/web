@@ -13,6 +13,7 @@ content/
 │   └── tramites/                      enrolment, study plan and forms
 ├── investigacion/_index.md            what Investigación holds
 ├── investigacion/_content.gotmpl      one page per area in data/areas.yaml
+├── investigacion/<guide>.md           finding publications, funds and RENACYT
 ├── posgrado/                          San Marcos master's and doctorate
 ├── apuntes/<topic>/                   notes by topic
 ├── blog/<NNN-name>/index.md           blog posts

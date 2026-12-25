@@ -1,0 +1,160 @@
+/* The points of RENACYT (renacyt-points.html): what counts on the left, and the level it reaches on the right. */
+@layer components {
+  .renacyt {
+    display: grid;
+    gap: 2rem;
+    margin-block: 1.5rem 2.5rem;
+
+    @media (width >= 40rem) {
+      grid-template-columns: minmax(0, 1fr) 11.5rem;
+      gap: 2.5rem;
+    }
+
+    & fieldset {
+      min-width: 0;
+      margin: 0 0 1.5rem;
+      padding: 0;
+      border: 0;
+    }
+
+    & legend {
+      width: 100%;
+      margin: 0;
+      padding: 0 0 0.375rem;
+      border-bottom: 1px solid var(--edge);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    & small {
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+    }
+
+    & legend small {
+      margin-left: 0.375rem;
+    }
+
+    & label {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-block: 0.25rem;
+
+      & > span:not(.sr-only) {
+        flex: 1;
+        min-width: 0;
+        line-height: 1.35;
+      }
+
+      & > small {
+        flex: none;
+      }
+    }
+
+    & :is(input, select) {
+      min-height: 2.25rem;
+      border: 1px solid var(--edge);
+      border-radius: 0.5rem;
+      background: var(--surface);
+      color: var(--fg);
+
+      &:focus-visible {
+        border-color: var(--accent);
+        outline: none;
+      }
+    }
+
+    & input {
+      width: 4rem;
+      padding: 0.25rem 0.5rem;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+
+      &::placeholder {
+        color: var(--muted);
+      }
+    }
+
+    & select {
+      width: 100%;
+      margin-top: 0.375rem;
+      padding: 0.25rem 0.625rem;
+    }
+  }
+
+  /* On a phone the result stays at the foot of the screen while the form scrolls. */
+  .renacyt-side {
+    display: contents;
+
+    @media (width >= 40rem) {
+      position: sticky;
+      top: 5rem;
+      display: block;
+      align-self: start;
+    }
+  }
+
+  .renacyt-result:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 1rem;
+    margin: 0;
+    font-size: var(--text-sm);
+
+    & strong {
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    & [data-total] {
+      align-self: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    & [data-hint] {
+      grid-column: 1 / -1;
+      color: var(--muted);
+    }
+
+    @media (width < 40rem) {
+      position: sticky;
+      bottom: 0;
+      margin-inline: calc(-1 * var(--gutter, 1rem));
+      padding: 0.75rem var(--gutter, 1rem);
+      border-top: 1px solid var(--edge);
+      background: var(--bg);
+    }
+
+    @media (width >= 40rem) {
+      grid-template-columns: minmax(0, 1fr);
+      min-height: 5.75rem;
+      margin-bottom: 1rem;
+    }
+  }
+
+  .renacyt-levels {
+    margin: 0 -0.625rem;
+    padding: 0;
+    list-style: none;
+
+    & > li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.375rem 0.625rem;
+      border-radius: 0.5rem;
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-variant-numeric: tabular-nums;
+
+      &[data-on] {
+        background: var(--hover);
+        color: var(--fg);
+        font-weight: 600;
+      }
+    }
+  }
+}

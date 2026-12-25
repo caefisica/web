@@ -1,0 +1,62 @@
+# The points and levels of the Reglamento RENACYT, Resolución de Presidencia
+# 090-2021-CONCYTEC-P, Anexo 1, tables 1 and 3. The table of
+# /investigacion/renacyt/ prints them and assets/js/renacyt.ts adds them up.
+# `max` caps a group, and `work` marks what the regulation calls production.
+source: https://servicio-renacyt.concytec.gob.pe/normativas/reglamento/
+checked: 2026-12-25
+
+# Only the highest one counts.
+degrees:
+  - { id: estudiante, name: "Estudiante con matrícula", points: 1 }
+  - { id: bachiller, name: "Egresado o bachiller", points: 2 }
+  - { id: titulo, name: "Título profesional", points: 4 }
+  - { id: magister, name: "Magíster", points: 6 }
+  - { id: doctor, name: "Doctor", points: 10 }
+
+groups:
+  - name: "Artículos en Scopus o Web of Science"
+    work: true
+    items:
+      - { id: q1, name: "Revista Q1", points: 5 }
+      - { id: q2, name: "Revista Q2", points: 4 }
+      - { id: q3, name: "Revista Q3", points: 3 }
+      - { id: q4, name: "Revista Q4", points: 2 }
+  - name: "Actas de congresos y SciELO"
+    work: true
+    max: 10
+    items:
+      - id: actas
+        name: "Artículo en actas indizadas o en SciELO"
+        points: 1
+  - name: "Libros"
+    work: true
+    max: 10
+    items:
+      - { id: libro, name: "Libro con revisión de pares", points: 2 }
+      - { id: capitulo, name: "Capítulo de libro", points: 1 }
+  - name: "Patentes y software"
+    work: true
+    items:
+      - { id: patente, name: "Patente de invención", points: 3 }
+      - { id: modelo, name: "Modelo de utilidad o software", points: 1 }
+  - name: "Tesis asesoradas y sustentadas"
+    max: 10
+    items:
+      - { id: tesis-doctorado, name: "De doctorado", points: 2 }
+      - { id: tesis-maestria, name: "De maestría", points: 1 }
+      - { id: tesis-pregrado, name: "De bachiller o título", points: 0.5 }
+
+# The least production a request needs, whatever its total.
+work_min: 6
+work_min_student: 9
+
+# From the first to the last; `from` is the least total of each.
+levels:
+  - { name: "Nivel VII", from: 10 }
+  - { name: "Nivel VI", from: 25 }
+  - { name: "Nivel V", from: 35 }
+  - { name: "Nivel IV", from: 50 }
+  - { name: "Nivel III", from: 70 }
+  - { name: "Nivel II", from: 100 }
+  - { name: "Nivel I", from: 160 }
+  - { name: "Distinguido", from: 200 }

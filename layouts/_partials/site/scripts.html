@@ -43,6 +43,9 @@
 {{- if .Store.Get "finder" -}}
 	{{- partial "site/script.html" (dict "src" "js/place-finder.ts") -}}
 {{- end -}}
+{{- with .Store.Get "renacyt" -}}
+	{{- partial "site/script.html" (dict "src" "js/renacyt.ts" "params" .) -}}
+{{- end -}}
 {{- range .Store.Get "home" -}}
 	{{- partial "site/script.html" (dict "src" (printf "js/%s.ts" .)) -}}
 {{- end -}}

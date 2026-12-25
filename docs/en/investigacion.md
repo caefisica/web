@@ -49,3 +49,25 @@ When one entry is wrong, add its id to `data/area-fixes.yaml` with the right
 areas, or with an empty list to leave it without one. When several are wrong for
 the same word, change `titles` or `except`, and check in the lists what else
 moved.
+
+## Guides
+
+Each guide is a page in `content/investigacion/` and an entry in `menus.toml`
+with `params.guide = true`, which puts it in the section "Para investigar".
+
+| Page         | What it answers                                                 |
+| ------------ | --------------------------------------------------------------- |
+| `buscar.md`  | Which search engine to use and how to read a paid journal.      |
+| `fondos.md`  | The ProCiencia calls: amounts, requirements and dates.          |
+| `renacyt.md` | How to enter the register of researchers and the points needed. |
+
+`buscar.md` keeps its links in `links`, in groups. A group can have an `about`
+that explains how to use it.
+
+The points and levels of RENACYT are in `data/renacyt.yaml`. The
+`renacyt-points` shortcode shows them and the calculator adds them up, so a
+change in the regulation is made only there. `bun run test:scripts` tests the
+sum.
+
+ProCiencia publishes new rules every year. When you update `fondos.md`, change
+the review date at the end of the page too.
