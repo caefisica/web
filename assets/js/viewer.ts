@@ -108,3 +108,5 @@ dialog.addEventListener("click", (event) => {
 
 // The page is left at the photo seen last, not at the one that was pressed.
 dialog.addEventListener("close", () => links[current].focus());
+
+export {};
