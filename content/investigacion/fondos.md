@@ -73,9 +73,9 @@ tesista con pago mensual. Puedes serlo si estás en el último año, si egresast
 hace menos de tres años o si eres bachiller sin título.
 
 No hay una convocatoria pública para esto: el docente pone el nombre del tesista
-al postular. Busca en [Proyectos](/proyectos/) quién ha ganado fondos en tu
-tema, mira su [grupo de investigación](/grupos/) y escríbele antes de que cierre
-el próximo concurso.
+al postular. Busca en [Proyectos]({{< relref "/proyectos" >}}) quién ha ganado
+fondos en tu tema, mira su [grupo de investigación]({{< relref "/grupos" >}}) y
+escríbele antes de que cierre el próximo concurso.
 
 ## Para dirigir un proyecto
 
@@ -91,7 +91,7 @@ pertenece a un grupo de investigación reconocido. Estas son las bases de 2027:
 
 Semilla está pensado para quien empieza: **no pide estar en el RENACYT** y deja
 fuera a quien ya dirigió un proyecto de ProCiencia. Para los otros dos, revisa
-[cómo entrar al RENACYT](/investigacion/renacyt/).
+[cómo entrar al RENACYT]({{< relref "/investigacion/renacyt" >}}).
 
 El concurso de 2027 cerró el 13 de octubre de 2026. El siguiente aún no tiene
 fecha.
@@ -116,7 +116,6 @@ ni en papel.
   anexo 205.
 - Fallas del sistema: <mesadeayuda@prociencia.gob.pe>, anexo 143.
 
-Los datos salen de las bases de Tesis 2026 (E073-2026-01), las de
-[Investigación Básica 2027](https://prociencia.gob.pe/2026/08/proyectos-de-investigacion-basica-2027-01/)
-(E041-2027-01) y el calendario de ProCiencia, revisados el 25 de diciembre
-de 2026.
+Los datos salen de las bases de Tesis 2026 (E073-2026-01), las de Investigación
+Básica 2027 (E041-2027-01) y el calendario de ProCiencia, revisados el 25 de
+diciembre de 2026.

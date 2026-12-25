@@ -12,9 +12,9 @@ lastmod: 2026-12-25T00:00:00-05:00
 ---
 
 Hace falta estar en el RENACYT para dirigir los proyectos más grandes de
-[ProCiencia](/investigacion/fondos/), y las universidades públicas lo piden para
-pagar la bonificación al docente investigador. Para hacer una tesis o trabajar
-en un proyecto como tesista no hace falta.
+[ProCiencia]({{< relref "/investigacion/fondos" >}}), y las universidades
+públicas lo piden para pagar la bonificación al docente investigador. Para hacer
+una tesis o trabajar en un proyecto como tesista no hace falta.
 
 ## Calcula tu nivel
 
@@ -58,8 +58,8 @@ estás de acuerdo, tienes 15 días hábiles para pedir reconsideración o apelar
 - **Contar una carta al editor, un póster o un resumen de congreso.** No son
   artículos para el reglamento.
 
-En [Revistas científicas](/revistas/) puedes ver dónde publican los físicos del
-Perú.
+En [Revistas científicas]({{< relref "/revistas" >}}) puedes ver dónde publican
+los físicos del Perú.
 
 ## Mantenerse activo
 
