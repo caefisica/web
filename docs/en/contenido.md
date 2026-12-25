@@ -83,7 +83,9 @@ The slug is in one of two registries:
 - [`data/physicists.json`](../../data/physicists.json): the physicists on the
   map. See [physicists](fisicos.md).
 - [`data/people.toml`](../../data/people.toml): everyone else, such as those who
-  write the guides. Each entry has `slug`, `name` and, optionally, `about`.
+  write the guides. Each entry has `slug`, `name` and, optionally, `about`. A
+  teacher also has `faculty`, the faculty that names them in an official list:
+  `/unmsm/docentes/` groups those lent by another faculty apart.
 
 A slug cannot be in both. To write about a person, create
 `content/personas/<slug>/index.md`; the template adds the registry data. The

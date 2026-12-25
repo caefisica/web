@@ -1,0 +1,24 @@
+{{- /*
+The syllabi of a semester and who taught with each. Context: the offering page.
+A semester has one silabo.pdf and one professor, or lists each file under syllabi (docs/es/cursos.md).
+Returns a slice of dicts: pdf (the resource, or nil when we have no file), label (the teachers' surnames, for a tab) and professors (their slugs).
+*/ -}}
+{{- $page := . -}}
+{{- $syllabi := slice -}}
+{{- $found := 0 -}}
+{{- range .Params.syllabi -}}
+	{{- $pdf := $page.Resources.Get .file -}}
+	{{- if not $pdf }}{{ errorf "%s lists %q, which is not beside it" $page.File.Path .file }}{{ end -}}
+	{{- $found = add $found 1 -}}
+	{{- $syllabi = $syllabi | append (dict "pdf" $pdf "label" .label "professors" .professors) -}}
+{{- else -}}
+	{{- $professors := slice -}}
+	{{- with .Params.professor }}{{ $professors = slice . }}{{ end -}}
+	{{- $pdf := .Resources.Get "silabo.pdf" -}}
+	{{- with $pdf }}{{ $found = 1 }}{{ end -}}
+	{{- $syllabi = slice (dict "pdf" $pdf "label" "" "professors" $professors) -}}
+{{- end -}}
+{{- if ne (len (.Resources.Match "silabo*.pdf")) $found -}}
+	{{- errorf "%s: a silabo*.pdf beside it is not listed under syllabi" .File.Path -}}
+{{- end -}}
+{{- return $syllabi -}}

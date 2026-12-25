@@ -1,0 +1,6 @@
+{{- /* The names of people, each linked to their page, as "A y B". Context: a slice of slugs. */ -}}
+{{- $links := slice -}}
+{{- range . -}}
+	{{- with partial "data/person.html" . }}{{ $links = $links | append (printf `<a href="%s">%s</a>` .RelPermalink .Title) }}{{ end -}}
+{{- end -}}
+{{- return (delimit $links ", " " y " | safeHTML) -}}

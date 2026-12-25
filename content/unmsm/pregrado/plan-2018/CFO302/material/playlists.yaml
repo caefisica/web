@@ -28,10 +28,10 @@
   videos: "39"
   url: https://www.youtube.com/playlist?list=PLDesaqWTN6ESPaHy2QUKVaXNZuQNxkYQ_
   description: >-
-    Clases largas de pizarra sobre ecuaciones de primer orden: problemas de
-    valor inicial, campos de pendientes, ecuaciones separables, lineales,
-    homogéneas y exactas, sustituciones, modelos de población, estabilidad de
-    puntos críticos y el método de Euler. En inglés.
+    Ecuaciones de primer orden: problemas de valor inicial, campos de
+    pendientes, ecuaciones separables, lineales, homogéneas y exactas,
+    sustituciones, modelos de población, estabilidad de puntos críticos y el
+    método de Euler. En inglés.
 - title: Differential Equations
   channel: I Lecture Online
   lecturer: Michel van Biezen
@@ -50,6 +50,6 @@
     - PLX2gX-ftPVXX2xN04R1jxRlnPsOrcmipT: Laplace transform
     - PLX2gX-ftPVXVQkHNzmZGsdSaZt7GExpmC: "Second order: a complete overview"
   description: >-
-    Videos cortos, casi siempre de un ejemplo cada uno: ecuaciones separables,
-    exactas y lineales de primer orden, circuitos, ecuaciones de segundo orden y
-    la transformada de Laplace. En inglés.
+    Ejemplos resueltos de ecuaciones separables, exactas y lineales de primer
+    orden, circuitos, ecuaciones de segundo orden y la transformada de Laplace.
+    En inglés.

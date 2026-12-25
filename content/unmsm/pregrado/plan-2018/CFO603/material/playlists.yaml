@@ -14,29 +14,29 @@
   videos: "25"
   url: https://www.youtube.com/playlist?list=PLUl4u3cNGP61-9PEhRognw5vryrSEVLPr
   description: >-
-    El primer curso de mecánica cuántica del MIT en clases completas:
-    superposición, función de onda, ecuación de Schrödinger, oscilador armónico,
-    dispersión, momento angular, potenciales centrales, partículas idénticas,
-    redes periódicas y espín. En inglés.
+    El primer curso de mecánica cuántica del MIT: superposición, función de
+    onda, ecuación de Schrödinger, oscilador armónico, dispersión, momento
+    angular, potenciales centrales, partículas idénticas, redes periódicas y
+    espín. En inglés.
 - title: MIT 8.04 Quantum Physics I, Spring 2016
   channel: MIT OpenCourseWare
   person: barton-zwiebach
   videos: "115"
   url: https://youtube.com/playlist?list=PLUl4u3cNGP60cspQn3N9dYRPiyVWDd80G
   description: >-
-    El mismo curso del MIT en otra versión, partida en segmentos de un cuarto de
-    hora: linealidad y las bombas de Elitzur-Vaidman, paquetes de onda, estados
-    estacionarios y ligados, oscilador armónico, dispersión y resonancias, y
-    armónicos esféricos. En inglés.
+    La versión de 2016 del curso del MIT: linealidad y las bombas de
+    Elitzur-Vaidman, paquetes de onda, estados estacionarios y ligados,
+    oscilador armónico, dispersión y resonancias, y armónicos esféricos. En
+    inglés.
 - title: Mecánica Cuántica
   channel: Entropía Negativa
   videos: "182"
   url: https://www.youtube.com/playlist?list=PLBMRQ0GOZVeVLYpDC7cBOjy_9g_mcnSZh
   description: >-
-    Videos cortos que explican la mecánica cuántica concepto por concepto, desde
-    cero: postulados, probabilidades de la medida, operadores lineales y
-    unitarios, efecto túnel, paquetes de onda, oscilador armónico, operador
-    densidad y momento angular. En español.
+    La mecánica cuántica desde cero, concepto por concepto: postulados,
+    probabilidades de la medida, operadores lineales y unitarios, efecto túnel,
+    paquetes de onda, oscilador armónico, operador densidad y momento angular.
+    En español.
 - title: "Curso 'Mecánica cuántica I'"
   channel: ""
   lecturer: Diego Gallego Mahecha
@@ -73,10 +73,9 @@
   videos: "254"
   url: https://www.youtube.com/playlist?list=PLTef2OIG6VtJTyRqYxbhBPhbwuSiO1u1D
   description: >-
-    Más de 250 videos que cubren un curso completo: sistemas y mediciones,
-    observables, estados estacionarios, interpretación estadística, átomo de
-    hidrógeno, sólidos, teoría de perturbaciones, aproximación WKB y
-    aproximación adiabática. En español.
+    Sistemas y mediciones, observables, estados estacionarios, interpretación
+    estadística, átomo de hidrógeno, sólidos, teoría de perturbaciones,
+    aproximación WKB y aproximación adiabática. En español.
 - title: Quantum Theory Lectures
   channel: ""
   lecturer: Alexander Maloney
@@ -103,8 +102,8 @@
   videos: "81"
   url: https://www.youtube.com/playlist?list=PLK_B1a9wXn7c3jsIt-2IT8dnFsa0VIiyt
   description: >-
-    El curso de Renato Tovar, que enseñó en la UNMSM y la UNI, en clases cortas
-    con problemas resueltos: propiedades ondulatorias de las partículas, estados
+    El curso de Renato Tovar, que enseñó en la UNMSM y la UNI, con problemas
+    resueltos: propiedades ondulatorias de las partículas, estados
     estacionarios, pozos y barreras de potencial, efecto túnel, momento angular,
     rotador, problema de dos cuerpos, formalismo de Dirac, representaciones,
     paridad y partículas idénticas. En español.

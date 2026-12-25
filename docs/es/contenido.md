@@ -84,7 +84,9 @@ clave. El slug está en uno de dos registros:
 - [`data/physicists.json`](../../data/physicists.json): los físicos del mapa.
   Ver [físicos](fisicos.md).
 - [`data/people.toml`](../../data/people.toml): los demás, como quienes escriben
-  las guías. Cada entrada lleva `slug`, `name` y, si se quiere, `about`.
+  las guías. Cada entrada lleva `slug`, `name` y, si se quiere, `about`. Un
+  docente lleva también `faculty`, la facultad que lo nombra en una lista
+  oficial: `/unmsm/docentes/` agrupa aparte a quienes vienen de otra.
 
 Un slug no puede estar en los dos. Para escribir sobre una persona, crea
 `content/personas/<slug>/index.md`; la plantilla agrega los datos de los

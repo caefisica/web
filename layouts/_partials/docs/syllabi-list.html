@@ -1,12 +1,15 @@
-{{- /* The syllabi of a course, newest first, each with its teacher. Context: the page that lists them, a child of the course page. */ -}}
+{{- /* The syllabi of a course, newest first, each with its teachers. Context: the page that lists them, a child of the course page. */ -}}
 <ul class="rows rows-tight">
 	{{- range sort (where .Parent.Pages "Layout" "offering") "Params.semester" "desc" }}
+		{{- $syllabi := partial "data/offering-syllabi.html" . }}
+		{{- $names := slice }}
+		{{- range $syllabi }}{{ range .professors }}{{ $names = $names | append (partial "data/person.html" .).Title }}{{ end }}{{ end }}
+		{{- $meta := slice }}
+		{{- with $names }}{{ $meta = $meta | append (delimit . ", " " y ") }}{{ end }}
+		{{- if not (where $syllabi "pdf" "ne" nil) }}{{ $meta = $meta | append "sin archivo" }}{{ end }}
 		<li>
 			<div class="row-main">
 				<a class="card-link" href="{{ .RelPermalink }}">{{ .Params.semester }}</a>
-				{{- $meta := slice }}
-				{{- with .Params.professor }}{{ with partial "data/person.html" . }}{{ $meta = $meta | append .Title }}{{ end }}{{ end }}
-				{{- if not (.Resources.Match "silabo*.pdf") }}{{ $meta = $meta | append "sin archivo" }}{{ end }}
 				{{- with $meta }}<p>{{ delimit . " · " }}</p>{{ end }}
 			</div>
 		</li>

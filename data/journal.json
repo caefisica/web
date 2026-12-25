@@ -10,7 +10,7 @@
       "year": 2026,
       "articles": [
         {
-          "title": "Extending the photoelectric effect to positrons: A theoretical framework incorporating positronium, CPT symmetry, and annihilation dynamics",
+          "title": "Extending the photoelectric effect to ositrons: A theoretical framework incorporating positronium, CPT symmetry, and annihilation dynamics",
           "authors": [
             {
               "name": "Reza Rezaie Khanghah"
@@ -22,19 +22,23 @@
           "area": "Física aplicada e ingeniería"
         },
         {
-          "title": "Niveles de referencia de CTDIvol para exploraciones tomogr´aficas de cabeza en pacientes pedi´atricos",
+          "title": "Niveles de referencia de CTDIvol para exploraciones tomográficas de cabeza en pacientes pediátricos",
           "authors": [
             {
-              "name": "Víctor Infante"
+              "name": "Víctor Infante",
+              "slug": "victor-edison-infante-lifoncio"
             },
             {
-              "name": "Navor Figueroa"
+              "name": "Navor Figueroa",
+              "slug": "navor-enrique-figueroa-jamanca"
             },
             {
-              "name": "Javier Ballón"
+              "name": "Javier Ballón",
+              "slug": "javier-luis-ballon-estacio"
             },
             {
-              "name": "Luis Umpire"
+              "name": "Luis Umpire",
+              "slug": "luis-robert-umpire-barrios"
             }
           ],
           "doi": "10.15381/rif.29i2.24264",
@@ -73,7 +77,8 @@
               "name": "Yuji Seki"
             },
             {
-              "name": "Julio Fabián"
+              "name": "Julio Fabián",
+              "slug": "julio-andres-fabian-salvador"
             }
           ],
           "doi": "10.15381/rif.29i2.33462",
@@ -92,7 +97,8 @@
               "name": "Oscar Monroy"
             },
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.29i2.32732",
@@ -101,13 +107,14 @@
           "area": "Geofísica, océano y atmósfera"
         },
         {
-          "title": "Caracterización microestructural y elemental de líticos de Saqsaywaman mediante SEM-EDS y evaluación de evidencias compatibles con geopolímerosCaracterización microestructural y elemental de líticos de Saqsaywaman mediante SEM-EDS y evaluación de evidencias compatibles con geopolímeros",
+          "title": "Caracterización microestructural y elemental de líticos de Saqsaywaman mediante SEM-EDS y evaluación de evidencias compatibles con geopolímeros",
           "authors": [
             {
               "name": "Heberth Martínez"
             },
             {
-              "name": "Julio Fabian"
+              "name": "Julio Fabian",
+              "slug": "julio-andres-fabian-salvador"
             }
           ],
           "doi": "10.15381/rif.29i2.33629",
@@ -199,10 +206,12 @@
           "title": "A study of potato-growing soils from Jayllihuaya, Puno (Andean Plateau) by using physical techniques and physicochemical analyses",
           "authors": [
             {
-              "name": "Mabel Tesillo"
+              "name": "Mabel Tesillo",
+              "slug": "mabel-erlinda-tesillo-quispe"
             },
             {
-              "name": "María Cerón"
+              "name": "María Cerón",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
               "name": "Alejandro Trujillo",
@@ -243,16 +252,20 @@
           "title": "Estudio de comparación dosimétrica entre la técnica Field in Field vs uso de cuñas para planificación de tratamientos de cáncer de mama en 3D-CRT",
           "authors": [
             {
-              "name": "Javier Ballón"
+              "name": "Javier Ballón",
+              "slug": "javier-luis-ballon-estacio"
             },
             {
-              "name": "Navor Figueroa"
+              "name": "Navor Figueroa",
+              "slug": "navor-enrique-figueroa-jamanca"
             },
             {
-              "name": "Víctor Infante"
+              "name": "Víctor Infante",
+              "slug": "victor-edison-infante-lifoncio"
             },
             {
-              "name": "Luis Umpire"
+              "name": "Luis Umpire",
+              "slug": "luis-robert-umpire-barrios"
             }
           ],
           "doi": "10.15381/rif.29i1.23990",
@@ -291,16 +304,20 @@
           "title": "Comparación dosimétrica de cuatro sistemas de detección para campos pequeños de un haz de fotones de 6 MV",
           "authors": [
             {
-              "name": "Luis Umpire"
+              "name": "Luis Umpire",
+              "slug": "luis-robert-umpire-barrios"
             },
             {
-              "name": "Navor Figueroa"
+              "name": "Navor Figueroa",
+              "slug": "navor-enrique-figueroa-jamanca"
             },
             {
-              "name": "Javier Ballón"
+              "name": "Javier Ballón",
+              "slug": "javier-luis-ballon-estacio"
             },
             {
-              "name": "Víctor Infante"
+              "name": "Víctor Infante",
+              "slug": "victor-edison-infante-lifoncio"
             }
           ],
           "doi": "10.15381/rif.29i1.33166",
@@ -505,7 +522,8 @@
           "title": "Caracterización mineralógica preliminar de los suelos aledaños a la Mina La Florcita, provincia Sánchez Carrión-Región La Libertad",
           "authors": [
             {
-              "name": "Jenny Montoya"
+              "name": "Jenny Montoya",
+              "slug": "jenny-aleida-montoya-burga"
             },
             {
               "name": "Alejandro Trujillo",
@@ -515,7 +533,8 @@
               "name": "Segundo Jáuregui-Rosas"
             },
             {
-              "name": "María Cerón"
+              "name": "María Cerón",
+              "slug": "maria-luisa-ceron-loayza"
             }
           ],
           "doi": "10.15381/rif.28i2.28895",
@@ -527,7 +546,8 @@
           "title": "Efecto Compton inverso y sus aplicaciones en la ciencia",
           "authors": [
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             },
             {
               "name": "Elvito Villegas"
@@ -574,7 +594,8 @@
               "name": "Sara Diaz"
             },
             {
-              "name": "Oscar Baltuano"
+              "name": "Oscar Baltuano",
+              "slug": "oscar-rolando-baltuano-elias"
             },
             {
               "name": "Galo Patiño",
@@ -678,7 +699,8 @@
           "title": "Análisis espacio temporal y determinación de la concentración de metales pesados en la laguna Yanamate, Cerro de Pasco, Perú",
           "authors": [
             {
-              "name": "Edison Cholan"
+              "name": "Edison Cholan",
+              "slug": "edison-cholan-rodriguez"
             },
             {
               "name": "Ernesto Menacho"
@@ -700,7 +722,8 @@
               "name": "Rodrigo Torres"
             },
             {
-              "name": "Victor Tello"
+              "name": "Victor Tello",
+              "slug": "victor-tello"
             },
             {
               "name": "Raul Villanueva"
@@ -710,7 +733,8 @@
               "slug": "galo-patino-camargo"
             },
             {
-              "name": "Oscar Baltuano"
+              "name": "Oscar Baltuano",
+              "slug": "oscar-rolando-baltuano-elias"
             }
           ],
           "doi": "10.15381/rif.v27i3.28566",
@@ -722,7 +746,8 @@
           "title": "Development of a portable low-cost PC-independent accelerometer for multiple purposes",
           "authors": [
             {
-              "name": "Erick Montoya"
+              "name": "Erick Montoya",
+              "slug": "erick-franco-montoya-calderon"
             }
           ],
           "doi": "10.15381/rif.v27i3.27881",
@@ -743,7 +768,7 @@
           "area": "Física nuclear, partículas y radiación"
         },
         {
-          "title": "Estudio de la aleaci´on Fe50Al50 sintetizada por horno de arco",
+          "title": "Estudio de la aleación Fe50Al50 sintetizada por horno de arco",
           "authors": [
             {
               "name": "Ronald Rocha",
@@ -785,10 +810,12 @@
           "title": "Evaluación in vitro de bloqueadores solares en el contexto de índices UV extremos en Lima - Perú",
           "authors": [
             {
-              "name": "Eduardo Villareyes"
+              "name": "Eduardo Villareyes",
+              "slug": "eduardo-gonzalo-villarreyes-pena"
             },
             {
-              "name": "Galo Patiño"
+              "name": "Galo Patiño",
+              "slug": "galo-patino-camargo"
             },
             {
               "name": "Ana Luna"
@@ -831,7 +858,8 @@
               "slug": "han-xu"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v27i2.26528",
@@ -847,16 +875,20 @@
               "slug": "michel-aristoteles-choccna-rejas"
             },
             {
-              "name": "Dante Espinoza"
+              "name": "Dante Espinoza",
+              "slug": "david-dante-espinoza-gutarra"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             },
             {
-              "name": "Jhon Guerrero"
+              "name": "Jhon Guerrero",
+              "slug": "jhon-brayan-guerrero-salinas"
             },
             {
-              "name": "Rolando Badaracco"
+              "name": "Rolando Badaracco",
+              "slug": "rolando-renee-badaracco-meza"
             }
           ],
           "doi": "10.15381/rif.v27i2.28263",
@@ -929,7 +961,8 @@
           "title": "Estimación de la fuente sísmica del terremoto y tsunami de Arica de 1868",
           "authors": [
             {
-              "name": "Angel Cobeñas"
+              "name": "Angel Cobeñas",
+              "slug": "angel-alfonso-cobenas-sanchez"
             }
           ],
           "doi": "10.15381/rif.v27i1.27371",
@@ -952,7 +985,8 @@
               "slug": "justiniano-quispe-marcatoma"
             },
             {
-              "name": "Carlos Landauro"
+              "name": "Carlos Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             }
           ],
           "doi": "10.15381/rif.v27i1.25685",
@@ -981,23 +1015,27 @@
           "title": "Caracterización de muestras policristalinas para fines arqueológicos por cinemática de difracción de rayos X y refinamiento Rietveld",
           "authors": [
             {
-              "name": "Frank Moya"
+              "name": "Frank Moya",
+              "slug": "frank-silvester-moya-bonifacio"
             },
             {
               "name": "Luis Lizarraga",
               "slug": "luis-miguel-angel-lizarraga-matto"
             },
             {
-              "name": "Elvira Zeballos-Velásquez"
+              "name": "Elvira Zeballos-Velásquez",
+              "slug": "elvira-leticia-zeballos-velasquez"
             },
             {
               "name": "Gabriel Prieto"
             },
             {
-              "name": "Esteban Asto"
+              "name": "Esteban Asto",
+              "slug": "esteban-elvis-asto-ramos"
             },
             {
-              "name": "Miguel Andía"
+              "name": "Miguel Andía",
+              "slug": "miguel-alfredo-andia-torres"
             }
           ],
           "doi": "10.15381/rif.v27i1.28010",
@@ -1068,14 +1106,16 @@
               "slug": "michel-aristoteles-choccna-rejas"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             },
             {
               "name": "Jhon Guerrero",
               "slug": "jhon-brayan-guerrero-salinas"
             },
             {
-              "name": "Rolando Badaracco"
+              "name": "Rolando Badaracco",
+              "slug": "rolando-renee-badaracco-meza"
             }
           ],
           "doi": "10.15381/rif.v26i3.25730",
@@ -1087,7 +1127,8 @@
           "title": "Síntesis y análisis estructural de la ludwigita Co2InBO5",
           "authors": [
             {
-              "name": "Augurio Zavala"
+              "name": "Augurio Zavala",
+              "slug": "augurio-narciso-zavala-trujillo"
             },
             {
               "name": "Justiniano Quispe",
@@ -1151,7 +1192,8 @@
               "slug": "gilberto-yactayo-yactayo"
             },
             {
-              "name": "Justo Rojas"
+              "name": "Justo Rojas",
+              "slug": "justo-rojas-tapia"
             },
             {
               "name": "Melissa Yactayo",
@@ -1181,7 +1223,8 @@
               "name": "Rosalba Guerrero"
             },
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v26i2.24946",
@@ -1193,10 +1236,12 @@
           "title": "La constante cosmológica y la energía oscura",
           "authors": [
             {
-              "name": "Manuel Churampi"
+              "name": "Manuel Churampi",
+              "slug": "manuel-jesus-churampi-lavado"
             },
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v26i2.25155",
@@ -1236,7 +1281,8 @@
               "slug": "miguel-fidencio-saavedra-juan-de-dios"
             },
             {
-              "name": "Aldo Moya-Álvarez"
+              "name": "Aldo Moya-Álvarez",
+              "slug": "aldo-moya"
             }
           ],
           "doi": "10.15381/rif.v26i2.25992",
@@ -1328,10 +1374,12 @@
               "name": "Ana Luna"
             },
             {
-              "name": "Oscar Baltuano"
+              "name": "Oscar Baltuano",
+              "slug": "oscar-rolando-baltuano-elias"
             },
             {
-              "name": "Luis Angulo"
+              "name": "Luis Angulo",
+              "slug": "luis-miguel-angulo-ramirez"
             }
           ],
           "doi": "10.15381/rif.v26i1.23902",
@@ -1340,10 +1388,11 @@
           "area": "Física nuclear, partículas y radiación"
         },
         {
-          "title": "Propiedades geom´etricas y potencial gravitacional del espacio-tiempo de Reissner-Nordstrom-De Sitter",
+          "title": "Propiedades geométricas y potencial gravitacional del espacio-tiempo de Reissner-Nordstrom-De Sitter",
           "authors": [
             {
-              "name": "Franco Villata"
+              "name": "Franco Villata",
+              "slug": "franco-villata-ribbeck"
             },
             {
               "name": "Teofilo Vargas",
@@ -1394,10 +1443,12 @@
               "slug": "esteban-elvis-asto-ramos"
             },
             {
-              "name": "Luis Lizarraga"
+              "name": "Luis Lizarraga",
+              "slug": "luis-miguel-angel-lizarraga-matto"
             },
             {
-              "name": "Elvira Zeballos"
+              "name": "Elvira Zeballos",
+              "slug": "elvira-leticia-zeballos-velasquez"
             },
             {
               "name": "Gabriel Prieto"
@@ -1428,7 +1479,8 @@
           "title": "Intensidad y distribución en energía de picos suma en espectroscopia de fluorescencia de rayos-X dispersiva en energía",
           "authors": [
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v25i3.24282",
@@ -1440,7 +1492,8 @@
           "title": "Sombra del agujero negro de Schwarzschild",
           "authors": [
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v25i3.23592",
@@ -1474,7 +1527,8 @@
               "name": "Richard Huamaní"
             },
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v25i2.22926",
@@ -1606,10 +1660,12 @@
           "title": "Sintesis y caracterización de partículas de hematita (α-Fe2O3) obtenidas por tratamiento térmico de FeSO4 con azúcar",
           "authors": [
             {
-              "name": "Mirian E. Mejia"
+              "name": "Mirian E. Mejia",
+              "slug": "mirian-esther-mejia-santillan"
             },
             {
-              "name": "Jorge A. Bravo"
+              "name": "Jorge A. Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Felipe A. Reyes",
@@ -1637,7 +1693,8 @@
           "title": "Agujeros negros en el espacio-tiempo anti-de Sitter (Ads)",
           "authors": [
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v25i1.21966",
@@ -1653,7 +1710,8 @@
               "slug": "arturo-santos-zevallos-flores"
             },
             {
-              "name": "Jean Córdova"
+              "name": "Jean Córdova",
+              "slug": "jean-manuel-alejandro-cordova-garcia"
             },
             {
               "name": "Elvis Candia"
@@ -1735,10 +1793,12 @@
           "title": "Estudio de propiedades estructurales y electrónicas de GaSb:V",
           "authors": [
             {
-              "name": "Roxani Yaringaño"
+              "name": "Roxani Yaringaño",
+              "slug": "roxani-marisa-yaringano-limache"
             },
             {
-              "name": "Rodolfo Sonco"
+              "name": "Rodolfo Sonco",
+              "slug": "rodolfo-luis-sonco-cutire"
             }
           ],
           "doi": "10.15381/rif.v24i3.21418",
@@ -1886,7 +1946,8 @@
               "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
-              "name": "Angel Bustamante"
+              "name": "Angel Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v24i2.20319",
@@ -1898,10 +1959,12 @@
           "title": "Autenticación del meteorito arenoso AR-51 con técnicas físicas para su caracterización",
           "authors": [
             {
-              "name": "María Cerón"
+              "name": "María Cerón",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v24i2.20320",
@@ -1913,13 +1976,16 @@
           "title": "Estimación de la concentración de clorofila-a en la supercie de la bahía de Sechura usando datos imágenes de Landsat 8",
           "authors": [
             {
-              "name": "Gilberto Ramírez"
+              "name": "Gilberto Ramírez",
+              "slug": "gilberto-ramirez-quispe"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             },
             {
-              "name": "Jhon Guerrero"
+              "name": "Jhon Guerrero",
+              "slug": "jhon-brayan-guerrero-salinas"
             }
           ],
           "doi": "10.15381/rif.v24i2.20321",
@@ -1934,7 +2000,8 @@
               "name": "Oscar Monroy"
             },
             {
-              "name": "Marco Merma"
+              "name": "Marco Merma",
+              "slug": "marco-antonio-merma-jara"
             }
           ],
           "doi": "10.15381/rif.v24i2.20340",
@@ -1954,7 +2021,8 @@
               "slug": "jhon-brayan-guerrero-salinas"
             },
             {
-              "name": "Bram Willems"
+              "name": "Bram Willems",
+              "slug": "bram-leo-willems"
             },
             {
               "name": "Raul Espinoza"
@@ -1999,7 +2067,8 @@
               "slug": "yhony-mamani-arce"
             },
             {
-              "name": "José Yithak Aarón Chacaliaza Ricaldi"
+              "name": "José Yithak Aarón Chacaliaza Ricaldi",
+              "slug": "jose-yitzhak-aaron-chacaliaza-ricaldi"
             },
             {
               "name": "Alexander Jonathan Leandro Pelaez"
@@ -2168,10 +2237,12 @@
               "name": "Betty Franco"
             },
             {
-              "name": "Oscar Baltuano"
+              "name": "Oscar Baltuano",
+              "slug": "oscar-rolando-baltuano-elias"
             },
             {
-              "name": "Galo Patiño"
+              "name": "Galo Patiño",
+              "slug": "galo-patino-camargo"
             }
           ],
           "doi": "10.15381/rif.v24i1.20241",
@@ -2186,7 +2257,8 @@
               "name": "R. A. Montalvo"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v24i1.20242",
@@ -2222,19 +2294,23 @@
           "title": "Identicación de arcillas de óxidos de hierro en las plantaciones de caña de azúcar en el distrito de Pomalca",
           "authors": [
             {
-              "name": "María Cerón"
+              "name": "María Cerón",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
               "name": "Franko Urcia"
             },
             {
-              "name": "Jenny Montoya"
+              "name": "Jenny Montoya",
+              "slug": "jenny-aleida-montoya-burga"
             },
             {
-              "name": "Alejandro Trujillo"
+              "name": "Alejandro Trujillo",
+              "slug": "alejandro-ladislao-trujillo-quinde"
             },
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v24i1.20244",
@@ -2267,10 +2343,12 @@
               "slug": "miguel-angel-castillo-corzo"
             },
             {
-              "name": "Marco Merma"
+              "name": "Marco Merma",
+              "slug": "marco-antonio-merma-jara"
             },
             {
-              "name": "Juan Mendoza"
+              "name": "Juan Mendoza",
+              "slug": "juan-neil-mendoza-nolorbe"
             },
             {
               "name": "José Janampa"
@@ -2304,7 +2382,8 @@
           "title": "Caracterización elemental y morfológica de una tableta de gemfibrozilo usando la técnica de fluorescencia de rayos-X dispersiva en energía",
           "authors": [
             {
-              "name": "Jorge Aurelio Bravo Cabrejos"
+              "name": "Jorge Aurelio Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Mirian Esther Mejía Santillán",
@@ -2441,10 +2520,12 @@
           "title": "Análisis y simulación de los procesos atmosféricos e hidrológicos usando el modelo atmosférico WRF en el Perú durante el 2014",
           "authors": [
             {
-              "name": "Noelia Rojas"
+              "name": "Noelia Rojas",
+              "slug": "noelia-rojas-benavente"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v23i3.20311",
@@ -2456,10 +2537,12 @@
           "title": "La concentración de la clorofila-a y su relación con la temperatura superficial del mar, mediante imágenes de satélite y datos in-situ, en las bahías de Sechura y Paita",
           "authors": [
             {
-              "name": "Gilberto Ramírez"
+              "name": "Gilberto Ramírez",
+              "slug": "gilberto-ramirez-quispe"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             },
             {
               "name": "Carlos Carbonel"
@@ -2480,7 +2563,8 @@
               "name": "Leónidas Ocola"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v23i3.20314",
@@ -2492,10 +2576,12 @@
           "title": "Clasificación pentadal de vientos frente a la costa Peruana",
           "authors": [
             {
-              "name": "David Correa"
+              "name": "David Correa",
+              "slug": "david-correa-chilon"
             },
             {
-              "name": "Adolfo Chamorro"
+              "name": "Adolfo Chamorro",
+              "slug": "adolfo-vicente-chamorro-gomez"
             },
             {
               "name": "Jorge Tam"
@@ -2561,19 +2647,23 @@
           "title": "Evaluación de la operación de un medidor remoto de calidad del aire basado en sensores de lectura directa",
           "authors": [
             {
-              "name": "Oscar Baltuano"
+              "name": "Oscar Baltuano",
+              "slug": "oscar-rolando-baltuano-elias"
             },
             {
-              "name": "Fernando Rosas"
+              "name": "Fernando Rosas",
+              "slug": "fernando-rosas-siancas"
             },
             {
               "name": "Renzo Chan"
             },
             {
-              "name": "Octavio Fashé"
+              "name": "Octavio Fashé",
+              "slug": "octavio-fashe-raymundo"
             },
             {
-              "name": "Eduardo Montoya"
+              "name": "Eduardo Montoya",
+              "slug": "eduardo-h-montoya-rossi"
             }
           ],
           "doi": "10.15381/rif.v23i2.20291",
@@ -2592,16 +2682,19 @@
               "name": "L De Los Santos"
             },
             {
-              "name": "H Sánchez Cornejo"
+              "name": "H Sánchez Cornejo",
+              "slug": "henry-elias-sanchez-cornejo"
             },
             {
-              "name": "A.M Osorio"
+              "name": "A.M Osorio",
+              "slug": "ana-maria-osorio-anaya"
             },
             {
               "name": "J. Albino Aguiar"
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v23i2.20293",
@@ -2617,10 +2710,12 @@
               "slug": "wilmer-enrique-moncada-sosa"
             },
             {
-              "name": "Bram Willems"
+              "name": "Bram Willems",
+              "slug": "bram-leo-willems"
             },
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v23i2.20296",
@@ -2647,13 +2742,16 @@
           "title": "Un estudio con técnicas físicas de tres piezas minerales pertenecientes al Museo de Historia Natural de la UNMSM",
           "authors": [
             {
-              "name": "María Cerón"
+              "name": "María Cerón",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
-              "name": "Felipe Reyes"
+              "name": "Felipe Reyes",
+              "slug": "felipe-americo-reyes-navarro"
             }
           ],
           "doi": "10.15381/rif.v23i2.20298",
@@ -2684,7 +2782,8 @@
           "title": "Simulación matemática de la evolución de la epidemia Covid-19 en la Zona Metropolitana de Lima-Callao",
           "authors": [
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v23i2.20434",
@@ -2726,7 +2825,8 @@
               "name": "Daniel Olcese Huerta"
             },
             {
-              "name": "Nick Moreno"
+              "name": "Nick Moreno",
+              "slug": "nick-jhonatan-moreno-moreno"
             }
           ],
           "doi": "10.15381/rif.v23i1.20282",
@@ -2738,10 +2838,12 @@
           "title": "Un estudio actualizado de la fracción magnética en sedimentos medicinales provenientes de dos lagunas Peruanas",
           "authors": [
             {
-              "name": "María Cerón"
+              "name": "María Cerón",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Franko Urcia"
@@ -2750,7 +2852,8 @@
               "name": "Martín Salazar"
             },
             {
-              "name": "Felipe Reyes"
+              "name": "Felipe Reyes",
+              "slug": "felipe-americo-reyes-navarro"
             }
           ],
           "doi": "10.15381/rif.v23i1.20329",
@@ -2762,7 +2865,8 @@
           "title": "Estructura electrónica de aleación AlAs con red zincblende, calculadas con el método LMTO",
           "authors": [
             {
-              "name": "César Cabrera"
+              "name": "César Cabrera",
+              "slug": "cesar-cabrera-arista"
             }
           ],
           "doi": "10.15381/rif.v23i1.20284",
@@ -2774,13 +2878,15 @@
           "title": "Estimación de la velocidad del agua en la Bahía Interior de Puno en el Lago Titicaca, mediante simulación numérica",
           "authors": [
             {
-              "name": "César Aguirre"
+              "name": "César Aguirre",
+              "slug": "cesar-augusto-aguirre-cespedes"
             },
             {
               "name": "Julio Chicana"
             },
             {
-              "name": "Marco Merma"
+              "name": "Marco Merma",
+              "slug": "marco-antonio-merma-jara"
             }
           ],
           "doi": "10.15381/rif.v23i1.20286",
@@ -2795,7 +2901,8 @@
               "name": "Oscar Monroy"
             },
             {
-              "name": "Marco Merma"
+              "name": "Marco Merma",
+              "slug": "marco-antonio-merma-jara"
             }
           ],
           "doi": "10.15381/rif.v23i1.20287",
@@ -2807,7 +2914,8 @@
           "title": "Relatividad y el Sistema de Posicionamiento Global (GPS)",
           "authors": [
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v23i1.20289",
@@ -2819,7 +2927,8 @@
           "title": "Editorial: La Revista RIF en tiempos de pandemia",
           "authors": [
             {
-              "name": "Cesar Jimenez"
+              "name": "Cesar Jimenez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v23i1.20317",
@@ -2837,13 +2946,16 @@
           "title": "Estudio estructural y microestructural de la aleación AlxFe1−x (x=0.25; 0.5 y 0.75) obtenida por molienda mecánica",
           "authors": [
             {
-              "name": "R Rocha Cabrera"
+              "name": "R Rocha Cabrera",
+              "slug": "ronald-david-rocha-cabrera"
             },
             {
-              "name": "C.V Landauro"
+              "name": "C.V Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             },
             {
-              "name": "J Quispe Marcatoma"
+              "name": "J Quispe Marcatoma",
+              "slug": "justiniano-quispe-marcatoma"
             }
           ],
           "doi": "10.15381/rif.v22i2.20288",
@@ -2855,13 +2967,15 @@
           "title": "Vigilancia de la salinidad del suelo en cultivos de arroz en Lambayeque, periodo 2001-2014 utilizando imágenes de satélite y conductividad eléctrica",
           "authors": [
             {
-              "name": "Rodrigo Sigueñas"
+              "name": "Rodrigo Sigueñas",
+              "slug": "rodrigo-paul-siguenas-cajusol"
             },
             {
               "name": "Leonidas Ocola"
             },
             {
-              "name": "Jhon Guerrero"
+              "name": "Jhon Guerrero",
+              "slug": "jhon-brayan-guerrero-salinas"
             }
           ],
           "doi": "10.15381/rif.v22i2.20290",
@@ -2873,7 +2987,8 @@
           "title": "Espacio-tiempo Anti-de Sitter (AdS)",
           "authors": [
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v22i2.20292",
@@ -2941,7 +3056,8 @@
           "title": "Editorial: Reflexiones sobre la Ley Universitaria 30220",
           "authors": [
             {
-              "name": "Cesar Jimenez"
+              "name": "Cesar Jimenez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v22i1.20318",
@@ -2957,10 +3073,12 @@
               "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Jorge Bravo"
+              "name": "Jorge Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
-              "name": "Felipe Reyes"
+              "name": "Felipe Reyes",
+              "slug": "felipe-americo-reyes-navarro"
             }
           ],
           "doi": "10.15381/rif.v22i1.20254",
@@ -2994,16 +3112,20 @@
           "title": "Estimación de la distribución espectral de haces de rayos X por cálculo iterativo computacional y diseño de programa de dosimetría, utilizando datos de atenuación",
           "authors": [
             {
-              "name": "Miguel Castillo"
+              "name": "Miguel Castillo",
+              "slug": "miguel-angel-castillo-corzo"
             },
             {
-              "name": "Galo Patiño"
+              "name": "Galo Patiño",
+              "slug": "galo-patino-camargo"
             },
             {
-              "name": "Marco Merma"
+              "name": "Marco Merma",
+              "slug": "marco-antonio-merma-jara"
             },
             {
-              "name": "Juan Mendoza"
+              "name": "Juan Mendoza",
+              "slug": "juan-neil-mendoza-nolorbe"
             },
             {
               "name": "José Janampa"
@@ -3039,13 +3161,16 @@
           "title": "Cálculo de transferencia de esfuerzos estáticos para sismos de gran magnitud (Mw8.0) ocurridos en la región Central del Perú desde 1940 al 2007",
           "authors": [
             {
-              "name": "Nick Moreno"
+              "name": "Nick Moreno",
+              "slug": "nick-jhonatan-moreno-moreno"
             },
             {
-              "name": "J. Villegas Lanza"
+              "name": "J. Villegas Lanza",
+              "slug": "juan-carlos-villegas-lanza"
             },
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v22i1.20285",
@@ -3064,7 +3189,8 @@
           "title": "Estudio de la región de energía prohibida en sólidos con estructura de diamante: Aplicación a Silicio Si",
           "authors": [
             {
-              "name": "César Cabrera"
+              "name": "César Cabrera",
+              "slug": "cesar-cabrera-arista"
             }
           ],
           "doi": "10.15381/rif.v21i2.20232",
@@ -3076,10 +3202,12 @@
           "title": "Formulación hamiltoniana de la métrica de Friedmann",
           "authors": [
             {
-              "name": "Fulgencio Villegas"
+              "name": "Fulgencio Villegas",
+              "slug": "fulgencio-villegas-silva"
             },
             {
-              "name": "Teófilo Vargas"
+              "name": "Teófilo Vargas",
+              "slug": "teofilo-vargas-auccalla"
             }
           ],
           "doi": "10.15381/rif.v21i2.20234",
@@ -3091,10 +3219,12 @@
           "title": "Modelado Numérico del Maremoto de Lambayeque 1960 (7.6 Mw)",
           "authors": [
             {
-              "name": "Nick Moreno"
+              "name": "Nick Moreno",
+              "slug": "nick-jhonatan-moreno-moreno"
             },
             {
-              "name": "Cesar Jimenez"
+              "name": "Cesar Jimenez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v21i2.20235",
@@ -3119,7 +3249,8 @@
               "name": "José Pasapera"
             },
             {
-              "name": "Cesar Jimenez"
+              "name": "Cesar Jimenez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v21i2.20236",
@@ -3159,7 +3290,8 @@
           "title": "Estructura electrónica en aleación de AlP calculada con el método LMTO",
           "authors": [
             {
-              "name": "Cesar Cabrera"
+              "name": "Cesar Cabrera",
+              "slug": "cesar-cabrera-arista"
             }
           ],
           "doi": "10.15381/rif.v21i1.20171",
@@ -3174,7 +3306,8 @@
               "name": "Erick Príncipe"
             },
             {
-              "name": "Bram Willems"
+              "name": "Bram Willems",
+              "slug": "bram-leo-willems"
             }
           ],
           "doi": "10.15381/rif.v21i1.20179",
@@ -3239,10 +3372,12 @@
               "name": "Emilio Medrano"
             },
             {
-              "name": "Mauro Quiroga"
+              "name": "Mauro Quiroga",
+              "slug": "mauro-quiroga-agurto"
             },
             {
-              "name": "Felipe A. Reyes"
+              "name": "Felipe A. Reyes",
+              "slug": "felipe-americo-reyes-navarro"
             }
           ],
           "doi": "10.15381/rif.v20i2.15165",
@@ -3264,7 +3399,8 @@
           "title": "Estructura electrónica en sistemas cristalinos de Ge, GaP y SiC",
           "authors": [
             {
-              "name": "César Cabrera"
+              "name": "César Cabrera",
+              "slug": "cesar-cabrera-arista"
             },
             {
               "name": "Máximo Poma"
@@ -3278,16 +3414,19 @@
           "title": "Fuente Sísmica del Terremoto de Chile 2010 a partir de Inversión de Datos y Observaciones Geodésicas",
           "authors": [
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
               "name": "Miguel Saavedra"
             },
             {
-              "name": "Nabilt Moggiano"
+              "name": "Nabilt Moggiano",
+              "slug": "nabilt-jill-moggiano-aburto"
             },
             {
-              "name": "Nick Moreno"
+              "name": "Nick Moreno",
+              "slug": "nick-jhonatan-moreno-moreno"
             }
           ],
           "doi": "10.15381/rif.v20i2.15166",
@@ -3319,7 +3458,8 @@
           "title": "Cálculo de Parámetros Hipocentrales Mediante el Método de Inversión Generalizada",
           "authors": [
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
               "name": "Daniel Olcese"
@@ -3373,7 +3513,8 @@
               "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Felipe A. Reyes Navarro",
@@ -3388,7 +3529,8 @@
           "title": "Procesos físicos que controlan el intercambio de agua entre la Bahía de Puno y la Cuenca Principal del Lago Titicaca, en el Perú",
           "authors": [
             {
-              "name": "César Aguirre"
+              "name": "César Aguirre",
+              "slug": "cesar-augusto-aguirre-cespedes"
             }
           ],
           "doi": "10.15381/rif.v20i1.14709",
@@ -3406,7 +3548,8 @@
           "title": "El átomo muónico de Bohr",
           "authors": [
             {
-              "name": "Jorge A. Bravo"
+              "name": "Jorge A. Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v19i2.13560",
@@ -3420,7 +3563,8 @@
               "name": "W. M. Solano-Reynoso"
             },
             {
-              "name": "J. Rojas Acuña"
+              "name": "J. Rojas Acuña",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v19i2.13558",
@@ -3431,13 +3575,15 @@
           "title": "Estimación del espesor óptico de los aerosoles a partir de las imágenes del sensor MODIS sobre el Perú (2004-2005)",
           "authors": [
             {
-              "name": "E. Cholan"
+              "name": "E. Cholan",
+              "slug": "edison-cholan-rodriguez"
             },
             {
               "name": "J. Rojas"
             },
             {
-              "name": "B. L. Willems"
+              "name": "B. L. Willems",
+              "slug": "bram-leo-willems"
             },
             {
               "name": "L. C. Ocola"
@@ -3454,7 +3600,8 @@
               "name": "R. A. Montalvo"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v19i2.13559",
@@ -3465,7 +3612,8 @@
           "title": "Formulación ADM de la Relatividad General",
           "authors": [
             {
-              "name": "Fulgenc Villegas Silva"
+              "name": "Fulgenc Villegas Silva",
+              "slug": "fulgencio-villegas-silva"
             },
             {
               "name": "Teóﬁlo Vargas Auccalla",
@@ -3503,7 +3651,8 @@
           "title": "Dinámica del oscilador de Dirac",
           "authors": [
             {
-              "name": "Jonatan Vignatti Muñoz"
+              "name": "Jonatan Vignatti Muñoz",
+              "slug": "jonatan-vignatti"
             },
             {
               "name": "Fulgencio Villegas Silva",
@@ -3529,16 +3678,19 @@
           "title": "Fuente sísmica del terremoto de Huacho-Perú 1966 de 8.1 Mw a partir de inversión de registros mareográﬁcos",
           "authors": [
             {
-              "name": "C. Jiménez"
+              "name": "C. Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
-              "name": "N. Moggiano"
+              "name": "N. Moggiano",
+              "slug": "nabilt-jill-moggiano-aburto"
             },
             {
               "name": "S. Yauri"
             },
             {
-              "name": "M. Calvo"
+              "name": "M. Calvo",
+              "slug": "humberto-martin-calvo-chia"
             }
           ],
           "doi": "10.15381/rif.v19i1.13549",
@@ -3549,13 +3701,15 @@
           "title": "Identiﬁcación de las tierras degradadas por la salinidad del suelo en los cultivos de caña de azucar mediante imágenes de satélite",
           "authors": [
             {
-              "name": "R. Soca"
+              "name": "R. Soca",
+              "slug": "renato-soca-flores"
             },
             {
               "name": "J. Rojas"
             },
             {
-              "name": "B. L. Willems"
+              "name": "B. L. Willems",
+              "slug": "bram-leo-willems"
             },
             {
               "name": "L. C. Ocola"
@@ -3583,7 +3737,8 @@
           "title": "Correlación de la deformación en los planos superconductores de CuO2 con la temperatura crítica superconductora",
           "authors": [
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
               "name": "J. W. Flores"
@@ -3592,7 +3747,8 @@
               "name": "L. De Los Santos V."
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v18i2.11579",
@@ -3609,7 +3765,8 @@
               "name": "L. De Los Santos"
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "J. Angulo"
@@ -3643,7 +3800,8 @@
               "name": "R. A. Montalvo"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v18i2.11581",
@@ -3672,7 +3830,8 @@
           "title": "Dependencia en energía de la producción de picos de escape en espectroscopia de fluorescencia de rayos-X dispersiva en energía",
           "authors": [
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v18i1.11575",
@@ -3728,13 +3887,16 @@
           "title": "Estudio numérico del sismo lento y maremoto de Chimbote 1996 (7.6 Mw)",
           "authors": [
             {
-              "name": "C. Jiménez"
+              "name": "C. Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
-              "name": "M. Calvo"
+              "name": "M. Calvo",
+              "slug": "humberto-martin-calvo-chia"
             },
             {
-              "name": "H. Tavera"
+              "name": "H. Tavera",
+              "slug": "hernando-jhonny-tavera-huarache"
             }
           ],
           "doi": "10.15381/rif.v18i1.11578",
@@ -3749,10 +3911,12 @@
               "name": "R. A. Montalvo"
             },
             {
-              "name": "Mabel Tesillo"
+              "name": "Mabel Tesillo",
+              "slug": "mabel-erlinda-tesillo-quispe"
             },
             {
-              "name": "Ivan Choque"
+              "name": "Ivan Choque",
+              "slug": "jovanetty-ivan-choque-aquino"
             },
             {
               "name": "Miguel Asmad"
@@ -3774,16 +3938,20 @@
           "title": "El Terremoto de foco profundo de Bolivia 1994 a 8.2 Mw",
           "authors": [
             {
-              "name": "C. Jimenez"
+              "name": "C. Jimenez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
-              "name": "H. Tavera"
+              "name": "H. Tavera",
+              "slug": "hernando-jhonny-tavera-huarache"
             },
             {
-              "name": "M. Saavedra"
+              "name": "M. Saavedra",
+              "slug": "miguel-fidencio-saavedra-juan-de-dios"
             },
             {
-              "name": "M. Calvo"
+              "name": "M. Calvo",
+              "slug": "humberto-martin-calvo-chia"
             }
           ],
           "doi": "10.15381/rif.v17i2.11538",
@@ -3801,10 +3969,12 @@
               "name": "E. C. Torres Tapia"
             },
             {
-              "name": "O. Baltuano"
+              "name": "O. Baltuano",
+              "slug": "oscar-rolando-baltuano-elias"
             },
             {
-              "name": "J. Rojas Tapia"
+              "name": "J. Rojas Tapia",
+              "slug": "justo-rojas-tapia"
             }
           ],
           "doi": "10.15381/rif.v17i2.11540",
@@ -3828,13 +3998,16 @@
           "title": "Resonancia ferromagnética en válvulas de espín: el caso del sistema IrMn(150Å)/Co(50Å)/Ru(32Å)/NiFe(50Å)",
           "authors": [
             {
-              "name": "H. S. Tarazona Coronel"
+              "name": "H. S. Tarazona Coronel",
+              "slug": "heisemberg-samuel-tarazona-coronel"
             },
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             },
             {
-              "name": "J. Quispe Marcatoma"
+              "name": "J. Quispe Marcatoma",
+              "slug": "justiniano-quispe-marcatoma"
             }
           ],
           "doi": "10.15381/rif.v17i2.11530",
@@ -3889,10 +4062,12 @@
           "title": "Análisis mineralógico de la fracción arcilla de suelos tropicales del Perú por difractometría de rayos X y espectroscopia Mössbauer",
           "authors": [
             {
-              "name": "Mirian E. Mejia"
+              "name": "Mirian E. Mejia",
+              "slug": "mirian-esther-mejia-santillan"
             },
             {
-              "name": "Jorge A. Bravo"
+              "name": "Jorge A. Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v17i01.8663",
@@ -3910,7 +4085,8 @@
               "name": "G. Gigante"
             },
             {
-              "name": "J. Fabián"
+              "name": "J. Fabián",
+              "slug": "julio-andres-fabian-salvador"
             },
             {
               "name": "S. Zambrano"
@@ -3922,7 +4098,8 @@
               "name": "A. Fernández"
             },
             {
-              "name": "A. Bustamente"
+              "name": "A. Bustamente",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v17i01.8648",
@@ -3965,13 +4142,16 @@
           "title": "Estrategia para el estimado de los coeficientes de absorción y esparcimiento en medios participantes unidimensionales",
           "authors": [
             {
-              "name": "M. Berrocal Tito"
+              "name": "M. Berrocal Tito",
+              "slug": "mariella-janette-berrocal-tito"
             },
             {
-              "name": "R. F. Carita Montero"
+              "name": "R. F. Carita Montero",
+              "slug": "raul-felix-carita-montero"
             },
             {
-              "name": "J. A. Bravo"
+              "name": "J. A. Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "A. J. Da Silva Neto"
@@ -3986,7 +4166,8 @@
           "title": "Sistemas cristalinos bidimensionales",
           "authors": [
             {
-              "name": "D. I. Arrieta"
+              "name": "D. I. Arrieta",
+              "slug": "diana-isolina-arrieta-gamarra"
             },
             {
               "name": "M. C. Gutiérrez"
@@ -3995,10 +4176,12 @@
               "name": "R. A. Montalvo"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             },
             {
-              "name": "Y. E. Huamán"
+              "name": "Y. E. Huamán",
+              "slug": "yizet-eufemia-huaman-navarro"
             }
           ],
           "doi": "10.15381/rif.v17i01.8660",
@@ -4017,10 +4200,12 @@
           "title": "Estado normal del superconductor [Y1-xBax](BaSr)Cu3-y(PO4)yOz",
           "authors": [
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v16i02.8679",
@@ -4032,16 +4217,19 @@
           "title": "Nanopartículas de óxido de hierro superparamagnéticos (SPIONS): Propiedades estructurales y magnéticas para posibles aplicaciones biomédicas",
           "authors": [
             {
-              "name": "J. A. Ramos Guivar"
+              "name": "J. A. Ramos Guivar",
+              "slug": "juan-adrian-ramos-guivar"
             },
             {
-              "name": "A. Bustamante Domínguez"
+              "name": "A. Bustamante Domínguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "L. Mendoza Carbajal"
             },
             {
-              "name": "A. M. Osorio"
+              "name": "A. M. Osorio",
+              "slug": "ana-maria-osorio-anaya"
             },
             {
               "name": "L. De Los Santos"
@@ -4062,7 +4250,8 @@
               "name": "Juan Chambi Chambi"
             },
             {
-              "name": "Raul Carita Montero"
+              "name": "Raul Carita Montero",
+              "slug": "raul-felix-carita-montero"
             },
             {
               "name": "Mariella Berrocal Tito",
@@ -4078,10 +4267,12 @@
           "title": "Superconductores conteniendo grupos de fosfato derivado del YBa2Cu3O7",
           "authors": [
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v16i02.8677",
@@ -4093,10 +4284,12 @@
           "title": "Transporte electrónico en conductores con nanoporos y la presencia de moléculas",
           "authors": [
             {
-              "name": "A. P. Aslla"
+              "name": "A. P. Aslla",
+              "slug": "abrahan-pablo-aslla-quispe"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v16i02.8675",
@@ -4108,10 +4301,12 @@
           "title": "Transporte electrónico en el grafeno con nanoporos y la presencia de moléculas",
           "authors": [
             {
-              "name": "A. P. Aslla"
+              "name": "A. P. Aslla",
+              "slug": "abrahan-pablo-aslla-quispe"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v16i02.8678",
@@ -4143,7 +4338,8 @@
           "title": "Cálculo de la dosis absorbida en el plano medio aplicando el método de dosimetría in vivo para el caso de la irradiación de cuerpo total",
           "authors": [
             {
-              "name": "F. Ubillús"
+              "name": "F. Ubillús",
+              "slug": "fiorella-ubillus-mattos"
             },
             {
               "name": "J. Márquez"
@@ -4161,7 +4357,8 @@
           "title": "Monitoreo del contenido de argón en los materiales",
           "authors": [
             {
-              "name": "J. A. Bravo Cabrejos"
+              "name": "J. A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "M. E. Mejía Santillán"
@@ -4176,7 +4373,8 @@
           "title": "Red de grafeno artificial en sistemas de electrones 2D de GaAs/AlGaAs",
           "authors": [
             {
-              "name": "D. I. Arrieta"
+              "name": "D. I. Arrieta",
+              "slug": "diana-isolina-arrieta-gamarra"
             },
             {
               "name": "J. M. Marchena"
@@ -4188,7 +4386,8 @@
               "name": "J. W. Flores"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v16i01.9178",
@@ -4200,7 +4399,8 @@
           "title": "Restricción del índice espectral usando agujeros negros primordiales",
           "authors": [
             {
-              "name": "J. Yana Galarza"
+              "name": "J. Yana Galarza",
+              "slug": "jhon-yana-galarza"
             },
             {
               "name": "T. Vargas Auccalla"
@@ -4243,22 +4443,26 @@
               "name": "Jorge García"
             },
             {
-              "name": "Angel Bustamante"
+              "name": "Angel Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "Luis De Los Santos"
             },
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
-              "name": "Lizbet León"
+              "name": "Lizbet León",
+              "slug": "lizbet-leon-felix"
             },
             {
               "name": "Jesús Flores"
             },
             {
-              "name": "Ana M. Osorio"
+              "name": "Ana M. Osorio",
+              "slug": "ana-maria-osorio-anaya"
             },
             {
               "name": "J. Albino Aguiar"
@@ -4300,7 +4504,8 @@
           "title": "Estudio de la influencia de impurezas en la conductividad eléctrica de apatitas: el caso de CaHAp",
           "authors": [
             {
-              "name": "R. M. Espinoza"
+              "name": "R. M. Espinoza",
+              "slug": "robert-marino-espinoza-bernardo"
             }
           ],
           "doi": "10.15381/rif.v15i02.8684",
@@ -4312,10 +4517,12 @@
           "title": "Fuente sísmica del terremoto de Pisco 2007 a partir de inversión de registros mareográficos",
           "authors": [
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
-              "name": "Nabilt Moggiano"
+              "name": "Nabilt Moggiano",
+              "slug": "nabilt-jill-moggiano-aburto"
             },
             {
               "name": "Miguel Saavedra"
@@ -4333,7 +4540,8 @@
               "name": "R. A. Montalvo"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v15i02.8689",
@@ -4394,19 +4602,22 @@
           "title": "Crecimiento de capas superconductoras texturizadas de YBa2Cu3O7 sobre monocristales del tipo perovskita",
           "authors": [
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
               "name": "L. De Los Santos Valladares"
             },
             {
-              "name": "Ana M. Osorio"
+              "name": "Ana M. Osorio",
+              "slug": "ana-maria-osorio-anaya"
             },
             {
               "name": "J. Albino Aguiar"
             },
             {
-              "name": "Angel Bustamante Domínguez"
+              "name": "Angel Bustamante Domínguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v15i01.8694",
@@ -4418,10 +4629,12 @@
           "title": "Estudio de la evolución estructural y μestructural del cuasicristal i-Al64Cu23Fe13 sometido a procesos de molienda mecánica",
           "authors": [
             {
-              "name": "M. Pillaca"
+              "name": "M. Pillaca",
+              "slug": "mirtha-pillaca-quispe"
             },
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             }
           ],
           "doi": "10.15381/rif.v15i01.8691",
@@ -4436,10 +4649,12 @@
               "name": "M. Z. Pinto"
             },
             {
-              "name": "M. Pillaca"
+              "name": "M. Pillaca",
+              "slug": "mirtha-pillaca-quispe"
             },
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             }
           ],
           "doi": "10.15381/rif.v15i01.8690",
@@ -4451,10 +4666,12 @@
           "title": "Una teoría lineal de ondas de espín para el LiNiPO4 utilizando una distribución no extensiva",
           "authors": [
             {
-              "name": "F. A. R. Navarro"
+              "name": "F. A. R. Navarro",
+              "slug": "felipe-americo-reyes-navarro"
             },
             {
-              "name": "J. F. V. Flores"
+              "name": "J. F. V. Flores",
+              "slug": "jaime-francisco-vento-flores"
             },
             {
               "name": "E. C. Torres Tapia"
@@ -4495,7 +4712,8 @@
               "name": "Miriam E. Mejía Santillan"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "María L. Cerón Loayza",
@@ -4517,13 +4735,15 @@
               "name": "Jesús Flores"
             },
             {
-              "name": "Angel Bustamante"
+              "name": "Angel Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "Juan Feijoo"
             },
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
               "name": "Dalbert Sánchez"
@@ -4541,10 +4761,12 @@
           "title": "Estimación del nivel medio de bajamares de sicigias ordinarias en la bahía de Paracas",
           "authors": [
             {
-              "name": "C. Jiménez"
+              "name": "C. Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             },
             {
-              "name": "M. Saavedra"
+              "name": "M. Saavedra",
+              "slug": "miguel-fidencio-saavedra-juan-de-dios"
             },
             {
               "name": "J. Niquen"
@@ -4553,7 +4775,8 @@
               "name": "J. Pasapera"
             },
             {
-              "name": "M. Calvo"
+              "name": "M. Calvo",
+              "slug": "humberto-martin-calvo-chia"
             }
           ],
           "doi": "10.15381/rif.v14i02.8699",
@@ -4565,13 +4788,16 @@
           "title": "Influencia de la velocidad de enfriamiento sobre las propiedades estructurales de nanohilos de plata",
           "authors": [
             {
-              "name": "G. Cuba Supanta"
+              "name": "G. Cuba Supanta",
+              "slug": "gustavo-cuba-supanta"
             },
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             },
             {
-              "name": "L. R. Medrano"
+              "name": "L. R. Medrano",
+              "slug": "leonardo-rafael-medrano-sandonas"
             },
             {
               "name": "J. Rojas"
@@ -4595,7 +4821,8 @@
               "name": "F. Carrillo Gomero"
             },
             {
-              "name": "J. Rojas Acuña"
+              "name": "J. Rojas Acuña",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v14i02.8701",
@@ -4623,10 +4850,12 @@
           "title": "Transiciones intrabandas en superredes semiconductoras dimerizadas",
           "authors": [
             {
-              "name": "D. I. Arrieta"
+              "name": "D. I. Arrieta",
+              "slug": "diana-isolina-arrieta-gamarra"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v14i02.8705",
@@ -4647,7 +4876,8 @@
               "name": "F. Carrillo Gomero"
             },
             {
-              "name": "J. Rojas Acuña"
+              "name": "J. Rojas Acuña",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v14i02.8702",
@@ -4669,10 +4899,12 @@
               "name": "Miguel Saavedra"
             },
             {
-              "name": "Martín Calvo"
+              "name": "Martín Calvo",
+              "slug": "humberto-martin-calvo-chia"
             },
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v14i01.8539",
@@ -4687,7 +4919,8 @@
               "name": "Fabian E. Nima Ramírez"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Mirian E. Mejia Santillán",
@@ -4709,7 +4942,8 @@
               "name": "E. Manrique Castillo"
             },
             {
-              "name": "J. Rojas Tapia"
+              "name": "J. Rojas Tapia",
+              "slug": "justo-rojas-tapia"
             },
             {
               "name": "E. Torres Tapia"
@@ -4767,13 +5001,15 @@
           "title": "Revisitando la programación en paralelo",
           "authors": [
             {
-              "name": "A. P. Aslla"
+              "name": "A. P. Aslla",
+              "slug": "abrahan-pablo-aslla-quispe"
             },
             {
               "name": "R. A. Montalvo"
             },
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v14i01.8540",
@@ -4802,10 +5038,12 @@
           "title": "Simulaciones computacionales para el modelo de Hubbard extendido usando la mecánica estadística no extensiva",
           "authors": [
             {
-              "name": "F. A. R. Navarro"
+              "name": "F. A. R. Navarro",
+              "slug": "felipe-americo-reyes-navarro"
             },
             {
-              "name": "J. F. V. Flores"
+              "name": "J. F. V. Flores",
+              "slug": "jaime-francisco-vento-flores"
             }
           ],
           "doi": "10.15381/rif.v14i01.8535",
@@ -4817,7 +5055,8 @@
           "title": "Soluciones solitónicas e instantónicas en teorías de Yang-Mills",
           "authors": [
             {
-              "name": "H. A. Benítez"
+              "name": "H. A. Benítez",
+              "slug": "hector-a-benitez"
             },
             {
               "name": "M. Culqui"
@@ -4826,7 +5065,8 @@
               "name": "R. Negrón"
             },
             {
-              "name": "F. Villegas"
+              "name": "F. Villegas",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v14i01.8728",
@@ -4838,19 +5078,22 @@
           "title": "Visión retrospectiva de los 14 primeros años de investigación en materiales óxidos cerámicos superconductores en la UNMSM",
           "authors": [
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
               "name": "L. De Los Santos Valladares"
             },
             {
-              "name": "A. Osorio"
+              "name": "A. Osorio",
+              "slug": "ana-maria-osorio-anaya"
             },
             {
               "name": "J. Flores"
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v14i01.8542",
@@ -4877,7 +5120,8 @@
               "name": "Helio V. Fagundes"
             },
             {
-              "name": "T. Vargas"
+              "name": "T. Vargas",
+              "slug": "teofilo-vargas-auccalla"
             }
           ],
           "doi": "10.15381/rif.v13i02.8926",
@@ -4889,13 +5133,16 @@
           "title": "Desarrollo de un Sistema integrado de sensores para la caracterización organoléptica de pisco",
           "authors": [
             {
-              "name": "Joan Calzado"
+              "name": "Joan Calzado",
+              "slug": "joan-manuel-calzado-canteno"
             },
             {
-              "name": "German Comina"
+              "name": "German Comina",
+              "slug": "german-yuri-comina-bellido"
             },
             {
-              "name": "José Solís"
+              "name": "José Solís",
+              "slug": "jose-luis-solis-veliz"
             }
           ],
           "doi": "10.15381/rif.v13i02.8930",
@@ -4915,7 +5162,8 @@
               "slug": "carlos-eduardo-velasquez-cabrera"
             },
             {
-              "name": "Raul Carita Montero"
+              "name": "Raul Carita Montero",
+              "slug": "raul-felix-carita-montero"
             }
           ],
           "doi": "10.15381/rif.v13i02.8928",
@@ -4930,10 +5178,12 @@
               "name": "P. R. Palacios"
             },
             {
-              "name": "A. G. Bustamante"
+              "name": "A. G. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             }
           ],
           "doi": "10.15381/rif.v13i02.8860",
@@ -4945,10 +5195,12 @@
           "title": "Influencia del procedimiento de re-escalado sobre la estadística de separación de niveles electrónicos: Aplicación a nanopartículas de plata",
           "authors": [
             {
-              "name": "L. R. Medrano"
+              "name": "L. R. Medrano",
+              "slug": "leonardo-rafael-medrano-sandonas"
             },
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             },
             {
               "name": "J. Rojas"
@@ -4963,7 +5215,8 @@
           "title": "La producción científica en física y la estrategia productiva de los países",
           "authors": [
             {
-              "name": "P. H. Rivera"
+              "name": "P. H. Rivera",
+              "slug": "pablo-rivera"
             }
           ],
           "doi": "10.15381/rif.v13i02.8927",
@@ -4975,7 +5228,8 @@
           "title": "Simulación numérica del maremoto de Camaná del 2001",
           "authors": [
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v13i02.8929",
@@ -5011,7 +5265,8 @@
           "title": "Cálculo de la magnitud sísmica para la estación de Ñaña",
           "authors": [
             {
-              "name": "César Jiménez"
+              "name": "César Jiménez",
+              "slug": "cesar-omar-jimenez-tintaya"
             }
           ],
           "doi": "10.15381/rif.v13i01.8924",
@@ -5041,7 +5296,8 @@
           "title": "Efectos del hidróxido de sodio en un tratamiento químico selectivo de peloides peruanos",
           "authors": [
             {
-              "name": "M. L. Cerón Loayza"
+              "name": "M. L. Cerón Loayza",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
               "name": "M. E. Mejía"
@@ -5060,7 +5316,8 @@
               "slug": "daniel-eduardo-hurtado-salinas"
             },
             {
-              "name": "Angel Bustamante Domínguez"
+              "name": "Angel Bustamante Domínguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "Lizbet León Felix",
@@ -5108,7 +5365,8 @@
               "name": "Hidmer Laulate Melgarejo"
             },
             {
-              "name": "Raúl Carita Montero"
+              "name": "Raúl Carita Montero",
+              "slug": "raul-felix-carita-montero"
             }
           ],
           "doi": "10.15381/rif.v13i01.8853",
@@ -5127,10 +5385,12 @@
           "title": "Caracterización de cerámica pre-colombina de estilo Chakipampa y Lima",
           "authors": [
             {
-              "name": "M. Pillaca"
+              "name": "M. Pillaca",
+              "slug": "mirtha-pillaca-quispe"
             },
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             },
             {
               "name": "R. Lazo"
@@ -5148,13 +5408,16 @@
           "title": "La susceptibilidad magnética en materiales superconductores",
           "authors": [
             {
-              "name": "J. C. González"
+              "name": "J. C. González",
+              "slug": "juan-carlos-gonzalez-gonzalez"
             },
             {
-              "name": "A. Osorio"
+              "name": "A. Osorio",
+              "slug": "ana-maria-osorio-anaya"
             },
             {
-              "name": "A. Bustamante"
+              "name": "A. Bustamante",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v12i02.8708",
@@ -5186,7 +5449,8 @@
               "name": "E. Sallica"
             },
             {
-              "name": "V. A. Peña Rodrígueza"
+              "name": "V. A. Peña Rodrígueza",
+              "slug": "victor-antonio-pena-rodriguez"
             },
             {
               "name": "M. Vásquez Mansilla"
@@ -5245,7 +5509,8 @@
               "name": "Carlos Orbegoso"
             },
             {
-              "name": "J. Fernando Márquez"
+              "name": "J. Fernando Márquez",
+              "slug": "jose-fernando-marquez-pachas"
             },
             {
               "name": "Rolando Páucar"
@@ -5271,7 +5536,8 @@
               "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v12i01.8715",
@@ -5283,7 +5549,8 @@
           "title": "DESARROLLO DE UN SISTEMA PORTÁTIL DE ANÁLISIS DE CALIDAD DE AGUA",
           "authors": [
             {
-              "name": "Germán Comina"
+              "name": "Germán Comina",
+              "slug": "german-yuri-comina-bellido"
             },
             {
               "name": "Jackelin Venero"
@@ -5292,7 +5559,8 @@
               "name": "Hugo Alarcon"
             },
             {
-              "name": "José L. Solís"
+              "name": "José L. Solís",
+              "slug": "jose-luis-solis-veliz"
             }
           ],
           "doi": "10.15381/rif.v12i01.8716",
@@ -5322,7 +5590,8 @@
               "name": "M. Arce"
             },
             {
-              "name": "M. Pillaca"
+              "name": "M. Pillaca",
+              "slug": "mirtha-pillaca-quispe"
             }
           ],
           "doi": "10.15381/rif.v12i01.8717",
@@ -5337,7 +5606,8 @@
               "name": "Justo A. Rojas T."
             },
             {
-              "name": "Modesto Montoya"
+              "name": "Modesto Montoya",
+              "slug": "modesto-e-montoya-zavaleta"
             }
           ],
           "doi": "10.15381/rif.v12i01.8718",
@@ -5369,7 +5639,8 @@
               "name": "Betty Copa"
             },
             {
-              "name": "Justo Rojas T."
+              "name": "Justo Rojas T.",
+              "slug": "justo-rojas-tapia"
             }
           ],
           "doi": "10.15381/rif.v12i01.8720",
@@ -5554,7 +5825,8 @@
           "title": "EVALUACION COMPUTACIONAL DE LOS ENLACES DE LA ESTRUCTURA CRISTALINA DEL TOPACIO PRE-IRRADIACION CON NEUTRONES DEL REACTOR RP-10",
           "authors": [
             {
-              "name": "Javier Gómez"
+              "name": "Javier Gómez",
+              "slug": "jose-javier-gomez-barria"
             },
             {
               "name": "Luis Flores"
@@ -5569,7 +5841,8 @@
               "name": "Mariano Vela"
             },
             {
-              "name": "José Solís"
+              "name": "José Solís",
+              "slug": "jose-luis-solis-veliz"
             }
           ],
           "doi": "10.15381/rif.v9i02.8586",
@@ -5584,13 +5857,15 @@
               "name": "Luis Flores"
             },
             {
-              "name": "Javier Gómez"
+              "name": "Javier Gómez",
+              "slug": "jose-javier-gomez-barria"
             },
             {
               "name": "Hans Nowak"
             },
             {
-              "name": "Angel Bustamante Domínguez"
+              "name": "Angel Bustamante Domínguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v9i02.8588",
@@ -5605,10 +5880,12 @@
               "name": "Rubén Quille R."
             },
             {
-              "name": "Angel Bustamante D."
+              "name": "Angel Bustamante D.",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
-              "name": "Alejandro Trujillo Q."
+              "name": "Alejandro Trujillo Q.",
+              "slug": "alejandro-ladislao-trujillo-quinde"
             },
             {
               "name": "Ana María Osorio",
@@ -5618,7 +5895,8 @@
               "name": "Eladio Casapia A."
             },
             {
-              "name": "Carlos Quiñones M."
+              "name": "Carlos Quiñones M.",
+              "slug": "carlos-alberto-quinones-monteverde"
             },
             {
               "name": "Clelia Vidal D."
@@ -5660,14 +5938,16 @@
           "title": "ESPECTROSCOPIA MÖSSBAUER DE VELOCIDAD CERO Y APLICACIONES",
           "authors": [
             {
-              "name": "Jorge A. Bravo"
+              "name": "Jorge A. Bravo",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Yezeña Huaypar",
               "slug": "yezena-huaypar"
             },
             {
-              "name": "Mirian E. Mejia"
+              "name": "Mirian E. Mejia",
+              "slug": "mirian-esther-mejia-santillan"
             }
           ],
           "doi": "10.15381/rif.v9i02.8594",
@@ -5695,7 +5975,8 @@
               "name": "Oscar S. Monroy C."
             },
             {
-              "name": "Mateo Márquez J."
+              "name": "Mateo Márquez J.",
+              "slug": "mateo-augusto-marquez-jacome"
             },
             {
               "name": "Régulo Saavedra A."
@@ -5847,7 +6128,8 @@
               "name": "Rubén Quille R."
             },
             {
-              "name": "Angel Bustamante D."
+              "name": "Angel Bustamante D.",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v9i01.8618",
@@ -5907,10 +6189,12 @@
               "name": "Juan Bazo"
             },
             {
-              "name": "Octavio Fashe"
+              "name": "Octavio Fashe",
+              "slug": "octavio-fashe-raymundo"
             },
             {
-              "name": "Martin Calvo"
+              "name": "Martin Calvo",
+              "slug": "humberto-martin-calvo-chia"
             },
             {
               "name": "Jaime Torres"
@@ -5938,10 +6222,12 @@
           "title": "Procesamiento de Imágenes Infrarrojas GOES-8 para la Estimación de la Tasa de LLuvia Diaria Sobre el Perú",
           "authors": [
             {
-              "name": "O. Fashé Raymundo"
+              "name": "O. Fashé Raymundo",
+              "slug": "octavio-fashe-raymundo"
             },
             {
-              "name": "J. Rojas Acuña"
+              "name": "J. Rojas Acuña",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v8i02.8544",
@@ -5953,19 +6239,23 @@
           "title": "Caracterización Mineralógica de los Peloides de Las Salinas de Chilca",
           "authors": [
             {
-              "name": "M. L. Cerón Loayza"
+              "name": "M. L. Cerón Loayza",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
               "name": "N. Raysa Furet"
             },
             {
-              "name": "J. Bravo Cabrejos"
+              "name": "J. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
-              "name": "A. Bustamante Dominguez"
+              "name": "A. Bustamante Dominguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
-              "name": "J. Quispe Marcatoma"
+              "name": "J. Quispe Marcatoma",
+              "slug": "justiniano-quispe-marcatoma"
             },
             {
               "name": "A. Trujillo Quinde"
@@ -6028,7 +6318,8 @@
           "title": "CÁLCULO POR EL MÉTODO MONTE CARLO DE UN 6°Co DE TERAPIA UTILIZANDO EL CÓDIGO FOTELP",
           "authors": [
             {
-              "name": "N. Ramos P."
+              "name": "N. Ramos P.",
+              "slug": "nicolas-teobaldo-ramos-paucar"
             },
             {
               "name": "R. Paucar J."
@@ -6064,7 +6355,8 @@
               "name": "Luis R. Benito C."
             },
             {
-              "name": "J. Fernando Márquez P."
+              "name": "J. Fernando Márquez P.",
+              "slug": "jose-fernando-marquez-pachas"
             }
           ],
           "doi": "10.15381/rif.v8i02.8557",
@@ -6103,10 +6395,12 @@
           "title": "Estimación de Lluvias Mensuales Durante el Evento el Niño Débil a Moderado 2002",
           "authors": [
             {
-              "name": "O. Fashé Raymundo"
+              "name": "O. Fashé Raymundo",
+              "slug": "octavio-fashe-raymundo"
             },
             {
-              "name": "J. Rojas Acuña"
+              "name": "J. Rojas Acuña",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v8i02.8560",
@@ -6118,7 +6412,8 @@
           "title": "Solución de las Ecuaciones Dinámicas de la Cuerda Bosónica",
           "authors": [
             {
-              "name": "Fulgencio Villegas Silvaa"
+              "name": "Fulgencio Villegas Silvaa",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v8i02.8561",
@@ -6130,7 +6425,8 @@
           "title": "Ecuaciones Lineales en Campos Gravitatorios Dediles",
           "authors": [
             {
-              "name": "Fulgencio Villegas Silvaa"
+              "name": "Fulgencio Villegas Silvaa",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v8i02.8562",
@@ -6215,7 +6511,8 @@
           "title": "PHASE DIAGRAM OF KONDO NECKLACIMODEL TO FINITE TEMPERATURE",
           "authors": [
             {
-              "name": "D. Reyes"
+              "name": "D. Reyes",
+              "slug": "daniel-lorenzo-reyes-lopez"
             },
             {
               "name": "A. Troper"
@@ -6236,10 +6533,12 @@
           "title": "EVALUACIÓN DE UNA TÉCNICA FÍSICO-MATEMÁTICA PARA LA ESTIMACIÓN DE LLUVIAS EXTREMAS DURANTE EL PERIODO EL NIÑO DÉBIL A MODERADO 2002",
           "authors": [
             {
-              "name": "O. Fashé Raymundo"
+              "name": "O. Fashé Raymundo",
+              "slug": "octavio-fashe-raymundo"
             },
             {
-              "name": "J. Rojas Acuña"
+              "name": "J. Rojas Acuña",
+              "slug": "joel-rojas-acuna"
             }
           ],
           "doi": "10.15381/rif.v8i01.8839",
@@ -6275,7 +6574,8 @@
           "title": "AVANCES EN LA IDENTIFICACION DE MINERALES CONTAMINANTES EN SUELOS DE LA RESERVA NACIONAL DE JUNIN",
           "authors": [
             {
-              "name": "Julio Fabián S."
+              "name": "Julio Fabián S.",
+              "slug": "julio-andres-fabian-salvador"
             },
             {
               "name": "Edgardo Solórzano P."
@@ -6296,7 +6596,8 @@
               "name": "M. Llosa D."
             },
             {
-              "name": "J. Gómez B."
+              "name": "J. Gómez B.",
+              "slug": "jose-javier-gomez-barria"
             },
             {
               "name": "M. Zapata B."
@@ -6332,7 +6633,8 @@
           "title": "TRANSPORTE ELECTRÓNICO EN CUASICRISTALES",
           "authors": [
             {
-              "name": "C. V. Landauro"
+              "name": "C. V. Landauro",
+              "slug": "carlos-vladimir-landauro-saenz"
             }
           ],
           "doi": "10.15381/rif.v8i01.8836",
@@ -6398,13 +6700,15 @@
           "title": "MONTE-CARLO SIMULATION FOR FRAGMENT MASS AND KINETIC ENERGY DISTRIBUTIONS FROM NEUTRON- INDUCED FISSION OF 235U",
           "authors": [
             {
-              "name": "M. Montoya"
+              "name": "M. Montoya",
+              "slug": "modesto-e-montoya-zavaleta"
             },
             {
               "name": "J. A. Rojas"
             },
             {
-              "name": "E. Saettone"
+              "name": "E. Saettone",
+              "slug": "erich-arturo-saettone-olschewski"
             }
           ],
           "doi": "10.15381/rif.v7i01-02.8805",
@@ -6416,7 +6720,8 @@
           "title": "OPTIMIZATION IN THE PREPARATION OF THE YBa2Cu307 COMPOUND USING BaC03 AND Ba02 AS REAGENTS",
           "authors": [
             {
-              "name": "Angel Bustamante D."
+              "name": "Angel Bustamante D.",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "Luis De Los Santos Y."
@@ -6443,7 +6748,8 @@
           "title": "ANÁLISIS ESTRUCTURAL DEL Y2 BaCu05 TRATADO TÉRMICAMENTE",
           "authors": [
             {
-              "name": "Melchor Llosa D."
+              "name": "Melchor Llosa D.",
+              "slug": "melchor-nicolas-llosa-demartini"
             },
             {
               "name": "Luis De Los Santos V."
@@ -6452,7 +6758,8 @@
               "name": "Neil De la Cruz C."
             },
             {
-              "name": "Angel Bustamante D."
+              "name": "Angel Bustamante D.",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v7i01-02.8809",
@@ -6481,7 +6788,8 @@
               "slug": "chachi-rojas-ayala"
             },
             {
-              "name": "V. A. Peña Rodríguez"
+              "name": "V. A. Peña Rodríguez",
+              "slug": "victor-antonio-pena-rodriguez"
             },
             {
               "name": "M. Delgado A."
@@ -6520,7 +6828,8 @@
               "name": "Rubén Bruna M."
             },
             {
-              "name": "Melchor Llosa D."
+              "name": "Melchor Llosa D.",
+              "slug": "melchor-nicolas-llosa-demartini"
             }
           ],
           "doi": "10.15381/rif.v7i01-02.8823",
@@ -6532,13 +6841,15 @@
           "title": "EVALUACIÓN DE LA DIMENSIÓN DE LA ZONA SENSIBLE DE UN DETECTOR SEMICONDUCTOR COAXIAL DE GeHP",
           "authors": [
             {
-              "name": "Javier Gómez B."
+              "name": "Javier Gómez B.",
+              "slug": "jose-javier-gomez-barria"
             },
             {
               "name": "Mariano Vela M."
             },
             {
-              "name": "Melchor Llosa D."
+              "name": "Melchor Llosa D.",
+              "slug": "melchor-nicolas-llosa-demartini"
             }
           ],
           "doi": "10.15381/rif.v7i01-02.8820",
@@ -6553,13 +6864,16 @@
               "name": "Claudia Aparicio O."
             },
             {
-              "name": "Héctor Miranda C."
+              "name": "Héctor Miranda C.",
+              "slug": "hector-benigno-miranda-contreras"
             },
             {
-              "name": "Javier Gómez B."
+              "name": "Javier Gómez B.",
+              "slug": "jose-javier-gomez-barria"
             },
             {
-              "name": "Melchor Llosa D."
+              "name": "Melchor Llosa D.",
+              "slug": "melchor-nicolas-llosa-demartini"
             }
           ],
           "doi": "10.15381/rif.v7i01-02.8832",
@@ -6734,7 +7048,8 @@
           "title": "Solución estática axialmente simétrica de las ecuaciones de Einstein en coordenadas esferoidales generalizadas",
           "authors": [
             {
-              "name": "Fulgencio Villegas S."
+              "name": "Fulgencio Villegas S.",
+              "slug": "fulgencio-villegas-silva"
             }
           ],
           "doi": "10.15381/rif.v5i01-02.8796",
@@ -6746,7 +7061,8 @@
           "title": "Dosis en mamografía: Estudio preliminar",
           "authors": [
             {
-              "name": "Fernando Marquez P."
+              "name": "Fernando Marquez P.",
+              "slug": "jose-fernando-marquez-pachas"
             },
             {
               "name": "Nora Acosta R."
@@ -6837,7 +7153,8 @@
           "title": "TRANSPORTE DE RADIACIÓN GAMMA EN LA PRESENCIA DE DISPERSIÓN GAMMA RESONANTE NUCLEAR EN MEDIOS UNIFORMES",
           "authors": [
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v3i01-02.8600",
@@ -6926,7 +7243,8 @@
               "name": "J. Albino Aguiar"
             },
             {
-              "name": "Angel Guillermo Bustamante Dominguez"
+              "name": "Angel Guillermo Bustamante Dominguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v3i01-02.8605",
@@ -6948,7 +7266,8 @@
               "name": "J. Albino Aguiar"
             },
             {
-              "name": "Angel Guillermo Bustamante Dominguez"
+              "name": "Angel Guillermo Bustamante Dominguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             }
           ],
           "doi": "10.15381/rif.v3i01-02.8606",
@@ -7012,7 +7331,8 @@
           "title": "ON THE [ArIV]/[ArIII] LINE RATIO IN PLANETARY NEBULAE",
           "authors": [
             {
-              "name": "R. E. Carlos Reyes"
+              "name": "R. E. Carlos Reyes",
+              "slug": "rafael-edgardo-carlos-reyes"
             },
             {
               "name": "F. Elizalde"
@@ -7051,7 +7371,8 @@
               "slug": "joel-rojas-acuna"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             },
             {
               "name": "Naoshi Fukushima"
@@ -7069,7 +7390,8 @@
               "name": "Tony Benavente A"
             },
             {
-              "name": "Fernando Márquez P."
+              "name": "Fernando Márquez P.",
+              "slug": "jose-fernando-marquez-pachas"
             },
             {
               "name": "José Santa Cruz",
@@ -7085,13 +7407,16 @@
           "title": "Estudio Minerológico de Suelos Agrícolas por Espectroscopia Mössbauer",
           "authors": [
             {
-              "name": "María L. Cerón L."
+              "name": "María L. Cerón L.",
+              "slug": "maria-luisa-ceron-loayza"
             },
             {
-              "name": "Julio Fabián S."
+              "name": "Julio Fabián S.",
+              "slug": "julio-andres-fabian-salvador"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v2i01.8567",
@@ -7118,7 +7443,8 @@
               "name": "D. R. Sánchez"
             },
             {
-              "name": "M. Márquez Jácome"
+              "name": "M. Márquez Jácome",
+              "slug": "mateo-augusto-marquez-jacome"
             },
             {
               "name": "S. Gacía"
@@ -7167,7 +7493,8 @@
               "slug": "joel-rojas-acuna"
             },
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v1i02.8591",
@@ -7222,7 +7549,8 @@
           "title": "Síntesis, Estructura, Superconductividad, Espectroscopía Mössbauer y Magnetismo del Estado Normal del compuesto CaLaBaCu3-xFeO7-8 con 0,00 < x < 0,21",
           "authors": [
             {
-              "name": "Angel Guillermo Bustamante Dominguez"
+              "name": "Angel Guillermo Bustamante Dominguez",
+              "slug": "angel-guillermo-bustamante-dominguez"
             },
             {
               "name": "J Albino Aguiar"
@@ -7240,7 +7568,8 @@
           "title": "Estimacion de la radiacion solar global sobre España a partir de datos Meteosat usando un modelo físico",
           "authors": [
             {
-              "name": "Joel Rojas"
+              "name": "Joel Rojas",
+              "slug": "joel-rojas-acuna"
             },
             {
               "name": "José Casanova"
@@ -7298,7 +7627,8 @@
           "title": "Apreciación del Aprovechamiento Académico de los Graduados en Física de San Marcos",
           "authors": [
             {
-              "name": "Jorge A. Bravo Cabrejos"
+              "name": "Jorge A. Bravo Cabrejos",
+              "slug": "jorge-aurelio-bravo-cabrejos"
             }
           ],
           "doi": "10.15381/rif.v1i01.8590",

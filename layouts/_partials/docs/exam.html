@@ -4,9 +4,13 @@
 {{- $surname := (partial "docs/exam-name.html" .).teacher | anchorize -}}
 {{- if and $surname (not $author) -}}
 	{{- range .Parent.Pages -}}
-		{{- $slug := or .Params.professor .Params.author -}}
-		{{- if and $slug (in (split $slug "-") $surname) -}}
-			{{- errorf "%s names %q and no author. %s taught this course: check the original and set author." $.File.Path $surname $slug -}}
+		{{- $slugs := slice -}}
+		{{- with .Params.author }}{{ $slugs = slice . }}{{ end -}}
+		{{- if eq .Layout "offering" }}{{ range partial "data/offering-syllabi.html" . }}{{ $slugs = $slugs | append .professors }}{{ end }}{{ end -}}
+		{{- range $slugs -}}
+			{{- if in (split . "-") $surname -}}
+				{{- errorf "%s names %q and no author. %s taught this course: check the original and set author." $.File.Path $surname . -}}
+			{{- end -}}
 		{{- end -}}
 	{{- end -}}
 {{- end -}}

@@ -2,7 +2,7 @@
 The courses a person taught, newest first. Context: the person's slug.
 Returns a slice of dicts: course (the course page) and offerings (its offering pages by this person, newest semester first).
 */ -}}
-{{- $offerings := sort (where site.RegularPages "Params.professor" .) "Params.semester" "desc" -}}
+{{- $offerings := index (partialCached "data/offerings-by-teacher.html" "") . | default slice -}}
 {{- $courses := slice -}}
 {{- $seen := slice -}}
 {{- range $offerings -}}
