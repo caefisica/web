@@ -63,6 +63,7 @@ class Viewer {
       this.document = await this.lib.getDocument({
         url: this.root.dataset.pdf!,
       }).promise;
+      this.root.dataset.pages = String(this.document.numPages);
       await this.render();
       this.root.dataset.state = "ready";
     } catch {
@@ -77,6 +78,11 @@ class Viewer {
     if (pageNumber < 1 || pageNumber > this.document.numPages) return;
     this.pageNumber = pageNumber;
     void this.render();
+
+    // The buttons are under the page, so the next one would open at its foot.
+    if (this.stage.getBoundingClientRect().top < 0) {
+      this.stage.scrollIntoView({ behavior: "instant" });
+    }
   }
 
   // Draws run one at a time, so pages reach the screen in order; a newer request cancels the running one and skips the ones queued before it.

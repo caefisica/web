@@ -3,7 +3,7 @@ A PDF as a document: a row with its title, size and actions, over a viewer that 
 Context: dict with
   page   the page that shows it; scripts.html loads the viewer when the page holds one
   pdf    the PDF resource
-  title  the document's name
+  title  the document's name; optional on a page whose own title names it
   open   show the viewer without a click, for a page whose content is the document
 The first /MediaBox in the file gives the page its shape before pdf.js draws, so a landscape page does not wait in a portrait box. A PDF that keeps its page tree in compressed object streams has no readable /MediaBox; it stays A4 until the viewer reads the page. The count, hidden until then, holds the room of a real one so that the pager does not wrap later.
 */ -}}
@@ -22,7 +22,7 @@ The first /MediaBox in the file gives the page its shape before pdf.js draws, so
 	<figcaption class="doc-head">
 		{{ partial "ui/icon.html" (dict "name" "file-text" "size" 24 "class" "doc-icon") }}
 		<span class="doc-name">
-			<span class="doc-title">{{ .title }}</span>
+			{{- with .title }}<span class="doc-title">{{ . }}</span>{{ end }}
 			<span class="doc-meta">
 				PDF · {{ if ge $size 1048576 }}{{ lang.FormatNumber 1 (div (float $size) 1048576) }} MB{{ else }}{{ math.Ceil (div (float $size) 1024) }} KB{{ end }}
 			</span>
@@ -41,7 +41,8 @@ The first /MediaBox in the file gives the page its shape before pdf.js draws, so
 			{{- end }}
 			<a class="doc-btn" href="{{ $url }}" download>
 				{{ partial "ui/icon.html" (dict "name" "download" "size" 16) }}
-				Descargar
+				{{- /* Beside "Ver", a phone has room for the icon alone. */}}
+				<span{{ if not .open }} class="max-md:sr-only"{{ end }}>Descargar</span>
 			</a>
 		</span>
 	</figcaption>
@@ -63,7 +64,7 @@ The first /MediaBox in the file gives the page its shape before pdf.js draws, so
 					{{ partial "ui/icon.html" "chevron-right" }}
 				</button>
 				<a class="doc-open" href="{{ $url }}" target="_blank" rel="noopener">
-					Abrir en otra pestaña
+					<span>Abrir<span class="max-md:sr-only"> en otra pestaña</span></span>
 					{{ partial "ui/icon.html" (dict "name" "arrow-up-right" "size" 16) }}
 				</a>
 			</div>
