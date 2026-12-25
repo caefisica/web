@@ -1,0 +1,7 @@
+@layer components {
+  /* A talk's player is as wide as fits the window's height under the title, so its controls show without scrolling. */
+  .talk-player {
+    max-width: max(20rem, calc((100svh - 16rem) * 16 / 9));
+    margin: 2rem 0;
+  }
+}

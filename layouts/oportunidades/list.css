@@ -1,0 +1,83 @@
+@layer components {
+  .job-kinds {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem;
+    min-width: 0;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: 0;
+    user-select: none;
+
+    & label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.3125rem 0.75rem;
+      border: 1px solid var(--edge);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: var(--text-sm);
+      cursor: pointer;
+      transition:
+        color 150ms ease,
+        background-color 150ms ease;
+
+      &:hover {
+        color: var(--fg);
+      }
+
+      &:has(:checked) {
+        background: var(--hover);
+        color: var(--fg);
+      }
+
+      &:has(:focus-visible) {
+        outline: 2px solid var(--link);
+      }
+    }
+
+    & input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    & small {
+      color: var(--muted);
+      font-size: 0.8125rem;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  .job-finder:has([value="trabajo"]:checked) {
+    & .job-block[data-kind="practicas"] {
+      opacity: 0.15;
+      pointer-events: none;
+    }
+
+    & .rows > [data-kind="practicas"],
+    & .section-group:not(:has(.rows > [data-kind="trabajo"])) {
+      display: none;
+    }
+  }
+
+  .job-finder:has([value="practicas"]:checked) {
+    & .job-block[data-kind="trabajo"] {
+      opacity: 0.15;
+      pointer-events: none;
+    }
+
+    & .rows > [data-kind="trabajo"],
+    & .section-group:not(:has(.rows > [data-kind="practicas"])) {
+      display: none;
+    }
+  }
+
+  /* One line that says what a view counts. */
+  .view-lead {
+    margin: 0 0 1.5rem;
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+}

@@ -1,4 +1,5 @@
 {{- /* Institutions by country, each paired with its marker on the map of posgrado/map.html. Context: dict with institutions and optional area, the id of the area each link opens at and whose professors count. */ -}}
+{{- partial "css.html" "/posgrado/list" -}}
 {{- $area := .area -}}
 {{- $hash := "" -}}
 {{- with $area }}{{ $hash = printf "#%s" . }}{{ end -}}

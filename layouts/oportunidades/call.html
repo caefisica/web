@@ -1,5 +1,6 @@
 {{- /* One call that accepts physics: whether it still takes applications, its facts and the copy of what it asked for. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "/oportunidades/call" "oportunidades/stages" "ui/band" "ui/button" "ui/person-note" "ui/related" "ui/rows" "ui/story" "ui/text-links") -}}
 {{- $call := .Params.call -}}
 {{- $employer := partial "oportunidades/employer-label.html" $call.employer -}}
 {{- $page := site.GetPage (printf "/oportunidades/%s" (urlize $call.employer)) -}}
@@ -77,7 +78,7 @@
 			</ol>
 			{{- with $call.days }}<p class="text-muted">El cronograma dura {{ . }} días, de la publicación al último paso.</p>{{ end }}
 		{{- end }}
-		<p class="person-note text-muted">
+		<p class="person-note text-links">
 			{{ with index hugo.Data.calls $call.id }}Copia guardada el {{ partial "ui/date.html" (time.AsTime .read) }}, con las palabras {{ if $isAd }}del aviso{{ else }}de las bases{{ end }}.{{ else }}No pudimos leer las bases completas, así que esto es solo un extracto.{{ end }}{{ if not $online }} El empleador ya retiró el original.{{ end }} Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 	</div>

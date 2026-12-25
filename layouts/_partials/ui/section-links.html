@@ -1,4 +1,5 @@
 {{- /* The pages of a main menu section as cards: name and description, without the quiet ones. Context: the identifier of the menu entry. */ -}}
+{{- partial "css.html" (slice "ui/section-links" "ui/card-link") -}}
 {{- $id := . -}}
 {{- with index (where site.Menus.main "Identifier" $id) 0 -}}
 	<ul class="section-links">

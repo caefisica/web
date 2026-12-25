@@ -1,6 +1,7 @@
 {{- /*
 The exams of a course for its sidebar: a label per semester and, under it, a row per kind of exam and teacher. A numbered series, such as fourteen practices, is one row with its numbers. Context: dict with course and page, the page being read.
 */ -}}
+{{- partial "css.html" (slice "docs/exam-menu" "docs/nav-tree") -}}
 {{- $page := .page -}}
 {{- range partial "docs/exam-order.html" .course -}}
 	{{- $rows := slice -}}

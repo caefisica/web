@@ -1,0 +1,28 @@
+@layer components {
+  /* On a phone the links scroll sideways in one line instead of wrapping into a block. */
+  .list-jump {
+    display: flex;
+    gap: 0.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: -0.5rem;
+
+    @media (width >= 48rem) {
+      flex-wrap: wrap;
+    }
+
+    & a {
+      padding: 0.25rem 0.5rem;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+
+      &:hover {
+        background: var(--surface);
+        color: var(--fg);
+      }
+    }
+  }
+}

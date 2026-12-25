@@ -1,4 +1,5 @@
 {{- /* The schools as blocks, each with what it studies, who directs it and one link. Context: the schools of data/schools.yaml. */ -}}
+{{- partial "css.html" (slice "facultad/schools" "facultad/body") -}}
 <ul class="schools faculty-body">
 	{{- range . }}
 		{{- $link := .link }}

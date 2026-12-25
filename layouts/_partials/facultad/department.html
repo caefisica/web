@@ -1,4 +1,5 @@
 {{- /* A department: who heads it, how many of its teachers work full time, and their names by category. Context: a department of data/departments.json. */ -}}
+{{- partial "css.html" (slice "facultad/department" "facultad/body" "ui/band" "ui/count") -}}
 {{- $total := len .teachers -}}
 {{- $part := len (where .teachers "hours" "part") -}}
 {{- $teachers := slice -}}

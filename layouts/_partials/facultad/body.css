@@ -1,0 +1,8 @@
+@layer components {
+  /* The first line of a section stands level with its label in the band column. */
+  .faculty-body {
+    @media (width >= 62rem) {
+      padding-top: 0.875rem;
+    }
+  }
+}

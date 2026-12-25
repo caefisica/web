@@ -3,6 +3,7 @@ A playlist's player beside its lessons. A YouTube list or an NPTEL course plays 
 A Drive folder's subfolders, or the YouTube lists that a course joins, become sections of the lesson list, each numbered from 1 as the lecturer numbered them.
 Context: dict with list, the playlist's page. A topic page links to a lesson as `#clase-<video>`, which player.ts reads. The page that shows it sets "player" in its Store, which loads the script.
 */ -}}
+{{- partial "css.html" (slice "videos/watch" "ui/player") -}}
 {{- $list := cond (and (eq .list.Params.host "youtube") (not .list.Params.joined)) .list.Params.playlist "" -}}
 {{- $drive := eq .list.Params.host "drive" -}}
 {{- $lessons := .list.Params.lessons -}}

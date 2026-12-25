@@ -1,10 +1,11 @@
 {{- /* The commit that last changed the page and a link to edit its source. Context: the page. */ -}}
+{{- partial "css.html" "article/page-footer" -}}
 {{- $repo := site.Params.docsRepo -}}
 {{- /* A page from a content adapter has a zero Lastmod unless the adapter sets one. */ -}}
 {{- $modified := and site.Params.lastMod .GitInfo $repo (not .Lastmod.IsZero) -}}
 {{- $edit := partial "data/edit-url.html" . -}}
 {{- if or $modified $edit -}}
-	<footer class="page-footer" data-pagefind-ignore="all">
+	<footer class="page-footer print:hidden" data-pagefind-ignore="all">
 		{{- if $modified }}
 			<a href="{{ $repo }}/commit/{{ .GitInfo.Hash }}">
 				{{ partial "ui/icon.html" (dict "name" "calendar" "size" 16) }}

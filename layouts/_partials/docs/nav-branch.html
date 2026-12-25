@@ -2,6 +2,7 @@
 A branch of the section tree: a toggle over a disclosure that holds the rendered items. Context: dict with id, title, items (HTML), open, and optional url and current.
 A branch with a url is a link with its own toggle beside it, so the section page stays one click away.
 */ -}}
+{{- partial "css.html" (slice "docs/nav-branch" "docs/nav-tree" "ui/disclosure") -}}
 <li class="nav-branch">
 	<div class="nav-branch-row">
 		{{- if .url }}

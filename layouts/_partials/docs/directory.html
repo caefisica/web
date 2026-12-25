@@ -1,4 +1,5 @@
 {{- /* The offices of the faculty by group, each with who leads it, its extension and its mail. Context: the page; the facts are in data/directory.yaml. */ -}}
+{{- partial "css.html" (slice "docs/directory" "ui/rows") -}}
 {{- $directory := hugo.Data.directory -}}
 {{- $phone := $directory.phone -}}
 <p>

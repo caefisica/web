@@ -7,6 +7,7 @@ Context: dict with
   open   show the viewer without a click, for a page whose content is the document
 The first /MediaBox in the file gives the page its shape before pdf.js draws, so a landscape page does not wait in a portrait box. A PDF that keeps its page tree in compressed object streams has no readable /MediaBox; it stays A4 until the viewer reads the page. The count, hidden until then, holds the room of a real one so that the pager does not wrap later.
 */ -}}
+{{- partial "css.html" (dict "page" .page "styles" (slice "media/document" "ui/disclosure" "ui/file-button" "ui/file-head" "ui/icon-button")) -}}
 {{- .page.Store.Set "pdf" true -}}
 {{- $url := .pdf.RelPermalink -}}
 {{- $size := len .pdf.Content -}}

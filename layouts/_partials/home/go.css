@@ -1,0 +1,23 @@
+@layer components {
+  .home-go {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 2.5rem;
+    color: var(--link);
+    font-weight: 500;
+    user-select: none;
+
+    & svg {
+      width: 1.125rem;
+      height: 1.125rem;
+      transition: translate 150ms var(--ease-snap);
+    }
+
+    @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+      &:hover svg {
+        translate: 0.25rem 0;
+      }
+    }
+  }
+}

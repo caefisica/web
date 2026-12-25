@@ -1,0 +1,20 @@
+@layer components {
+  /* A browser without :has shows every view. Each radio value needs its own line; scripts/views.ts fails the check without it. */
+  .views:has(input:checked) > .view {
+    display: none;
+  }
+
+  .views:has([value="area"]:checked) > [data-view="area"],
+  .views:has([value="pais"]:checked) > [data-view="pais"],
+  .views:has([value="anio"]:checked) > [data-view="anio"],
+  .views:has([value="sustentacion"]:checked) > [data-view="sustentacion"],
+  .views:has([value="abiertas"]:checked) > [data-view="abiertas"],
+  .views:has([value="calendario"]:checked) > [data-view="calendario"],
+  .views:has([value="habilidad"]:checked) > [data-view="habilidad"],
+  .views:has([value="empleador"]:checked) > [data-view="empleador"],
+  .views:has([value="docente-1"]:checked) > [data-view="docente-1"],
+  .views:has([value="docente-2"]:checked) > [data-view="docente-2"],
+  .views:has([value="docente-3"]:checked) > [data-view="docente-3"] {
+    display: block;
+  }
+}

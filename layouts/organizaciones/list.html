@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/list-tools" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- $data := hugo.Data.physicists -}}
 {{- $from := time.AsTime $data.research_from -}}
 {{- $names := dict -}}
@@ -33,7 +34,7 @@
 		</section>
 	</div>
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		Las personas son las del <a href="{{ (site.GetPage "/fisicos").RelPermalink }}">mapa de físicos</a>. Las publicaciones de física desde {{ $from.Year }} vienen de <a href="https://openalex.org/">OpenAlex</a>, al {{ time.AsTime $data.fetched | time.Format ":date_long" }}. Si falta una organización, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 	</p>
 </div>

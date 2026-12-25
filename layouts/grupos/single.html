@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/person-note" "ui/story" "ui/text-links") -}}
 {{- $data := hugo.Data.groups -}}
 {{- $g := index (where $data.groups "id" .Params.group) 0 -}}
 {{- $place := index (where hugo.Data.physicists.places "id" $g.institution) 0 -}}
@@ -61,7 +62,7 @@
 			</dl>
 		</div>
 		{{ partial "grupos/sections.html" $g }}
-		<p class="person-note text-muted">
+		<p class="person-note text-links">
 			{{- if $vrip }}
 				Los integrantes, las líneas y los proyectos vienen de la <a href="{{ $g.url }}">ficha del grupo</a> en el Vicerrectorado de Investigación y Posgrado de la UNMSM, copiada el {{ partial "ui/date.html" (time.AsTime (index $data.fetched "vrip")) }}.{{ with $g.summary }} El resumen es nuestro; la ficha trae la presentación, los objetivos y los servicios que da el propio grupo.{{ end }}
 			{{- else }}

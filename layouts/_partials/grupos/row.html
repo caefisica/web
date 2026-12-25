@@ -1,4 +1,5 @@
 {{- /* One group as a row in a list. Context: a group from data/groups.json. The PUCP directory names only the coordinator, so a PUCP row gives no count. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $g := . -}}
 {{- $lead := index (where $g.members "role" "Coordinador") 0 -}}
 {{- $meta := slice -}}

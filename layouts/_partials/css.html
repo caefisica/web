@@ -1,0 +1,11 @@
+{{- /*
+Asks for the stylesheets of the components that a template writes. Each template names its own and those of the plain looks it uses, such as ui/card; a partial names its own. site/head/styles.html links what the page asked for.
+Context: a name or a slice of names, each the path of a .css file under _partials/, or under layouts/ when it starts with "/".
+A shortcode, a render hook and the partials they call pass a dict with page and styles instead: there the global page can be another one. What the content of a page asks for is kept apart, because docs/topic.html shows the content of other pages.
+*/ -}}
+{{- $page := page -}}
+{{- $key := "styles" -}}
+{{- $styles := . -}}
+{{- if reflect.IsMap . }}{{ $page = .page }}{{ $key = "contentStyles" }}{{ $styles = .styles }}{{ end -}}
+{{- if not (reflect.IsSlice $styles) }}{{ $styles = slice $styles }}{{ end -}}
+{{- range $styles }}{{ $page.Store.SetInMap $key . . }}{{ end -}}

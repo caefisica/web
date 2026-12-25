@@ -1,0 +1,16 @@
+@layer components {
+  .icon-btn {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.5rem;
+    color: var(--fg);
+
+    &:hover {
+      background: var(--hover);
+      color: var(--link);
+    }
+  }
+}

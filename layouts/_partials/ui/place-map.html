@@ -7,6 +7,7 @@ Context: dict with
   opensOn   "country", the first lit one, or "places", all of them
   label     what the map shows, for assistive technology
 */ -}}
+{{- partial "css.html" (slice "ui/place-map" "ui/globe") -}}
 {{- .page.Store.Set "placeMap" true -}}
 {{- $towns := slice -}}
 {{- range $code := .lit -}}

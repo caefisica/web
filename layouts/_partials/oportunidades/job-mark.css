@@ -1,0 +1,14 @@
+@layer components {
+  .job-mark {
+    flex: none;
+    width: 0.625rem;
+    height: 0.625rem;
+    border: 1.5px solid var(--accent);
+    border-radius: 0.1875rem;
+    background: var(--accent);
+
+    &[data-kind="practicas"] {
+      background: transparent;
+    }
+  }
+}

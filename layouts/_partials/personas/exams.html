@@ -1,8 +1,9 @@
 {{- /* The exams a person set, by course and semester. Context: what data/person-exams.html returns. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows" "ui/text-links") -}}
 {{- with . }}
 	{{- $count := 0 }}{{ range . }}{{ $count = add $count (len .exams) }}{{ end }}
 	<h2 id="examenes">Exámenes <span class="count">{{ $count }}</span></h2>
-	<p class="text-muted">
+	<p class="text-links text-muted">
 		Exámenes y prácticas de sus cursos, transcritos. Si son tuyos, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregirlos o pedir que los retiremos</a>.
 	</p>
 	<ul class="rows">

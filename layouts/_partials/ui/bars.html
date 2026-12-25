@@ -1,4 +1,5 @@
 {{- /* A ranked list with a bar for each count, as wide as its share of the first. Context: a slice of dicts with name, n, and optional url and note, highest first. */ -}}
+{{- partial "css.html" "ui/bars" -}}
 {{- $most := (index . 0).n -}}
 <ul class="bars">
 	{{- range . }}

@@ -1,0 +1,58 @@
+@layer components {
+  /* Employers by month: the more years a month had a call, the deeper its cell. */
+  .opp-heat {
+    table-layout: fixed;
+    width: 100%;
+
+    & tr > :first-child {
+      width: 11rem;
+
+      @media (width < 48rem) {
+        width: 4.75rem;
+      }
+    }
+
+    & tbody th {
+      color: var(--fg);
+      font-weight: 500;
+      line-height: 1.25;
+      vertical-align: middle;
+
+      & a {
+        color: inherit;
+
+        &:hover {
+          color: var(--link);
+        }
+      }
+
+      & small {
+        color: var(--muted);
+        font-weight: 400;
+
+        @media (width < 48rem) {
+          display: block;
+        }
+      }
+    }
+
+    & .now {
+      color: var(--fg);
+      font-weight: 600;
+    }
+
+    & td {
+      width: auto;
+      height: 2.5rem;
+    }
+
+    & td.on {
+      background: color-mix(
+        in oklab,
+        var(--accent) var(--heat),
+        var(--surface)
+      );
+      color: var(--fg);
+    }
+  }
+}

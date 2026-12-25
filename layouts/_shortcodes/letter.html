@@ -4,6 +4,7 @@ A request to copy, with its blanks to fill in the page (letter.ts). Usage: {{< l
   Inner  plain paragraphs. [nombre completo] is a blank, and blanks with the same name fill together. [[motivos]] is a blank of several lines.
 Without scripts the blanks still take text, and the button copies the letter with them empty.
 */ -}}
+{{- partial "css.html" (dict "page" .Page "styles" (slice "/_shortcodes/letter" "ui/copy" "ui/file-button")) -}}
 {{- .Page.Store.Set "copy" true -}}
 {{- .Page.Store.Set "letter" true -}}
 {{- $complete := dict "nombre completo" "name" "celular" "tel" -}}

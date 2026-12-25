@@ -1,5 +1,30 @@
-{{- /* The home page gets its own smaller stylesheet; see the @source lines in home.css. */ -}}
-{{- with resources.Get (cond .IsHome "css/home.css" "css/app.css") | css.TailwindCSS (dict "minify" hugo.IsProduction) -}}
-	{{- partial "site/stylesheet-link.html" . -}}
+{{- /* Two stylesheets: the one every page shares, and one with the components that the page asked for through css.html. Both wait for the whole site: the first needs every class in hugo_stats.json, and the second needs the page's body, which renders after its head. */ -}}
+{{- $page := . -}}
+{{- with (templates.Defer (dict "key" $page.RelPermalink "data" $page)) -}}
+	{{- with resources.Get "css/site.css" | css.TailwindCSS (dict "minify" hugo.IsProduction) -}}
+		{{- partial "site/stylesheet-link.html" . -}}
+	{{- end -}}
+	{{- /* The shared looks go first, so that what uses one can adjust it. */ -}}
+	{{- $shared := slice -}}
+	{{- $own := slice -}}
+	{{- range sort (union (.Store.GetSortedMapValues "styles") (.Store.GetSortedMapValues "contentStyles")) -}}
+		{{- if hasPrefix . "ui/" }}{{ $shared = $shared | append . }}{{ else }}{{ $own = $own | append . }}{{ end -}}
+	{{- end -}}
+	{{- $names := $shared | append $own -}}
+	{{- /* The fonts are files of static/. The targets are the browsers that Tailwind supports. */ -}}
+	{{- $build := dict "minify" hugo.IsProduction "externals" (slice "/fonts/*") "target" (slice "chrome111" "firefox128" "safari16.4") -}}
+	{{- $sheets := slice -}}
+	{{- range $names -}}
+		{{- $path := cond (hasPrefix . "/") (printf "layouts%s.css" .) (printf "layouts/_partials/%s.css" .) -}}
+		{{- with resources.Get $path -}}
+			{{- $sheets = $sheets | append (css.Build $build .) -}}
+		{{- else -}}
+			{{- errorf "%s asks for the stylesheet %q, and there is no %s" $.Path . $path -}}
+		{{- end -}}
+	{{- end -}}
+	{{- /* Hugo caches resources.Concat by target name, so each set of components needs its own. */ -}}
+	{{- with $sheets | resources.Concat (printf "css/%s.css" (delimit $names " " | hash.XxHash)) -}}
+		{{- partial "site/stylesheet-link.html" . -}}
+	{{- end -}}
 {{- end -}}
 <noscript><style>[data-search-open]{display:none}</style></noscript>

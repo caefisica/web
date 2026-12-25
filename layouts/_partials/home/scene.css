@@ -1,0 +1,71 @@
+/* What the experiments of the exam problems share (home/scene). They run when the reader picks an option. Before that, only what the exam describes as already moving moves: light, atoms, a gas. Anything else would give the answer away. */
+
+/* What the slider of a scene marks. It is registered so it can change little by little. */
+@property --value {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@layer components {
+  .home-scene {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: --value 1400ms cubic-bezier(0.45, 0, 0.15, 1);
+
+      &.is-held {
+        transition: none;
+      }
+    }
+
+    /* On a phone the experiment stays above the options, in view when it runs. */
+    @media (width < 62rem) {
+      order: -1;
+    }
+
+    @media (width < 48rem) {
+      container-type: inline-size;
+    }
+
+    & svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+
+      @media (width < 48rem) {
+        /* Never taller than its own shape (490 by 370), or it would show what is drawn past its edges. */
+        flex: 1 0 10.5rem;
+        min-height: 0;
+        max-height: calc(100cqi * 370 / 490);
+      }
+    }
+
+    & text {
+      fill: var(--muted);
+      font-size: 16px;
+      text-anchor: middle;
+      user-select: none;
+
+      @media (width < 40rem) {
+        font-size: 21px;
+      }
+    }
+
+    & .wire {
+      stroke: color-mix(in oklab, var(--fg) 55%, var(--surface));
+      stroke-width: 1.75;
+    }
+
+    & .part {
+      fill: var(--surface);
+      stroke: var(--fg);
+      stroke-width: 1.75;
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {{- /* Every grant by the year it starts, newest first, with a search box and the areas. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/list-tools" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- .Store.Set "filter" true }}
 {{- $grants := hugo.Data.grants -}}
 {{- $areas := partialCached "data/areas-of.html" "grants" "grants" -}}
@@ -23,7 +24,7 @@
 		{{- end }}
 	</div>
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		Subvenciones del <a href="https://observatorio.prociencia.gob.pe/subvenciones">Observatorio de PROCIENCIA</a> en ciencias físicas o con alguien del mapa de físicos en su equipo. Si falta un proyecto, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 	</p>
 </div>

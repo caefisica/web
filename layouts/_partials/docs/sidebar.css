@@ -1,0 +1,98 @@
+@layer components {
+  .docs-sidebar {
+    border-bottom: 1px dashed var(--dash);
+
+    @media (width >= 62rem) {
+      position: sticky;
+      top: 3.5rem;
+      align-self: start;
+      height: calc(100dvh - 3.5rem);
+      /* Rows carry their own inset, so the negative margin puts their text, not their fill, on the logo's edge. */
+      margin-left: -0.5rem;
+      padding: 1.5rem 0 4rem;
+      overflow: hidden auto;
+      border-bottom: 0;
+      scrollbar-width: thin;
+      scrollbar-color: transparent transparent;
+
+      &:hover {
+        scrollbar-color: var(--line) transparent;
+      }
+    }
+  }
+
+  /* Below lg the bar names the section and folds the menu; from lg it is the column heading and the toggle goes. */
+  .docs-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-height: 3rem;
+
+    & .docs-bar-link {
+      color: var(--fg);
+
+      &:hover {
+        color: var(--link);
+      }
+    }
+
+    /* The column is narrow, so a section action goes under the title. */
+    @media (width >= 62rem) {
+      flex-wrap: wrap;
+      gap: 0.25rem;
+      min-height: 0;
+      margin-bottom: 0.75rem;
+      padding-left: 0.5rem;
+      font-size: var(--text-sm);
+
+      & > p {
+        flex-basis: 100%;
+      }
+
+      & > [data-toggle] {
+        display: none;
+      }
+    }
+  }
+
+  @media (width >= 62rem) {
+    .docs-nav.disclosure {
+      grid-template-rows: 1fr;
+    }
+
+    .docs-nav > .disclosure-body {
+      visibility: visible;
+      opacity: 1;
+      filter: none;
+    }
+  }
+
+  /* The name of a menu section. */
+  :where(.docs-links h3) {
+    margin: 0 0 0.5rem;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: normal;
+  }
+
+  /* The space below the menu is a child's margin, not padding: padding would hold the closed disclosure row open by its own height. */
+  .docs-links {
+    /* The negative margin puts the rows' text, not their fill, under the bar title. From lg the sidebar's margin does this. */
+    @media (width < 62rem) {
+      margin-inline: -0.5rem;
+    }
+
+    & > :last-child {
+      margin-bottom: 1rem;
+    }
+
+    & h3:not(:first-child) {
+      margin-top: 1.5rem;
+    }
+
+    & h3 {
+      padding-left: 0.5rem;
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{- /* A person page is either a data page from the content adapter or a written page at content/personas/<slug>/index.md. A person in data/physicists.json gets the record's facts and trajectory; a person in data/people.toml has only a name and a line. */ -}}
+{{- partial "css.html" (slice "/personas/single" "ui/markdown" "ui/person-note" "ui/story" "ui/text-links") -}}
 {{- $slug := .Params.slug -}}
 {{- with .File }}{{ $slug = $slug | default .ContentBaseName }}{{ end -}}
 {{- $data := hugo.Data.physicists -}}
@@ -167,9 +168,9 @@
 			</ol>
 		{{- end }}
 		{{- if not $p }}
-			<p class="person-note text-muted">Si eres {{ .Title }} y quieres corregir algo o enviar una foto, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.</p>
+			<p class="person-note text-links">Si eres {{ .Title }} y quieres corregir algo o enviar una foto, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.</p>
 		{{- else }}
-			<p class="person-note text-muted">
+			<p class="person-note text-links">
 				{{- if .Params.sources -}}
 					Cada dato enlaza su fuente pública. La ruta y la obra vienen de
 				{{- else -}}
@@ -179,7 +180,7 @@
 		{{- end }}
 		{{- with $credit }}
 			{{ if .author }}
-				<p class="photo-credit text-muted">
+				<p class="photo-credit text-links">
 					Foto: {{ .author }}, {{ with .licenseUrl }}<a href="{{ . }}">{{ $credit.license }}</a>{{ else }}{{ .license }}{{ end }}{{ with .source }}, vía <a href="{{ . }}">Wikimedia Commons</a>{{ end }}.
 				</p>
 			{{- end }}

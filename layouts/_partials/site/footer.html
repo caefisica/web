@@ -1,5 +1,6 @@
 {{- /* The map of the site: whose it is, four groups of pages, then a row with the project's own pages and its social networks. */ -}}
-<footer class="site-footer">
+{{- partial "css.html" "site/footer" -}}
+<footer class="site-footer print:hidden">
 	<div class="site-footer-body px-gutter">
 		<div class="site-footer-brand">
 			<a href="{{ "/" | relURL }}">

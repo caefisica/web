@@ -1,4 +1,5 @@
-{{- /* Hugo's own table in a box that scrolls sideways on a narrow screen: .table-scroll in components/prose.css. */ -}}
+{{- /* Hugo's own table in a box that scrolls sideways on a narrow screen: .table-scroll in ui/table-scroll.css. */ -}}
+{{- partial "css.html" (dict "page" .Page "styles" "ui/table-scroll") -}}
 <div class="table-scroll">
 	<table
 		{{- range $name, $value := .Attributes }}

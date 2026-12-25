@@ -1,0 +1,62 @@
+/* The calls that close first: date, title and place. The title's link covers the row. */
+@layer components {
+  .home-calls {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    & > li {
+      position: relative;
+      display: grid;
+      grid-template-columns: 4rem minmax(0, 1fr);
+      gap: 0.25rem 1rem;
+      align-items: baseline;
+      padding-block: 1.25rem;
+      border-top: 1px solid var(--edge);
+
+      @media (width >= 48rem) {
+        grid-template-columns: 6rem minmax(0, 1fr) auto;
+        column-gap: 1.5rem;
+      }
+    }
+
+    & time {
+      color: var(--muted);
+    }
+
+    & b {
+      color: var(--fg);
+      font-size: 1.5rem;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+
+    & a {
+      color: var(--fg);
+      font-size: 1.125rem;
+      font-weight: 500;
+      line-height: 1.3;
+      overflow-wrap: anywhere;
+      transition: color 150ms ease;
+
+      &::before {
+        position: absolute;
+        inset: 0;
+        content: "";
+      }
+    }
+
+    & > li:hover a {
+      color: var(--link);
+    }
+
+    & span {
+      grid-column: 2;
+      color: var(--muted);
+
+      @media (width >= 48rem) {
+        grid-column: 3;
+      }
+    }
+  }
+}

@@ -1,8 +1,8 @@
 # Writes the math fonts in static/fonts/math from NewCMMath-Regular.otf, which is
 # in https://mirrors.ctan.org/fonts/newcomputermodern.zip. Each @font-face rule
-# of "caefisica Math" in math.css gives a file and its characters, so run this
+# of "caefisica Math" in formula.css gives a file and its characters, so run this
 # again after you change a unicode-range. Browsers keep a font for a month, so
-# each file name carries a hash of its content, which this writes in math.css:
+# each file name carries a hash of its content, which this writes in formula.css:
 #
 #   uvx --from 'fonttools[woff]==4.69.1' python scripts/math-font.py NewCMMath-Regular.otf
 import hashlib
@@ -18,7 +18,7 @@ from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
-CSS = Path("assets/css/math.css")
+CSS = Path("layouts/_partials/math/formula.css")
 STATIC = Path("static")
 FAMILY = "caefisica Math"
 PRIMES = (0x2032, 0x2033, 0x2034)

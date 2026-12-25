@@ -1,4 +1,5 @@
 {{- /* The theses a person wrote and advised, on their profile. Context: dict with slugs, the profile slug and its "aka" slugs, matched against each name's candidate slugs in data/theses.json. */ -}}
+{{- partial "css.html" (slice "ui/count" "ui/rows") -}}
 {{- $slug := .slugs -}}
 {{- $own := slice -}}
 {{- $advised := slice -}}

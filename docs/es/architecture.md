@@ -104,28 +104,24 @@ vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace
 
 **Los estilos y los scripts.**
 
+- Un componente es dueño de sus estilos: `ui/card-link.html` tiene al lado
+  `ui/card-link.css`. La plantilla los pide con
+  [`css.html`](../../layouts/_partials/css.html): así, la página que llama al
+  partial recibe también sus estilos, y la que no lo llama no los carga. Un
+  estilo sin partial propio, como `ui/card.css`, lo pide cada plantilla que
+  escribe sus clases.
 - [`site/head/styles.html`](../../layouts/_partials/site/head/styles.html)
-  compila una hoja con `css.TailwindCSS` (Tailwind v4). Las reglas viven en
-  [`assets/css/site.css`](../../assets/css/site.css) (tokens, base y componentes
-  que usa toda página), [`assets/css/components/`](../../assets/css/components)
-  (un archivo por familia de componentes) y
-  [`assets/css/math.css`](../../assets/css/math.css) (las fórmulas y sus
-  fuentes). Dos entradas los importan:
-  - [`assets/css/app.css`](../../assets/css/app.css), para toda página salvo la
-    portada, los importa todos. Hugo genera `hugo_stats.json`
-    (`build.buildStats.enable`) y `app.css` lo lee con `@source`: solo se emiten
-    las utilidades que usan las plantillas.
-  - [`assets/css/home.css`](../../assets/css/home.css), para la portada, importa
-    solo `site.css` y los componentes que dibujan sus secciones, y toma las
-    utilidades de las plantillas que la portada pinta, así la hoja que bloquea
-    su primer pintado es pequeña. Una regla que la portada no usa va en el
-    archivo de su componente.
-
-  Las dos se enlazan fingerprinteadas.
-
-  El marco de la página (`components/frame.css`) fija las columnas y sus anchos.
-  Un componente llena el espacio que recibe y se estila solo en su propio
-  archivo. Si un contenido no cabe, se cambia el contenido, no el marco.
+  enlaza dos hojas con huella en el nombre. La primera es la misma para toda
+  página: [`assets/css/site.css`](../../assets/css/site.css) reúne los tokens
+  (`tokens.css`), el aspecto de los elementos sin clase (`base.css`), nuestras
+  utilidades (`utilities.css`) y las de Tailwind que usan las plantillas, que
+  Hugo lista en `hugo_stats.json` (`build.buildStats.enable`). La segunda junta
+  los estilos de los componentes que la página pidió: primero los de `ui/`, para
+  que quien usa uno pueda ajustarlo.
+- `bun run styles` falla si una página escribe una clase de un componente sin su
+  hoja, y si una hoja tiene una clase que nadie escribe.
+- Un componente llena el espacio que recibe. Si un contenido no cabe, se cambia
+  el contenido, no el marco.
 
 - [`site/head/scripts.html`](../../layouts/_partials/site/head/scripts.html)
   pone `assets/js/color-mode.ts` en línea para aplicar el tema antes del primer
@@ -157,8 +153,8 @@ vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace
   pestaña».
 - `module.toml` monta `pdfjs-dist` desde `node_modules` en `assets/js/vendor/`,
   y las fuentes de Jost (solo `.woff2`) en `static/fonts/jost/`.
-  `assets/js/vendor/` no se edita. Las `@font-face` de Jost están en `site.css`,
-  y `site/head/fonts.html` precarga la Jost recta.
+  `assets/js/vendor/` no se edita. Las `@font-face` de Jost están en
+  `tokens.css`, y `site/head/fonts.html` precarga la Jost recta.
 
 **Las fórmulas.** Hugo no puede ejecutar Typst, así que
 [`scripts/math.ts`](../../scripts/math.ts) corre antes. Busca cada fórmula LaTeX
@@ -180,15 +176,15 @@ el MathML de cada fórmula, con una clave que sale de su tipo y su texto.
   `assets/js/math.ts` lo pone en el texto copiado.
 - Las fuentes de `static/fonts/math/` son partes de New Computer Modern Math que
   [`scripts/math-font.py`](../../scripts/math-font.py) corta según el
-  `unicode-range` de cada regla de `math.css`. Una página carga solo las partes
-  que usa. Un carácter fuera de los rangos se ve en otra fuente: agrégalo a un
-  rango y vuelve a ejecutar el script. El script también apoya cada acento en la
-  línea base y le da un ancho, y engrosa a un píxel las líneas de fracciones y
-  raíces: sin eso, Safari y Chrome dibujan un `\vec` al lado de su letra y
-  Safari no muestra las líneas. El ancho de cada carácter va en la tabla `hmtx`
-  y en su trazo, y el script los iguala: Windows lee el del trazo. El nombre de
-  cada archivo lleva un hash de su contenido, porque el navegador guarda las
-  fuentes un mes.
+  `unicode-range` de cada regla de `math/formula.css`. Una página carga solo las
+  partes que usa. Un carácter fuera de los rangos se ve en otra fuente: agrégalo
+  a un rango y vuelve a ejecutar el script. El script también apoya cada acento
+  en la línea base y le da un ancho, y engrosa a un píxel las líneas de
+  fracciones y raíces: sin eso, Safari y Chrome dibujan un `\vec` al lado de su
+  letra y Safari no muestra las líneas. El ancho de cada carácter va en la tabla
+  `hmtx` y en su trazo, y el script los iguala: Windows lee el del trazo. El
+  nombre de cada archivo lleva un hash de su contenido, porque el navegador
+  guarda las fuentes un mes.
 - Ningún navegador parte una línea dentro de `<math>`, así que
   `scripts/mathml.ts` divide en varias una fórmula larga dentro del texto. Una
   fórmula en bloque más ancha que la columna se desplaza.

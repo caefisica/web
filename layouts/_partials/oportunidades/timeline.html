@@ -1,4 +1,5 @@
 {{- /* The open calls by the week they close: one column a week from this Monday, one block a call. The rows under it say the same, so assistive technology skips it. Context: dict with rows (open calls sorted by closing date) and optional url, the page that lists them. */ -}}
+{{- partial "css.html" (slice "oportunidades/timeline" "ui/mark-tip") -}}
 {{- $url := .url | default "" -}}
 {{- $months := hugo.Data.fixes.months -}}
 {{- $daySeconds := 86400 -}}

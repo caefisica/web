@@ -1,0 +1,44 @@
+@layer components {
+  /* Tabs between pages, which are links, or between the views of one page, which are radios: the versions of a chapter, the lists of a course, the syllabi of a semester. */
+  .view-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    /* A fieldset is as wide as its content unless told otherwise, so it would not wrap. */
+    min-width: 0;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+
+    & input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    & :is(a, label) {
+      margin-bottom: -1px;
+      padding-block: 0.625rem;
+      border-bottom: 2px solid transparent;
+      color: var(--muted);
+      font-size: 0.9375rem;
+      cursor: pointer;
+
+      &:hover {
+        color: var(--fg);
+      }
+
+      &:is([aria-current="page"], :has(:checked)) {
+        border-bottom-color: var(--link);
+        color: var(--fg);
+      }
+
+      &:has(:focus-visible) {
+        outline: 2px solid var(--link);
+        outline-offset: 2px;
+        border-radius: 0.25rem;
+      }
+    }
+  }
+}

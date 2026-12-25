@@ -1,4 +1,5 @@
 {{- /* The groups fisicos/place-groups.html returns, each under its heading; an empty group is left out. Context: the groups. */ -}}
+{{- partial "css.html" (slice "fisicos/map-panel" "ui/count" "ui/rows") -}}
 <div class="map-groups">
 	{{- range . }}
 		{{- if .rows }}

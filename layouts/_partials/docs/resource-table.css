@@ -1,0 +1,38 @@
+@layer components {
+  /* Books and playlists of a course: document rows joined into one bordered list. */
+  .shelf {
+    margin: 1rem 0 1.5rem;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    list-style: none;
+
+    & > li {
+      margin: 0;
+    }
+
+    & > li + li {
+      border-top: 1px solid var(--line);
+    }
+
+    /* Once the buttons wrap under the title, they line up with it, past the icon. */
+    & .doc-actions {
+      flex-wrap: wrap;
+
+      @media (width < 36rem) {
+        margin-left: calc(24px + 0.75rem);
+      }
+    }
+  }
+
+  .doc-gone {
+    border-style: dashed;
+    color: var(--muted);
+    font-weight: 400;
+
+    &:hover {
+      border-color: var(--edge);
+      color: var(--muted);
+    }
+  }
+}

@@ -1,0 +1,35 @@
+@layer components {
+  .pager {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    @media (width >= 36rem) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .pager-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: var(--fg);
+
+    &:hover {
+      color: var(--link);
+    }
+  }
+
+  .pager-next {
+    text-align: right;
+
+    @media (width >= 36rem) {
+      grid-column: 2;
+    }
+  }
+
+  .pager-label {
+    display: block;
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+}

@@ -1,4 +1,5 @@
 {{- /* Articles in the press by or about a person, newest first, on their profile. Context: the person's slug, matched against data/press.yaml. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows") -}}
 {{- with sort (where hugo.Data.press "person" .) "date" "desc" }}
 	<h2 id="prensa">En la prensa <span class="count">{{ len . }}</span></h2>
 	<ul class="rows">

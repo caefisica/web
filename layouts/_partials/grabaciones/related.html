@@ -3,6 +3,7 @@ Where one talk or thesis leads: its speakers' videos at other events, and the ta
 Context: dict with related, the record's entry in data/related.json (optional talks, theses and articles), and optional elsewhere, a recording's rows of the same name.
 An id that the other data files no longer hold is skipped, because related.json is written after them.
 */ -}}
+{{- partial "css.html" (slice "ui/band" "ui/related" "ui/rows") -}}
 {{- $related := .related | default dict -}}
 {{- $talks := slice -}}
 {{- range $related.talks }}{{ with index (where hugo.Data.recordings.recordings "id" .) 0 }}{{ $talks = $talks | append . }}{{ end }}{{ end -}}

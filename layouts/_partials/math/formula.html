@@ -1,4 +1,5 @@
 {{- /* Returns the HTML of one LaTeX formula, or an empty string when Typst could not read it. Params: page, the page that shows it; type, "block" or "inline"; tex; anchor, true to let \eqref link to the formula. The key repeats the one in scripts/math.ts. assets/js/math.ts copies data-tex. Search leaves formulas out: their letters in a row are not words. */ -}}
+{{- partial "css.html" (dict "page" .page "styles" "math/formula") -}}
 {{- $file := resources.Get "math.json" -}}
 {{- if not $file }}{{ errorf "assets/math.json is missing: run bun run math" }}{{ end -}}
 {{- $math := $file | transform.Unmarshal -}}

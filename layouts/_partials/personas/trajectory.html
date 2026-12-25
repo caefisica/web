@@ -1,4 +1,5 @@
 {{- /* A person's degrees, jobs, research stays and schools as stops: the events sorted by start, with consecutive events at one place under that place. A written page's cited timeline replaces the list built from the record. Context: dict with page, person (the data/physicists.json record) and places (by id). */ -}}
+{{- partial "css.html" "personas/trajectory" -}}
 {{- $p := .person -}}
 {{- $places := .places -}}
 {{- $events := slice -}}

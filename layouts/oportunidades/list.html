@@ -1,5 +1,6 @@
 {{- /* Work for physicists: the open calls by closing date, when each institution calls interns, and what and who asks for physics. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "/oportunidades/list" "oportunidades/job-mark" "ui/band" "ui/person-note" "ui/rows" "ui/text-links" "ui/views") -}}
 {{- $all := hugo.Data.opportunities -}}
 {{- $physics := where $all "physics" true -}}
 {{- .Store.Set "pairs" true -}}
@@ -39,7 +40,7 @@
 			{{- else }}
 				<p class="text-muted">Hoy no hay convocatorias abiertas que pidan física.</p>
 			{{- end }}
-			<p class="person-note text-muted">Solo Bumeran, el IGP y el SENAMHI publican la fecha de cierre. ¿Falta una? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.</p>
+			<p class="person-note text-links">Solo Bumeran, el IGP y el SENAMHI publican la fecha de cierre. ¿Falta una? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.</p>
 		</div>
 
 		<div class="view" data-view="calendario">

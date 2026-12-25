@@ -1,0 +1,39 @@
+@layer components {
+  /* Backdrops do not inherit custom properties in every browser, so the colour is a literal. */
+  dialog::backdrop {
+    background: rgb(15 16 23 / 0.8);
+  }
+
+  /* A modal scales in over 250ms and leaves faster. `allow-discrete` keeps it displayed while it plays out. */
+  dialog,
+  dialog::backdrop {
+    opacity: 0;
+    transition:
+      opacity 0.15s var(--ease-snap),
+      scale 0.15s var(--ease-snap),
+      display 0.15s allow-discrete,
+      overlay 0.15s allow-discrete;
+  }
+
+  dialog {
+    scale: 0.96;
+  }
+
+  dialog[open],
+  dialog[open]::backdrop {
+    opacity: 1;
+    transition-duration: 0.25s;
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  dialog[open] {
+    scale: 1;
+
+    @starting-style {
+      scale: 0.96;
+    }
+  }
+}

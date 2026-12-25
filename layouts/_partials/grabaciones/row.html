@@ -1,4 +1,5 @@
 {{- /* One talk or session on /grabaciones/: title linking its page on this site; speakers and where it plays under it; day or month on the right. On a phone the date joins the byline and the affiliation drops, so the host and minutes fit its two lines. The host's name links the original: the Facebook post, the Educast page, the YouTube video, or the invitation of a talk without video. A talk without video is muted, so the rows that play stand out. Context: dict with recording, optional note, which goes before the host, and optional areas, the ids the list filters by. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows" "ui/video") -}}
 {{- $r := .recording -}}
 {{- $video := ne $r.host "Invitación" -}}
 {{- $page := site.GetPage (printf "/grabaciones/%s/%s" $r.series (lower $r.id)) | default (site.GetPage (printf "/grabaciones/%s" (lower $r.id))) -}}

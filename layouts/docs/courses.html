@@ -1,5 +1,6 @@
 {{- /* Every course by cycle, each with links to what it has. The pages that belong to no course are listed above, from the main menu. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/card-link" "ui/list-tools" "ui/rows") -}}
 {{- .Store.Set "filter" true }}
 {{- $courses := partial "docs/children.html" (site.GetPage "/unmsm/pregrado/plan-2018") }}
 <div class="py-page">

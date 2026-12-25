@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 	<ul class="rows row-grid">

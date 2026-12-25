@@ -1,10 +1,4 @@
-{{ $styles := resources.Get "css/mascot.css" | minify | fingerprint }}
-<link
-	rel="stylesheet"
-	href="{{ $styles.RelPermalink }}"
-	integrity="{{ $styles.Data.Integrity }}"
-	media="screen"
-/>
+{{- partial "css.html" "site/ghost" -}}
 <div class="mascot">
 	<div class="ghost-legs">
 		<div class="one"></div>

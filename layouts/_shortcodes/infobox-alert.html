@@ -1,4 +1,5 @@
 {{- /* A course summary set apart from the guide. Params: text, or inner Markdown. */ -}}
+{{- partial "css.html" (dict "page" .Page "styles" "ui/callout") -}}
 {{- $body := or (.Get "text" | safeHTML) (.Page.RenderString .Inner) -}}
 {{- if not $body }}{{ errorf "%s: infobox-alert needs a text param or inner content" .Position }}{{ end -}}
 <aside class="callout">

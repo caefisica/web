@@ -1,4 +1,5 @@
 {{- /* A magnet splits spin 3/2 atoms prepared with S_x = ħ/2 into four beams, with 3, 1, 1 and 3 of every 8 atoms. */ -}}
+{{- partial "css.html" "home/scene/espines" -}}
 {{- $beams := slice (dict "y" 65 "share" 3) (dict "y" 145 "share" 1) (dict "y" 225 "share" 1) (dict "y" 305 "share" 3) -}}
 <svg viewBox="0 0 490 370" role="img" aria-label="Un haz de átomos entra en un imán y se separa en cuatro haces, que llegan a una pantalla">
 	<path class="atoms" style="--gap: 9" d="M0 185H120" />

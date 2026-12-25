@@ -1,0 +1,61 @@
+@layer components {
+  /*
+   * Docs frame. Below lg: the section bar, the article, no contents column.
+   * From lg: a sticky section column beside the article. From xl: a column for the contents on the other side.
+   * The side columns sit at the edges of the window. The contents column keeps its place on a page without contents, so the article starts at the same point on every page.
+   */
+  main:has(> .docs-layout) {
+    --container-page: none;
+    --page-gutter: 2rem;
+  }
+
+  .docs-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    /* The menu has a fixed width so course titles fit. */
+    @media (width >= 62rem) {
+      grid-template-columns: 15rem minmax(0, 1fr);
+      column-gap: 3rem;
+    }
+
+    @media (width >= 75rem) {
+      grid-template-columns: 15rem minmax(0, 1fr) 13rem;
+    }
+  }
+
+  .docs-article {
+    width: 100%;
+    max-width: 48rem;
+    margin-inline: auto;
+    padding-block: 1.5rem 4rem;
+
+    @media (width >= 62rem) {
+      padding-top: 2rem;
+    }
+
+    & > h1 {
+      margin-top: 0;
+    }
+  }
+
+  .notes-layout .docs-article > h1,
+  .notes-layout .docs-article > .text-lead {
+    max-width: 35rem;
+  }
+
+  @media print {
+    main:has(> .docs-layout) {
+      --page-gutter: 0;
+    }
+
+    .docs-layout {
+      display: block;
+    }
+
+    .docs-article {
+      max-width: none;
+      padding-block: 0;
+    }
+  }
+}

@@ -1,4 +1,5 @@
 {{- /* A country's outline with a dot on each city that has an institution, larger where there are more. The land is dotted like the globe's, with the pattern of posgrado/travel.html. Decorative: the names are in the text beside it. The projection is the one of scripts/outlines.ts. Context: an entry of posgrado/countries.html. */ -}}
+{{- partial "css.html" "posgrado/outline" -}}
 {{- $outline := index hugo.Data.outlines .code -}}
 {{- if not $outline }}{{ errorf "data/outlines.json has no %s; run bun run outlines" .code }}{{ end -}}
 {{- $byCity := dict -}}

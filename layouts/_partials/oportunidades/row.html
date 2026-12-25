@@ -1,4 +1,5 @@
 {{- /* An open call on /oportunidades/, paired with its block in the chart. The title opens the call's page. Context: the posting. */ -}}
+{{- partial "css.html" (slice "oportunidades/job-mark" "ui/card-link" "ui/rows") -}}
 {{- $kind := partial "oportunidades/kind.html" . -}}
 {{- $closes := time.AsTime .closes -}}
 {{- $facts := slice (partial "oportunidades/employer-label.html" .employer) -}}

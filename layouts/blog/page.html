@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "/blog/page" "ui/markdown" "ui/story") -}}
 <article class="story post py-page">
 	{{ partial "article/breadcrumbs.html" . }}
 	<h1>{{ .Title }}{{ with .Params.emoji }}&nbsp;{{ . | emojify }}{{ end }}</h1>

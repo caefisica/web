@@ -1,9 +1,10 @@
 {{- /*
 Switches a chapter between its Spanish text and the original it adapts. A chapter with `source` has both. Context: dict with page and view, the output format shown.
 */ -}}
+{{- partial "css.html" "ui/view-switch" -}}
 {{- $page := .page -}}
 {{- if $page.Params.source }}
-	<nav class="view-switch" aria-label="Versión del capítulo" data-pagefind-ignore="all">
+	<nav class="view-switch print:hidden" aria-label="Versión del capítulo" data-pagefind-ignore="all">
 		{{- range slice (dict "format" "html" "label" "Español") (dict "format" "original" "label" "Original en inglés") }}
 			{{- $format := .format }}
 			{{- $label := .label }}

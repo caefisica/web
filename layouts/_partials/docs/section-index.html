@@ -1,4 +1,5 @@
 {{- /* Cards for what a docs section holds, so a section page is never only its intro. A page that the text already links gets no card. What a subsection holds is on its own page. Context: the section page. */ -}}
+{{- partial "css.html" "ui/band" -}}
 {{- $section := . -}}
 {{- $pages := slice -}}
 {{- range partial "docs/children.html" . -}}

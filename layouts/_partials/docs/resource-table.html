@@ -3,6 +3,7 @@ A list of books read from a YAML file in the page bundle. Context: dict with pag
 A book holds author, title, editorial and either url, edition and year, or links: a list of url, edition and year, newest first. A link without url is a file Drive no longer serves: its row stays and says so, unlinked.
 Each row reads like a document row (media/document.html): title and source on the left, one button per link on the right. A button names its book for screen readers, since a list of "13va ed." links says nothing out of context.
 */ -}}
+{{- partial "css.html" (dict "page" .page "styles" (slice "docs/resource-table" "ui/file-button" "ui/file-head")) -}}
 {{- $page := .page -}}
 {{- $file := $page.Resources.Get .resource -}}
 {{- if not $file -}}

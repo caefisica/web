@@ -1,8 +1,9 @@
 {{- /* The journals where a person publishes most, on their page. Context: the person's slug. */ -}}
+{{- partial "css.html" (slice "ui/count" "ui/rows" "ui/text-links") -}}
 {{- $data := hugo.Data.venues -}}
 {{- with index $data.people . }}
 	<h2 id="revistas">Dónde publica <span class="count">{{ .n }}</span></h2>
-	<p class="text-muted">
+	<p class="text-links text-muted">
 		{{- if gt .n (len .journals) }}Las {{ len .journals }} revistas donde más ha publicado, de {{ .n }}.{{ else }}Las revistas donde ha publicado.{{ end }} El <a href="{{ (site.GetPage "/revistas").RelPermalink }}#niveles">nivel</a> describe a la revista, no a la persona. No cuenta los trabajos de más de {{ $data.team }} autores.
 	</p>
 	<ul class="rows">

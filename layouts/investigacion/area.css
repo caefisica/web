@@ -1,0 +1,39 @@
+@layer components {
+  /* The places of one area: the list beside a map that stays in view. */
+  .place-near {
+    display: grid;
+    gap: 1.5rem 4rem;
+    margin-top: 4rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--edge);
+    scroll-margin-top: 3.5rem;
+
+    @media (width >= 62rem) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    }
+
+    & > h2 {
+      grid-column: 1 / -1;
+      margin: 0;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+
+    & > .place-map {
+      align-self: start;
+
+      @media (width >= 62rem) {
+        position: sticky;
+        top: 5.5rem;
+        grid-area: 2 / 2;
+      }
+    }
+
+    & > .place-list {
+      grid-column: 1;
+      padding: 0;
+      border: 0;
+      columns: 1;
+    }
+  }
+}

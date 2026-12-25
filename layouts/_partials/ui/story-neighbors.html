@@ -2,6 +2,7 @@
 Context: dict with page and pages, the collection in the index's order.
 Pages.Next returns the item before the page in the collection and Pages.Prev the one after it.
 */ -}}
+{{- partial "css.html" "ui/story-neighbors" -}}
 {{- $before := .pages.Next .page -}}
 {{- $after := .pages.Prev .page -}}
 {{- if or $before $after -}}

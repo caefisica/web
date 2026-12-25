@@ -2,6 +2,7 @@
 The team page: the organisation chart from data/team.yaml, the other authors by how much they wrote, and how to join.
 */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "/equipo/list" "ui/button" "ui/card-link" "ui/org-chart" "ui/rows") -}}
 {{- $team := slice }}
 {{- range hugo.Data.team.areas }}{{ range .groups }}{{ range .members }}{{ $team = $team | append .person }}{{ end }}{{ end }}{{ end }}
 {{- $counts := dict }}

@@ -1,4 +1,5 @@
 {{- /* The talks a person gave, on their page. Context: the person's slug, matched against each speaker's slug in data/recordings.json. */ -}}
+{{- partial "css.html" (slice "ui/count" "ui/rows") -}}
 {{- $slug := . -}}
 {{- $talks := slice -}}
 {{- range $r := hugo.Data.recordings.recordings -}}

@@ -1,4 +1,5 @@
 {{- /* A section of the home page: a heading in two tones, one body and an optional link. Context: dict with title, note, body, the link's label and page, and isWide for a body that goes from edge to edge of the screen. */ -}}
+{{- partial "css.html" (slice "home/section" "home/go") -}}
 <section class="home-section">
 	<h2 class="tone{{ if .isWide }} mx-auto w-full max-w-page px-gutter{{ end }}">{{ .title }} <span>{{ .note }}</span></h2>
 	{{ .body }}

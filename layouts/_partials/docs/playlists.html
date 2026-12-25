@@ -3,6 +3,7 @@ The video courses of a course, read from the playlists.yaml of its material/ fol
 A description that ends by naming its language, "En inglés.", gives it to the line of facts, where a clamped description cannot hide it.
 Context: the page.
 */ -}}
+{{- partial "css.html" (slice "docs/playlists" "ui/card-link" "ui/rows") -}}
 <ul class="rows rows-tight playlists">
 	{{- range partial "data/course-playlists.html" . }}
 		{{- $lessons := .Params.lessons | default slice }}

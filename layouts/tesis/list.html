@@ -1,5 +1,6 @@
 {{- /* Every thesis by year, newest first, with a search box and the areas; then the defences the faculty announced. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/list-tools" "ui/rows" "ui/views") -}}
 {{- .Store.Set "filter" true }}
 {{- $theses := hugo.Data.theses.theses -}}
 {{- $areas := partialCached "data/areas-of.html" "theses" "theses" -}}

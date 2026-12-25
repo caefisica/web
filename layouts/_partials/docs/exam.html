@@ -1,4 +1,5 @@
 {{- /* The body of an exam page: its facts, without the course and the semester that its title says, the transcribed problems and whose text it is. Context: the exam page. */ -}}
+{{- partial "css.html" (slice "docs/exam" "ui/facts" "ui/markdown" "ui/text-links") -}}
 {{- $author := false -}}
 {{- with .Params.author }}{{ $author = partial "data/person.html" . }}{{ end -}}
 {{- $surname := (partial "docs/exam-name.html" .).teacher | anchorize -}}
@@ -20,7 +21,7 @@
 {{- end -}}
 {{- if or $author $topics .Parent.Params.notes .Params.original }}
 	{{- /* Paper keeps only the teacher's row. */}}
-	<section class="facts{{ if not $author }} print:hidden{{ end }}" aria-label="Información del examen">
+	<section class="facts text-links{{ if not $author }} print:hidden{{ end }}" aria-label="Información del examen">
 		<dl>
 			{{- with $author }}
 				<div>
@@ -51,7 +52,7 @@
 {{- end }}
 {{ partial "docs/print.html" (dict "page" . "solutions" (.HasShortcode "details")) }}
 <div class="markdown print-exam exam">{{ .Content }}</div>
-<p class="mt-8 text-muted">
+<p class="text-links mt-8 text-muted">
 	Los enunciados son de {{ with $author }}{{ .Title }}{{ else }}los docentes del curso{{ end }} y no están bajo la licencia de este sitio.
 	{{- if .HasShortcode "details" }} Las soluciones son nuestras, no del docente: si encuentras un error, edita la página.{{ end }}
 	<span class="print:hidden">Si enseñas el curso, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">corregir este examen o pedir que lo retiremos</a>.</span>

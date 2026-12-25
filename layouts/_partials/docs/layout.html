@@ -7,6 +7,7 @@ The frame of a docs page: the section menu, the article and, from xl, the table 
   view (optional; the output format of a chapter with an original, see docs/views.html).
 Front matter `toc: false` drops the table of contents. List pages of a taxonomy get no pager: their siblings are not a reading order.
 */ -}}
+{{- partial "css.html" "docs/layout" -}}
 {{- $page := .page -}}
 {{- $root := partial "docs/menu-root.html" $page -}}
 {{- $sidebar := dict "title" $root.LinkTitle "menu" (cond (partial "docs/is-course.html" $root) "docs/course-menu.html" "docs/tree.html") -}}

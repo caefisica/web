@@ -1,0 +1,75 @@
+@layer components {
+  /* /oportunidades/: one row per year, one cell per month, a filled cell for a month with a call. */
+  .opp-cal-wrap {
+    overflow-x: auto;
+
+    & + p {
+      margin-top: 0.75rem;
+    }
+  }
+
+  /* The base table rules (full width, sticky header, dashed rules) suit a data table, not a twelve-cell grid under the view tabs. */
+  .opp-cal {
+    width: auto;
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 3px;
+    font-size: var(--text-sm);
+    font-variant-numeric: tabular-nums;
+
+    & thead {
+      position: static;
+    }
+
+    & :is(th, td) {
+      border: 0;
+    }
+
+    & th {
+      padding: 0 0.375rem 0 0;
+      color: var(--muted);
+      font-weight: 400;
+      text-align: left;
+    }
+
+    & thead th {
+      text-align: center;
+    }
+
+    & td {
+      width: 2.25rem;
+      height: 1.75rem;
+      border-radius: 0.25rem;
+      background: var(--surface);
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    & td.on {
+      background: var(--link);
+      color: var(--bg);
+      font-weight: 500;
+    }
+
+    /* Twelve months fit a phone only if the cells share the width. */
+    @media (width < 30rem) {
+      table-layout: fixed;
+      width: 100%;
+      border-spacing: 2px;
+      font-size: 0.6875rem;
+
+      & tr > :first-child {
+        width: 2rem;
+      }
+
+      & th {
+        padding: 0 0.125rem 0 0;
+      }
+
+      & td {
+        width: auto;
+        padding: 0;
+      }
+    }
+  }
+}

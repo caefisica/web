@@ -1,0 +1,33 @@
+@layer components {
+  .chart-figure {
+    max-width: 32rem;
+    margin: 1.5rem auto;
+
+    & svg {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  /* A Typst figure keeps its drawn size, so its text matches the page's. On a narrow
+     screen it shrinks no further than --floor, which keeps the text readable, then scrolls. */
+  .typst-figure {
+    max-width: none;
+    text-align: center;
+
+    & [role="img"] {
+      overflow-x: auto;
+    }
+
+    & svg {
+      width: auto;
+      max-width: 100%;
+    }
+
+    @media screen {
+      & svg {
+        max-width: max(100%, var(--floor));
+      }
+    }
+  }
+}

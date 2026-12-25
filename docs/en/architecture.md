@@ -104,28 +104,24 @@ which does `Get` on the YAML inside the bundle and unmarshals it with
 
 **The styles and the scripts.**
 
-- [`site/head/styles.html`](../../layouts/_partials/site/head/styles.html)
-  compiles a stylesheet with `css.TailwindCSS` (Tailwind v4). The rules live in
-  [`assets/css/site.css`](../../assets/css/site.css) (tokens, base and
-  components every page uses),
-  [`assets/css/components/`](../../assets/css/components) (one file per
-  component family) and [`assets/css/math.css`](../../assets/css/math.css)
-  (formulas and their fonts). Two entry points import them:
-  - [`assets/css/app.css`](../../assets/css/app.css), for every page except the
-    home page, imports them all. Hugo generates `hugo_stats.json`
-    (`build.buildStats.enable`) and `app.css` reads it with `@source`: only the
-    utilities the templates use are emitted.
-  - [`assets/css/home.css`](../../assets/css/home.css), for the home page,
-    imports only `site.css` and the components its sections draw, and takes the
-    utilities of the templates the home page paints, so the stylesheet that
-    blocks its first paint is small. A rule the home page does not use goes in
-    its component's file.
-
-  Both are linked fingerprinted.
-
-  The page frame (`components/frame.css`) sets the columns and their widths. A
-  component fills the space it gets and is styled only in its own file. When one
-  piece of content does not fit, change the content, not the frame.
+- A component owns its styles: `ui/card-link.html` has `ui/card-link.css` beside
+  it. The template asks for them with
+  [`css.html`](../../layouts/_partials/css.html), so a page that calls the
+  partial gets its styles too, and a page that does not call it does not load
+  them. A look without a partial of its own, such as `ui/card.css`, is asked for
+  by each template that writes its classes.
+- [`site/head/styles.html`](../../layouts/_partials/site/head/styles.html) links
+  two fingerprinted stylesheets. The first is the same for every page:
+  [`assets/css/site.css`](../../assets/css/site.css) gathers the tokens
+  (`tokens.css`), the look of bare elements (`base.css`), our utilities
+  (`utilities.css`) and the Tailwind utilities that the templates use, which
+  Hugo lists in `hugo_stats.json` (`build.buildStats.enable`). The second joins
+  the styles of the components that the page asked for: those in `ui/` go first,
+  so what uses one can adjust it.
+- `bun run styles` fails when a page writes a class of a component without its
+  stylesheet, and when a stylesheet has a class that nobody writes.
+- A component fills the space it gets. When one piece of content does not fit,
+  change the content, not the frame.
 
 - [`site/head/scripts.html`](../../layouts/_partials/site/head/scripts.html)
   inlines `assets/js/color-mode.ts` to apply the theme before first paint.
@@ -157,7 +153,7 @@ which does `Get` on the YAML inside the bundle and unmarshals it with
 - `module.toml` mounts `pdfjs-dist` from `node_modules` in `assets/js/vendor/`,
   and the Jost fonts (`.woff2` only) in `static/fonts/jost/`.
   `assets/js/vendor/` is not edited. The Jost `@font-face` rules are in
-  `site.css`, and `site/head/fonts.html` preloads the upright Jost.
+  `tokens.css`, and `site/head/fonts.html` preloads the upright Jost.
 
 **The formulas.** Hugo cannot run Typst, so
 [`scripts/math.ts`](../../scripts/math.ts) runs first. It finds every LaTeX
@@ -180,10 +176,10 @@ and text.
   `assets/js/math.ts` puts it in the copied text.
 - The fonts in `static/fonts/math/` are parts of New Computer Modern Math that
   [`scripts/math-font.py`](../../scripts/math-font.py) cuts by the
-  `unicode-range` of each rule in `math.css`. A page loads only the parts it
-  uses. A character outside the ranges shows in another font: add it to a range
-  and run the script again. The script also seats each accent mark on the
-  baseline with a width, and makes fraction and root bars one pixel thick:
+  `unicode-range` of each rule in `math/formula.css`. A page loads only the
+  parts it uses. A character outside the ranges shows in another font: add it to
+  a range and run the script again. The script also seats each accent mark on
+  the baseline with a width, and makes fraction and root bars one pixel thick:
   without this, Safari and Chrome draw a `\vec` beside its letter and Safari
   drops the bars. The width of each character is in the `hmtx` table and in its
   outline, and the script makes them equal: Windows reads the one in the

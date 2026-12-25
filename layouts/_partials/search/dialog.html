@@ -1,5 +1,6 @@
 {{- /* The dialog search.ts drives with the Pagefind API. An empty query shows the main menu entries marked suggest, so the dialog opens with a next step. search.ts copies the enter icon from the first suggestion into each result. */ -}}
-<dialog id="search" aria-label="Buscar en el sitio">
+{{- partial "css.html" (slice "search/dialog" "ui/dialog" "ui/kbd") -}}
+<dialog id="search" class="print:hidden" aria-label="Buscar en el sitio">
 	<form class="search-head" role="search" method="dialog">
 		{{ partial "ui/icon.html" "search" }}
 		<input

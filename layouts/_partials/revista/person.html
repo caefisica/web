@@ -1,4 +1,5 @@
 {{- /* A person's articles in the Revista de Investigación de Física, on their profile. Context: the profile slug. */ -}}
+{{- partial "css.html" (slice "ui/count" "ui/rows" "ui/text-links") -}}
 {{- $slug := . -}}
 {{- $mine := slice -}}
 {{- range $i := hugo.Data.journal.issues -}}
@@ -6,7 +7,7 @@
 {{- end -}}
 {{- with $mine }}
 	<h2 id="revista">Artículos en la revista <span class="count">{{ len . }}</span></h2>
-	<p class="text-muted">En la <a href="{{ (site.GetPage "/revista").RelPermalink }}">Revista de Investigación de Física</a> de la facultad.</p>
+	<p class="text-links text-muted">En la <a href="{{ (site.GetPage "/revista").RelPermalink }}">Revista de Investigación de Física</a> de la facultad.</p>
 	<ul class="rows">
 		{{- range . }}{{ partial "revista/row.html" . }}{{ end }}
 	</ul>

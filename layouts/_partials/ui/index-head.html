@@ -1,4 +1,5 @@
 {{- /* The header crumb already names the section, so the h1 is the section's `headline`, a statement, and a section without one keeps its title for screen readers only. Every index cuts its long lists, so the head loads rows-more.ts. Context: dict with page and optional tabs (a slice of dicts with value and label, the first checked). The tabs switch views only inside a .views block. */ -}}
+{{- partial "css.html" "ui/index-head" -}}
 {{- $page := .page }}
 {{- $page.Store.Set "more" true }}
 <header class="index-head">

@@ -1,4 +1,5 @@
 {{- /* Opens the search dialog. Context: dict with class, and field true for the wide version that shows the shortcut. */ -}}
+{{- partial "css.html" "ui/kbd" -}}
 <button class="{{ .class }}" type="button" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K /" aria-label="Buscar">
 	{{ partial "ui/icon.html" "search" }}
 	{{- if .field }}

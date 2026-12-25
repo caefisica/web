@@ -1,0 +1,29 @@
+@layer components {
+  /* Two icons share one grid cell. The second shows when the button is expanded, when the theme is dark or when `data-on` is set. */
+  .swap {
+    display: inline-grid;
+
+    & > * {
+      grid-area: 1 / 1;
+      transition:
+        opacity 0.25s ease-in-out,
+        filter 0.25s ease-in-out,
+        scale 0.25s ease-in-out;
+    }
+
+    & > :last-child,
+    :is([aria-expanded="true"] > &, [data-dark-mode] &[data-theme], &[data-on])
+      > :first-child {
+      opacity: 0;
+      filter: blur(2px);
+      scale: 0.25;
+    }
+
+    :is([aria-expanded="true"] > &, [data-dark-mode] &[data-theme], &[data-on])
+      > :last-child {
+      opacity: 1;
+      filter: none;
+      scale: 1;
+    }
+  }
+}

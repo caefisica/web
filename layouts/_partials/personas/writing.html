@@ -1,4 +1,5 @@
 {{- /* The site's pages a person wrote or helped write, newest first. Context: the person's slug. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows") -}}
 {{- with (where site.Pages "Params.contributors" "intersect" (slice .)).ByDate.Reverse }}
 	<h2 id="aportes">Aportes al sitio <span class="count">{{ len . }}</span></h2>
 	<ul class="rows">

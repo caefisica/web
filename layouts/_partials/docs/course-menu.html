@@ -1,4 +1,5 @@
 {{- /* The sidebar of a course: its topics and its past exams. The branch of the page being read is open, and the topics are open on every page but an exam. Context: the page. */ -}}
+{{- partial "css.html" "docs/nav-tree" -}}
 {{- $page := . -}}
 {{- $course := partial "docs/course-of.html" . -}}
 

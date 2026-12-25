@@ -69,7 +69,7 @@ const isTall = (node: Node): boolean =>
     : TALL.has(node.tag) || node.children.some(isTall);
 
 // scripts/math.ts wraps an array that has bars in a row such as "bars-3", which
-// means a bar after the third column. The row goes away and math.css draws the
+// means a bar after the third column. The row goes away and formula.css draws the
 // bar on the cells of that column.
 function markBars(node: Node): void {
   if (typeof node === "string") return;
@@ -179,7 +179,7 @@ function tightenScripts(node: Node): void {
 }
 
 // The font gives these letters the width of their top, and a subscript goes
-// under it. math.css moves the subscript back.
+// under it. formula.css moves the subscript back.
 function tuckSubscripts(node: Node): void {
   if (typeof node === "string") return;
   node.children.forEach(tuckSubscripts);

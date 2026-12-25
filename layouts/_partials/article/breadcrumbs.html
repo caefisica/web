@@ -2,6 +2,7 @@
 The sections between the header and the page. Context: the page.
 The header names home and the first section, and the title follows, so all three are left out: a page one level deep gets no trail. A section with `build.render: never` has no page, so it is left out too.
 */ -}}
+{{- partial "css.html" "article/breadcrumbs" -}}
 {{- if site.Params.options.breadCrumb -}}
 	{{- $skip := slice site.Home .FirstSection -}}
 	{{- $trail := slice -}}
@@ -13,7 +14,7 @@ The header names home and the first section, and the title follows, so all three
 		{{- with $.Parent.GetPage . }}{{ $trail = $trail | append . }}{{ end }}
 	{{- end }}
 	{{- with $trail }}
-		<nav class="breadcrumbs" aria-label="Ruta" data-pagefind-ignore="all">
+		<nav class="breadcrumbs print:hidden" aria-label="Ruta" data-pagefind-ignore="all">
 			<ol>
 				{{- range . }}
 					<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>

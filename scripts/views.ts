@@ -4,7 +4,7 @@
 import { Glob } from "bun";
 
 const PUBLIC = "public";
-const STYLES = "assets/css/components/lists.css";
+const STYLES = "layouts/_partials/ui/views.css";
 const css = await Bun.file(STYLES).text();
 
 const missing = new Map<string, string>();

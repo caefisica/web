@@ -1,0 +1,194 @@
+@layer components {
+  .place-finder {
+    display: grid;
+    gap: 1.5rem 3rem;
+
+    @media (width >= 62rem) {
+      grid-template-columns: 19rem minmax(0, 1fr);
+      gap: 2.5rem 4rem;
+    }
+  }
+
+  .place-areas {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    user-select: none;
+
+    @media (width >= 62rem) {
+      position: sticky;
+      top: 5.5rem;
+      align-self: start;
+    }
+
+    & legend {
+      margin-bottom: 0.5rem;
+      padding: 0;
+      color: var(--muted);
+      font-size: 0.8125rem;
+      font-weight: 500;
+    }
+
+    & label {
+      position: relative;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem 1rem;
+      padding: 0.4375rem 0.75rem;
+      border-radius: 0.5rem;
+      color: var(--muted);
+      font-size: 0.9375rem;
+      line-height: 1.35;
+      cursor: pointer;
+      transition:
+        color 150ms ease,
+        background-color 150ms ease;
+
+      &:hover {
+        color: var(--fg);
+        transition-duration: 0ms;
+      }
+
+      &:has(:checked) {
+        background: var(--hover);
+        color: var(--fg);
+        font-weight: 500;
+      }
+
+      &:has(:focus-visible) {
+        outline: 2px solid var(--link);
+      }
+    }
+
+    & input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    & small {
+      color: var(--muted);
+      font-size: 0.8125rem;
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (width >= 62rem) {
+      margin-left: -0.75rem;
+
+      & legend {
+        padding-left: 0.75rem;
+      }
+    }
+
+    /* Thirteen rows would push the map off a phone, so they are one line of chips that scrolls. */
+    @media (width < 62rem) {
+      display: flex;
+      gap: 0.375rem;
+      overflow-x: auto;
+      margin-inline: calc(-1 * var(--gutter, 1rem));
+      padding: 0.25rem var(--gutter, 1rem);
+      scrollbar-width: none;
+
+      & label {
+        padding: 0.25rem 0.625rem;
+        border: 1px solid var(--edge);
+        font-size: var(--text-sm);
+        gap: 0.375rem;
+        white-space: nowrap;
+      }
+    }
+  }
+
+  .place-list {
+    grid-column: 1 / -1;
+    padding-top: 2rem;
+    border-top: 1px solid var(--edge);
+
+    @media (width >= 48rem) {
+      columns: 2;
+      column-gap: 4rem;
+    }
+
+    @media (width >= 75rem) {
+      columns: 3;
+    }
+
+    & section {
+      margin-bottom: 1.75rem;
+      break-inside: avoid-column;
+      scroll-margin-top: 5rem;
+    }
+
+    & h3 {
+      display: flex;
+      gap: 0.625rem;
+      align-items: center;
+      width: fit-content;
+      margin: 0;
+      padding-block: 0.25rem;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: normal;
+      line-height: 1.35;
+    }
+
+    /* The names line up under the country's, past its flag. */
+    & ul {
+      margin: 0;
+      padding: 0 0 0 1.875rem;
+      list-style: none;
+    }
+
+    & li {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      column-gap: 1rem;
+      align-items: baseline;
+      isolation: isolate;
+      padding-block: 0.3125rem;
+      line-height: 1.35;
+      break-inside: avoid;
+
+      &::after {
+        position: absolute;
+        z-index: -1;
+        inset: 0 -0.75rem;
+        border-radius: 0.5rem;
+        background: var(--hover);
+        content: "";
+        opacity: 0;
+        transition: opacity 150ms ease;
+      }
+
+      &.is-lit::after {
+        opacity: 1;
+        transition-duration: 0ms;
+      }
+    }
+
+    & a {
+      color: var(--fg);
+      font-weight: 500;
+
+      &::before {
+        position: absolute;
+        inset: 0 -0.75rem;
+        content: "";
+      }
+    }
+
+    & li small {
+      grid-column: 1;
+      color: var(--muted);
+      font-size: 0.8125rem;
+    }
+
+    & .professors {
+      grid-area: 1 / 2;
+    }
+  }
+}

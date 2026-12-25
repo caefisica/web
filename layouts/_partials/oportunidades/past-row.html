@@ -1,4 +1,5 @@
 {{- /* A call in an employer's list: its title, which opens the call's page, what it accepts and pays, and its month. Context: the posting. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $facts := slice .kind -}}
 {{- with .fields }}{{ $facts = $facts | append (delimit . ", ") }}{{ end -}}
 {{- with .stipend }}{{ $facts = $facts | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}

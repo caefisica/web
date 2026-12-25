@@ -19,6 +19,13 @@ target = "assets/transcripts"
 [[mounts]]
 source = "layouts"
 target = "layouts"
+files = ["! **.css"]
+
+# The stylesheet of a component sits beside its template; layouts/_partials/css.html.
+[[mounts]]
+source = "layouts"
+target = "assets/layouts"
+files = ["**.css"]
 
 [[mounts]]
 source = "hugo_stats.json"
@@ -71,7 +78,7 @@ source = "node_modules/@tabler/icons/icons/filled"
 target = "assets/icons/filled"
 files = ["player-play.svg"]
 
-# The ones stylesheets use as masks: the --icon-* properties in site.css.
+# The ones stylesheets use as masks: the --icon-* properties in tokens.css.
 [[mounts]]
 source = "node_modules/@tabler/icons/icons/outline"
 target = "static/icons"
