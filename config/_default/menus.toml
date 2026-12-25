@@ -63,7 +63,23 @@ pageRef = "/unmsm/tramites"
 parent = "cursos"
 weight = 50
 [main.params]
-description = "Matrícula, plan de estudios, formatos y directorio"
+description = "Matrícula, pagos, solicitudes para copiar y directorio"
+
+[[main]]
+name = "Comedor"
+pageRef = "/unmsm/comedor"
+parent = "cursos"
+weight = 52
+[main.params]
+description = "Horarios, tickets y qué hacer si te quedaste sin uno"
+
+[[main]]
+name = "Vivienda"
+pageRef = "/unmsm/vivienda"
+parent = "cursos"
+weight = 54
+[main.params]
+description = "La residencia para estudiantes de otras regiones"
 
 [[main]]
 name = "Investigación"

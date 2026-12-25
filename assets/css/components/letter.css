@@ -1,0 +1,65 @@
+/* A request to copy (letter.html): the letter on its sheet, its blanks written in place, and where it goes below. */
+@layer components {
+  .letter {
+    margin-block: 1rem 2.5rem;
+    border: 1px solid var(--edge);
+    border-radius: 0.5rem;
+    background: var(--surface);
+  }
+
+  .letter-body {
+    padding: 1.25rem 1.25rem 0.25rem;
+
+    & p {
+      margin: 0 0 1rem;
+      line-height: 1.75;
+    }
+
+    & :is(input, textarea) {
+      max-width: 100%;
+      padding: 0 0.25rem;
+      border: 0;
+      border-bottom: 1px solid var(--accent);
+      border-radius: 0.25rem 0.25rem 0 0;
+      background: var(--hover);
+      color: var(--fg);
+      font: inherit;
+      line-height: 1.4;
+      field-sizing: content;
+
+      &::placeholder {
+        color: var(--muted);
+        opacity: 1;
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 1px;
+      }
+    }
+
+    & textarea {
+      display: block;
+      width: 100%;
+      min-height: 3.5rem;
+      padding-block: 0.25rem;
+      resize: vertical;
+    }
+  }
+
+  .letter-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    border-top: 1px solid var(--edge);
+    font-size: var(--text-sm);
+
+    & > span {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+  }
+}

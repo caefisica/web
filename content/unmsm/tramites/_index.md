@@ -1,11 +1,13 @@
 ---
 title: "Trámites"
 description:
-  "Matrícula, plan de estudios, formatos y directorio de la Facultad de Ciencias
-  Físicas de San Marcos."
+  "Matrícula, pagos, solicitudes, plan de estudios y directorio de la Facultad
+  de Ciencias Físicas de San Marcos."
 date: 2020-10-06T08:48:45+00:00
 draft: false
 weight: 30
-lead: "Lo que necesitas para matricularte y hacer un trámite en la Facultad."
+lead:
+  "Cómo matricularte, cuánto cuesta cada trámite y a quién escribir en la
+  Facultad."
 images: []
 ---

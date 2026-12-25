@@ -68,6 +68,23 @@ despliega el visor. La compilación falla si el archivo no existe.
 | `title`   | Nombre del documento. Por defecto, el nombre del archivo.                                                      |
 | `open`    | `true` muestra el visor abierto, para una página cuyo contenido es el documento.                               |
 
+## `letter`
+
+Una solicitud para completar en la página y copiar. `to` es el correo que la
+recibe. Un espacio va entre corchetes, y los que llevan el mismo nombre se
+llenan juntos en todas las cartas de la página. Con corchetes dobles, el espacio
+es de varias líneas.
+
+```markdown
+{{< letter to="eapfis@unmsm.edu.pe" >}}
+
+Mi nombre es [nombre completo]. Solicito la apertura del curso [curso].
+
+[[Los motivos]]
+
+{{< /letter >}}
+```
+
 ## `img` e `img-simple`
 
 Imagen de la carpeta de la página. `src` se busca como fragmento del nombre de

@@ -10,7 +10,9 @@ Where each file in `content/` goes and how it is named.
 content/
 ├── unmsm/
 │   ├── pregrado/plan-2018/<CODE>/     course guides
-│   └── tramites/                      enrolment, study plan and forms
+│   ├── tramites/                      enrolment, payments, requests and directory
+│   ├── comedor.md                     hours and tickets of the dining hall
+│   └── vivienda/                      the residence and its forms
 ├── investigacion/_index.md            what Investigación holds
 ├── investigacion/_content.gotmpl      one page per area in data/areas.yaml
 ├── investigacion/<guide>.md           finding publications, funds and RENACYT

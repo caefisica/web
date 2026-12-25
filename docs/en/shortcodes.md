@@ -68,6 +68,22 @@ the viewer. The build fails if the file does not exist.
 | `title`   | Name of the document. Defaults to the file name.                                        |
 | `open`    | `true` shows the viewer open, for a page whose content is the document.                 |
 
+## `letter`
+
+A request to fill in on the page and copy. `to` is the address that receives it.
+A blank goes in brackets, and blanks with the same name fill together in every
+letter on the page. In double brackets, the blank takes several lines.
+
+```markdown
+{{< letter to="eapfis@unmsm.edu.pe" >}}
+
+Mi nombre es [nombre completo]. Solicito la apertura del curso [curso].
+
+[[Los motivos]]
+
+{{< /letter >}}
+```
+
 ## `img` and `img-simple`
 
 An image from the page's folder. `src` is matched as a fragment of the file
