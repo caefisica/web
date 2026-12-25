@@ -19,8 +19,10 @@ lastmod: 2026-12-25T00:00:00-05:00
 | **Ticket en el app**  | Sin ticket  | 9:00          | 15:00         |
 | **Se entra**          | 7:00 a 8:00 | 12:00 a 14:00 | 17:00 a 18:00 |
 
-Llega con tiempo. El almuerzo suele terminar antes de las 14:00, y la cena casi
-nunca pasa de las 18:20.
+El Comité de Comensales
+[publicó estas horas](https://www.facebook.com/comitedecomensales.unmsm/posts/pfbid0PyVXn8BbSkHqViLXBv1jmV4SaQEMoTPTxvUaJhSqadJ61aXxYFnWKdrXzwuFKoCSl)
+en marzo de 2026. Llega con tiempo: según estudiantes de Física, el almuerzo
+suele terminar antes de las 14:00, y la cena casi nunca pasa de las 18:20.
 
 Cuando termina el ciclo hay menos raciones y se entra por orden de llegada. Los
 cambios de último minuto salen en los canales de WhatsApp del
@@ -76,12 +78,12 @@ Cuando el campus cierra, el comedor atiende solo a los residentes. Hay una sola
 entrada, al mediodía: almuerzas ahí y te llevas la cena en un táper.
 
 Si vives en un cuarto alquilado porque tu familia está lejos, puedes pedir que
-te reconozcan como **residente externo** y entrar también esos días.
+te reconozcan como **residente externo** y entrar también esos días. Así lo
+hicieron otros estudiantes de Física:
 
 1. Escribe a la [Unidad de
    Bienestar]({{< relref "/unmsm/tramites/directorio" >}}) de la Facultad:
-   <bienestarfis@unmsm.edu.pe>. Los estudiantes de Física lo piden ahí, no en la
-   oficina central.
+   <bienestarfis@unmsm.edu.pe>. Se pide ahí, no en la oficina central.
 2. Usa la [solicitud para el
    comedor]({{< relref "/unmsm/tramites/formato#comedor" >}}) y adjunta tu
    reporte de matrícula del ciclo, tu contrato de alquiler o un recibo de pago,
@@ -93,9 +95,9 @@ estás en la lista antes del domingo:** en diciembre de 2026 el Comité denunci�
 que en la puerta usaban listas sin actualizar.
 
 La universidad reconoció a los residentes externos en la
-[Resolución Rectoral 011524-2024](https://www.facebook.com/photo/?fbid=885551763683217),
-del 9 de setiembre de 2024. Nombra al grupo de Pando y de la Unidad Vecinal N.º
-3, y encarga sus raciones a la OGBU y a la Dirección General de Administración.
+[Resolución Rectoral 011524-2024](resolucion-rectoral-011524-2024.pdf), del 9 de
+setiembre de 2024. Nombra al grupo de Pando y de la Unidad Vecinal N.º 3, y
+encarga sus raciones a la OGBU y a la Dirección General de Administración.
 Cítala si te niegan el trámite.
 
 ## Si algo sale mal
@@ -107,15 +109,3 @@ pie de la escalera del comedor.
 
 **Nadie puede cobrarte por entrar.** La OGBU avisó en marzo de 2025 que había
 personas pidiendo dinero a los estudiantes. El servicio no tiene costo.
-
-## De dónde sale esto
-
-Los horarios son los que publicó el
-[Comité de Comensales](https://www.facebook.com/comitedecomensales.unmsm/posts/pfbid0PyVXn8BbSkHqViLXBv1jmV4SaQEMoTPTxvUaJhSqadJ61aXxYFnWKdrXzwuFKoCSl)
-en marzo de 2026, y coinciden con los de la
-[OGBU](https://web.archive.org/web/20250715093326/https://ogbu.unmsm.edu.pe/index.php/alimentacion/comedor-ciudad/).
-Las fotos son del canal
-[Foto Comida UNMSM](https://whatsapp.com/channel/0029Vb7vcMF5fM5XADyAxW1w). A
-qué hora se acaba la comida y cómo se pide ser residente externo lo cuentan
-estudiantes de Física que hicieron el trámite. Revisado el 25 de diciembre
-de 2026.

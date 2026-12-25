@@ -60,7 +60,7 @@ investigar».
 | Página       | Qué responde                                                      |
 | ------------ | ----------------------------------------------------------------- |
 | `buscar.md`  | Qué buscador usar y cómo leer una revista de pago.                |
-| `fondos.md`  | Los concursos de ProCiencia: montos, requisitos y fechas.         |
+| `fondos/`    | Los concursos de ProCiencia: montos, requisitos y fechas.         |
 | `renacyt.md` | Cómo se entra al registro de investigadores y con cuántos puntos. |
 
 `buscar.md` guarda sus enlaces en `links`, por grupos. Un grupo puede llevar un
@@ -70,5 +70,5 @@ Los puntos y niveles del RENACYT están en `data/renacyt.yaml`. El shortcode
 `renacyt-points` los muestra y la calculadora los suma, así que un cambio del
 reglamento se hace solo ahí. `bun run test:scripts` prueba la suma.
 
-ProCiencia publica bases nuevas cada año. Al actualizar `fondos.md`, cambia
-también la fecha de revisión del final de la página.
+ProCiencia publica bases nuevas cada año. Al actualizar `fondos/`, reemplaza
+también la copia de las bases que está en la carpeta.

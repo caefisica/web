@@ -62,9 +62,7 @@ Q2, y en inglés.
 En 2026 recibió postulaciones del 23 de febrero al 19 de junio. **El concurso de
 2027 todavía no tiene fecha.** Mira el
 [calendario de ProCiencia](https://calendario.prociencia.gob.pe/) desde enero y
-lee las
-[bases de 2026](https://prociencia.gob.pe/wp-content/uploads/2026/Tesis%20de%20Pregrado%20y%20Postgrado%20en%20Ciencia,%20Tecnolog%C3%ADa%20e%20Innovaci%C3%B3n%20Tecnol%C3%B3gica%202026/20260220_Bases-Tesis_CTI2026%5BF%5D%5BF%5D.pdf)
-para ir juntando los documentos.
+lee las [bases de 2026](bases-tesis-2026.pdf) para ir juntando los documentos.
 
 ## Como tesista en el proyecto de un docente
 
@@ -115,7 +113,3 @@ ni en papel.
 - Dudas sobre las bases: <convocatorias@prociencia.gob.pe>, (01) 644-0004,
   anexo 205.
 - Fallas del sistema: <mesadeayuda@prociencia.gob.pe>, anexo 143.
-
-Los datos salen de las bases de Tesis 2026 (E073-2026-01), las de Investigación
-Básica 2027 (E041-2027-01) y el calendario de ProCiencia, revisados el 25 de
-diciembre de 2026.

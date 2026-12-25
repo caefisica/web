@@ -20,7 +20,8 @@ lastmod: 2026-12-25T00:00:00-05:00
 | **Consejo Universitario** | Presupuesto, reglamentos, nombramiento de docentes y grados | Rector, vicerrectores, cinco decanos y estudiantes     |
 | **Consejo de Facultad**   | Planes de estudio, vacantes y qué docentes propone nombrar  | Decano, seis docentes y cuatro estudiantes             |
 
-El Estatuto también prevé un representante de los graduados en cada uno.
+El [Estatuto](estatuto.pdf), en sus artículos 47 a 59, también prevé un
+representante de los graduados en cada uno.
 
 El Consejo de Facultad es el que más cerca tienes: ahí se aprueban los cambios
 de malla y los reglamentos de la Facultad. Debe reunirse al menos dos veces al
@@ -32,8 +33,8 @@ representantes.
 ## Quiénes están en el Consejo de Facultad
 
 El decano es [Fulgencio Villegas
-Silva]({{< relref "/personas/fulgencio-villegas-silva" >}}), elegido hasta junio
-de 2029.
+Silva]({{< relref "/personas/fulgencio-villegas-silva" >}}),
+[elegido](resolucion-rectoral-007456-2025.pdf) hasta junio de 2029.
 
 | Por los estudiantes           | Carrera                        | Lista                   |
 | ----------------------------- | ------------------------------ | ----------------------- |
@@ -42,8 +43,9 @@ de 2029.
 | David Freddy Diestra López    | Maestría en Arqueometría       | Grupo Estudiantil Fluye |
 | Edgardo Solórzano Palacín     | Maestría en Arqueometría       | Momentum Estudiantil    |
 
-Empezaron en julio de 2025. Su cargo terminaba en junio de 2026, pero sigue
-vigente hasta que se elija a otros.
+[Empezaron en julio de 2025](resolucion-rectoral-008920-2025.pdf). Su cargo
+terminaba en junio de 2026, pero
+[sigue vigente](resolucion-rectoral-008096-2026.pdf) hasta que se elija a otros.
 
 | Por los docentes                                                                          | Categoría | Hasta             |
 | ----------------------------------------------------------------------------------------- | --------- | ----------------- |
@@ -54,22 +56,33 @@ vigente hasta que se elija a otros.
 | [César Cabrera Arista]({{< relref "/personas/cesar-cabrera-arista" >}})                   | Asociado  | Junio de 2029     |
 | [Juan Carlos Gonzalez Gonzalez]({{< relref "/personas/juan-carlos-gonzalez-gonzalez" >}}) | Auxiliar  | Noviembre de 2027 |
 
+Una resolución reconoce a los
+[principales y asociados](resolucion-rectoral-007518-2025.pdf), y otra, al
+[auxiliar](resolucion-rectoral-013644-2025.pdf). En nuestras copias tapamos los
+DNI y los códigos.
+
 ## Las elecciones de 2026 se anularon
 
 En 2026 tocaba elegir rector, vicerrectores y representantes de los estudiantes.
 Se iba a votar el 8 de julio, pero no se pudo:
 
-- **12 de mayo:** un grupo de estudiantes tomó la Ciudad Universitaria. Dos días
-  después se suspendió el proceso, y luego renunció el Comité Electoral.
+- **12 de mayo:** un grupo de estudiantes
+  [tomó la Ciudad Universitaria](https://andina.pe/agencia/noticia-san-marcos-se-levanta-toma-ciudad-universitaria-tras-acuerdo-mesa-dialogo-1076784.aspx).
+  Dos días después se suspendió el proceso, y luego renunció el Comité
+  Electoral.
 - **26 de julio:** terminó el mandato de la rectora, Jeri Ramón Ruffner de Vega.
-  La Asamblea le encargó el puesto hasta que se elija a otra persona.
-- **9 de setiembre:** un nuevo Comité Electoral anuló la convocatoria.
+  La Asamblea [le encargó el puesto](resolucion-rectoral-009470-2026.pdf) hasta
+  que se elija a otra persona.
+- **9 de setiembre:** un nuevo Comité Electoral
+  [anuló la convocatoria](resolucion-rectoral-011390-2026.pdf).
 
 Al 25 de diciembre de 2026 no encontramos una nueva fecha. Cuando la haya,
 debería salir en la página del
 [Comité Electoral](https://celectoral1.unmsm.edu.pe/).
 
 ## Cómo votas
+
+Estas son las reglas del [reglamento de 2026](reglamento-elecciones-2026.pdf):
 
 - Votan todos los matriculados, de pregrado y de posgrado. El voto es virtual y
   secreto.
@@ -98,8 +111,8 @@ El cargo dura un año y no se paga.
 ## Qué es un gremio
 
 Un gremio lo forman y lo eligen los estudiantes, no la universidad. Sirve para
-reclamar juntos por los problemas que afectan a todos. El Estatuto reconoce tres
-niveles y les da voz en estas sesiones, pero no voto:
+reclamar juntos por los problemas que afectan a todos. El artículo 188 del
+Estatuto reconoce tres niveles y les da voz en estas sesiones, pero no voto:
 
 | Gremio                                                                            | Representa a        | Dónde participa                  |
 | --------------------------------------------------------------------------------- | ------------------- | -------------------------------- |
@@ -136,29 +149,8 @@ a los estudiantes:
 - **De setiembre de 2022 a setiembre de 2023:** Diana Gómez García, Alejandro
   Tapia Julian, Celeste Gutarra Huamán y Marlon Bardales Vela.
 
-## De dónde sale esto
+## Los reglamentos
 
-- Los órganos y los gremios:
-  [Estatuto](https://cdn.www.gob.pe/uploads/document/file/8553620/7084905-rr-n-03013-estatuto-de-la-unmsm.pdf),
-  artículos 47 a 59 y 188.
-- El voto, las multas y los requisitos:
-  [Reglamento de Elecciones de 2026](https://cdn.www.gob.pe/uploads/document/file/9720646/7950838-reglamento-general-de-elecciones-25-marzo-2026.pdf).
-- El Consejo actual: las resoluciones que reconocen al
-  [decano](https://cdn.www.gob.pe/uploads/document/file/8224650/6870848-resolucion-rectoral-007456-2025-r.pdf),
-  a los docentes
-  [principales y asociados](https://cdn.www.gob.pe/uploads/document/file/8237750/6879346-resolucion-rectoral-007518-2025-r.pdf),
-  al
-  [auxiliar](https://celectoral1.unmsm.edu.pe/eleccion_auxiliares/resoluciones/RESOLUCI%C3%93N%20RECTORAL-013644-2025-R.pdf)
-  y a los
-  [estudiantes](https://cdn.www.gob.pe/uploads/document/file/8408189/6987719-r-r-008920-2025-r.pdf),
-  y la que
-  [extiende el cargo de los estudiantes](https://cdn.www.gob.pe/uploads/document/file/10179043/8281391-resolucion-rectoral-n-008096-2026-r-unmsm.pdf).
-- Las elecciones de 2026: el
-  [encargo del rectorado](https://cdn.www.gob.pe/uploads/document/file/10360316/8416536-resolucion-rectoral-n-009470-2026-r-unmsm.pdf),
-  la
-  [anulación](https://cdn.www.gob.pe/uploads/document/file/10614395/8592036-resolucion-rectoral-011390-2026-r.pdf)
-  y una
-  [nota de Andina](https://andina.pe/agencia/noticia-san-marcos-se-levanta-toma-ciudad-universitaria-tras-acuerdo-mesa-dialogo-1076784.aspx)
-  sobre la toma.
+{{< pdf file="estatuto.pdf" title="Estatuto de la universidad" >}}
 
-Revisado el 25 de diciembre de 2026.
+{{< pdf file="reglamento-elecciones-2026.pdf" title="Reglamento General de Elecciones 2026" >}}

@@ -12,7 +12,7 @@ content/
 │   ├── pregrado/plan-2018/<CÓDIGO>/   guías de curso
 │   ├── tramites/                      matrícula, pagos, solicitudes y directorio
 │   ├── comedor/                       horarios, tickets y bandejas del comedor
-│   ├── gobierno.md                    consejos, elecciones y gremios
+│   ├── gobierno/                      consejos, elecciones y gremios
 │   └── vivienda/                      la residencia y sus formatos
 ├── investigacion/_index.md            lo que hay en Investigación
 ├── investigacion/_content.gotmpl      una página por área de data/areas.yaml
@@ -80,6 +80,23 @@ solo para lectores de pantalla y la página abre con su contenido.
 
 `unmsm/pregrado/_index.md` no se publica (`build.render: never`): `/unmsm/`
 lista los cursos de `plan-2018/`, el único plan.
+
+## Fuentes
+
+Enlaza cada fuente donde das el dato, no en un párrafo al final. No escribas la
+fecha en que revisaste la página: el pie ya dice cuándo se modificó. Pon una
+fecha solo cuando el dato cambia con el tiempo, como «al 25 de diciembre de 2026
+no hay una nueva fecha». Si un consejo viene de la experiencia de estudiantes,
+dilo ahí mismo.
+
+Los PDF oficiales cambian de dirección o desaparecen. Guarda una copia en la
+carpeta de la página y enlaza la copia: `resolucion-rectoral-011524-2024.pdf`.
+Antes, revisa que no muestre DNI, códigos de estudiante o de docente, teléfonos
+ni direcciones. Si los muestra, borra esos números del PDF (taparlos no basta) y
+dilo en la página.
+
+Una sección pone al final una tarjeta por cada página que contiene
+(`docs/section-index.html`), menos las que su texto ya enlaza.
 
 ## Personas
 

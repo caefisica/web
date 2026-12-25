@@ -12,7 +12,7 @@ content/
 │   ├── pregrado/plan-2018/<CODE>/     course guides
 │   ├── tramites/                      enrolment, payments, requests and directory
 │   ├── comedor/                       hours, tickets and trays of the dining hall
-│   ├── gobierno.md                    councils, elections and student unions
+│   ├── gobierno/                      councils, elections and student unions
 │   └── vivienda/                      the residence and its forms
 ├── investigacion/_index.md            what Investigación holds
 ├── investigacion/_content.gotmpl      one page per area in data/areas.yaml
@@ -79,6 +79,22 @@ readers only and the page opens on its content.
 
 `unmsm/pregrado/_index.md` is not published (`build.render: never`): `/unmsm/`
 lists the courses of `plan-2018/`, the only plan.
+
+## Sources
+
+Link each source where you state the fact, not in a closing paragraph. Do not
+write the date you checked the page: the footer already says when it changed.
+Give a date only when the fact changes with time, such as "as of 25 December
+2026 there is no new date". When advice comes from students' experience, say so
+right there.
+
+Official PDFs move or disappear. Keep a copy in the page's folder and link the
+copy: `resolucion-rectoral-011524-2024.pdf`. First check that it shows no DNI,
+student or teacher code, phone or address. If it does, delete those numbers from
+the PDF (covering them is not enough) and say so on the page.
+
+A section ends with a card for each page it holds (`docs/section-index.html`),
+except those its text already links.
 
 ## People
 

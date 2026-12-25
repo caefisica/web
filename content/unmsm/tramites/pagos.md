@@ -107,7 +107,5 @@ diploma.
 | Grado de doctor                  | S/&nbsp;2995 |
 
 Los precios son los que publica la Facultad en su lista de
-[trámites](https://fisica.unmsm.edu.pe/uploads/fisica/Items_TUPA_6397a2a20d.pdf)
-y en la de
-[servicios propios](https://fisica.unmsm.edu.pe/uploads/fisica/Items_TARIFARIO_DESCENTRALIZADO_b5a6ab608d.pdf),
-ambas del 30 de abril de 2026. Revisado el 25 de diciembre de 2026.
+[trámites](tarifas-tramites-2026.pdf) y en la de
+[servicios propios](tarifas-servicios-2026.pdf), ambas del 30 de abril de 2026.

@@ -58,7 +58,7 @@ with `params.guide = true`, which puts it in the section "Para investigar".
 | Page         | What it answers                                                 |
 | ------------ | --------------------------------------------------------------- |
 | `buscar.md`  | Which search engine to use and how to read a paid journal.      |
-| `fondos.md`  | The ProCiencia calls: amounts, requirements and dates.          |
+| `fondos/`    | The ProCiencia calls: amounts, requirements and dates.          |
 | `renacyt.md` | How to enter the register of researchers and the points needed. |
 
 `buscar.md` keeps its links in `links`, in groups. A group can have an `about`
@@ -69,5 +69,5 @@ The points and levels of RENACYT are in `data/renacyt.yaml`. The
 change in the regulation is made only there. `bun run test:scripts` tests the
 sum.
 
-ProCiencia publishes new rules every year. When you update `fondos.md`, change
-the review date at the end of the page too.
+ProCiencia publishes new rules every year. When you update `fondos/`, replace
+the copy of the rules in the folder too.

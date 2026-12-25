@@ -113,4 +113,3 @@ cuenta la última nota. El resultado figura en el SUM.
 Lo aprobó la Resolución Rectoral 002642-2026-R, del 25 de febrero de 2026, y
 está en
 [gob.pe](https://www.gob.pe/institucion/unmsm/informes-publicaciones/7072215-reglamento-general-de-matricula-de-pregrado).
-Revisado el 25 de diciembre de 2026.

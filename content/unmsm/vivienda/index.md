@@ -83,6 +83,8 @@ Para consultas: <bienestarfis@unmsm.edu.pe>.
 | Calificación              | 6 al 13 de agosto         |
 | Resultados                | 14 de agosto              |
 
+Son las del [cronograma modificado](cronograma-vivienda-2026.pdf) de la OGBU.
+
 **La convocatoria de 2027 todavía no tiene fecha.** Junta los documentos en
 marzo. El resultado tarda más de cuatro meses, así que vas a necesitar dónde
 vivir durante el primer ciclo.
@@ -101,9 +103,3 @@ Las visitas no entran a los cuartos: hay una sala de espera para recibirlas.
 Si alquilas un cuarto, puedes pedir que te reconozcan como [residente
 externo]({{< relref "/unmsm/comedor#domingos-feriados-y-días-de-cierre" >}})
 para comer en el comedor también los domingos y feriados.
-
-Las fechas son las del
-[cronograma modificado de la OGBU](https://contabilidad.unmsm.edu.pe/wp-content/uploads/2026/06/CRONOGRAMA-MODIFICADO-BECA-DE-VIVIENDA-2026.pdf).
-Los requisitos y formatos son los de la convocatoria de 2026. Los consejos son
-de estudiantes que ya vivían en la residencia. Revisado el 25 de diciembre
-de 2026.
