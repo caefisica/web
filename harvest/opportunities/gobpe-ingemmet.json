@@ -9402,14 +9402,14 @@
   "vacancies": null,
   "state": "",
   "url": "https://www.gob.pe/institucion/ingemmet/informes-publicaciones/2746958-convocatoria-de-practicas-profesionales-para-la-direccion-de-geologia-ambiental-y-riesgo-geologico-dgar-act12-cancelado",
-  "duties": [],
-  "knowledge": [],
-  "stages": [],
-  "days": null,
   "documents": [
    "https://cdn.www.gob.pe/uploads/document/file/2824006/Base.pdf",
    "https://cdn.www.gob.pe/uploads/document/file/2830484/Proceso%20Cancelado.pdf"
-  ]
+  ],
+  "duties": [],
+  "knowledge": [],
+  "stages": [],
+  "days": null
  },
  {
   "id": "gobpe-ingemmet-2711072-0",

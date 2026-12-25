@@ -1339,6 +1339,10 @@
   "vacancies": null,
   "state": "",
   "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_PERFIL.pdf",
+  "documents": [
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_PERFIL.pdf",
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_.pdf"
+  ],
   "duties": [
    "Cursos: Para los cursos se considerará un mínimo de horas acumulativas o no acumulativas de capacitación, según se detalle en el perfil de puesto. Esto incluye cualquier modalidad de capacitación: curso, talleres, seminarios, conferencias, entre otros"
   ],
@@ -1359,11 +1363,7 @@
     "weight": 40
    }
   ],
-  "days": null,
-  "documents": [
-   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_PERFIL.pdf",
-   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_.pdf"
-  ]
+  "days": null
  },
  {
   "id": "itp-cas-2026-181-cas-040-base-pdf",
@@ -1691,6 +1691,10 @@
   "vacancies": null,
   "state": "",
   "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_PERFIL.pdf",
+  "documents": [
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_PERFIL.pdf",
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_.pdf"
+  ],
   "duties": [
    "Cursos: Para los cursos se considerará un mínimo de horas acumulativas o no acumulativas de capacitación, según se detalle en el perfil de puesto. Esto incluye cualquier modalidad de capacitación: curso, talleres, seminarios, conferencias, entre otros"
   ],
@@ -1711,11 +1715,7 @@
     "weight": 40
    }
   ],
-  "days": 35,
-  "documents": [
-   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_PERFIL.pdf",
-   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_.pdf"
-  ]
+  "days": 35
  },
  {
   "id": "itp-cas-2026-165-cas-025-base-pdf",
@@ -1923,6 +1923,10 @@
   "vacancies": null,
   "state": "",
   "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_PERFIL.pdf",
+  "documents": [
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_PERFIL.pdf",
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_.pdf"
+  ],
   "duties": [
    "Cursos: Para los cursos se considerará un mínimo de horas acumulativas o no acumulativas de capacitación, según se detalle en el perfil de puesto. Esto incluye cualquier modalidad de capacitación: curso, talleres, seminarios, conferencias, entre otros"
   ],
@@ -1943,11 +1947,7 @@
     "weight": 40
    }
   ],
-  "days": 35,
-  "documents": [
-   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_PERFIL.pdf",
-   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_.pdf"
-  ]
+  "days": 35
  },
  {
   "id": "itp-cas-2026-155-cas-015-base-pdf",
