@@ -13,7 +13,7 @@ Each row reads like a document row (media/document.html): title and source on th
 		{{- $source := slice -}}
 		{{- range slice .author .editorial }}{{ with . }}{{ $source = $source | append . }}{{ end }}{{ end }}
 		<li class="doc-head">
-			{{ partial "ui/icon.html" (dict "name" "file" "size" 24 "class" "doc-icon") }}
+			{{ partial "ui/icon.html" (dict "name" "file-text" "size" 24 "class" "doc-icon") }}
 			<span class="doc-name">
 				<span class="doc-title">{{ .title }}</span>
 				<span class="doc-meta">{{ delimit $source " · " }}</span>
@@ -30,7 +30,7 @@ Each row reads like a document row (media/document.html): title and source on th
 					{{- end }}
 					<a class="doc-btn" href="{{ partial "site/drive-url.html" .url }}" target="_blank" rel="noopener noreferrer">
 						{{- delimit ($label | default (slice "Abrir")) " · " }}<span class="sr-only">: {{ $book.title }}</span>
-						{{- partial "ui/icon.html" (dict "name" "external" "size" 14) }}
+						{{- partial "ui/icon.html" (dict "name" "arrow-up-right" "size" 14) }}
 					</a>
 				{{- end }}
 			</span>

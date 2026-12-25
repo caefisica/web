@@ -20,7 +20,7 @@ The first /MediaBox in the file gives the page its shape before pdf.js draws, so
 {{- end -}}
 <figure class="doc" data-pdf="{{ $url }}"{{ with $shape }} style="{{ . | safeCSS }}"{{ end }}>
 	<figcaption class="doc-head">
-		{{ partial "ui/icon.html" (dict "name" "file" "size" 24 "class" "doc-icon") }}
+		{{ partial "ui/icon.html" (dict "name" "file-text" "size" 24 "class" "doc-icon") }}
 		<span class="doc-name">
 			<span class="doc-title">{{ .title }}</span>
 			<span class="doc-meta">
@@ -64,7 +64,7 @@ The first /MediaBox in the file gives the page its shape before pdf.js draws, so
 				</button>
 				<a class="doc-open" href="{{ $url }}" target="_blank" rel="noopener">
 					Abrir en otra pestaña
-					{{ partial "ui/icon.html" (dict "name" "external" "size" 16) }}
+					{{ partial "ui/icon.html" (dict "name" "arrow-up-right" "size" 16) }}
 				</a>
 			</div>
 		</div>

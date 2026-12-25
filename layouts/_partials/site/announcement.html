@@ -7,7 +7,7 @@
 	<p class="m-0">{{ site.Params.alertText | safeHTML | emojify }}</p>
 	{{- if $dismissable }}
 		<button class="icon-btn" type="button" data-dismiss="announcement" aria-label="Cerrar el aviso">
-			{{ partial "ui/icon.html" "close" }}
+			{{ partial "ui/icon.html" "x" }}
 		</button>
 	{{- end }}
 </div>

@@ -34,6 +34,47 @@ files = ["jost-latin*.woff2"]
 source = "node_modules/circle-flags/flags"
 target = "assets/flags"
 
+# ui/icon.html inlines these by name. A new icon is one more name here.
+[[mounts]]
+source = "node_modules/@tabler/icons/icons/outline"
+target = "assets/icons"
+files = [
+  "arrow-right.svg",
+  "arrow-up-right.svg",
+  "brand-facebook.svg",
+  "brand-instagram.svg",
+  "brand-youtube.svg",
+  "calendar.svg",
+  "chevron-down.svg",
+  "chevron-left.svg",
+  "chevron-right.svg",
+  "chevrons-down.svg",
+  "chevrons-up.svg",
+  "corner-down-left.svg",
+  "download.svg",
+  "file-text.svg",
+  "info-circle.svg",
+  "menu-2.svg",
+  "minus.svg",
+  "moon.svg",
+  "pencil.svg",
+  "plus.svg",
+  "search.svg",
+  "sun.svg",
+  "x.svg",
+]
+
+[[mounts]]
+source = "node_modules/@tabler/icons/icons/filled"
+target = "assets/icons/filled"
+files = ["player-play.svg"]
+
+# The ones stylesheets use as masks: the --icon-* properties in site.css.
+[[mounts]]
+source = "node_modules/@tabler/icons/icons/outline"
+target = "static/icons"
+files = ["arrow-left.svg", "arrow-right.svg", "arrow-up-right.svg"]
+
 [[mounts]]
 source = "node_modules/pdfjs-dist"
 target = "assets/js/vendor/pdfjs"

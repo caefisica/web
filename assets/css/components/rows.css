@@ -52,23 +52,29 @@
       border-color: transparent;
     }
 
-    /* → leads to a page here, ↗ out of the site. */
+    /* The arrow points right to a page here, and up and out of the site. */
     & > li:has(.card-link)::before {
       flex: none;
       order: 1;
-      color: var(--muted);
-      font-size: 0.8125rem;
-      content: "→" / "";
+      align-self: center;
+      width: 1rem;
+      height: 1rem;
+      background: var(--muted);
+      content: "";
+      mask: var(--icon-arrow-right) center / contain no-repeat;
       opacity: 0.6;
-      transition: opacity 100ms;
+      transition:
+        opacity 100ms,
+        translate 150ms var(--ease-snap);
     }
 
     & > li:has(.card-link:is([href^="http"], [href^="mailto:"]))::before {
-      content: "↗" / "";
+      mask-image: var(--icon-arrow-up-right);
     }
 
     & > li:is(:hover, :focus-within, .is-lit)::before {
       opacity: 1;
+      translate: 0.125rem 0;
     }
 
     /* A list that belongs to the heading or the tabs right above it. */

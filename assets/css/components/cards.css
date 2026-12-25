@@ -72,9 +72,15 @@
       font-size: 0.8125rem;
 
       &::after {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
         margin-left: 0.375rem;
+        background: currentcolor;
+        content: "";
+        mask: var(--icon-arrow-right) center / contain no-repeat;
         opacity: 0;
-        content: "→";
+        vertical-align: -0.125em;
         transition: opacity 100ms var(--ease-snap);
       }
     }

@@ -159,8 +159,13 @@
     /* An inline-block keeps the arrow out of the underline. */
     & dd a[href^="http"]::after {
       display: inline-block;
-      margin-left: 0.25em;
-      content: "↗" / "";
+      width: 0.875em;
+      height: 0.875em;
+      margin-left: 0.125em;
+      background: currentcolor;
+      content: "";
+      mask: var(--icon-arrow-up-right) center / contain no-repeat;
+      vertical-align: -0.1em;
     }
 
     @media (width < 40rem) {
