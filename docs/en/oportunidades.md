@@ -38,7 +38,7 @@ parallel; sources on one portal run in turn. `harvested.tsv` records the last
 day each source finished. The scheduled run of `checks` fails when a source has
 not finished in three days, so a portal that changed its layout shows up as a
 failed job. Run one source with
-`uvx --with pypdf python -I harvest/opportunities/run.py igp`.
+`uvx --with pypdf --with pdfplumber python -I harvest/opportunities/run.py igp`.
 
 Each call has `id`, `source`, `employer`, `kind`, `number`, `title`,
 `published`, `closes`, `place`, `stipend`, `vacancies` and `url`, which points
@@ -92,6 +92,34 @@ datos físico», «tienda física» and «información geoquímica y geofísica�
 - **Empleadores**: a bar per employer with its number of physics calls and the
   date of the last. An employer links to its own page, below.
 
+## Copies of the calls
+
+Employers take their terms down, so `data/calls/<id>.json` keeps what each
+physics call asked for: duties, profile, conditions, benefits and the papers to
+send, in the words of the terms and without contact details. The legal basis,
+the schedule and the rules of the contest stay out. `copies.py` reads them from
+the PDF, or from the text of a Bumeran ad, when a source finds the call. A copy
+is written once and stays when the portal removes the call. `read` is the day it
+was made.
+
+After a change to the parser,
+`uvx --with pypdf --with pdfplumber python -I harvest/opportunities/copies.py --again [source...]`
+makes them again from the PDFs in the cache. Without `--again` it only adds the
+missing ones. Scanned terms and one-page tables have no copy.
+
+## Call pages
+
+`content/oportunidades/_content.gotmpl` also makes a page per physics call, at
+`/oportunidades/convocatoria/<id>/`. `layouts/oportunidades/call.html` draws it:
+whether it still takes applications, its facts, the copy (`call-copy.html`), the
+selection stages and other calls of the employer. A call with no copy shows its
+`duties`, `knowledge` and `degrees`.
+
+`status.html` decides whether a call is open, for these pages and for the list
+of open calls. A call the portal removed or cancelled is closed, and so is one
+past its `closes` date. One with no `closes` is closed two months after
+`published`, and unknown before that.
+
 ## Employer pages
 
 `content/oportunidades/_content.gotmpl` makes one page per employer with a
@@ -105,9 +133,8 @@ title is the place's full name when `data/physicists.json` has one.
 - **Cómo es el proceso** lists the stages its terms name, how many calls name
   each and the weight that repeats most;
 - **Cuándo publica** is the year-by-month table of all its calls;
-- **Convocatorias** shows each physics call with its duties, knowledge, stages
-  and a link to the terms. Each call's anchor is its `id`, and the rows on
-  `/oportunidades/` link there.
+- **Convocatorias** lists its physics calls. Each row opens the page of the
+  call.
 
 The sections live in `layouts/_partials/oportunidades/employer-sections.html`.
 `tally.html` counts a list of names, `calendar.html` draws the year-by-month

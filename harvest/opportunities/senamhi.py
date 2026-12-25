@@ -1,6 +1,6 @@
 """Write senamhi.json: every posting SENAMHI lists, 2015 to this year.
 
-Usage: uvx --with pypdf python -I senamhi.py
+Usage: uvx --with pypdf --with pdfplumber python -I senamhi.py
 
 The convocatorias page posts a year and a type to one PHP listing and gets
 back a table: code, title, place, published and closing dates, and a link to
@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+import copies  # noqa: E402
 
 BASE = "https://www.senamhi.gob.pe/"
 LIST = BASE + "include/_convocatorias_lista_varias_bases.php"
@@ -92,6 +93,7 @@ def main():
             out += [record(year, code, cells, link) for cells, link in rows(year, code)]
         print(year, len(out), flush=True)
     common.write(os.path.join(os.path.dirname(os.path.abspath(__file__)), "senamhi.json"), out)
+    copies.save(out)
 
 
 if __name__ == "__main__":

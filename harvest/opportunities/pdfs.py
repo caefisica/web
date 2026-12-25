@@ -1,6 +1,6 @@
 """Write pdfs.json: postings found one PDF at a time, outside any harvested portal.
 
-Usage: uvx --with pypdf python -I pdfs.py
+Usage: uvx --with pypdf --with pdfplumber python -I pdfs.py
 
 Universities publish a call as one bases PDF that lists every position. Each
 entry names the PDF, a pattern that starts each position and a pattern whose

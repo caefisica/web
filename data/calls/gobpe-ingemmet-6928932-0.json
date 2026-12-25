@@ -1,0 +1,129 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "Misión del puesto",
+      "Desarrollar actividades relacionadas con el procesamiento y la generación de información geoespacial, destinada a apoyar los proyectos de investigación de las distintas Direcciones de Línea, así como a usuarios externos, con el objeto de incrementar el conocimiento geológico para la ciudadanía en general.",
+      "- Procesar, analizar e interpretar datos de sensores remotos ópticos, tanto satelitales como aerotransportados, para la elaboración de productos geocientíficos que contribuyan a la investigación, evaluación y gestión del territorio en el ámbito geológico y minero.",
+      "- Realizar el modelamiento espacial de datos geográficos e integrarlos con información derivada de sensores remotos, con el fin de elaborar mapas predictivos de fenómenos geológicos.",
+      "- Brindar atención a las solicitudes de información satelital de las Direcciones de Línea del INGEMMET y externas, garantizando su oportunidad para el desarrollo de proyectos geocientíficos, de acuerdo a los procedimientos establecidos por la Dirección de Laboratorios.",
+      "- Proponer y ejecutar estudios y/o proyectos que apliquen tecnologías de Teledetección y SIG en geología y minería.",
+      "- Establecer lineamientos técnicos y operativos para la implementación, mantenimiento y mejora de los documentos del Laboratorio de Geomática, en concordancia con los requisitos del Sistema de Gestión de la Calidad conforme a la norma ISO 9001.",
+      "- Ejecutar otras funciones que le sean asignadas por la jefatura inmediata, relacionadas con la misión del puesto y del área."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "label": "Órgano",
+     "lines": [
+      "Dirección de Laboratorios – DL"
+     ]
+    },
+    {
+     "label": "Nombre del puesto",
+     "lines": [
+      "Analista en geomática y SIG"
+     ]
+    },
+    {
+     "label": "Dependencia jerárquica",
+     "lines": [
+      "Director/a de la Dirección de Laboratorios"
+     ]
+    },
+    {
+     "label": "Formación Académica (Estudios requeridos para el puesto y/o Colegiatura",
+     "lines": [
+      "- Bachiller en Ciencias Físicas y/o Física."
+     ]
+    },
+    {
+     "label": "Conocimientos Técnicos principales requeridos para el puesto",
+     "lines": [
+      "Conocimientos en:",
+      "- Aplicaciones geológicas de los Sistemas de Información Geográfica (SIG) y la Teledetección.",
+      "- Manejo operativo de software especializado (ENVI, ER Mapper, ERDAS, PCI u otros) para el procesamiento, análisis e interpretación de imágenes satelitales aplicadas a la geología.",
+      "- Manejo operativo de Sistemas de Información Geográfica (SIG).",
+      "- Conocimientos de la norma ISO 9001 y/o ISO/IEC 17025, aplicables a la gestión de calidad en laboratorios o procesos técnicos."
+     ]
+    },
+    {
+     "label": "Cursos y Programas de especialización requeridos y sustentados con documentos.",
+     "lines": [
+      "Capacitación en:",
+      "- Aplicaciones geológicas de la teledetección/SIG.",
+      "- Deep Learning aplicado a imágenes satelitales.",
+      "- Modelamiento SIG avanzado.",
+      "- Norma ISO 9001 y/o ISO/IEC 17025.",
+      "Antigüedad de documentos sustentatorios: No aplica"
+     ]
+    },
+    {
+     "label": "Conocimientos de Ofimática e Idiomas",
+     "lines": [
+      "Nivel: Básico",
+      "- Procesador de textos (Word; Open Office Write, etc.)",
+      "- Hojas de cálculo (Excel; OpenCalc, etc.)",
+      "- Programa de presentaciones (Power Point; Prezi, etc.)"
+     ]
+    },
+    {
+     "lines": [
+      "Etapa de evaluación del proceso de selección"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "Experiencia general:",
+      "Cuatro (04) años mínimo de experiencia en general ya sea en el sector público o privado.",
+      "Experiencia específica:",
+      "Experiencia en la función y/o materia:",
+      "- Tres (03) años mínimo de experiencia, a partir de auxiliar/asistente en funciones relacionadas al puesto."
+     ]
+    },
+    {
+     "label": "Habilidades o Competencias",
+     "lines": [
+      "- Comunicación, proactividad y empatía.",
+      "- Orientación a la investigación y a la calidad.",
+      "- Trabajo en equipo y orientado al logro de resultados.",
+      "- Precisión en el manejo de información."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del servicio1",
+     "lines": [
+      "Av. Canadá N° 1470 – San Borja (Sede Principal INGEMMET)"
+     ]
+    },
+    {
+     "label": "Duración del Contrato",
+     "lines": [
+      "Inicio: Al siguiente día hábil de la suscripción del contrato.",
+      "Término: 31/12/2025"
+     ]
+    },
+    {
+     "label": "Remuneración Mensual",
+     "lines": [
+      "S/. 6 000.00 (Seis mil con 00/100 soles) Incluye los montos y afiliaciones de Ley, así como toda deducción aplicable al trabajador."
+     ]
+    }
+   ]
+  }
+ ]
+}

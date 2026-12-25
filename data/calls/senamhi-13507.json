@@ -1,0 +1,229 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Verificar el procesamiento de modelos numéricos operacionales para el pronóstico de tiempo, ambiental atmosféricos y sus aplicaciones.",
+      "- Implementar modelos numéricos del tiempo a fin de simular los procesos atmosféricos a diferentes resoluciones espaciales y temporales.",
+      "- Implementar técnicas de pos procesamiento en los resultados de la simulación numérica para mejorar su habilidad predictiva.",
+      "- Configurar el preprocesamento y pos procesamiento de la modelización numérica para escenarios climáticos futuros en alta resolución espacial y temporal.",
+      "- Elaborar estudios e investigaciones sobre temas de modelización numérica de tiempo y ambiental atmosférica.",
+      "- Atender los requerimientos de las Direcciones de Línea, Direcciones zonales y/o usuarios externos en relación a productos especializados de modelización numérica.",
+      "- Emitir opinión y/o absolver las consultas de carácter técnico-científico solicitadas por la Dirección de Meteorología y Evaluación Ambiental Atmosférica.",
+      "- Participar en comisiones y eventos multisectoriales nacionales e internacionales en representación del SENAMHI.",
+      "- Otras funciones asignadas por la jefatura inmediata, relacionadas a la misión del puesto/área.",
+      "- Un (01) Analista Avanzado en Modelamiento Numérico de Largo Plazo - Subdirección de Modelamiento Numérico de la Atmosfera",
+      "- Implementar y configurar la modelización numérica a fin de generar de escenarios de cambio climático en alta resolución espacial y temporal.",
+      "- Ejecutar el procesamiento de la modelización numérica para escenarios climáticos futuros en alta resolución espacial y temporal.",
+      "- Desarrollar y ejecutar scripts para la sistematización del pos procesamiento a las salidas numéricas a largo plazo.",
+      "- Monitorear las aplicaciones del modelamiento numérico a fin de garantizar la operatividad en los servidores de Alto Rendimiento de la institución.",
+      "- Desarrollar estudios e investigaciones relacionados a la modelización numérica para la proyección del clima a largo plazo.",
+      "- Atender los requerimientos de las Direcciones de Línea, Direcciones zonales y/o usuarios externos en relación a la modelización numérica.",
+      "- Emitir opinión y/o absolver las consultas de carácter técnico-científico solicitadas por la Dirección de Meteorología y Evaluación Ambiental Atmosférica.",
+      "- Participar en comisiones y/o eventos multisectoriales nacionales e internacionales en representación del SENAMHI.",
+      "- Otras funciones asignadas por la Subdirección, relacionadas a la misión del puesto/área."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "lines": [
+      "- Un (01) Analista Avanzado en Modelamiento Numérico Del Tiempo – Subdirección de Modelamiento Numérico de la Atmosfera"
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- Cuatro (04) años de experiencia general.",
+      "- Dos (02) años de experiencia relacionadas a las funciones y/o materia.",
+      "- Un (01) año de experiencia en el sector público"
+     ]
+    },
+    {
+     "lines": [
+      "- La experiencia general se contabilizará desde el egreso de la formación correspondiente en años o meses; por lo cual se debe presentar constancia de egreso en la etapa curricular, caso contrario se contabilizará desde la fecha indicada en el diploma de grado o título que presenten.",
+      "- La experiencia específica se encuentra contenida en la experiencia general.",
+      "- Se considerará como experiencia profesional las prácticas preprofesionales durante el último año de estudios, las cuales deberán ser acreditadas (constancia y/o convenio)"
+     ]
+    },
+    {
+     "label": "Formación académica, Grado Académico y/o Nivel de Estudios",
+     "lines": [
+      "- Bachiller en Física y/o Matemática"
+     ]
+    },
+    {
+     "label": "Cursos y/o Estudios de especialización",
+     "lines": [
+      "- Cursos de Modelamiento numérico de tiempo y clima y/o Técnicas para optimizar la predicción numérica y/o Asimilación de datos."
+     ]
+    },
+    {
+     "lines": [
+      "- Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualquier modalidad de capacitación: cursos, talleres, seminarios, conferencias, entre otros.",
+      "- Los cursos no deben ser menores a 12 horas y los programas de especialización pueden ser desde 80 horas, si son organizados por disposición de un ente rector, en el marco de sus atribuciones normativas y de 90 horas de tratarse de otra entidad. La acumulación de cursos no reemplazan un programa de especialización."
+     ]
+    },
+    {
+     "label": "Conocimientos para el puesto y/o cargo",
+     "lines": [
+      "- Conocimiento en programación en Linux",
+      "- Conocimiento en Grads",
+      "- Conocimiento en Fortran",
+      "- Conocimiento en Matlab"
+     ]
+    },
+    {
+     "lines": [
+      "- No necesitan documentación sustentatoria toda vez que su validación deberá realizarse en las etapas de evaluación del proceso de selección"
+     ]
+    },
+    {
+     "label": "Conocimientos de Ofimática e Idiomas",
+     "lines": [
+      "- Ofimática a nivel Básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Los conocimientos de ofimática e idiomas podrán ser acreditados mediante declaración jurada o certificado, siendo el área usuaria un examen teórico o práctico, de ser el caso."
+     ]
+    },
+    {
+     "label": "Habilidades",
+     "lines": [
+      "- Dinamismo, Innovación, Análisis, Iniciativa"
+     ]
+    },
+    {
+     "lines": [
+      "- Las habilidades serán evaluadas en la Etapa de Entrevista Personal."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- Cuatro (04) años de experiencia general.",
+      "- Tres (03) años de experiencia relacionadas a las funciones y/o materia.",
+      "- Un (01) año de experiencia en el sector público"
+     ]
+    },
+    {
+     "lines": [
+      "- La experiencia general se contabilizará desde el egreso de la formación correspondiente en años o meses; por lo cual se debe presentar constancia de egreso en la etapa curricular, caso contrario se contabilizará desde la fecha indicada en el diploma de grado o título que presenten.",
+      "- La experiencia específica se encuentra contenida en la experiencia general.",
+      "- Se considerará como experiencia profesional las prácticas preprofesionales durante el último año de estudios, las cuales deberán ser acreditadas (constancia y/o convenio)"
+     ]
+    },
+    {
+     "label": "Formación académica, Grado Académico y/o Nivel de Estudios",
+     "lines": [
+      "- Bachiller en Física y/o Matemática"
+     ]
+    },
+    {
+     "label": "Cursos y/o Estudios de especialización",
+     "lines": [
+      "- Cursos de Generación de escenarios de cambio climático y/o Metodologías de regionalización para escenarios de cambio climático y/o Modelamiento numérico de tiempo y clima"
+     ]
+    },
+    {
+     "lines": [
+      "- Se deben acreditar mediante un certificado, constancia u otro medio probatorio. Esto incluye cualquier modalidad de capacitación: cursos, talleres, seminarios, conferencias, entre otros.",
+      "- Los cursos no deben ser menores a 12 horas y los programas de especialización pueden ser desde 80 horas, si son organizados por disposición de un ente rector, en el marco de sus atribuciones normativas y de 90 horas de tratarse de otra entidad. La acumulación de cursos no reemplazan un programa de especialización."
+     ]
+    },
+    {
+     "label": "Conocimientos para el puesto y/o cargo",
+     "lines": [
+      "- Conocimiento en programación en Linux",
+      "- Conocimiento en Grads",
+      "- Conocimiento en Fortran",
+      "- Conocimiento en Matlab"
+     ]
+    },
+    {
+     "lines": [
+      "- No necesitan documentación sustentatoria toda vez que su validación deberá realizarse en las etapas de evaluación del proceso de selección"
+     ]
+    },
+    {
+     "label": "Conocimientos de Ofimática e Idiomas",
+     "lines": [
+      "- Ofimática a nivel Básico"
+     ]
+    },
+    {
+     "lines": [
+      "- Los conocimientos de ofimática e idiomas podrán ser acreditados mediante declaración jurada o certificado, siendo el área usuaria un examen teórico o práctico, de ser el caso."
+     ]
+    },
+    {
+     "label": "Habilidades",
+     "lines": [
+      "- Dinamismo, Innovación, Análisis, Iniciativa"
+     ]
+    },
+    {
+     "lines": [
+      "- Las habilidades serán evaluadas en la Etapa de Entrevista Personal."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del Servicio",
+     "lines": [
+      "Subdirección de Modelamiento Numérico de la Atmosfera"
+     ]
+    },
+    {
+     "label": "Duración del Contrato",
+     "lines": [
+      "Tres (03) meses a partir de la fecha fijada en la suscripción del contrato (pudiendo ser renovable)."
+     ]
+    },
+    {
+     "label": "Remuneración mensual",
+     "lines": [
+      "- Un (01) Analista Avanzado en Modelamiento Numérico del Tiempo",
+      "S/.5,000 (Cinco mil y 00/100 Soles)",
+      "- Un (01) Analista Avanzado en Modelamiento Numérico de Largo Plazo",
+      "S/.5,600 (Cinco mil seiscientos y 00/100 Soles) Incluyen los montos y afiliaciones de ley así como toda la deducción aplicable al trabajador."
+     ]
+    },
+    {
+     "label": "Otras condiciones esenciales del contrato",
+     "lines": [
+      "- No tener impedimentos para contratar con el Estado.",
+      "- No tener antecedentes policiales o penales; no estar registrado en el RNSDD ni en el REDAM."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qué presentar",
+   "blocks": [
+    {
+     "lines": [
+      "- FORMATO DE CURRICULUM VITAE (ANEXO 4)",
+      "La información consignada en el Currículum Vitae tiene carácter de declaración jurada, por lo que el postulante será responsable de la información consignada en dicho documento y se somete al proceso de fiscalización posterior que lleve a cabo la entidad. Adicionalmente deben adjuntarse fotocopia simple de su DNI o Carnet de Extranjería y/o Pasaporte y de la documentación sustentatoria de su currículum vitae.",
+      "- DECLARACIÓN JURADA (ANEXO 5)",
+      "- DECLARACIÓN JURADA PARA PREVENIR CASOS DE NEPOTISMO (ANEXO 6)",
+      "- DECLARACIÓN JURADA PARA BONIFICACION (ANEXO 7)",
+      "- DECLARACIÓN JURADA DE CONOCIMIENTO DE OFIMÁTICA E IDIOMAS"
+     ]
+    }
+   ]
+  }
+ ]
+}

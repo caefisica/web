@@ -1,0 +1,94 @@
+{{- /* One call that accepts physics: whether it still takes applications, its facts and the copy of what it asked for. */ -}}
+{{ define "main" }}
+{{- $call := .Params.call -}}
+{{- $employer := partial "oportunidades/employer-label.html" $call.employer -}}
+{{- $page := site.GetPage (printf "/oportunidades/%s" (urlize $call.employer)) -}}
+{{- $status := partial "oportunidades/status.html" $call -}}
+{{- $isAd := eq $call.source "bumeran" -}}
+{{- $isPdf := strings.HasSuffix (lower $call.url) ".pdf" -}}
+{{- $online := ne $call.state "retirado" -}}
+<article class="story py-page">
+	<p class="call-employer">{{ if $page }}<a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>{{ else }}{{ $employer }}{{ end }}</p>
+	<h1 class="call-title">{{ .Title }}</h1>
+	<div class="story-rule" aria-hidden="true"></div>
+	<div class="story-body">
+		<div class="call-status">
+			{{- if eq $status "open" }}
+				<p><strong>Recibe postulaciones hasta el {{ partial "ui/date.html" (time.AsTime $call.closes) }}.</strong></p>
+			{{- else if eq $status "closed" }}
+				<p><strong>Ya no recibe postulaciones.</strong> Guardamos lo que pidió para que sepas qué esperar de la próxima.</p>
+			{{- else }}
+				<p>No tenemos su fecha de cierre. Mira en las bases si todavía recibe postulaciones.</p>
+			{{- end }}
+			{{- if $online }}
+				<a class="btn {{ cond (eq $status "closed") "btn-outline" "btn-solid" }}" href="{{ $call.url }}" target="_blank" rel="noopener">{{ if $isAd }}Ver el aviso en Bumeran{{ else if $isPdf }}Ver las bases en PDF{{ else }}Ver las bases{{ end }}</a>
+			{{- end }}
+		</div>
+		<dl class="story-info">
+			{{- with $call.stipend }}
+				<div>
+					<dt>Pago mensual</dt>
+					<dd>S/ {{ lang.FormatNumber 0 . }}</dd>
+				</div>
+			{{- end }}
+			<div>
+				<dt>Tipo</dt>
+				<dd>{{ $call.kind }}</dd>
+			</div>
+			{{- with $call.fields }}
+				<div>
+					<dt>Acepta</dt>
+					<dd>{{ delimit . ", " }}</dd>
+				</div>
+			{{- end }}
+			{{- with $call.place }}
+				<div>
+					<dt>Lugar</dt>
+					<dd>{{ delimit (split (strings.TrimSuffix ", Peru" .) ", " | uniq) ", " }}</dd>
+				</div>
+			{{- end }}
+			{{- with $call.published }}
+				<div>
+					<dt>Publicada</dt>
+					<dd>{{ if eq (len .) 10 }}{{ partial "ui/date.html" (time.AsTime .) }}{{ else }}{{ partial "oportunidades/month.html" . }}{{ end }}</dd>
+				</div>
+			{{- end }}
+			{{- if and $call.closes (eq $status "closed") }}
+				<div>
+					<dt>Fecha de cierre</dt>
+					<dd>{{ partial "ui/date.html" (time.AsTime $call.closes) }}</dd>
+				</div>
+			{{- end }}
+			{{- with $call.number }}
+				<div>
+					<dt>Número</dt>
+					<dd>{{ . }}</dd>
+				</div>
+			{{- end }}
+		</dl>
+		{{ partial "oportunidades/call-copy.html" $call }}
+		{{- with $call.stages }}
+			<h2 id="proceso">Etapas de la selección</h2>
+			<ol class="opp-stages">
+				{{- range . }}
+					<li><span>{{ .name }}</span>{{ with .weight }}<span class="text-muted">{{ . }} % del puntaje</span>{{ end }}</li>
+				{{- end }}
+			</ol>
+			{{- with $call.days }}<p class="text-muted">El cronograma dura {{ . }} días, de la publicación al último paso.</p>{{ end }}
+		{{- end }}
+		{{- if $page }}
+			{{- $others := where (where (where hugo.Data.opportunities "physics" true) "employer" $call.employer) "id" "ne" $call.id }}
+			{{- with first 4 (sort $others "published" "desc") }}
+				<h2 id="otras">Otras convocatorias de {{ $employer }}</h2>
+				<ul class="rows rows-tight">
+					{{- range . }}{{ partial "oportunidades/past-row.html" . }}{{ end }}
+				</ul>
+				<p class="text-muted"><a href="{{ $page.RelPermalink }}">Qué pide {{ $employer }} y cuándo publica</a></p>
+			{{- end }}
+		{{- end }}
+		<p class="person-note text-muted">
+			{{ with index hugo.Data.calls $call.id }}Copia guardada el {{ partial "ui/date.html" (time.AsTime .read) }}, con las palabras {{ if $isAd }}del aviso{{ else }}de las bases{{ end }}.{{ else }}No pudimos leer las bases completas, así que esto es solo un extracto.{{ end }}{{ if not $online }} El empleador ya retiró el original.{{ end }} Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
+		</p>
+	</div>
+</article>
+{{ end }}

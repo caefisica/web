@@ -1,0 +1,13 @@
+{{- /* A call in an employer's list: its title, which opens the call's page, what it accepts and pays, and its month. Context: the posting. */ -}}
+{{- $facts := slice .kind -}}
+{{- with .fields }}{{ $facts = $facts | append (delimit . ", ") }}{{ end -}}
+{{- with .stipend }}{{ $facts = $facts | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end -}}
+{{- with .place }}{{ $facts = $facts | append . }}{{ end -}}
+<li class="group" id="{{ .id }}">
+	<div class="row-main">
+		<a class="card-link" href="{{ (site.GetPage (printf "/oportunidades/convocatoria/%s" .id)).RelPermalink }}">{{ .title | strings.FirstUpper }}</a>
+		<p>{{ delimit $facts " · " }}</p>
+	</div>
+	{{- with .published }}<span class="row-meta">{{ partial "oportunidades/month.html" . }}</span>{{ end }}
+</li>
+{{- /**/ -}}

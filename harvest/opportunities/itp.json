@@ -1359,7 +1359,11 @@
     "weight": 40
    }
   ],
-  "days": null
+  "days": null,
+  "documents": [
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_PERFIL.pdf",
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F182%2FCAS_041_BASE_.pdf"
+  ]
  },
  {
   "id": "itp-cas-2026-181-cas-040-base-pdf",
@@ -1707,7 +1711,11 @@
     "weight": 40
    }
   ],
-  "days": 35
+  "days": 35,
+  "documents": [
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_PERFIL.pdf",
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F166%2FCAS_026_BASE_.pdf"
+  ]
  },
  {
   "id": "itp-cas-2026-165-cas-025-base-pdf",
@@ -1935,7 +1943,11 @@
     "weight": 40
    }
   ],
-  "days": 35
+  "days": 35,
+  "documents": [
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_PERFIL.pdf",
+   "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FCAS%2F2026%2F156%2FCAS_016_BASE_.pdf"
+  ]
  },
  {
   "id": "itp-cas-2026-155-cas-015-base-pdf",

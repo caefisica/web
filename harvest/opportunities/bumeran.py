@@ -1,6 +1,6 @@
 """Write bumeran.json: the Bumeran Perú job ads that accept a physics degree.
 
-Usage: python3 -I bumeran.py
+Usage: uvx --with pypdf --with pdfplumber python -I bumeran.py
 
 Bumeran's API answers only a request that looks like its own page: the
 x-site-id and Referer headers and an x-pre-session-token, a fresh uuid4 per
@@ -27,6 +27,7 @@ import uuid
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+import copies  # noqa: E402
 
 SITE = "https://www.bumeran.com.pe"
 SITEMAP = SITE + "/sitemap_avisos_bum.xml"
@@ -120,6 +121,8 @@ def main():
                 old[key]["state"] = common.WITHDRAWN
         elif r := record(ad):
             old[key] = r
+            if sections := copies.from_html(ad["descripcion"]):
+                copies.write(key, sections)
         elif old.pop(key, None):
             drop.add(key)
         if n % 250 == 0:

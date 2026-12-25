@@ -1,0 +1,36 @@
+{{- /* What a call asked for, from its copy in data/calls: each section with its blocks, a label beside its lines. A line that starts with "- " is a list item. A call whose bases could not be read shows the points in its posting instead. Context: the posting. */ -}}
+{{- $sections := slice -}}
+{{- with index hugo.Data.calls .id -}}
+	{{- $sections = .sections -}}
+{{- else -}}
+	{{- range slice (slice "Funciones" .duties) (slice "Conocimientos" .knowledge) -}}
+		{{- $title := index . 0 -}}
+		{{- $lines := slice -}}
+		{{- range index . 1 }}{{ $lines = $lines | append (printf "- %s" .) }}{{ end -}}
+		{{- with $lines }}{{ $sections = $sections | append (dict "title" $title "blocks" (slice (dict "lines" .))) }}{{ end -}}
+	{{- end -}}
+	{{- with .degrees }}{{ $sections = $sections | append (dict "title" "Formación" "blocks" (slice (dict "lines" (slice (printf "%s…" .))))) }}{{ end -}}
+{{- end -}}
+{{- range $sections }}
+	<h2 id="{{ anchorize .title }}">{{ cond (eq .title "Aviso") "Qué dice el aviso" .title }}</h2>
+	<div class="call-section">
+		{{- range .blocks }}
+			<div class="call-block">
+				{{- with .label }}<h3>{{ . }}</h3>{{ end }}
+				<div>
+					{{- $items := slice }}
+					{{- range .lines }}
+						{{- if hasPrefix . "- " }}
+							{{- $items = $items | append (strings.TrimPrefix "- " . | strings.FirstUpper) }}
+						{{- else }}
+							{{- with $items }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+							{{- $items = slice }}
+							<p{{ if and (or (hasSuffix . ":") (hasSuffix . "?")) (lt (len .) 60) }} class="call-lead"{{ end }}>{{ . }}</p>
+						{{- end }}
+					{{- end }}
+					{{- with $items }}<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+				</div>
+			</div>
+		{{- end }}
+	</div>
+{{- end }}

@@ -1,6 +1,6 @@
 """Write gobpe-<slug>.json: the job postings a gob.pe institution publishes.
 
-Usage: uvx --with pypdf python -I gobpe.py SLUG EMPLOYER   (e.g. ipen IPEN)
+Usage: uvx --with pypdf --with pdfplumber python -I gobpe.py SLUG EMPLOYER   (e.g. ipen IPEN)
 
 Institutions without their own job portal publish each process on gob.pe as an
 "informes y publicaciones" page: a title such as "Convocatoria CPMTC N°
@@ -25,6 +25,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+import copies  # noqa: E402
 
 SITE = "https://www.gob.pe"
 TERMS = ["concurso público", "convocatoria", "prácticas", "CAS"]
@@ -142,6 +143,7 @@ def records(slug, employer, pid, path, title):
             "vacancies": common.vacancies(text[:3000]),
             "state": "",
             "url": group[0][0] if len(group) == 1 else SITE + path,
+            **({"documents": [url for url, _ in group]} if fields and len(group) > 1 else {}),
             **(common.process(text) if fields else {}),
         })
     return out
@@ -158,6 +160,7 @@ def main():
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
     # The stored title, since the page of a real posting is later renamed "Resultado final ...".
     common.write(path, out, {r["id"] for r in old if not is_posting(r["number"])})
+    copies.save(out)
 
 
 if __name__ == "__main__":

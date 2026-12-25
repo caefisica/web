@@ -12,6 +12,7 @@
     // Los recolectores escriben sus archivos; el formato reescribiría cada uno.
     "harvest/**/*.json",
     "data/opportunities.json",
+    "data/calls/**",
     // Conserva las acciones de Hugo y los shortcodes del front matter.
     "archetypes/offering.md",
     "archetypes/professor.md"

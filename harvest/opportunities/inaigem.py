@@ -1,6 +1,6 @@
 """Write inaigem.json: every CAS and prácticas call on the INAIGEM portal (2024 on).
 
-Usage: uvx --with pypdf python -I inaigem.py
+Usage: uvx --with pypdf --with pdfplumber python -I inaigem.py
 
 The portal convocatorias.inaigem.gob.pe is an Angular app over a JSON API.
 /convocatoria/tipo/{group}/{from}/{to} lists a group: 1 is CAS, 2 is
@@ -18,6 +18,7 @@ import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common  # noqa: E402
+import copies  # noqa: E402
 
 API = "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias"
 GROUPS = (1, 2)
@@ -69,6 +70,7 @@ def record(c):
         "vacancies": None,
         "state": STATE.get(c.get("estado"), ""),
         "url": urls[0] if urls else "https://convocatorias.inaigem.gob.pe/",
+        **({"documents": urls} if fields and len(urls) > 1 else {}),
         **(common.process(text) if fields else {}),
     }
 
@@ -76,6 +78,7 @@ def record(c):
 def main():
     out = [record(c) for g in GROUPS for c in calls(g)]
     common.write(os.path.join(os.path.dirname(os.path.abspath(__file__)), "inaigem.json"), out)
+    copies.save(out)
 
 
 if __name__ == "__main__":

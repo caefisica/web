@@ -1,0 +1,14 @@
+{{- /* Returns "open", "closed" or "unknown": whether a call takes applications on the build day. A portal can keep the closing date of a call it cancelled, so the state counts too. A call with no closing date counts as closed two months after it came out, longer than any public selection takes to stop receiving papers. Context: a posting. */ -}}
+{{- $over := slice "retirado" "offline" "vencido" "Finalizado" "Desierto" "Cancelado" "Suspendido" -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $old := (now.AddDate 0 -2 0).Format "2006-01-02" -}}
+{{- $status := "unknown" -}}
+{{- if in $over .state -}}
+	{{- $status = "closed" -}}
+{{- else if .closes -}}
+	{{- $status = cond (ge .closes $today) "open" "closed" -}}
+{{- else if .published -}}
+	{{- /* A date can be the year alone, so the two are compared at its length. */ -}}
+	{{- if lt .published (substr $old 0 (len .published)) }}{{ $status = "closed" }}{{ end -}}
+{{- end -}}
+{{- return $status -}}

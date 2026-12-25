@@ -1,0 +1,92 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Analizar señales sísmicas y acelerometricas para proyectos especiales.",
+      "- Elaborar bases de datos sísmicos para proyectos especiales.",
+      "- Realizar modelos de velocidad usando datos de redes sísmicas locales para proyectos especiales.",
+      "- Elaborar mapas sísmicos georreferenciales para informes técnicos o boletines.",
+      "- Participar en salidas de campo fuera de Lima para el recojo de información sísmica o instalación de equipos geofísicos.",
+      "- Participar en reuniones técnico científicas en representación de la institución.",
+      "- Realizar otras funciones asignadas por el Jefe de la Dirección en Ciencias de la Tierra Sólida, afines a la misión del puesto."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "label": "Formación Académica, grado académico y/o nivel de estudios",
+     "lines": [
+      "Egresado en ingeniería geofísica o ramas afines."
+     ]
+    },
+    {
+     "label": "Conocimientos",
+     "lines": [
+      "- Conocimientos Técnicos",
+      "- Conocimiento en manejo de software para el análisis de señales sísmicas y acelerométricas SAC (Seismic Analysis Code).",
+      "- Conocimiento de algoritmos para procesamiento sísmicos.",
+      "- Conocimiento de análisis de datos sísmicos.",
+      "- Conocimiento de Sistema de información geográfica ArcGis, Qgis, Pygmt.",
+      "- Conocimiento de lenguajes de programación Matlab, Python.",
+      "- Conocimiento de ofimática (***]",
+      "- Procesador de texto nivel básico.",
+      "- Hojas de Cálculo nivel básico.",
+      "- Programa de presentaciones nivel básico.",
+      "- Conocimiento de idioma",
+      "- Conocimiento en inglés nivel básico."
+     ]
+    },
+    {
+     "label": "Experiencia Laboral",
+     "lines": [
+      "Experiencia General",
+      "Seis (06) meses de experiencia general, ya sea en el sector público y/o privado.",
+      "Experiencia Específica",
+      "Mínimo tres (03) meses en procesamiento sísmico usando algoritmos numéricos y elaboración de mapas georreferenciados empleando sistemas de información geográfica."
+     ]
+    },
+    {
+     "label": "Habilidad o Competencias",
+     "lines": [
+      "Análisis, organización de información, planificación y cooperación."
+     ]
+    },
+    {
+     "label": "Condiciones atípicas",
+     "lines": [
+      "Realizar viajes para para coordinación relacionados con temas de investigación en sismología, según la necesidad de servicio, aproximadamente un viaje por trimestre o según la necesidad del servicio"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del servicio",
+     "lines": [
+      "Instituto Geofísico del Perú - Sede Camacho",
+      "Modalidad de trabajo: Presencial.",
+      "Duración del contrato",
+      "3 meses de periodo de prueba, con posibilidad de renovación.",
+      "Tipo de contratación: D. LEG 1057 – DETERMINADO (NECESIDAD TRANSITORIA)",
+      "Contratación a plazo determinado según la Cuarta",
+      "Disposición Complementaria y Final del Decreto",
+      "Legislativo Nª 1602.",
+      "Remuneración mensual: S/. 2,200.00 (Dos mil doscientos 00/100 Soles), más montos aprobados por negociación colectiva.",
+      "Incluyen los impuestos y afiliaciones de ley, así como toda deducción aplicable al trabajador bajo esta modalidad.",
+      "Otras condiciones esenciales del contrato: - No estar inhabilitado para contratar con el Estado.",
+      "- No tener antecedentes sobre sanción por falta administrativa, disciplinaria, antecedentes penales, policiales, judiciales."
+     ]
+    }
+   ]
+  }
+ ]
+}

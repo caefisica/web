@@ -25,6 +25,23 @@ SLIM = ("id", "source", "employer", "kind", "number", "title", "published", "clo
 # Sources that recase their titles leave job grades as "Ii" or "v".
 GRADE = re.compile(r"(?<![\w.'-])(?:i{1,3}|iv|vi{0,3}|ix)(?![\w'-])", re.I)
 
+# A portal adds the news of a contest to its title: "... - PUBLICACIÓN DE RESULTADOS FINALES".
+NEWS = re.compile(r"\s+[-–]\s+(?:comunicado|publicaci[oó]n\b[^-–]*|resultados?( finale?s?)?|(?:proceso )?(cancelado|desierto))$", re.I)
+
+
+def without_news(row):
+    """Move a contest that ended without a hire from the title to the state, and drop the other news."""
+    title = row["title"].strip(" ,")
+    while news := NEWS.search(title):
+        if news[2] and row.get("state") != "retirado":
+            row["state"] = news[2].capitalize()
+        title = title[:news.start()].rstrip(" -–")
+    # INGEMMET has no number of its own and SENAMHI repeats the kind in it.
+    if row.get("number") == row["title"]:
+        row["number"] = ""
+    row["number"] = re.sub(r"^CAS (?=CAS)", "", row.get("number") or "")
+    row["title"] = title
+
 
 def texts(row):
     for v in row.values():
@@ -43,8 +60,12 @@ def records():
     for r in rows:
         if r.get("title"):
             # Some sources escape their text twice.
-            title = recase(repair(html.unescape(r["title"]).strip(" ,")), words)
+            r["title"] = html.unescape(r["title"])
+            without_news(r)
+            title = recase(repair(r["title"]), words)
             r["title"] = GRADE.sub(lambda m: m[0].upper(), title)
+        # Only the copies read the other documents of a call.
+        r.pop("documents", None)
         out[r["id"]] = r if r["physics"] else {k: r[k] for k in SLIM if r.get(k) not in (None, "")}
     return sorted(out.values(), key=lambda r: (r.get("published") or "", r["id"]), reverse=True)
 

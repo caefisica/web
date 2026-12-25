@@ -59,34 +59,6 @@
 {{- end }}
 
 <h2 id="convocatorias">Convocatorias <span class="count">{{ len $rows }}</span></h2>
-<ul class="opp-calls">
-	{{- range $rows }}
-		{{- $bits := slice .kind }}
-		{{- with .fields }}{{ $bits = $bits | append (delimit . ", ") }}{{ end }}
-		{{- with .stipend }}{{ $bits = $bits | append (printf "S/ %s" (lang.FormatNumber 0 .)) }}{{ end }}
-		{{- with .place }}{{ $bits = $bits | append . }}{{ end }}
-		<li id="{{ .id }}">
-			<h3>{{ .title }}</h3>
-			<p class="text-muted">{{ with .published }}{{ partial "oportunidades/month.html" . }} · {{ end }}{{ delimit $bits " · " }}</p>
-			{{- with .duties }}
-				<p class="opp-label">Funciones</p>
-				<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-			{{- end }}
-			{{- with .knowledge }}
-				<p class="opp-label">Conocimientos</p>
-				<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-			{{- end }}
-			{{- $days := .days }}
-			{{- with .stages }}
-				{{- $parts := slice }}
-				{{- range . }}{{ $parts = $parts | append (printf "%s%s" .name (cond (ne .weight nil) (printf " (%v %%)" .weight) "")) }}{{ end }}
-				<p><span class="opp-label">Etapas</span> {{ range $i, $part := $parts }}{{ if $i }} {{ partial "ui/icon.html" (dict "name" "chevron-right" "size" 14 "class" "opp-next") }} {{ end }}{{ $part }}{{ end }}{{ with $days }} <span class="text-muted">· cronograma de {{ . }} días</span>{{ end }}</p>
-			{{- end }}
-			{{- if eq .state "retirado" }}
-				<p class="text-muted">Aviso retirado: ya no recibe postulaciones.{{ with .number }} · {{ . }}{{ end }}</p>
-			{{- else }}
-				<p><a href="{{ .url }}" target="_blank" rel="noopener">{{ cond (strings.HasSuffix (lower .url) ".pdf") "Bases (PDF)" "Bases y anexos" }}</a>{{ with .number }} <span class="text-muted">· {{ . }}</span>{{ end }}</p>
-			{{- end }}
-		</li>
-	{{- end }}
+<ul class="rows rows-tight">
+	{{- range $rows }}{{ partial "oportunidades/past-row.html" . }}{{ end }}
 </ul>

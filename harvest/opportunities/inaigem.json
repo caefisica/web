@@ -433,7 +433,13 @@
     "weight": null
    }
   ],
-  "days": 20
+  "days": 20,
+  "documents": [
+   "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/Bases_20251021152742.pdf",
+   "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/_20251022125941.pdf",
+   "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/_20251022125953.pdf",
+   "https://api-convocatorias.inaigem.gob.pe/inaigem-api-convocatorias/api/files/view/_20251022130005.pdf"
+  ]
  },
  {
   "id": "inaigem-777",

@@ -1,0 +1,202 @@
+{
+ "read": "2026-12-24",
+ "sections": [
+  {
+   "title": "Funciones",
+   "blocks": [
+    {
+     "lines": [
+      "- Supervisar las actividades realizadas por el especialista en control previo, garantizando la legalidad, coherencia presupuestal y cumplimiento normativo de los documentos de gasto",
+      "- Medir, implementar, interpretar y validar los resultados de datos hidrométricos ubicados en el drenaje de los glaciares, laguna de origen glaciar u otras fuentes de agua.",
+      "- Elaborar modelamientos hidráulicos computacionales con modelos especializados a la cadena de procesos físicos asociado a peligros de origen glaciar como avalanchas de hielo, ondas de impulso, rotura de diques, desborde de lagunas glaciares (GLOF) y flujo de detritos; considerando sus modelos reológicos y ecuaciones gobernantes.",
+      "- Realizar y supervisar inspecciones técnicas programadas o por emergencias ante fenómenos físicos asociados a peligros de origen glaciar para explicar dichos eventos. Las inspecciones de emergencia se realizan fuera del horario laboral, en caso sea necesario.",
+      "- Monitorear, cuantificar y caracterizar los bloques potencialmente inestables de masas glaciares para simular avalanchas, teniendo en cuenta su coeficiente de fricción entre el glaciar/roca y geometría, con un enfoque en los peligros de origen glaciar.",
+      "- Generar códigos en lenguajes de programación libres de cálculos numéricos de procesos de transporte extraordinario de sedimentos, coeficiente de rugosidad de Manning, reología, entre otros, para automatizar procesos de cálculos hidráulicos.",
+      "- Crear material de difusión utilizando modelos realistas bidimensionales y tridimensionales basados en animaciones de avalanchas y flujos de detritos.",
+      "- Elaborar y suscribir informes técnicos oportunos, basados en simulaciones de escenarios de amenaza posibles o eventos reales ocurridos.",
+      "- Participar en talleres, ponencias, entrevistas, y actividades de difusión en temas relacionados con peligros de origen glaciar."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perfil",
+   "blocks": [
+    {
+     "label": "Formación Académica",
+     "lines": [
+      "Título profesional universitario de las carreras de Ingeniería Mecánica de fluidos, Hidráulica, Agrícola, Civil, Física, o afines; con colegiatura y habilitación vigente.",
+      "Egresado de maestría en recursos hídricos, hidrología, y/o hidráulica."
+     ]
+    },
+    {
+     "label": "Experiencia laboral general",
+     "lines": [
+      "Experiencia laboral general no menor de cinco (05) años, en el sector público y/o privado."
+     ]
+    },
+    {
+     "label": "Experiencia laboral específica",
+     "lines": [
+      "Experiencia laboral mínima de tres (03) años desarrollando funciones similares, en el sector público y/o privado."
+     ]
+    },
+    {
+     "label": "Capacitaciones / Estudios de posgrado",
+     "lines": [
+      "- Curso de evaluación del riesgo de desastres originados por fenómenos naturales",
+      "- Curso en modelamiento hidráulico",
+      "- Curso de programación"
+     ]
+    },
+    {
+     "label": "Ofimática",
+     "lines": [
+      "- Nivel Intermedio"
+     ]
+    },
+    {
+     "label": "Idioma",
+     "lines": [
+      "- Ingles Intermedio"
+     ]
+    },
+    {
+     "label": "Habilidades/competencias",
+     "lines": [
+      "- Habilidades en investigación, planificación, organización, trabajo en equipo, liderazgo, empatía y capacidad de negociación.",
+      "- Resistencia física para realizar trabajos a altitudes mayores a los 5,000 m s.n.m."
+     ]
+    },
+    {
+     "label": "Conocimientos",
+     "lines": [
+      "- Conocimiento de evaluación de peligros de origen glaciar, condicionantes y desencadenantes.",
+      "- Diseño hidráulico de estructuras de mitigación",
+      "- Conocimiento en uso de reómetro y ecosonda.",
+      "- Conocimiento en manejo de sistemas de información geográfica.",
+      "- Conocimientos de herramientas lenguajes R y Python de programación para la sistematización, procesamiento y análisis de datos."
+     ]
+    },
+    {
+     "lines": [
+      "De acuerdo a lo solicitado en el perfil del puesto, el postulante deberá tener en cuenta las siguientes especificaciones:"
+     ]
+    },
+    {
+     "label": "Para el caso de",
+     "lines": [
+      "Se acreditará con:"
+     ]
+    },
+    {
+     "label": "Formación Académica",
+     "lines": [
+      "- Debe adjuntarse copia simple del Diploma, Constancia, Certificado u otro documento de acreditación a nombre de la nación.",
+      "- Según el nivel educativo solicitado, el diploma debe estar registrado en la SUNEDU.",
+      "- Para los títulos, grados o estudios de posgrado obtenidos en el extranjero, deben estar registrado en el registro de SERVIR, salvo que se encuentre inscrito en la SUNEDU.",
+      "- En caso que alguno de los diplomas se haya emitido en un idioma distinto al castellano, se deberá presentar además del diploma una traducción simple del mismo."
+     ]
+    },
+    {
+     "label": "Experiencia",
+     "lines": [
+      "- Se acredita con copia simple del documento.",
+      "- Para el caso de la experiencia laboral (general):",
+      "Constancias, carta y/o certificados de trabajo, contratos, órdenes de servicio, convenios, resoluciones que acrediten el período laborado (inicio y término). En caso de Contratos, Órdenes de Servicios, Convenios, resoluciones y otros similares, es necesario que se adjunten documentos adicionales que acrediten la fecha de término de los mismos.",
+      "La experiencia laboral general se contará desde el momento de egreso de la formación correspondiente, para lo cual, se debe adjuntar la constancia de egreso. En caso, no se adjunte la constancia de egreso, la experiencia se computa desde el bachiller o título.",
+      "Las prácticas pre profesionales por un período no menor de tres meses o hasta cuando el estudiante adquiera la condición de egresado, son consideradas como experiencia laboral.",
+      "- Para el caso de la experiencia específica:",
+      "La experiencia específica se refiere al cumplimiento del puesto o cargo, función o materia según lo indicado en los requisitos de la convocatoria, la cual debe reflejarse en las Constancias, carta y/o certificados de trabajo, contratos, órdenes de servicio, convenios y/o resoluciones que adjunta el postulante.",
+      "También se puede requerir que se cumpla con el desarrollo de funciones o desempeño en cargos en el sector público."
+     ]
+    },
+    {
+     "label": "Capacitaciones / Estudios de posgrado",
+     "lines": [
+      "- Se acredita con copia simple de las Constancias y/o Certificados expedidos por el Centro de Estudios, y debe acreditar el número de horas, en el mismo documento o en un documento adicional.",
+      "- Para ser considerado como Curso/Taller/Seminario/Capacitación la Constancia o Certificado deberá acreditar un mínimo de doce (12) horas académicas (no sumatorios).",
+      "- Para ser considerado como Diplomado o Especialización la constancia o certificado deberá acreditar un mínimo de noventa (90) horas académicas de estudio (no sumatorio). Los programas de especialización pueden ser desde 80 horas, si son organizados por disposición de un ente rector, en el marco de sus atribuciones normativas."
+     ]
+    },
+    {
+     "label": "Ofimática/Idiomas",
+     "lines": [
+      "- Según requerimiento de las áreas, estos conocimientos pueden ser sustentados con documentación o a través de declaración jurada o por algún otro mecanismo que dé cuenta de que el candidato cuenta con ellos."
+     ]
+    },
+    {
+     "label": "Habilidades/competencias",
+     "lines": [
+      "- Son evaluadas en cualquier etapa de la convocatoria y no requiere ser sustentado con documentación.",
+      "- Son las cualidades, en términos de capacidad y disposición de las personas para hacer algo, inherentes a sus características personales o adquiridas por la práctica constante, los cuales son requeridos según las funciones y/o cargo que se detalle en la convocatoria"
+     ]
+    },
+    {
+     "label": "Otros conocimientos",
+     "lines": [
+      "- Son evaluadas en cualquier etapa de la convocatoria y no requiere ser sustentado con documentación."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condiciones",
+   "blocks": [
+    {
+     "label": "Lugar de prestación del servicio",
+     "lines": [
+      "Los servicios se prestarán en la Sede Central del Instituto Nacional de Investigación en Glaciares y Ecosistemas de Montañas – INAIGEM",
+      "Sede: Huaraz",
+      "Provincia: Huaraz",
+      "Distrito: Independencia"
+     ]
+    },
+    {
+     "label": "Remuneración mensual",
+     "lines": [
+      "S/ 7 264.19 (Siete mil, doscientos sesenta y cuatro con 19/100 Soles) mensuales, los cuales incluyen los impuestos y afiliaciones de Ley, así como toda deducción aplicable al contratado bajo esta modalidad."
+     ]
+    },
+    {
+     "label": "Modalidad contractual",
+     "lines": [
+      "CAS transitorio"
+     ]
+    },
+    {
+     "label": "Duración del contrato",
+     "lines": [
+      "Tres (03) meses, renovable hasta el 31 de diciembre de 2025."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qué presentar",
+   "blocks": [
+    {
+     "lines": [
+      "- Los postulantes remitirán escaneado el Anexo Nº 04, el Anexo Nº 05, el Anexo Nº 06, Anexo 07, el Anexo 08, el Anexo 09 y documentación que sustente cumplimiento de los requisitos detallado en el numeral II., ordenado, foliado y rubricado en cada una de sus hojas en el margen superior derecho al correo (es de suma importancia cumplir con lo establecido en este lineamiento, su incumplimiento será causal de inadmisibilidad), bajo el siguiente orden:",
+      "- Anexo Nº 04, Carta de Presentación del Postulante, (descargar del portal web institucional).",
+      "- Anexo Nº 05, Formulario de Hoja de Vida, debidamente llenado y firmado (descargar del portal web institucional) y Documentación que sustente el cumplimiento de los requisitos mínimos establecidos en los términos de referencia.",
+      "- Anexo Nº 06, Declaración Jurada de Antecedentes, que debe estar debidamente llenada, firmada y colocar huella digital donde corresponda, (descargar del portal web institucional).",
+      "- Anexo 07, Declaración Jurada de Código Ética, que debe estar debidamente llenada, firmada y colocar huella digital donde corresponda, (descargar del portal web institucional).",
+      "- Anexo 08, Declaración Jurada de Parentesco que debe estar debidamente llenada, firmada y colocar huella digital donde corresponda, (descargar del portal web institucional).",
+      "- Anexo 09, Autorización de Notificación debe estar debidamente llenada, firmada y colocar huella digital donde corresponda, (descargar del portal web institucional).",
+      "- En caso de ser licenciado de las fuerzas armadas, adjuntar diploma de Licenciado.",
+      "- En caso de ser persona con discapacidad, se adjuntará el certificado de discapacidad emitido por la CONADIS.",
+      "Los datos que consignen en los referidos formatos tendrán carácter de declaración jurada, los mismos que están sujetos a fiscalización posterior conforme a las disposiciones contenidas en la Ley de Procedimiento Administrativo General N° 27444.",
+      "El foliado y firmado se iniciará a partir de la primera página e incluirá toda la documentación sin excepción de manera correlativa y consecutiva, caso contrario la propuesta NO SERA ADMITIDA.",
+      "NOTA IMPORTANTE:",
+      "LAS PROPUESTAS DEBERAN SER REMITIDAS DE MANERA VIRTUAL AL CORREO ELECTRÓNICO,",
+      "CONFORME AL CRONOGRAMA ESTABLECIDO Y EN EL HORARIO SEÑALADO PARA SU PRESENTACIÓN, OBSERVANDO LAS FORMALIDADES ANTES ANOTADAS, DE LO CONTRARIO SERÁ DESCALIFICADA.",
+      "- FORMALIDAD DE DOCUMENTACIÓN:",
+      "La presentación de los Anexos a), b), c) y e) deben ser presentados con la información requerida, foliados y firmados, caso contrario se procederá con descalificar al postulante, sin ser necesario la revisión del contenido de la documentación.",
+      "En caso no se envíe la documentación de manera virtual al correo, en la fecha indicada al citado correo, se procederá con no considerar al postulante quedando fuera del concurso público."
+     ]
+    }
+   ]
+  }
+ ]
+}
