@@ -39,8 +39,9 @@ también valen el carné virtual del portal y tu código en el SUM.
 También muestra el menú del día. Entra unos minutos antes, porque los tickets se
 acaban rápido.
 
-A la hora de comer, lleva el ticket y tu documento. El ticket es personal: no
-puedes pasárselo a otro.
+No hay tickets de papel. Aunque lo saques en persona, tu ticket aparece en el
+app: ábrelo antes de llegar a la puerta y ten tu documento a la mano. Es
+personal, no puedes pasárselo a otro.
 
 ## Si te quedaste sin ticket
 

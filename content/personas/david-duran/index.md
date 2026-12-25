@@ -12,5 +12,5 @@ Trabajo como desarrollador de software _full stack_ y estudio Física en San
 Marcos. Me interesan la materia condensada y la física computacional.
 
 Coordino el centro: organizo los proyectos, reviso y escribo guías y desarrollo
-este sitio. También representé a los estudiantes en el Consejo de Facultad de
-Ciencias Físicas, hasta junio de 2025.
+este sitio. Entre 2023 y 2025 también representé a los estudiantes en el Consejo
+de Facultad de Ciencias Físicas.
