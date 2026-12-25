@@ -43,6 +43,7 @@
     "searches": "bun scripts/searches.ts",
     "visits": "bun scripts/visits.ts",
     "landmask": "bun scripts/landmask.ts",
+    "outlines": "bun scripts/outlines.ts",
     "harvest": "uvx --with pypdf python -I harvest/opportunities/run.py",
     "harvest:age": "bun scripts/harvest-age.ts",
     "links": "bun scripts/links.ts",

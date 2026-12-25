@@ -4,21 +4,35 @@
 - page: /unmsm/pregrado/plan-2018/CFO401/examen-sustitutorio-2020-II
   course: Electricidad y Magnetismo
   figure: bombillas
-  alt: "Cuatro circuitos en serie con una batería, una bombilla y un medidor: en (a) y (d) el medidor es un voltímetro, y en (b) y (c) un amperímetro"
+  alt:
+    "Cuatro circuitos en serie con una batería, una bombilla y un medidor: en
+    (a) y (d) el medidor es un voltímetro, y en (b) y (c) un amperímetro"
   question: ¿En cuál de los circuitos brilla más la bombilla?
   detail: A es un amperímetro ideal y V, un voltímetro ideal.
-  answer: En (b) y en (c), y brilla igual en los dos. El amperímetro ideal no tiene resistencia, así que la bombilla recibe toda la tensión. El voltímetro ideal no deja pasar corriente, así que en (a) y (d) la bombilla queda apagada.
+  answer:
+    En (b) y en (c), y brilla igual en los dos. El amperímetro ideal no tiene
+    resistencia, así que la bombilla recibe toda la tensión. El voltímetro ideal
+    no deja pasar corriente, así que en (a) y (d) la bombilla queda apagada.
 - page: /unmsm/pregrado/plan-2018/CFO303/examen-parcial-2-salazar-2021-I
   course: Física Molecular
   figure: tres-bloques
-  alt: Recipiente con agua y tres bloques iguales, A, B y C, sumergidos a profundidades distintas
+  alt:
+    Recipiente con agua y tres bloques iguales, A, B y C, sumergidos a
+    profundidades distintas
   question: ¿A cuál de los tres bloques lo empuja más el agua?
   detail: Son idénticos y están suspendidos a distinta profundidad.
-  answer: A los tres igual. El empuje depende del volumen de agua que desplaza cada bloque, no de la profundidad.
+  answer:
+    A los tres igual. El empuje depende del volumen de agua que desplaza cada
+    bloque, no de la profundidad.
 - page: /unmsm/pregrado/plan-2018/CFO501/examen-parcial-2021-I
   course: Óptica
   figure: polarizadores
-  alt: Tres discos polarizadores. Los de los extremos están fijos, con ejes perpendiculares, y el del centro gira un ángulo theta igual a omega t
-  question: Dos polarizadores cruzados no dejan pasar luz. ¿Y si gira otro entre ellos?
+  alt:
+    Tres discos polarizadores. Los de los extremos están fijos, con ejes
+    perpendiculares, y el del centro gira un ángulo theta igual a omega t
+  question:
+    Dos polarizadores cruzados no dejan pasar luz. ¿Y si gira otro entre ellos?
   detail: Al primero le llega luz sin polarizar.
-  answer: Entonces sí pasa luz. Su intensidad sube y baja cuatro veces en cada vuelta del disco, entre cero y la octava parte de la que entró.
+  answer:
+    Entonces sí pasa luz. Su intensidad sube y baja cuatro veces en cada vuelta
+    del disco, entre cero y la octava parte de la que entró.

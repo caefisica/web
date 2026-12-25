@@ -16,6 +16,12 @@
     border: 0;
     user-select: none;
 
+    @media (width >= 62rem) {
+      position: sticky;
+      top: 5.5rem;
+      align-self: start;
+    }
+
     & legend {
       margin-bottom: 0.5rem;
       padding: 0;

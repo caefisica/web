@@ -3,9 +3,10 @@
 [English](../en/posgrado-extranjero.md)
 
 `/posgrado/` muestra qué física se investiga en universidades e institutos de
-fuera del Perú y cómo hacer ahí un posgrado: un mapa y una lista, que se filtran
-por área. Cada instituto tiene su página en `/posgrado/<id>/`, que crea el
-adaptador `content/posgrado/_content.gotmpl` a partir de `data/abroad.yaml`.
+fuera del Perú y cómo hacer ahí un posgrado: los países, del más cercano a Lima
+al más lejano, que se filtran por área. Cada instituto tiene su página en
+`/posgrado/<id>/`, que crea el adaptador `content/posgrado/_content.gotmpl` a
+partir de `data/abroad.yaml`.
 
 ## Datos
 

@@ -1,0 +1,23 @@
+{{- /* The countries of data/abroad.yaml, the nearest to Lima first: a slice of dicts with code, name, here, its institutions by name, and km, how far the nearest one is. Call it with partialCached. */ -}}
+{{- $limaLat := math.ToRadians -12.05 -}}
+{{- $limaLon := math.ToRadians -77.04 -}}
+{{- $earthRadius := 6371.0 -}}
+
+{{- $byCode := dict -}}
+{{- range sort hugo.Data.abroad.institutions "name" -}}
+	{{- $byCode = merge $byCode (dict .country (index $byCode .country | default slice | append .)) -}}
+{{- end -}}
+
+{{- $countries := slice -}}
+{{- range $code, $here := $byCode -}}
+	{{- $distances := slice -}}
+	{{- range $here -}}
+		{{- $spot := partial "posgrado/spot.html" . -}}
+		{{- $lat := math.ToRadians $spot.lat -}}
+		{{- $lon := math.ToRadians $spot.lon -}}
+		{{- $cosine := add (mul (math.Sin $limaLat) (math.Sin $lat)) (mul (math.Cos $limaLat) (math.Cos $lat) (math.Cos (sub $lon $limaLon))) -}}
+		{{- $distances = $distances | append (mul $earthRadius (math.Acos $cosine)) -}}
+	{{- end -}}
+	{{- $countries = $countries | append (dict "code" $code "name" (partial "fisicos/country.html" $code) "here" $here "km" (math.Min $distances)) -}}
+{{- end -}}
+{{- return sort $countries "km" -}}

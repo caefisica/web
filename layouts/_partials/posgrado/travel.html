@@ -1,0 +1,24 @@
+{{- /* The institutions abroad by country, the nearest to Lima first, each country with its outline. An institution is paired with its city's dot. place-finder.ts hides what an area leaves out. */ -}}
+<div class="travel-list">
+	<p class="travel-order">Del país más cercano a Lima al más lejano</p>
+	<ol class="travel">
+		{{- range partialCached "posgrado/countries.html" "" }}
+			{{- $km := string (mul 100 (int (math.Round (div .km 100)))) }}
+			<li id="pais-{{ lower .code }}">
+				<span class="travel-km">{{ replaceRE `^(\d\d)(\d{3})$` "$1 $2" $km }} km</span>
+				{{ partial "posgrado/outline.html" . }}
+				<div>
+					<h3>{{ partial "fisicos/flag.html" .code }}{{ .name }}</h3>
+					<ul>
+						{{- range .here }}
+							{{- $areas := slice }}
+							{{- range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end }}
+							<li data-areas="{{ delimit $areas " " }}" data-pair="{{ urlize .city }}"><a href="{{ (site.GetPage (printf "/posgrado/%s" .id)).RelPermalink }}">{{ .short | default .name }}{{ if ne .city (.short | default .name) }}<small>{{ .city }}</small>{{ end }}</a></li>
+						{{- end }}
+					</ul>
+				</div>
+			</li>
+		{{- end }}
+	</ol>
+</div>
+{{- /**/ -}}

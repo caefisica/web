@@ -1,0 +1,16 @@
+{{- /* A country's outline with a dot on each city that has an institution, larger where there are more. Decorative: the names are in the text beside it. The projection is the one of scripts/outlines.ts. Context: an entry of posgrado/countries.html. */ -}}
+{{- $outline := index hugo.Data.outlines .code -}}
+{{- if not $outline }}{{ errorf "data/outlines.json has no %s; run bun run outlines" .code }}{{ end -}}
+{{- $byCity := dict -}}
+{{- range .here }}{{ $byCity = merge $byCity (dict (urlize .city) (index $byCity (urlize .city) | default slice | append .)) }}{{ end -}}
+<svg class="country-outline" viewBox="0 0 240 240" aria-hidden="true">
+	<path fill-rule="evenodd" d="{{ $outline.path }}" />
+	{{- range $city, $here := $byCity }}
+		{{- $spot := partial "posgrado/spot.html" (index $here 0) }}
+		{{- $north := math.ToDegrees (math.Log (math.Tan (math.ToRadians (add 45.0 (div $spot.lat 2.0))))) }}
+		{{- $areas := slice }}
+		{{- range $here }}{{ range $area, $_ := .groups }}{{ $areas = $areas | append $area }}{{ end }}{{ end }}
+		<circle data-areas="{{ delimit (uniq $areas) " " }}" data-pair="{{ $city }}" cx="{{ math.Round (add $outline.x0 (mul $outline.scale $spot.lon)) }}" cy="{{ math.Round (sub $outline.y0 (mul $outline.scale $north)) }}" r="{{ add 5 (len $here) }}" />
+	{{- end }}
+</svg>
+{{- /**/ -}}

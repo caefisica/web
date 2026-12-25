@@ -3,9 +3,10 @@
 [Español](../es/posgrado-extranjero.md)
 
 `/posgrado/` shows what physics is researched at universities and institutes
-outside Peru and how to do a postgraduate degree there: a map and a list,
-filtered by area. Each institute has its page at `/posgrado/<id>/`, created by
-the adapter `content/posgrado/_content.gotmpl` from `data/abroad.yaml`.
+outside Peru and how to do a postgraduate degree there: the countries from the
+nearest to Lima to the farthest, filtered by area. Each institute has its page
+at `/posgrado/<id>/`, created by the adapter `content/posgrado/_content.gotmpl`
+from `data/abroad.yaml`.
 
 ## Data
 

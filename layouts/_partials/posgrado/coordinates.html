@@ -1,7 +1,5 @@
-{{- /* Where an institution of data/abroad.yaml stands on the map, as percentages of its width and height. The map is 150 by 102 units and has two frames, the Americas and an enlarged Europe: FRAMES in scripts/landmask.ts. An institution without `place` gives its own lat and lon. Context: the institution. */ -}}
-{{- $spot := . -}}
-{{- with .place }}{{ $spot = index (where hugo.Data.physicists.places "id" .) 0 }}{{ end -}}
-{{- if not (and $spot.lat $spot.lon) }}{{ errorf "data/abroad.yaml: %s has no coordinates; give it lat and lon" .id }}{{ end -}}
+{{- /* Where an institution of data/abroad.yaml stands on the map, as percentages of its width and height. The map is 150 by 102 units and has two frames, the Americas and an enlarged Europe: FRAMES in scripts/landmask.ts. Context: the institution. */ -}}
+{{- $spot := partial "posgrado/spot.html" . -}}
 {{- $x := add 128.0 $spot.lon -}}
 {{- $y := sub 57.0 $spot.lat -}}
 {{- if gt $spot.lon -20.0 -}}

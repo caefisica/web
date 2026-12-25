@@ -36,7 +36,8 @@ courses of `plan-2018/` and what each one has. The five entries of
 add a new page there. The cards of the course list (`ui/section-links.html`)
 also show its `description`. An entry with `quiet` is left out of the cards; the
 course list names it at the end. The home page does not read the menu:
-`home/sections.html` writes its sections one by one.
+`home/sections.html` writes its sections one by one, and the exam problems it
+shows are chosen by hand in `data/home-problems.yaml`.
 
 ## Names
 

@@ -2,9 +2,16 @@
 // assets/maps/land-dots.svg.
 import { YAML } from "bun";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
+import {
+  countryShapes,
+  readCountries,
+  readTopology,
+  rings,
+  type Geometry,
+  type Topology,
+} from "./atlas";
 
 const LAND = "node_modules/world-atlas/land-10m.json";
-const COUNTRIES = "node_modules/world-atlas/countries-10m.json";
 const PERU_ID = "604";
 const PLACES = "data/physicists.json";
 const OUT = "assets/maps/land.bin";
@@ -45,35 +52,6 @@ const FRAMES: Frame[] = [
 const DOT_STEP = 1.5;
 const ABROAD = "data/abroad.yaml";
 
-// The world atlas names a country by its ISO 3166 number.
-const COUNTRY_NUMBERS: Record<string, string> = {
-  AR: "032",
-  BR: "076",
-  CA: "124",
-  CL: "152",
-  CO: "170",
-  DE: "276",
-  ES: "724",
-  FR: "250",
-  IT: "380",
-  MX: "484",
-  NL: "528",
-  PR: "630",
-  US: "840",
-};
-
-interface Geometry {
-  type: string;
-  id?: string;
-  arcs: number[][] | number[][][];
-}
-
-interface Topology {
-  transform: { scale: [number, number]; translate: [number, number] };
-  arcs: [number, number][][];
-  objects: Record<string, { geometries: Geometry[] }>;
-}
-
 interface Box {
   south: number;
   west: number;
@@ -95,31 +73,13 @@ interface Frame {
 type Edge = [number, number, number, number];
 
 function edges(topo: Topology, geometries: Geometry[]): Edge[] {
-  const [sx, sy] = topo.transform.scale;
-  const [tx, ty] = topo.transform.translate;
-  const decoded = topo.arcs.map((arc) => {
-    let x = 0;
-    let y = 0;
-    return arc.map(([dx, dy]): [number, number] => [
-      (x += dx) * sx + tx,
-      (y += dy) * sy + ty,
-    ]);
-  });
   const out: Edge[] = [];
   // Even-odd filling needs only the segments, in any direction. Each ring's
   // arcs are added once per use, so an arc two rings share cancels out, as a
   // shared border should.
-  for (const g of geometries) {
-    const rings = (
-      g.type === "Polygon" ? g.arcs : (g.arcs as number[][][]).flat()
-    ) as number[][];
-    for (const ring of rings) {
-      const pts = ring.flatMap((ref) =>
-        ref < 0 ? [...decoded[~ref]].reverse() : decoded[ref],
-      );
-      seamSides(pts);
-      for (let i = 1; i < pts.length; i++) split(out, pts[i - 1], pts[i]);
-    }
+  for (const pts of rings(topo, geometries)) {
+    seamSides(pts);
+    for (let i = 1; i < pts.length; i++) split(out, pts[i - 1], pts[i]);
   }
   return out;
 }
@@ -279,8 +239,8 @@ function header(
   return new Uint8Array(view.buffer);
 }
 
-const land = JSON.parse(await readFile(LAND, "utf8")) as Topology;
-const countries = JSON.parse(await readFile(COUNTRIES, "utf8")) as Topology;
+const land = await readTopology(LAND);
+const countries = await readCountries();
 const { places } = JSON.parse(await readFile(PLACES, "utf8"));
 const landEdges = edges(land, land.objects.land.geometries);
 const peruEdges = edges(
@@ -358,13 +318,7 @@ function landDots(all: Edge[]): string[] {
 }
 
 function countryDots(code: string): string[] {
-  const number = COUNTRY_NUMBERS[code];
-  if (!number)
-    throw new Error(`${ABROAD}: add ${code} to COUNTRY_NUMBERS in landmask.ts`);
-  const shapes = countries.objects.countries.geometries.filter(
-    (g) => g.id === number,
-  );
-  return landDots(edges(countries, shapes));
+  return landDots(edges(countries, countryShapes(countries, code)));
 }
 
 // The flat map of /posgrado/: one path for each country with an institution,

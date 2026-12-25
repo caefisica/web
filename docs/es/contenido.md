@@ -36,7 +36,9 @@ cursos de `plan-2018/` y lo que tiene cada uno. Las cinco entradas de
 nueva se agrega ahí. Las tarjetas de la lista de cursos
 (`ui/section-links.html`) muestran además su `description`. Una entrada con
 `quiet` no sale en las tarjetas; la lista de cursos la nombra al final. La
-portada no lee el menú: `home/sections.html` escribe sus secciones una por una.
+portada no lee el menú: `home/sections.html` escribe sus secciones una por una,
+y los problemas de examen que muestra se eligen a mano en
+`data/home-problems.yaml`.
 
 ## Nombres
 
