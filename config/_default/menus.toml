@@ -1,4 +1,4 @@
-# The map of the site. The main menu's top-level entries are the header's links; with their children they are the footer and the page of each section (ui/section-links.html).
+# The map of the site. The main menu's top-level entries are the header's links; their children are the page of each section (ui/section-links.html). The footer has a menu of its own, below.
 # Internal entries use pageRef so a moved page fails the build instead of leaving a dead link.
 # params.description says what a page holds, wherever its name is listed.
 # params.quiet leaves the entry out of the cards of its section, which names it at the end instead.
@@ -301,33 +301,175 @@ weight = 30
 [social.params]
 icon = "brand-youtube"
 
-# The footer's last group: the project's own pages.
+# The footer's map: four groups of the same length, so the columns end together.
+# A page that is not here is one click away, on the page of its section.
 [[footer]]
+name = "Cursos"
+identifier = "cursos"
+weight = 10
+
+[[footer]]
+name = "Todos los cursos"
+pageRef = "/unmsm"
+parent = "cursos"
+weight = 10
+
+[[footer]]
+name = "Apuntes"
+pageRef = "/apuntes"
+parent = "cursos"
+weight = 20
+
+[[footer]]
+name = "Biblioteca"
+url = "https://216.empirical.workers.dev/"
+parent = "cursos"
+weight = 30
+
+[[footer]]
+name = "Herramientas"
+pageRef = "/herramientas"
+parent = "cursos"
+weight = 40
+
+[[footer]]
+name = "Docentes"
+pageRef = "/unmsm/docentes"
+parent = "cursos"
+weight = 50
+
+[[footer]]
+name = "San Marcos"
+identifier = "san-marcos"
+weight = 20
+
+[[footer]]
+name = "La facultad"
+pageRef = "/unmsm/facultad"
+parent = "san-marcos"
+weight = 10
+
+[[footer]]
+name = "Gobierno y gremios"
+pageRef = "/unmsm/gobierno"
+parent = "san-marcos"
+weight = 20
+
+[[footer]]
+name = "Trámites"
+pageRef = "/unmsm/tramites"
+parent = "san-marcos"
+weight = 30
+
+[[footer]]
+name = "Comedor"
+pageRef = "/unmsm/comedor"
+parent = "san-marcos"
+weight = 40
+
+[[footer]]
+name = "Vivienda"
+pageRef = "/unmsm/vivienda"
+parent = "san-marcos"
+weight = 50
+
+[[footer]]
+name = "Investigación"
+identifier = "investigacion"
+weight = 30
+
+[[footer]]
+name = "Grupos"
+pageRef = "/grupos"
+parent = "investigacion"
+weight = 10
+
+[[footer]]
+name = "Tesis"
+pageRef = "/tesis"
+parent = "investigacion"
+weight = 20
+
+[[footer]]
+name = "Charlas"
+pageRef = "/grabaciones"
+parent = "investigacion"
+weight = 30
+
+[[footer]]
+name = "Revista"
+pageRef = "/revista"
+parent = "investigacion"
+weight = 40
+
+[[footer]]
+name = "Fondos"
+pageRef = "/investigacion/fondos"
+parent = "investigacion"
+weight = 50
+
+[[footer]]
+name = "Al egresar"
+identifier = "al-egresar"
+weight = 40
+
+[[footer]]
+name = "Posgrado"
+pageRef = "/posgrado"
+parent = "al-egresar"
+weight = 10
+
+[[footer]]
+name = "Escuelas y estancias"
+pageRef = "/programas"
+parent = "al-egresar"
+weight = 20
+
+[[footer]]
+name = "Trabajo"
+pageRef = "/oportunidades"
+parent = "al-egresar"
+weight = 30
+
+[[footer]]
+name = "Físicos"
+pageRef = "/fisicos"
+parent = "al-egresar"
+weight = 40
+
+[[footer]]
+name = "Organizaciones"
+pageRef = "/organizaciones"
+parent = "al-egresar"
+weight = 50
+
+# The last row of the footer: the project's own pages.
+[[project]]
 name = "Equipo"
 pageRef = "/equipo"
 weight = 10
 
-[[footer]]
+[[project]]
 name = "Blog"
 pageRef = "/blog"
 weight = 20
 
-[[footer]]
+[[project]]
 name = "Contacto"
 pageRef = "/contacto"
 weight = 30
 
-[[footer]]
+[[project]]
 name = "Para docentes"
 pageRef = "/para-docentes"
 weight = 40
 
-[[footer]]
+[[project]]
 name = "GitHub"
 url = "https://github.com/caefisica/web"
 weight = 50
 
-[[footer]]
+[[project]]
 name = "Privacidad"
 pageRef = "/privacidad"
 weight = 60
