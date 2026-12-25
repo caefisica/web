@@ -3,6 +3,7 @@ title: "Física Nuclear I: examen parcial 2022-II (Flores)"
 layout: "exam"
 exam: "Examen parcial (Flores)"
 semester: "2022-II"
+author: "walter-flores-vega"
 date: 2026-12-22
 draft: false
 math: true

@@ -1,0 +1,1262 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "Michel van Biezen",
+  "updated": "2017-02-03",
+  "lessons": [
+    {
+      "id": "rLS4Q0KoSGI",
+      "title": "Differential Equation - Introduction (1 of 16) What is a Differential Equation?",
+      "duration": 241,
+      "section": "Introduction"
+    },
+    {
+      "id": "5mHKirsbdgY",
+      "title": "Differential Equation - Introduction (2 of 16) Real Situations Represented in Differential Equations",
+      "duration": 283,
+      "section": "Introduction"
+    },
+    {
+      "id": "HiNTasxqEZQ",
+      "title": "Differential Equation - Introduction (3 of 15) The Solution of a Differential Equation - Ex. 1",
+      "duration": 368,
+      "section": "Introduction"
+    },
+    {
+      "id": "OIH0IU91gBg",
+      "title": "Differential Equation - Introduction (4 of 15) The Solution of a Differential Equation - Ex. 2",
+      "duration": 244,
+      "section": "Introduction"
+    },
+    {
+      "id": "cioi4lRrAzw",
+      "title": "Differential Equation - Introduction (5 of 15) Real Example of a Differential Equation - 1",
+      "duration": 223,
+      "section": "Introduction"
+    },
+    {
+      "id": "h7QuYsrlOFY",
+      "title": "Differential Equation - Introduction (6 of 15) Real Example of a Differential Equation - 2",
+      "duration": 161,
+      "section": "Introduction"
+    },
+    {
+      "id": "jnlEJ6qMWq4",
+      "title": "Differential Equation - Introduction (7 of 15) Real Example of a Differential Eq - 3 Bernoulli's Eq.",
+      "duration": 350,
+      "section": "Introduction"
+    },
+    {
+      "id": "lquPp_Xnjtw",
+      "title": "Differential Equation - Introduction (8 of 15) Infinite Number of Solutions",
+      "duration": 251,
+      "section": "Introduction"
+    },
+    {
+      "id": "ChsA6Rpil3A",
+      "title": "Differential Equation - Introduction (9 of 15) General Solution vs Particular Solution",
+      "duration": 213,
+      "section": "Introduction"
+    },
+    {
+      "id": "D3V5FmAUrpE",
+      "title": "Differential Equation - Introduction (10 of 15) What Are Slope Fields and Solution Curves - 1?",
+      "duration": 278,
+      "section": "Introduction"
+    },
+    {
+      "id": "Ltmiq_-xeLs",
+      "title": "Differential Equation - Introduction (11 of 15) What Are Slope Fields and Solution Curves - 2?",
+      "duration": 319,
+      "section": "Introduction"
+    },
+    {
+      "id": "zGwgGu_daQg",
+      "title": "Differential Equation - Introduction (12 of 15) Types 1, 2, 3 of First Order Differential Equations",
+      "duration": 258,
+      "section": "Introduction"
+    },
+    {
+      "id": "GRuuw2sTTGk",
+      "title": "Differential Equation - Introduction (13 of 15) Types 4, 5, 6 of First Order Differential Equations*",
+      "duration": 259,
+      "section": "Introduction"
+    },
+    {
+      "id": "bsCEguOVG9s",
+      "title": "Differential Equation - Introduction (14 of 16) Second Order Differential Eqn. Linear vs Non-Linear",
+      "duration": 218,
+      "section": "Introduction"
+    },
+    {
+      "id": "X6lVPoJoUMo",
+      "title": "Differential Equation - Introduction (15 of 16) Second Order Differential Eqn. Linear Homogeneous",
+      "duration": 157,
+      "section": "Introduction"
+    },
+    {
+      "id": "vOZKABwk2gc",
+      "title": "Differential Equation - Introduction (16 of 16) 2nd Order Differential Eqn. Linear Non-Homogeneous",
+      "duration": 242,
+      "section": "Introduction"
+    },
+    {
+      "id": "Hs33JPY9ziw",
+      "title": "Playlist Organizer",
+      "duration": 69,
+      "section": "Introduction"
+    },
+    {
+      "id": "4JAovLLzIR0",
+      "title": "Differential Equation - 1st Order Solutions (1 of 8) Separation of Variables: Example 1",
+      "duration": 171,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "jE0RbFbeQeA",
+      "title": "Differential Equation - 1st Order Solutions (2 of 8) Separation of Variables: Example 2",
+      "duration": 141,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "LPWq5_hjK2U",
+      "title": "Differential Equation - 1st Order Solutions (3 of 8) Separation of Variables: Example 3",
+      "duration": 319,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "IpeYmCcVI9M",
+      "title": "Differential Equation - 1st Order Solutions (4 of 8) Separation of Variables with Initial Value",
+      "duration": 295,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "5DsEoDXiABU",
+      "title": "Differential Equation - 1st Order Solutions (5 of 8) Separation of Vari: Newton's Law of Cooling",
+      "duration": 347,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "eNqDwrprcKE",
+      "title": "Differential Equation - 1st Order Solutions (6 of 8) Separation of Variables with Initial Value",
+      "duration": 729,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "j4LXONxNHKg",
+      "title": "Differential Equation - 1st Order Solutions (7 of 8) How to Calculate Earth's Escape Velocity",
+      "duration": 674,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "DS78wFkrBmE",
+      "title": "Differential Equation - 1st Order Solutions (8 of 8) How to Calculate Parachutist's Terminal Speed",
+      "duration": 934,
+      "section": "First order: separation of variables"
+    },
+    {
+      "id": "AuFYr_JEa9Y",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (1 of 7) Introduction",
+      "duration": 263,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "78KeWJ78r8s",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (2 of 7) Example 1: 2xyy'-y^2+ x^2=0",
+      "duration": 409,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "UDkplx9rPzM",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (3 of 7) Ex. 2: xy'= x+y ERROR!!!",
+      "duration": 308,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "H0P5PFMNRGs",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (3.5 of 7) Example 2: xy'= x+y",
+      "duration": 275,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "nj2Wd8WObIk",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (4 of 7) Example 3",
+      "duration": 640,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "5YHw7x9XYGY",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (5 of 7) Example 4: x^2y'=x^2-xy+y^2",
+      "duration": 370,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "rPEx5ILE0b0",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (6 of 7) Example 5: y'=(y-x)/(y+x)",
+      "duration": 545,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "ivuBEwNFTGo",
+      "title": "Differential Equation - 1st Order: Reducible to Separable Forms (7 of 7) Example 6: y'=(y-x)^2",
+      "duration": 347,
+      "section": "First order: reduce to separable form"
+    },
+    {
+      "id": "qHoKBBm_b24",
+      "title": "Differential Equation - 1st Order Sol. (1 of 10) Exact Differentials: Introduction (Part 1)",
+      "duration": 322,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "ipVD8DHPNRs",
+      "title": "Differential Equation - 1st Order Sol. (2 of 10) Exact Differentials: Introduction (Part 2)",
+      "duration": 366,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "SFOVMlJ0RPI",
+      "title": "Differential Equation - 1st Order Sol. (3 of 10) Exact Differentials: Ex. 1, y^2dx+2xydy=0, A(x,y)",
+      "duration": 350,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "ghMXagGllrk",
+      "title": "Differential Equation - 1st Order Sol. (4 of 10) Exact Differentials: Ex. 2, y^2dx+2xydy=0, B(x,)",
+      "duration": 311,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "82CER4KgulU",
+      "title": "Differential Equation - 1st Order Sol. (5 of 10) Exact Differentials: Ex. 3, xy'+y+4=0",
+      "duration": 367,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "eLqvOH3_j8s",
+      "title": "Differential Equation - 1st Order Sol. (6 of 10) Exact Differentials: Ex. 5, (1/x)dy-(y/x^2)dx=0",
+      "duration": 326,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "tC-Ztq63YKY",
+      "title": "Differential Equation - 1st Order Sol. (7 of 10) Exact Differentials: Ex. 5, 2xsin3ydx+3x^2cos3ydy=0",
+      "duration": 320,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "lmjcFsPpwtI",
+      "title": "Differential Equation - 1st Order Sol. (8 of 10) Exact Differentials: Ex. 6, 2xlnydx+(x^2/y)dy=0",
+      "duration": 303,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "bY7A-ZI4cLU",
+      "title": "Differential Equation - 1st Order Sol. (9 of 10) Exact Differentials: Is the Eqn Exact? (Part 1/2)",
+      "duration": 206,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "vFwRQt48CDQ",
+      "title": "Differential Equation - 1st Order Sol. (10 of 10) Exact Differentials: Is the Eqn Exact? (Part 2/2)",
+      "duration": 139,
+      "section": "First order: exact differentials"
+    },
+    {
+      "id": "lnz5KcBMyo0",
+      "title": "Differential Equation - 1st Order: Integrating Factor (1 of 14) Exact Equation Revisited",
+      "duration": 591,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "h38hjTNh298",
+      "title": "Differential Equation - 1st Order: Integrating Factor (2 of 14) What if the Equation is NOT Exact?",
+      "duration": 479,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "xt6Gw3rzMwI",
+      "title": "Differential Equation - 1st Order: Integrating Factor (3 of 14) How to Find an Integrating Factor",
+      "duration": 576,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "YLv_phCtzr4",
+      "title": "Differential Equation - 1st Order: Integrating Factor (4 of 14) Solve Using an Integrating Factor",
+      "duration": 497,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "XAPivjDJ7KQ",
+      "title": "Differential Equation - 1st Order: Integrating Factor (5 of 14) Finding Multiple Integrating Factors",
+      "duration": 500,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "Nuun9GzdXoQ",
+      "title": "Differential Equation - 1st Order: Integrating Factor (6 of 14) Solve: Multiple Integrating Factors",
+      "duration": 254,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "FJTLz4CuSRg",
+      "title": "Differential Equation - 1st Order: Integrating Factor (7 of 14) Integrating Factor Theory",
+      "duration": 238,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "yHtzhIoAi5k",
+      "title": "Differential Equation - 1st Order: Integrating Factor (8 of 14) Integrating Factor Another Look - 1",
+      "duration": 252,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "bL2fH_NDcDY",
+      "title": "Differential Equation - 1st Order: Integrating Factor (9 of 14) Integrating Factor Another Look - 2",
+      "duration": 274,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "TWQGfBJRj3U",
+      "title": "Differential Equation - 1st Order: Integrating Factor (10 of 14) Solve Using Integrating Factor: Ex.",
+      "duration": 487,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "jj89a3IntRE",
+      "title": "Differential Equation - 1st Order: Integrating Factor (11 of 14) Solve Using Integrating Factor: Ex.",
+      "duration": 451,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "C3360fDphd4",
+      "title": "Differential Equation - 1st Order: Integrating Factor (12 of 14) Integrating Factor - 1/(y^n)",
+      "duration": 503,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "6MVU9Abs8wo",
+      "title": "Differential Equation - 1st Order: Integrating Factor (13 of 14) Integrating Factor - 1/(x^m)",
+      "duration": 395,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "z66tqUbvGYE",
+      "title": "Differential Equation - 1st Order: Integrating Factor (14 of 14) Infinite Integrating Factors",
+      "duration": 266,
+      "section": "First order: integrating factor"
+    },
+    {
+      "id": "mg-xBEgLMz8",
+      "title": "Differential Equation - 1st Order, Linear Form (1 of 9) Introduction",
+      "duration": 261,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "NBxAMPOgdYM",
+      "title": "Differential Equation - 1st Order, Linear Form (2 of 9) Example of Homogenous Equation",
+      "duration": 229,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "cR3pKh8Azoc",
+      "title": "Differential Equation - 1st Order, Linear Form (3 of 9) General Solution of the Non-Homogenous Eqn.",
+      "duration": 524,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "0DTt0x5_zOo",
+      "title": "Differential Equation - 1st Order, Linear Form (4 of 9) Example 1 of Non-Homogenous Form",
+      "duration": 161,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "TuPXk-iAZuc",
+      "title": "Differential Equation - 1st Order, Linear Form (5 of 9) Example 2 of Non-Homogenous Form",
+      "duration": 204,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "CyIANHaot6o",
+      "title": "Differential Equation - 1st Order, Linear Form (6 of 9) Example 3 of Non-Homogenous Form",
+      "duration": 184,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "PFdeR1gNW-M",
+      "title": "Differential Equation - 1st Order, Linear Form (7 of 9) Example 4 of Non-Homogenous Form",
+      "duration": 210,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "sf5cVowJgIw",
+      "title": "Differential Equation - 1st Order, Linear Form (8 of 9) Example 5 of Non-Homogenous Form",
+      "duration": 187,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "pmvvOXq2RjA",
+      "title": "Differential Equation - 1st Order, Linear Form (9 of 9) Example 5 of Non-Homogenous Form",
+      "duration": 302,
+      "section": "First order: linear equations"
+    },
+    {
+      "id": "mgxeqKcBxgY",
+      "title": "Differential Equation - 1st Order Linear: Variation of Parameters (1 of 4) Theory",
+      "duration": 343,
+      "section": "First order: variation of parameters"
+    },
+    {
+      "id": "Gq3PXhB78ws",
+      "title": "Differential Equation - 1st Order Linear: Variation of Parameters (2 of 4) Example 1",
+      "duration": 303,
+      "section": "First order: variation of parameters"
+    },
+    {
+      "id": "pmzmtVcK76w",
+      "title": "Differential Equation - 1st Order Linear: Variation of Parameters (3 of 4) Example 2",
+      "duration": 180,
+      "section": "First order: variation of parameters"
+    },
+    {
+      "id": "-V53Xi4gzBA",
+      "title": "Differential Equation - 1st Order Linear: Variation of Parameters (4 of 4) Example 3",
+      "duration": 147,
+      "section": "First order: variation of parameters"
+    },
+    {
+      "id": "Ql4RWTUKZLU",
+      "title": "Differential Equation - 1st Order Linear: Applications (1 of 4) Voltage Drop of Electric Circuit",
+      "duration": 208,
+      "section": "First order: circuit equations"
+    },
+    {
+      "id": "DHpLVs7P-s4",
+      "title": "Differential Equation - 1st Order Linear: Applications (2 of 4) i(t)=? of the RL Circuit",
+      "duration": 407,
+      "section": "First order: circuit equations"
+    },
+    {
+      "id": "aiW3Qg_UVoE",
+      "title": "Differential Equation - 1st Order Linear: Applications (3 of 4) i(t)=? of the RL Circuit",
+      "duration": 554,
+      "section": "First order: circuit equations"
+    },
+    {
+      "id": "gtitK8PnU4w",
+      "title": "Differential Equation - 1st Order Linear: Applications (4 of 4) i(t)=? of the RC Circuit",
+      "duration": 374,
+      "section": "First order: circuit equations"
+    },
+    {
+      "id": "oFuz9YEERYw",
+      "title": "Differential Equation - 2nd Order Linear (1 of 17) Introduction",
+      "duration": 223,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "aA4TNJKvFCQ",
+      "title": "Differential Equation - 2nd Order Linear (2 of 17) Homogeneous: Special Case #1",
+      "duration": 174,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "HZYhaxyqw8k",
+      "title": "Differential Equation - 2nd Order Linear (3 of 17) Homogeneous: Special Case #2",
+      "duration": 150,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "Oxv4EIXz4CQ",
+      "title": "Differential Equation - 2nd Order Linear (4 of 17) The Fundamental Theory",
+      "duration": 240,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "oItnzOZsayA",
+      "title": "Differential Equation - 2nd Order Linear (5 of 17) Homogeneous with Constant Coefficients",
+      "duration": 406,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "7m9qhx_wsIY",
+      "title": "Differential Equation - 2nd Order Linear (6 of 17) Homogeneous with Constant Coefficients Ex. 1",
+      "duration": 302,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "fF-LsJm4lAQ",
+      "title": "Differential Equation - 2nd Order Linear (7 of 17) Homogeneous with Constant Coefficients Ex. 2",
+      "duration": 174,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "Kqtyy7Rw0jw",
+      "title": "Differential Equation - 2nd Order Linear (8 of 17) Homogeneous with Constant Coeff: Another Look",
+      "duration": 344,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "V9bl02Ffo_o",
+      "title": "Differential Equation - 2nd Order Linear (9 of 17) Homogeneous with Constant Coeff: Free Oscillator",
+      "duration": 428,
+      "section": "Second order: introduction"
+    },
+    {
+      "id": "GSPIaPQUmUU",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (1 of 58) What is a Laplace Transform?",
+      "duration": 362,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "Mw-vN-Qfys4",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (2 of 58) What is a Laplace Transform? Math Def",
+      "duration": 342,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "uB5-f15EXGw",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (3 of 58) The Laplace Transform of f(t)=t",
+      "duration": 280,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "97utgJduqgA",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (4 of 58) The Laplace Transform of f(t)=e^(at)",
+      "duration": 175,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "GnM-Mha9iYs",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (5 of 58) The Laplace Transform of f(t)=cos(wt)",
+      "duration": 484,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "9TBuNNJvgt0",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (6 of 58) The Laplace Transform of f(t)=sin(wt)",
+      "duration": 388,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "2qc80-R1SpU",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (7 of 58) Laplace Transform of f(t)=cos(wt)e^(at)",
+      "duration": 430,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "AamdfT6rSHk",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (8 of 58) s-Domain Equivalent of an Inductor",
+      "duration": 415,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "zogAyFQadTA",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (10 of 58) Analyzing a RCL Circuit in the s-Domain",
+      "duration": 227,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "yR9yKKGSGhE",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (11 of 58) The Laplace Transform Table",
+      "duration": 271,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "M6ZHnXwZJuE",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (12 of 58) The Inverse of the Laplace Transform",
+      "duration": 174,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "3ieco--qaLQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (13 of 58) The Inverse[Laplace Transf] Strategy 1",
+      "duration": 274,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "3QPyMJrvl-8",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (14 of 58) The Inverse[Laplace Transf] Strategy 2",
+      "duration": 310,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "N7Tt1kJ55tU",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (15 of 58) The Inverse[Laplace Transf] Strategy 3",
+      "duration": 491,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "0sdoCN5LIP8",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (16 of 58) The Residue Method",
+      "duration": 314,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "e0mqqM6k77Y",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (17 of 58) Linear Properties of the Laplace Transf",
+      "duration": 101,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "TV6a8JR2a3o",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (18 of 58) Translation Prop of the Laplace Transf",
+      "duration": 227,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "cPS6MNnQUKI",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (19 of 58) Shifting Prop. of the Laplace Transf",
+      "duration": 244,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "Qko5eMH8pU8",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (20 of 58) Laplace Transform of the 1st Derivative",
+      "duration": 274,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "lLxJgCampBc",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (21 of 58) Laplace Transf of the 1st Derivative: 1",
+      "duration": 183,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "I2zVu48uXb8",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (22 of 58) Laplace Transf of the 2nd Derivative",
+      "duration": 138,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "hxGu_Yz_OUY",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (23 of 58) Laplace Transf of the 3rd Derivative",
+      "duration": 183,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "osiq724KvlI",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (24 of 58) Solving a 2nd Order Differential Eqn",
+      "duration": 429,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "QqLVPgIO6co",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (25 of 58) Inverse Laplace Transform=? Ex. 1",
+      "duration": 148,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "bQzPC0feIlc",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (26 of 58) Inverse Laplace Transform=? Ex. 2",
+      "duration": 225,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "FtklGY3OE-c",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (27 of 58) Inverse Laplace Transform=? Ex. 3",
+      "duration": 442,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "vjg9Nox6lMQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (28 of 58) Inverse Laplace Transform=? Ex. 4",
+      "duration": 251,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "RRrrFgRiUrQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (29 of 58) Inverse Laplace Transform=? Ex. 5",
+      "duration": 378,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "CqC3jD90BfQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (30 of 58) Solving Differential Equation Ex. 1",
+      "duration": 490,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "IfL4_lCC8Bs",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (31 of 58) Solving Differential Equation Ex. 2",
+      "duration": 282,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "o8tIH0n6QKo",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (32 of 58) Solving Differential Equation Ex. 3",
+      "duration": 503,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "ojmjvUZdcAQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (33 of 58) Solving Differential Equation Ex. 4",
+      "duration": 440,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "jbBW9iCxobM",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (34 of 58) Shifting on the s-Domain Revisited",
+      "duration": 327,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "srIT0tqRULM",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (35 of 58) Shifting on the t-Axis Revisited",
+      "duration": 329,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "7XDI4Fd1OD0",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (36 of 58) Find the Laplace Transform",
+      "duration": 271,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "h5-H90qhp2k",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (37 of 58) Response to an RC Circuit",
+      "duration": 445,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "z8fm4VA4AWk",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (38 of 58) Response to an Undamped System 1",
+      "duration": 498,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "uthD78wbNNM",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (39 of 58) Response to a Damped System 2",
+      "duration": 624,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "73a18gNHPuc",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (40 of 58) Laplace Transform of the Integral",
+      "duration": 179,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "uTbTzt3PsCE",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (41 of 58) Laplace Transform of the Integral Ex.",
+      "duration": 377,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "_iwwvHD_2r4",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (42 of 58) Solving a Non-Homogeneous Diff. Eqn. 1",
+      "duration": 669,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "EW5xUL8mBrs",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (43 of 58) Solving a Non-Homogeneous Diff. Eqn. 2",
+      "duration": 634,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "3S2uDCroZ7k",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (44 of 58) What is Convolution? Def. 1",
+      "duration": 438,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "LMbDM3qqkU4",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (45 of 58) What is Convolution? Def. 1: Ex.",
+      "duration": 451,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "LnwAG0K90vQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (46 of 58) What is Convolution? Def. 1: Ex.",
+      "duration": 369,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "7YCOKl7pEbQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (47 of 58) What is Convolution? Def. 2: Graph 1",
+      "duration": 545,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "_wLpiZB4zrg",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (48 of 58) What is Convolution? Def. 2: Graph 2",
+      "duration": 379,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "i-5ipjyVrJs",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (49 of 58) What is Convolution? Example 2",
+      "duration": 420,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "UJOTjNYEg7E",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (50 of 58) What is Convolution? Example 3",
+      "duration": 381,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "MttJPt2dPaw",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (51 of 58) What is Convolution? Example 4",
+      "duration": 352,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "egoCdz9r5xs",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (52 of 58) What is Convolution? Circuit Ex.",
+      "duration": 644,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "a54WNs0qjgg",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (53 of 58) Laplace Transform of Periodic Fct.",
+      "duration": 244,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "3I4GEK3Cstg",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (54 of 58) Laplace Transform of Periodic Function",
+      "duration": 237,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "LLm5n0lPDSU",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (55 of 58) Laplace Transform of Periodic Fct. Sum.",
+      "duration": 219,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "HWx67XoK-gY",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (56 of 58) Undamped System with a Spring",
+      "duration": 772,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "VvDQtArBKo8",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (57 of 58) Convolution Example",
+      "duration": 197,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "CQarhI6DpDQ",
+      "title": "Electrical Engineering: Ch 16: Laplace Transform (58 of 58) Solve the Integrodifferential Equation",
+      "duration": 556,
+      "section": "Laplace transform"
+    },
+    {
+      "id": "AYMPeaYz0Tg",
+      "title": "Differential Equation - 2nd Order (1 of 54) Overview",
+      "duration": 264,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "u5h0pQC9xmc",
+      "title": "Differential Equation - 2nd Order (2 of 54) The Characteristic Equation",
+      "duration": 371,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "L8dAVcRC1b8",
+      "title": "Differential Equation - 2nd Order (3 of 54) The Harmonic Oscillator",
+      "duration": 341,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "wkSjoYHatww",
+      "title": "Differential Equation - 2nd Order (4 of 54) The Mechanical - Electrical Equivalence",
+      "duration": 130,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "tOxgeskwXek",
+      "title": "Differential Equation - 2nd Order (5 of 54) Linear vs NON-Linear 2nd Order Diff. Eqn.",
+      "duration": 139,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "3zYKGeU4ujE",
+      "title": "Differential Equation - 2nd Order (6 of 54) The Superposition Principle",
+      "duration": 221,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "mZOJFbtcmmc",
+      "title": "Differential Equation - 2nd Order (7 of 54) The Superposition Principle: Example",
+      "duration": 201,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "CNrQcfJGK2k",
+      "title": "Differential Equation - 2nd Order (8 of 54) The Initial Value Problem",
+      "duration": 147,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "9TvmLBytAsU",
+      "title": "Differential Equation - 2nd Order (9 of 54) The Initial Value Problem: Example 1",
+      "duration": 313,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "0UaLkJn0iyA",
+      "title": "Differential Equation - 2nd Order (10 of 54) The Initial Value Problem: Example 2",
+      "duration": 396,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "RYf_gVYVVa4",
+      "title": "Differential Equation - 2nd Order (11 of 54) The Linearly Independent Solution",
+      "duration": 77,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "B7dTYD0lLW0",
+      "title": "Differential Equation - 2nd Order (12 of 54) The Linearly Independent Sol.: Checked with Wronskian",
+      "duration": 113,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "IB5sGYTvcWc",
+      "title": "Differential Equation - 2nd Order (13 of 54) Wronskian Test for Independence",
+      "duration": 206,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "27svtbX-cdk",
+      "title": "Differential Equation - 2nd Order (14 of 54) The Characteristic Eqn. - 2 Real Roots: Ex. 1",
+      "duration": 175,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "xRyRAKvV6ak",
+      "title": "Differential Equation - 2nd Order (15 of 54) The Characteristic Eqn. - 2 Real Roots: Ex. 2",
+      "duration": 278,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "7Pp1ju6qWHk",
+      "title": "Differential Equation - 2nd Order (16 of 54) The Characteristic Eqn. - 2 Real Roots: Ex. 3",
+      "duration": 130,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "VJ9mBP30aW0",
+      "title": "Differential Equation - 2nd Order (17 of 54) The Characteristic Eqn. - Real Repeated Roots",
+      "duration": 165,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "DnOCHJbLPTA",
+      "title": "Differential Equation - 2nd Order (18 of 54) The Chara. Eqn. - Real Repeated Roots: Initial Cond.",
+      "duration": 341,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "OuNjT1LKQVU",
+      "title": "Differential Equation - 2nd Order (19 of 54) Find the Original Diff. Eqn. Given General Sol.: 1",
+      "duration": 154,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "gYtBPPkdb_w",
+      "title": "Differential Equation - 2nd Order (20 of 54) Find the Original Diff. Eqn. Given General Sol.: 2",
+      "duration": 113,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "4Xp4_G-hIGM",
+      "title": "Differential Equation - 2nd Order (21 of 54) Constant Coeff. w/ Complex Roots: Another Look",
+      "duration": 352,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "QuR7-rVm8Q8",
+      "title": "Differential Equation - 2nd Order (22 of 54) Constant Coeff. w/ Complex Roots: Example 1",
+      "duration": 162,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "jMeYmTq2W5w",
+      "title": "Differential Equation - 2nd Order (23 of 54) Constant Coeff. w/ Complex Roots: Example 2",
+      "duration": 481,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "oAM_aMexVzk",
+      "title": "Differential Equation - 2nd Order (24 of 54) Constant Coeff. w/ Complex Roots: Example 3",
+      "duration": 119,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "SuwjvGGMpR4",
+      "title": "Differential Equation - 2nd Order (25 of 54) Constant Coeff. w/ Complex Roots: Example 4",
+      "duration": 145,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "oTfPvMVn1KU",
+      "title": "Differential Equation - 2nd Order (26 of 54) General Solution y(t)=? When y-term is Missing",
+      "duration": 404,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "tPwMtNK9oNs",
+      "title": "Differential Equation - 2nd Order (27 of 54) General Solution y(t)=? When y-term is Missing Ex.",
+      "duration": 326,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "dO2vQgJSgc4",
+      "title": "Differential Equation - 2nd Order (28 of 54) y(t)=? When y-term is Missing; Summary",
+      "duration": 144,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "Izmkk1Ry3Wc",
+      "title": "Differential Equation - 2nd Order (29 of 54) Initial Value Problem vs Boundary Value Problem",
+      "duration": 157,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "WcBevp9kDTc",
+      "title": "Differential Equation - 2nd Order (30 of 54) Initial Value Problem",
+      "duration": 297,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "1-mhqyPmoGM",
+      "title": "Differential Equation - 2nd Order (31 of 54) General Approach to Find y(t)=? (Missing y-term)",
+      "duration": 548,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "rWamW5Orc7w",
+      "title": "Differential Equation - 2nd Order (32 of 54) Abel's Theorem",
+      "duration": 232,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "D0nag8a7t1Y",
+      "title": "Differential Equation - 2nd Order (33 of 54) Abel's Theorem: Example",
+      "duration": 606,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "R1RthqErezk",
+      "title": "Differential Equation - 2nd Order (34 of 54) Summary of Solution (2nd Order Homogen D. E.)",
+      "duration": 210,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "UBFj9mFMW7c",
+      "title": "Differential Equation - 2nd Order (35 of 54) Summary of Solution: Ex. Case 1",
+      "duration": 263,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "D1x7PVlrSyY",
+      "title": "Differential Equation - 2nd Order (36 of 54) Summary of Solution: Ex. Case 2 B^2-4ac=0",
+      "duration": 320,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "89UHD2-dZUw",
+      "title": "Differential Equation - 2nd Order (37 of 54) Summary of Solution: Ex. Case 3",
+      "duration": 489,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "TrJ-3athaEg",
+      "title": "Differential Equation - 2nd Order (38 of 54) Sovling Non-Homog. 2nd Ord. Diff. Eqn. Overview",
+      "duration": 232,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "moqgrw4KegU",
+      "title": "Differential Equation - 2nd Order (39 of 54) Method of Undetermined Coefficient",
+      "duration": 290,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "yNvI68d_VL0",
+      "title": "Differential Equation - 2nd Order (40 of 54) Method of Undetermined Coefficient: Ex. 1",
+      "duration": 326,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "iFxmB9bA82E",
+      "title": "Differential Equation - 2nd Order (41 of 54) Method of Undetermined Coefficient: Ex. 2",
+      "duration": 459,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "l5MTrTvaxpM",
+      "title": "Differential Equation - 2nd Order (42 of 54) Method of Undetermined Coefficient: Ex. 3",
+      "duration": 469,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "Yiy60y_mAXQ",
+      "title": "Differential Equation - 2nd Order (43 of 54) General Principle of Superposition",
+      "duration": 172,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "oljJMmQ3Oes",
+      "title": "Differential Equation - 2nd Order (44 of 54) Method of Undetermined Coefficients",
+      "duration": 100,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "C711WQk65w8",
+      "title": "Differential Equation - 2nd Order (45 of 54) Method of Undetermined Coefficients: g(t)=Sums",
+      "duration": 194,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "YjDJ4D0coBM",
+      "title": "Differential Equation - 2nd Order (46 of 54) Method of Undetermined Coefficients: Part 1",
+      "duration": 314,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "XZH-JbWqO6Y",
+      "title": "Differential Equation - 2nd Order (47 of 54) Method of Undetermined Coefficients: Part 2",
+      "duration": 451,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "OgJhlT_0nCo",
+      "title": "Differential Equation - 2nd Order (48 of 54) Method of Undetermined Coefficients: g(t)=Prod.",
+      "duration": 369,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "Gi5KjsidIpA",
+      "title": "Differential Equation - 2nd Order (49 of 54) Method of Variation of Parameters",
+      "duration": 389,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "K6Cy5kq_ocI",
+      "title": "Differential Equation - 2nd Order (50 of 54) Method of Variation of Parameters: Part 1/4",
+      "duration": 603,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "Dcgbfz4dau4",
+      "title": "Differential Equation - 2nd Order (51 of 54) Method of Variation of Parameters: Part 2/4",
+      "duration": 442,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "j8dpftqI53k",
+      "title": "Differential Equation - 2nd Order (52 of 54) Method of Variation of Parameters: Part 3/4",
+      "duration": 251,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "OzhfKY6kVM0",
+      "title": "Differential Equation - 2nd Order (53 of 54) Method of Variation of Parameters: Part 4/4",
+      "duration": 167,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "UfZVBWO30M4",
+      "title": "Differential Equation - 2nd Order (54 of 84) Method of Variation of Parameters: Ex. 1",
+      "duration": 485,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "3Gi7NAZmaQU",
+      "title": "Differential Equation - 2nd Order (55 of 84) Method of Undetermine Coeff.: Ex.",
+      "duration": 303,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "40tAOvUtRkA",
+      "title": "Differential Equation - 2nd Order (56 of 84) Method of Variation of Parameters: Ex. 2",
+      "duration": 615,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "21UukhcDiDw",
+      "title": "Differential Equation - 2nd Order (57 of 84) Method of Variation of Parameters: Ex. 3",
+      "duration": 601,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "VuHkhMKhrxU",
+      "title": "Differential Equation - 2nd Order (58 of 84) Method of Variation of Parameters: Ex. 4",
+      "duration": 578,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "h-H38H7jKQM",
+      "title": "Differential Equation - 2nd Order (59 of 84) Laplace Transform (Homog. Eqn.)",
+      "duration": 357,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "74QUHlsH5UM",
+      "title": "Differential Equation - 2nd Order (60 of 84) Laplace Transform (NON-Homog. Eqn.)",
+      "duration": 492,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "c51h_cp56Ng",
+      "title": "Differential Equation - 2nd Order (61 of 84) Methods to Solve Diff. Eqn. w/ Variable Coeff.",
+      "duration": 298,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "wi2RWdWC_Vg",
+      "title": "Differential Equation - 2nd Order (62 of 84) Missing y-Term w/ Variable Coeff. (Homog. Eq)",
+      "duration": 318,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "3u_s3LjAiNI",
+      "title": "Differential Equation - 2nd Order (63 of 84) Missing y-Term w/ Variable Coeff (NON-Homog)",
+      "duration": 317,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "x7u2yIfnlV0",
+      "title": "Differential Equation - 2nd Order (64 of 84) Reduction Method - General Method",
+      "duration": 198,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "uaqNW58qQec",
+      "title": "Differential Equation - 2nd Order (65 of 84) Reduction Method: Example",
+      "duration": 337,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "Pi8sqrNS_5I",
+      "title": "Differential Equation - 2nd Order (66 of 84) Euler Eqn. (Cauchy Eqn.) General Case",
+      "duration": 240,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "3iMWzWbT7WE",
+      "title": "Differential Equation - 2nd Order (67 of 84) Euler Eqn. (Cauchy Eqn.): Ex. 1",
+      "duration": 346,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "cC4wLkuKVMg",
+      "title": "Differential Equation - 2nd Order (68 of 84) Euler Eqn. (Cauchy Eqn.): Ex. 2",
+      "duration": 267,
+      "section": "Second order: a complete overview"
+    },
+    {
+      "id": "EQ9in0rEtV0",
+      "title": "Differential Equation - 2nd Order (69 of 84) Euler Eqn. (Cauchy Eqn.): Ex. 3***",
+      "duration": 281,
+      "section": "Second order: a complete overview"
+    }
+  ]
+}

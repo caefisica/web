@@ -1,29 +1,51 @@
-{{- /* The talks, theses and journal articles on the subject of one talk or thesis, from data/related.json. An id that the other data files no longer hold is skipped, because related.json is written after them. Context: the item's entry in related.json, a dict with optional talks, theses and articles. */ -}}
-{{- $rel := . | default dict -}}
+{{- /*
+Where one talk or thesis leads: its speakers' videos at other events, and the talks, theses and journal articles on its subject. It goes after the record's own text and renders nothing when there is nowhere to go.
+Context: dict with related, the record's entry in data/related.json (optional talks, theses and articles), and optional elsewhere, a recording's rows of the same name.
+An id that the other data files no longer hold is skipped, because related.json is written after them.
+*/ -}}
+{{- $related := .related | default dict -}}
 {{- $talks := slice -}}
-{{- range $rel.talks }}{{ with index (where hugo.Data.recordings.recordings "id" .) 0 }}{{ $talks = $talks | append . }}{{ end }}{{ end -}}
+{{- range $related.talks }}{{ with index (where hugo.Data.recordings.recordings "id" .) 0 }}{{ $talks = $talks | append . }}{{ end }}{{ end -}}
 {{- $theses := slice -}}
-{{- range $rel.theses }}{{ with index (where hugo.Data.theses.theses "id" .) 0 }}{{ $theses = $theses | append . }}{{ end }}{{ end -}}
+{{- range $related.theses }}{{ with index (where hugo.Data.theses.theses "id" .) 0 }}{{ $theses = $theses | append . }}{{ end }}{{ end -}}
 {{- $articles := slice -}}
-{{- range $doi := $rel.articles -}}
+{{- range $doi := $related.articles -}}
 	{{- range $i := hugo.Data.journal.issues }}{{ with index (where $i.articles "doi" $doi) 0 }}{{ $articles = $articles | append (dict "article" . "issue" $i "issueNote" true) }}{{ end }}{{ end -}}
 {{- end -}}
-{{- with $talks }}
-	<h2 id="charlas-relacionadas">Charlas relacionadas</h2>
-	<ul class="rows">
-		{{- range . }}{{ partial "grabaciones/row.html" (dict "recording" . "note" (index (where hugo.Data.recordings.series "id" .series) 0).name) }}{{ end }}
-	</ul>
-{{- end }}
-{{- with $theses }}
-	<h2 id="tesis-relacionadas">Tesis relacionadas</h2>
-	<ul class="rows">
-		{{- range . }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
-	</ul>
-{{- end }}
-{{- with $articles }}
-	<h2 id="articulos-relacionados">Artículos relacionados</h2>
-	<ul class="rows">
-		{{- range . }}{{ partial "revista/row.html" . }}{{ end }}
-	</ul>
+{{- if or .elsewhere $talks $theses $articles }}
+	<div class="related">
+		{{- with .elsewhere }}
+			<section class="section-group band scroll-mt-20" id="en-otros-eventos">
+				<h2>Grabaciones en otros eventos</h2>
+				<ul class="rows">
+					{{- range . }}{{ partial "grabaciones/elsewhere-row.html" . }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
+		{{- with $talks }}
+			<section class="section-group band" id="charlas-relacionadas">
+				<h2>Charlas relacionadas</h2>
+				<ul class="rows">
+					{{- range . }}{{ partial "grabaciones/row.html" (dict "recording" . "note" (index (where hugo.Data.recordings.series "id" .series) 0).name) }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
+		{{- with $theses }}
+			<section class="section-group band" id="tesis-relacionadas">
+				<h2>Tesis relacionadas</h2>
+				<ul class="rows">
+					{{- range . }}{{ partial "tesis/row.html" (dict "thesis" .) }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
+		{{- with $articles }}
+			<section class="section-group band" id="articulos-relacionados">
+				<h2>Artículos relacionados</h2>
+				<ul class="rows">
+					{{- range . }}{{ partial "revista/row.html" . }}{{ end }}
+				</ul>
+			</section>
+		{{- end }}
+	</div>
 {{- end }}
 {{- /**/ -}}

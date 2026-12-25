@@ -3,6 +3,7 @@ title: "Física Molecular: examen parcial 1, 2021-I (Salazar)"
 layout: "exam"
 exam: "Examen parcial 1 (Salazar)"
 semester: "2021-I"
+author: "luis-salazar-de-paz"
 original: "https://drive.google.com/file/d/1V2DgVFQh5_Cvg7dw1-OB9msVhVCH1rPj/view"
 date: 2026-12-22
 draft: false

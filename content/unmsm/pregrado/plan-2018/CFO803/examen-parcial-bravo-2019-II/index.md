@@ -3,6 +3,7 @@ title: "Física Nuclear I: examen parcial 2019-II (Bravo)"
 layout: "exam"
 exam: "Examen parcial (Bravo)"
 semester: "2019-II"
+author: "jorge-aurelio-bravo-cabrejos"
 date: 2026-12-22
 draft: false
 math: true

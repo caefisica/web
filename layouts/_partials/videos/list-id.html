@@ -1,7 +1,7 @@
 {{- /*
-The key of a playlist's data in data/playlists/: a YouTube list's id, a shared Drive folder's id, or nptel- and the number of an NPTEL course. Any other link has none. Context: the list's url. scripts/playlists.ts writes the data under the same keys.
+The key of a playlist's data in data/playlists/: a YouTube list's id, a shared Drive folder's id, nptel- and the number of an NPTEL course, or the first id of a course that joins several YouTube lists. Any other link has none. Context: the list's entry in playlists.yaml. scripts/playlists.ts writes the data under the same keys.
 */ -}}
-{{- $url := urls.Parse . -}}
+{{- $url := urls.Parse .url -}}
 {{- $id := $url.Query.Get "list" -}}
 {{- if and (not $id) (eq $url.Host "drive.google.com") -}}
 	{{- with findRESubmatch `^/drive/folders/([\w-]+)` $url.Path 1 }}{{ $id = index . 0 1 }}{{ end -}}
@@ -9,4 +9,5 @@ The key of a playlist's data in data/playlists/: a YouTube list's id, a shared D
 {{- if and (not $id) (eq $url.Host "nptel.ac.in") -}}
 	{{- with findRESubmatch `^/courses/(\d+)` $url.Path 1 }}{{ $id = printf "nptel-%s" (index . 0 1) }}{{ end -}}
 {{- end -}}
+{{- with .lists }}{{ range $first, $title := index . 0 }}{{ $id = $first }}{{ end }}{{ end -}}
 {{- return $id -}}

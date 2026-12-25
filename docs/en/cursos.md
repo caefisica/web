@@ -145,6 +145,22 @@ the top-level folders carry no number, `sections` lists them in lesson order:
     - Cinemática
 ```
 
+A channel that splits a course into one playlist per topic is written as a
+single item. `lists` names the playlists in course order, each with the title of
+its section, and `url` links the channel:
+
+```yaml
+- title: "Física II: elasticidad, fluidos y ondas"
+  lecturer: Cesar A. Izquierdo Merlo
+  url: https://www.youtube.com/user/IzquierdoCesar/playlists
+  lists:
+    - PLgeh_RfSoZhKFNfGzKY_luz9tRlFxLtuJ: Elasticidad
+    - PLgeh_RfSoZhI8jkChMIdSVtcsuE6WSXtA: Oscilaciones
+```
+
+Its `<id>` is that of the first playlist. A repeated video stays in the first
+section that holds it.
+
 A folder that `sections` does not name goes after, by name. A list that several
 courses cite has a single page, with the title and description of the first
 course. Any other link (a channel, a page of links) is listed and opens where it
@@ -224,13 +240,16 @@ layout: "exam"
 ```
 
 `author` is the slug of the lecturer who set it. Do not use `professor`: that
-field marks a syllabus. `original` links the file it was transcribed from. The
-"Exámenes" tab lists them by term, newest first, and the list of courses says
-how many each one has. In a term the midterm and the final go first, then the
-practices by number. The "Anterior" and "Siguiente" links of an exam follow that
-order, and so does the sidebar, where a numbered series by one lecturer takes a
-single row. Write each problem as `## Problema 1`: the page draws it as a label
-and puts its number in the table of contents.
+field marks a syllabus. If `exam` names a lecturer in brackets and `author` is
+missing, the build fails when someone with that surname taught the course.
+Confirm the name on the original, because two lecturers can share a surname.
+`original` links the file it was transcribed from. The "Exámenes" tab lists them
+by term, newest first, and the list of courses says how many each one has. In a
+term the midterm and the final go first, then the practices by number. The
+"Anterior" and "Siguiente" links of an exam follow that order, and so does the
+sidebar, where a numbered series by one lecturer takes a single row. Write each
+problem as `## Problema 1`: the page draws it as a label and puts its number in
+the table of contents.
 
 An exam and a topic print with their solutions or without them.
 `assets/js/print.ts` opens or closes them while it prints, and

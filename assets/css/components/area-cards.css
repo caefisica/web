@@ -78,7 +78,7 @@
       font-variant-numeric: tabular-nums;
     }
 
-    & > li:is(:hover, :focus-within) {
+    & > li:is(:hover, :has(:focus-visible)) {
       & .area-drawing {
         stroke-opacity: 0.4;
       }

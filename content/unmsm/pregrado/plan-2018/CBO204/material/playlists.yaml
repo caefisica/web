@@ -1,8 +1,33 @@
 - title: Curso de Cálculo Integral, Sucesiones y Series
   channel: 1a con Berni
   lecturer: Bernardo Acevedo Frias
-  videos: "1043"
   url: https://www.youtube.com/@1aconBerni/playlists
+  lists:
+    - PLCY1BPxILEJV0E0NXKb8aL6MsRdzU8npV: Integrales definidas e indefinidas
+    - PLCY1BPxILEJU-lYj7kwaD4GnoNLXqLW80: Método de sustitución
+    - PLCY1BPxILEJUhezbw1Eq9AGR8y38HjIke: Integración por partes
+    - PLCY1BPxILEJUgUV2Hq6SyZKOR5YsQ0YqQ: Sustituciones trigonométricas
+    - PLCY1BPxILEJV4kuD6W7psxOLliLx4lqHs: Fracciones parciales
+    - PLCY1BPxILEJV-HsrDpUi4rUal4cU9uOVt:
+        Funciones racionales de senos y cosenos
+    - PLCY1BPxILEJW_oa_aHCih3nGZLeJP7lCu: Funciones irracionales
+    - PLCY1BPxILEJWhf27_aYxC_mpK9DJFZ_nL: Integrales impropias
+    - PLCY1BPxILEJU6D43Jpecgwb6bT0ww0VP7: Función gamma
+    - PLCY1BPxILEJWkOE8jXeIaNFfF88nnkj4N: Función beta
+    - PLCY1BPxILEJXzEAkrrxGw3cWVuatuNAa0: Áreas en coordenadas cartesianas
+    - PLCY1BPxILEJVxyivxEeoS75ElVqLW0ipB: Coordenadas polares
+    - PLCY1BPxILEJXtQd7mO_bSeZv6NBtKM9eE: Coordenadas polares generalizadas
+    - PLCY1BPxILEJUAzhwKET6W8YeOOxEz7VPY: Sólidos de revolución
+    - PLCY1BPxILEJXD5pDVF_EfJM3ZFMa1bzsj: Parametrización de curvas
+    - PLCY1BPxILEJXa3w76i0qqw38A-P0bwtIa: "Sucesiones y series: introducción"
+    - PLCY1BPxILEJV5isEchDO7opmoSLuOVaCT: Límites de sucesiones
+    - PLCY1BPxILEJXbedqxrkHwzAQTJc-Y7jqL: Formas indeterminadas en sucesiones
+    - PLCY1BPxILEJV9VZ-BMoYsQEQJ7SmSWZfs: Series
+    - PLCY1BPxILEJW2xNoGeXr69Rw67xqv1YBv: Series de potencias
+  description: >-
+    Técnicas de integración, integrales impropias, funciones gamma y beta,
+    áreas, sólidos de revolución, sucesiones y series, con ejercicios resueltos
+    en cada tema. En español.
 - title: Essence of Calculus
   channel: 3Blue1Brown
   lecturer: Grant Sanderson

@@ -1,0 +1,296 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "Cesar Antonio Izquierdo Merlo",
+  "updated": "2014-07-01",
+  "lessons": [
+    {
+      "id": "v_31lV7gXvA",
+      "title": "Clase 1: Introducción a la Elasticidad.",
+      "duration": 1662,
+      "section": "Elasticidad"
+    },
+    {
+      "id": "tTlA61wd8jM",
+      "title": "Clase 2: Se define el Módulo de Young.",
+      "duration": 486,
+      "section": "Elasticidad"
+    },
+    {
+      "id": "S8fwRAqFjqo",
+      "title": "Clase 3: Problema 1. Lámpara colgada.",
+      "duration": 967,
+      "section": "Elasticidad"
+    },
+    {
+      "id": "tovbE1VyKWo",
+      "title": "Clase 4: Problema 2, Alámbre y masa rotando.",
+      "duration": 1303,
+      "section": "Elasticidad"
+    },
+    {
+      "id": "QbeLGRtrgSY",
+      "title": "Clase 5: Problema 3, barra sostenida por dos alambres.",
+      "duration": 933,
+      "section": "Elasticidad"
+    },
+    {
+      "id": "UNRLZKE7vKI",
+      "title": "clase 1: Definición del movimiento armónico simple.",
+      "duration": 1529,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "bTLRwXhxux8",
+      "title": "Clase 2: Condiciones iniciales y estudio de gráficos.",
+      "duration": 1571,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "VXA-ldaSaUY",
+      "title": "Clase 3: Estudio energético del M.A.S. y resumen.",
+      "duration": 1583,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "IrhTdaxEvoE",
+      "title": "Clase 4: Particula en M.A.S. ; problema 1 y 2.",
+      "duration": 2121,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "NV2ffDm_ZHY",
+      "title": "clase 5: Sistema masa resorte; problema 3 y 4.",
+      "duration": 2039,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "2StIAblGxPQ",
+      "title": "clase 6: Sistema serie, paralelo de resortes.",
+      "duration": 1879,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "YfJB-PakY-U",
+      "title": "Clase 7: Teoría del péndulo simple.",
+      "duration": 1770,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "4lICshz7DT4",
+      "title": "Clase 8: Dos problemas de péndulo simple.",
+      "duration": 772,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "zPhtXxRTgBw",
+      "title": "Clase 9: Teoría de un péndulo físico.",
+      "duration": 921,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "x9kc2nZFD4k",
+      "title": "Clase 10: Problema de péndulo físico con una barra.",
+      "duration": 771,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "nvYAhe6FnJk",
+      "title": "Clase 11: Problema de péndulo físico con un disco.",
+      "duration": 759,
+      "section": "Oscilaciones"
+    },
+    {
+      "id": "t1jn-DsPKq0",
+      "title": "Clase 1: Ley de Gravitación Universal de Isaac Newton",
+      "duration": 1425,
+      "section": "Gravitación"
+    },
+    {
+      "id": "PZc58M-dAQ4",
+      "title": "clase 2: Gravitación, Principio de Superposición, problema 1.",
+      "duration": 1710,
+      "section": "Gravitación"
+    },
+    {
+      "id": "k-tbZkyzEfI",
+      "title": "Clase 3: Campo Gravitacional y Principio de Superposición.",
+      "duration": 1468,
+      "section": "Gravitación"
+    },
+    {
+      "id": "g4qiaOmzjw4",
+      "title": "Clase 4: Superposición de Campos Gravitacionales problema 2",
+      "duration": 1348,
+      "section": "Gravitación"
+    },
+    {
+      "id": "PLD-MBCs2H0",
+      "title": "Clase 5: Energía Potencial Gravitacional.",
+      "duration": 1966,
+      "section": "Gravitación"
+    },
+    {
+      "id": "MUC9UqfdPm4",
+      "title": "Clase 6: Leyes de Kepler",
+      "duration": 2218,
+      "section": "Gravitación"
+    },
+    {
+      "id": "kquG2-yCvmg",
+      "title": "Clase 7: problema 3, Martillo cae desde una altura muy grande.",
+      "duration": 480,
+      "section": "Gravitación"
+    },
+    {
+      "id": "Wi5tlXbUWak",
+      "title": "Clase 8: Problema 4, Tierra y satélite",
+      "duration": 595,
+      "section": "Gravitación"
+    },
+    {
+      "id": "se7FXOBf8M8",
+      "title": "Clase 9: Problema 5; Planeta y satélite.",
+      "duration": 1919,
+      "section": "Gravitación"
+    },
+    {
+      "id": "M5RWKv5up0A",
+      "title": "Clase 1: Ecuación fundamental de la hidrostática",
+      "duration": 2366,
+      "section": "Fluidos"
+    },
+    {
+      "id": "iDWqI2nuFVg",
+      "title": "Clase 2: Dos Problemas, ventana y campana de buceo.",
+      "duration": 1350,
+      "section": "Fluidos"
+    },
+    {
+      "id": "uI0TM147jD0",
+      "title": "clase 3: Problema 3, caja al vacío, hemisferios de Magdeburgo.",
+      "duration": 600,
+      "section": "Fluidos"
+    },
+    {
+      "id": "iWQEh9T0rSk",
+      "title": "Clase 4: Principio de Pascal",
+      "duration": 1959,
+      "section": "Fluidos"
+    },
+    {
+      "id": "z14q47RHiMo",
+      "title": "Clase 5: Principio de Arquímedes.",
+      "duration": 1361,
+      "section": "Fluidos"
+    },
+    {
+      "id": "kWsHcCWHFiA",
+      "title": "Clase 6 : Dos problemas; esfera flotando y bloque que se hunde.",
+      "duration": 1358,
+      "section": "Fluidos"
+    },
+    {
+      "id": "dPINbGr1pEI",
+      "title": "clase 7: Bloque bajo tensión y niños en una balsa.",
+      "duration": 1362,
+      "section": "Fluidos"
+    },
+    {
+      "id": "x3npGoubrAk",
+      "title": "Clase 8: Bloque sumergido se carga con plomo.",
+      "duration": 1229,
+      "section": "Fluidos"
+    },
+    {
+      "id": "zgZH4FBK9nA",
+      "title": "Clase 9: Problema; Barra sumergida y atada a una cuerda",
+      "duration": 846,
+      "section": "Fluidos"
+    },
+    {
+      "id": "IisrIpvtlME",
+      "title": "clase 1: Teoría, Introducción a la Dinámica de Fluidos 1",
+      "duration": 2008,
+      "section": "Fluidos"
+    },
+    {
+      "id": "7Cp89RcyYGE",
+      "title": "clase 2: Teoría, Introducción a la Dinámica de Fluidos 2. Ecuación de Bernoulli",
+      "duration": 1670,
+      "section": "Fluidos"
+    },
+    {
+      "id": "WI-h4xPsM4w",
+      "title": "clase 3: Descripción de la práctica demostrativa y problema 1.",
+      "duration": 947,
+      "section": "Fluidos"
+    },
+    {
+      "id": "W9iRmzp-TEg",
+      "title": "Clase 4: Problema 2; Huracán pasando por una casa.",
+      "duration": 866,
+      "section": "Fluidos"
+    },
+    {
+      "id": "iYEQYkVSfjI",
+      "title": "Clase 5: problema 3; Tanque lleno de agua y con un agujero",
+      "duration": 1793,
+      "section": "Fluidos"
+    },
+    {
+      "id": "wBP18ghl6NM",
+      "title": "Clase 6: Tubo de Venturi",
+      "duration": 1088,
+      "section": "Fluidos"
+    },
+    {
+      "id": "kLbbEMCF9a8",
+      "title": "Clase 7: Problema 4, El sifón, como funciona.",
+      "duration": 1497,
+      "section": "Fluidos"
+    },
+    {
+      "id": "R2oqEt5Tf1o",
+      "title": "Clase 1: Introduccion a ondas en medios elasticos.",
+      "duration": 2238,
+      "section": "Ondas"
+    },
+    {
+      "id": "V0LsjurUXSU",
+      "title": "Clase 2: Cálculo de la rapidez de fase.",
+      "duration": 1727,
+      "section": "Ondas"
+    },
+    {
+      "id": "0YXPBW3mw24",
+      "title": "Clase 3: Cálculo de la Potencia media de una Onda armónica.",
+      "duration": 1127,
+      "section": "Ondas"
+    },
+    {
+      "id": "AWzMPziTIuc",
+      "title": "Clase 4: problema 1 y 2 Onda Armónica transversal.",
+      "duration": 993,
+      "section": "Ondas"
+    },
+    {
+      "id": "_ngY8yM392I",
+      "title": "Clase 5: Problemas 3 y 4 Ondas armónicas.",
+      "duration": 1640,
+      "section": "Ondas"
+    },
+    {
+      "id": "a4tfoKUtqyk",
+      "title": "Clase 6: Problema 5, estudio del gráfico de una onda.",
+      "duration": 944,
+      "section": "Ondas"
+    },
+    {
+      "id": "8P-Hs3vVg4o",
+      "title": "Clase 7: problema 6, típica pregunta de examen.",
+      "duration": 1566,
+      "section": "Ondas"
+    }
+  ]
+}

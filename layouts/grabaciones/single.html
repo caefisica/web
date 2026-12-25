@@ -97,16 +97,10 @@ One talk of data/recordings.json, found by .Params.recording. A YouTube video, a
 				{{- end }}
 			</dl>
 		</div>
-		{{- with $r.elsewhere }}
-			<h2 id="en-otros-eventos" class="scroll-mt-20">Grabaciones en otros eventos</h2>
-			<ul class="rows">
-				{{- range . }}{{ partial "grabaciones/elsewhere-row.html" . }}{{ end }}
-			</ul>
-		{{- end }}
-		{{ partial "grabaciones/related.html" (index (hugo.Data.related.recordings | default dict) $r.id) }}
 		<p class="text-muted text-sm">Datos al {{ partial "ui/date.html" (time.AsTime $data.fetched) }}.{{ if ne $r.host "Invitación" }} El video se reproduce desde su sitio original.{{ end }}</p>
 		{{ partial "article/page-footer.html" . }}
 	</div>
+	{{ partial "grabaciones/related.html" (dict "related" (index (hugo.Data.related.recordings | default dict) $r.id) "elsewhere" $r.elsewhere) }}
 	{{ partial "ui/story-neighbors.html" (dict "page" . "pages" .CurrentSection.RegularPages.ByDate.Reverse) }}
 </article>
 {{ end }}

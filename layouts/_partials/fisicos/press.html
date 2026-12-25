@@ -3,7 +3,7 @@
 	<h2 id="prensa">En la prensa <span class="count">{{ len . }}</span></h2>
 	<ul class="rows">
 		{{- range . }}
-			<li class="group">
+			<li class="group row-stack">
 				<div class="row-main">
 					<a class="card-link" href="{{ .url }}">{{ .title }}</a>
 					<p>{{ .outlet }}{{ if .video }} · Video{{ end }}{{ if .podcast }} · Pódcast{{ end }}{{ if .author }} · Artículo suyo{{ end }}</p>

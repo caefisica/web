@@ -3,6 +3,7 @@ title: "Física Nuclear I: examen final 2019-II (Bravo)"
 layout: "exam"
 exam: "Examen final (Bravo)"
 semester: "2019-II"
+author: "jorge-aurelio-bravo-cabrejos"
 date: 2026-12-22
 draft: false
 math: true

@@ -3,6 +3,7 @@ title: "Electromagnetismo II: examen parcial 2019-I (Bustamante)"
 layout: "exam"
 exam: "Examen parcial (Bustamante)"
 semester: "2019-I"
+author: "angel-guillermo-bustamante-dominguez"
 original: "https://drive.google.com/file/d/1BDoaJpNF7L0Qh9XHoXdRENbo_1sDes0_/view"
 date: 2026-12-22
 draft: false

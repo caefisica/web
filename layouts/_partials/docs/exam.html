@@ -1,6 +1,15 @@
 {{- /* The body of an exam page: its facts, without the course and the semester that its title says, the transcribed problems and whose text it is. Context: the exam page. */ -}}
 {{- $author := false -}}
 {{- with .Params.author }}{{ $author = partial "data/person.html" . }}{{ end -}}
+{{- $surname := (partial "docs/exam-name.html" .).teacher | anchorize -}}
+{{- if and $surname (not $author) -}}
+	{{- range .Parent.Pages -}}
+		{{- $slug := or .Params.professor .Params.author -}}
+		{{- if and $slug (in (split $slug "-") $surname) -}}
+			{{- errorf "%s names %q and no author. %s taught this course: check the original and set author." $.File.Path $surname $slug -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
 {{- $topics := slice -}}
 {{- range partialCached "data/topics.html" .Parent .Parent.Path -}}
 	{{- if where .problems "exam" "eq" $ }}{{ $topics = $topics | append . }}{{ end -}}

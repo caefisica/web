@@ -15,6 +15,31 @@
   lecturer: "Prof. José Calatroni"
   videos: "120"
   url: https://www.youtube.com/playlist?list=PLC11B12C9A476DA41
+- title: "Física II: elasticidad, fluidos y ondas"
+  lecturer: Cesar A. Izquierdo Merlo
+  url: https://www.youtube.com/user/IzquierdoCesar/playlists
+  lists:
+    - PLgeh_RfSoZhKFNfGzKY_luz9tRlFxLtuJ: Elasticidad
+    - PLgeh_RfSoZhI8jkChMIdSVtcsuE6WSXtA: Oscilaciones
+    - PLgeh_RfSoZhJxatZ3XQLdmPnDIzXnGXSi: Gravitación
+    - PLgeh_RfSoZhKuk_KEevX-L8Wg5SPdt0Ae: Fluidos
+    - PLgeh_RfSoZhLYxrYOefcOtAQRAshnm73Y: Ondas
+  description: >-
+    Teoría y problemas resueltos de elasticidad, oscilaciones, gravitación,
+    fluidos y movimiento ondulatorio. En español.
+- title: "Física Universitaria de Sears-Zemansky, capítulos 11 a 16"
+  lecturer: Rodolfo Fransó C.
+  url: https://www.youtube.com/@rodolfofransocordon9537/playlists
+  lists:
+    - PLHqOzjbY4BYoBTvai7MQgAJvfAcTc1mdk: Equilibrio y elasticidad
+    - PLHqOzjbY4BYpnjLqg1sm0A6CyVHyR_AVU: Mecánica de los fluidos
+    - PLHqOzjbY4BYqaQaAropwjJ5WMAzyqQZtP: Gravitación
+    - PLHqOzjbY4BYr36s3s2I25mbKr90WzjaMK: Movimiento periódico
+    - PLHqOzjbY4BYpHPmlKeBA2BEKz4rCeQZwH: Ondas mecánicas
+    - PLHqOzjbY4BYrIFm9xbJBtKRgz3h0Kkyoh: Sonido
+  description: >-
+    Teoría y ejercicios resueltos del libro, capítulo por capítulo: elasticidad,
+    fluidos, gravitación, oscilaciones, ondas y sonido. En español.
 - title: "Lecture 1 – What is music?"
   channel: The Royal Institution
   lecturer: Charles Taylor

@@ -28,7 +28,7 @@
       &::after {
         position: absolute;
         z-index: -1;
-        inset: 0 -0.75rem;
+        inset: 1px -0.75rem;
         border-radius: 0.5rem;
         background: var(--hover);
         content: "";
@@ -36,7 +36,7 @@
         transition: opacity 150ms ease;
       }
 
-      &:is(:hover, :focus-within)::after {
+      &:hover::after {
         opacity: 1;
         transition-duration: 0ms;
       }

@@ -1,0 +1,2612 @@
+{
+  "fetched": "2026-12-25",
+  "host": "youtube",
+  "channel": "1a con Berni",
+  "updated": "2019-09-03",
+  "lessons": [
+    {
+      "id": "OKOZNaILY1o",
+      "title": "Ecuaciones diferenciales I Introducción",
+      "duration": 176,
+      "section": "Introducción"
+    },
+    {
+      "id": "ENReabZ3bCc",
+      "title": "Ecuación diferencial I Definición",
+      "duration": 251,
+      "section": "Introducción"
+    },
+    {
+      "id": "26wPuQBlg6A",
+      "title": "Orden de una ecuación diferencial",
+      "duration": 258,
+      "section": "Introducción"
+    },
+    {
+      "id": "XmnxSouOFec",
+      "title": "Ecuaciones diferenciales y su orden I Clasificación",
+      "duration": 284,
+      "section": "Introducción"
+    },
+    {
+      "id": "mTEKQpR9MMg",
+      "title": "Solución de una ecuación diferencial I Ejemplo 1",
+      "duration": 348,
+      "section": "Introducción"
+    },
+    {
+      "id": "tLnH6QpoYPU",
+      "title": "Tipos de soluciones de una ecuación diferencial",
+      "duration": 257,
+      "section": "Introducción"
+    },
+    {
+      "id": "SQ7r7chIRYk",
+      "title": "Solución de una ecuación diferencial I Ejemplo 2",
+      "duration": 346,
+      "section": "Introducción"
+    },
+    {
+      "id": "hpRwpxaNAU8",
+      "title": "Solución de una ecuación diferencial I Ejemplo 3",
+      "duration": 232,
+      "section": "Introducción"
+    },
+    {
+      "id": "Uo1VzVx0KVE",
+      "title": "Solución única de una ecuación diferencial I Ejemplo 1",
+      "duration": 473,
+      "section": "Introducción"
+    },
+    {
+      "id": "8yq8gyDgiRw",
+      "title": "Solución única de una ecuación diferencial I Ejemplo 2",
+      "duration": 208,
+      "section": "Introducción"
+    },
+    {
+      "id": "I-3NlLfP7R0",
+      "title": "Solución de una ecuación diferencial I Conclusión",
+      "duration": 142,
+      "section": "Introducción"
+    },
+    {
+      "id": "n6WIESrwmdc",
+      "title": "Método de separación de variables",
+      "duration": 406,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "ZFLYzXyBInw",
+      "title": "Método de separación de variables I Ejemplo 1",
+      "duration": 283,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "ZOXyFNK2Nx4",
+      "title": "Método de separación de variables I Ejemplo 2",
+      "duration": 190,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "IyiSYqxvYvk",
+      "title": "Método de separación de variables I Ejemplo 3",
+      "duration": 198,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "ZZrd556zLqU",
+      "title": "Método de separación de variables I Ejemplo 4",
+      "duration": 342,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "DxiE4liGDzk",
+      "title": "Método de separación de variables I Ejemplo 5",
+      "duration": 342,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "k_hONSfmqQA",
+      "title": "Método de separación de variables I Ejemplo 6",
+      "duration": 302,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "iOjj0xMspvY",
+      "title": "Método de separación de variables I Ejemplo 7",
+      "duration": 233,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "mneB5P9HKAk",
+      "title": "Método de separación de variables I Ejemplo 8",
+      "duration": 257,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "YA3R__D0F58",
+      "title": "Método de separación de variables I Ejemplo 9",
+      "duration": 229,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "zpIkyBhVbuo",
+      "title": "Método de separación de variables I Ejemplo 10",
+      "duration": 306,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "4-inTF0a304",
+      "title": "Método de separación de variables I Ejemplo 11",
+      "duration": 233,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "TSoIZonkZE0",
+      "title": "Método de separación de variables I Ejemplo 12",
+      "duration": 199,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "ANJz-Q2fhaQ",
+      "title": "Método de separación de variables I Ejemplo 13",
+      "duration": 196,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "E-S0aXhuaPA",
+      "title": "Método de separación de variables I Ejemplo 14",
+      "duration": 403,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "SHagSbiRFqw",
+      "title": "Método de separación de variables I Ejemplo 15",
+      "duration": 218,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "8zDPo4CUEUI",
+      "title": "Método de separación de variables I Ejemplo 16",
+      "duration": 317,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "FdhbLtJH3xE",
+      "title": "Método de separación de variables I Ejemplo 17",
+      "duration": 366,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "RkwyTnW3qBo",
+      "title": "Método de separación de variables I Ejemplo 18",
+      "duration": 186,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "t0IAEKDAFio",
+      "title": "Método de separación de variables I Ejemplo 19",
+      "duration": 347,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "8FyYJ1TMvHg",
+      "title": "Método de separación de variables I Ejemplo 20",
+      "duration": 347,
+      "section": "Separación de variables"
+    },
+    {
+      "id": "shguuYDYLL0",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 1",
+      "duration": 499,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "XmSZIxQTNsk",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 2",
+      "duration": 376,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "82_SIOjE30s",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 3",
+      "duration": 283,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "V73LYU8kZf8",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 4",
+      "duration": 278,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "zCrMxSSKRgI",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 5",
+      "duration": 199,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "7pXMQWgEqgM",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 6",
+      "duration": 393,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "e66QJG4of7c",
+      "title": "Aplicación de las ecuaciones diferenciales I Ejercicio 7",
+      "duration": 606,
+      "section": "Aplicaciones"
+    },
+    {
+      "id": "VvcMDB5XDrg",
+      "title": "Función homogenea I Definición",
+      "duration": 368,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "FvyinT4CwqM",
+      "title": "Funciones homogeneas I Ejemplos 1",
+      "duration": 244,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "idwfchUuSHI",
+      "title": "Funciones no homogeneas I Ejemplos 1",
+      "duration": 244,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "1TQSHvsrvSE",
+      "title": "Funciones homogeneas I Ejemplos 2",
+      "duration": 416,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "t0SfyqqaGIA",
+      "title": "Funciones no homogeneas I Ejemplos 2",
+      "duration": 293,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "gMOgI8Vk3uo",
+      "title": "Ecuación diferencial homogenea I Definición",
+      "duration": 346,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "FPZ17NKSdag",
+      "title": "Cambio de variable para solucionar una ecuación diferencial homogenea",
+      "duration": 474,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "Ln3AhzPgTJ0",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 1",
+      "duration": 384,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "-goVxwH8140",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 2",
+      "duration": 361,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "gfRQO93twyc",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 3",
+      "duration": 183,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "SX6UoVoNhww",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 4",
+      "duration": 367,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "XdprSXm4qgk",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 5",
+      "duration": 208,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "87pvLqHlNGQ",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 6",
+      "duration": 430,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "FuucyIsqvvU",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 7",
+      "duration": 336,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "kj4so0d_gEE",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 8",
+      "duration": 333,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "u4oQB0Ehyng",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 9",
+      "duration": 262,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "wDMomWKKjow",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 10",
+      "duration": 223,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "BU689Qqv3Zw",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 11",
+      "duration": 417,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "tHeWIFWQJew",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 12",
+      "duration": 503,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "2TEeA6ZtkiQ",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 13",
+      "duration": 266,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "Bw0QS2UlgO8",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 14",
+      "duration": 319,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "F10ppbACw8Y",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 15",
+      "duration": 308,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "Cm2C2j8zVck",
+      "title": "Solución de una ecuación diferencial homogenea I Ejemplo 16",
+      "duration": 743,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "-ea2GKvIt5o",
+      "title": "Ecuación diferencial transformable en ecuación diferencial de variables separables 1",
+      "duration": 371,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "WJINyvphsqk",
+      "title": "Solución de una ecuación diferencial I Ejemplo 1",
+      "duration": 710,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "0g59LsOoTPs",
+      "title": "Solución de una ecuación diferencial I Ejemplo 2",
+      "duration": 645,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "9uAF0qUG1JA",
+      "title": "Ecuación diferencial transformable en ecuación diferencial de variables separables 2",
+      "duration": 475,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "A0CrEri-K2g",
+      "title": "Solución de una ecuación diferencial I Ejemplo 3",
+      "duration": 453,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "gpfDKIWWL1I",
+      "title": "Solución de una ecuación diferencial I Ejemplo 4",
+      "duration": 195,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "qY7OCcYFDHA",
+      "title": "Solución de una ecuación diferencial I Ejemplo 5",
+      "duration": 276,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "HMWqYO4uQdM",
+      "title": "Ecuación diferencial no homogenea I Ejemplo 1",
+      "duration": 379,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "Q_omhelvMnQ",
+      "title": "Ecuación diferencial no homogenea I Ejemplo 2",
+      "duration": 543,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "LCgydozwjzw",
+      "title": "Ecuación diferencial no homogenea I Ejemplo 3",
+      "duration": 357,
+      "section": "Ecuaciones homogéneas"
+    },
+    {
+      "id": "SDVnWV2KqzA",
+      "title": "Trayectoria ortogonal I Definición",
+      "duration": 415,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "yW5i9j6Jppk",
+      "title": "Trayectoria ortogonal I Ejemplo 1",
+      "duration": 154,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "9Trz4msAs84",
+      "title": "Trayectoria ortogonal I Ejemplo 2",
+      "duration": 137,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "6iZM9EyA_9g",
+      "title": "Trayectoria ortogonal I Ejemplo 3",
+      "duration": 142,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "E_3ZdDJr-7E",
+      "title": "Trayectoria ortogonal I Ejemplo 4",
+      "duration": 118,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "Pr8DqGRFOsE",
+      "title": "Trayectoria ortogonal I Ejemplo 5",
+      "duration": 130,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "jgC9RM14dTY",
+      "title": "Trayectoria ortogonal I Ejemplo 6",
+      "duration": 153,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "F4E1VkzwMaA",
+      "title": "Trayectoria ortogonal I Ejemplo 7",
+      "duration": 210,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "oSqBwO4zK24",
+      "title": "Trayectoria ortogonal I Ejemplo 8",
+      "duration": 132,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "XU-U4d5Izx8",
+      "title": "Trayectoria ortogonal I Ejemplo 9",
+      "duration": 192,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "ooQBjxLfNKo",
+      "title": "Trayectoria ortogonal I Ejemplo 10",
+      "duration": 161,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "cyJ_XZBP25U",
+      "title": "Trayectoria ortogonal en coordenadas polares I Ejemplo 1",
+      "duration": 841,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "sO99jGcoGbY",
+      "title": "Pendiente de la recta tangente en coordenadas polares I Deducción",
+      "duration": 742,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "JHu7CFkjAzs",
+      "title": "Trayectoria ortogonal en coordenadas polares I Ejemplo 2",
+      "duration": 402,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "UipT4WNBuH0",
+      "title": "Trayectoria ortogonal en coordenadas polares I Ejemplo 3",
+      "duration": 309,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "2XUabFuekQM",
+      "title": "Trayectoria ortogonal en coordenadas polares I Ejemplo 4",
+      "duration": 299,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "jy_Y6F_2qtI",
+      "title": "Trayectoria ortogonal en coordenadas polares I Ejemplo 5",
+      "duration": 336,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "lMn0xmOWBdg",
+      "title": "Trayectoria ortogonal en coordenadas polares I Ejemplo 6",
+      "duration": 271,
+      "section": "Trayectorias ortogonales"
+    },
+    {
+      "id": "q2_bFu0qtWs",
+      "title": "Ecuaciones diferenciales exactas I Introducción",
+      "duration": 128,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "PL_cXSHybp8",
+      "title": "Ecuación diferencial exacta I Definición",
+      "duration": 264,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "5eBubY3jCd0",
+      "title": "Ecuación diferencial exacta I Ejemplo 1",
+      "duration": 198,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "NIQ9aE9r7V4",
+      "title": "Ecuación diferencial exacta I Ejemplo 2",
+      "duration": 160,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "tFoQwnyjPeU",
+      "title": "Ecuación diferencial exacta I Ejemplo 3",
+      "duration": 223,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "OrBcHkdnl94",
+      "title": "Ecuación diferencial exacta I Ejemplo 4",
+      "duration": 217,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "6uMTPJpDyj8",
+      "title": "Ecuación diferencial exacta I Ejemplo 5",
+      "duration": 176,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "ZE_GH6Mfbik",
+      "title": "Ecuación diferencial exacta I Ejemplo 6",
+      "duration": 132,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "t145W9nepG4",
+      "title": "Ecuación diferencial exacta I Ejemplo 7",
+      "duration": 163,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "lniGxEE1bDU",
+      "title": "Ecuación diferencial exacta I Ejemplo 8",
+      "duration": 193,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "gJ3TeVxxkXY",
+      "title": "Ecuación diferencial exacta I Ejemplo 9",
+      "duration": 159,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "miyj_z-z010",
+      "title": "Ecuación diferencial exacta I Ejemplo 10",
+      "duration": 143,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "hiq_RwebASw",
+      "title": "Ecuación diferencial exacta I Ejemplo 11",
+      "duration": 192,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "W0g33De6Ag0",
+      "title": "Ecuación diferencial exacta I Ejemplo 12",
+      "duration": 207,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "sbBcQNpWtDc",
+      "title": "Ecuación diferencial exacta I Ejemplo 13",
+      "duration": 109,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "pHVhmbA-G6c",
+      "title": "Criterio para decidir si una ecuación diferencial es exacta o no",
+      "duration": 280,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "SxlVH-7XiB4",
+      "title": "Ecuación diferencial exacta I Ejemplo 14",
+      "duration": 288,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "UOLCZMFrpn4",
+      "title": "Ecuación diferencial exacta I Ejemplo 15",
+      "duration": 450,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "26ornxi1vAE",
+      "title": "Ecuación diferencial exacta I Ejemplo 16",
+      "duration": 258,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "XmfSPJjobhU",
+      "title": "Ecuación diferencial exacta I Ejemplo 17",
+      "duration": 252,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "EvGfbRyecMY",
+      "title": "Ecuación diferencial exacta I Ejemplo 18",
+      "duration": 517,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "rJWTSavkkf8",
+      "title": "Ecuación diferencial exacta I Ejemplo 19",
+      "duration": 288,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "efXtQbuetzA",
+      "title": "Ecuación diferencial exacta I Ejemplo 20",
+      "duration": 305,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "P5DM3eSB_UY",
+      "title": "Ecuación diferencial exacta I Ejemplo 21",
+      "duration": 692,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "ilcR-jF2E7A",
+      "title": "Factor integrante de una ecuación diferencial I Definición",
+      "duration": 375,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "oDGNqZb3kII",
+      "title": "Factor integrante que depende de x I Deducción",
+      "duration": 542,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "ti52I0xegUw",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 1",
+      "duration": 391,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "bDGjZy7zu2w",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 2",
+      "duration": 220,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "r_9SdxCveUk",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 3",
+      "duration": 175,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "1X1VPr8D7FU",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 4",
+      "duration": 232,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "ftvwKm4dATA",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 5",
+      "duration": 208,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "ielQRVVIrP0",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 6",
+      "duration": 159,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "uRyD_cJVoW8",
+      "title": "Ecuación diferencial con factor integrante que depende de x 1",
+      "duration": 363,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "XAQZZGpHLzU",
+      "title": "Ecuación diferencial lineal en y I Ejemplo 7",
+      "duration": 178,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "6Btekv_mUvE",
+      "title": "Ecuación diferencial con factor integrante que depende de x 2",
+      "duration": 290,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "sQ6mrfgposM",
+      "title": "Factor integrante que depende de y I Deducción",
+      "duration": 365,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "p-rWzffhuVY",
+      "title": "Ecuación diferencial con factor integrante que depende de y 1",
+      "duration": 458,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "IO64krJfz0Q",
+      "title": "Ecuación diferencial con factor integrante que depende de y 2",
+      "duration": 303,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "gczlhA68FHo",
+      "title": "Ecuación diferencial con factor integrante que depende de y 3",
+      "duration": 426,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "m2y5Thn_aKM",
+      "title": "Ecuación diferencial lineal en x I Ejemplo 1",
+      "duration": 338,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "cW52nfKHaNU",
+      "title": "Ecuación diferencial lineal en x I Ejemplo 2",
+      "duration": 217,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "b7uGKZ_UJGc",
+      "title": "Ecuación diferencial lineal en x I Ejemplo 3",
+      "duration": 166,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "vfnDueTSh2c",
+      "title": "Ecuación diferencial lineal en x I Ejemplo 4",
+      "duration": 169,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "kx_ktzOhL50",
+      "title": "Factor integrante que depende de x y de y I Deducción",
+      "duration": 514,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "U1dbDzQVehA",
+      "title": "Ecuación diferencial con factor integrante que depende de x y de y",
+      "duration": 487,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "wZn6Q5HgHqg",
+      "title": "Factor integrante que depende de xy I Deducción",
+      "duration": 628,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "i6J73yxv4uY",
+      "title": "Ecuación diferencial con factor integrante que depende de xy",
+      "duration": 594,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "VSzl9j16EXI",
+      "title": "Ecuación diferencial con factor integrante I Deducción",
+      "duration": 298,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "6ylNPKNmgSY",
+      "title": "Ecuación diferencial con factor integrante I Ejemplo",
+      "duration": 571,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "KSoFt8EHRZE",
+      "title": "Factor integrante que depende de x+y I Deducción",
+      "duration": 670,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "fXW-7H4tQiA",
+      "title": "Método de variación de parámetros para solucionar ecuaciones diferenciales",
+      "duration": 566,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "-aBT-kaLvz0",
+      "title": "Método de variación de parámetros I Ejemplo",
+      "duration": 322,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "rL1pYoTzlQw",
+      "title": "Ecuación de Bernoulli",
+      "duration": 185,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "gSA4fZEAbdk",
+      "title": "Ecuación de Bernoulli I Ejemplo",
+      "duration": 360,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "yb0hT8pJ2E8",
+      "title": "Ecuación diferencial de Clairaunt I Ejemplo 1",
+      "duration": 299,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "C2wSyBafqOI",
+      "title": "Ecuación diferencial de Clairaunt I Ejemplo 2",
+      "duration": 201,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "-C9wEQz-kKc",
+      "title": "Aplicación de las ecuaciones diferenciales en circuitos I Ejemplo 1",
+      "duration": 304,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "G9HKs4hivJY",
+      "title": "Aplicación de las ecuaciones diferenciales en circuitos I Ejemplo 2",
+      "duration": 319,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "ttFxLLu4sAo",
+      "title": "Aplicación de las ecuaciones diferenciales en circuitos I Ejemplo 3",
+      "duration": 268,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "RNmS8q-geOA",
+      "title": "Aplicación de las ecuaciones diferenciales en circuitos I Ejemplo 4",
+      "duration": 384,
+      "section": "Ecuaciones exactas"
+    },
+    {
+      "id": "iI6rcFLLkMQ",
+      "title": "Ecuaciones diferenciales lineales de orden n I Introducción",
+      "duration": 117,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "UnFE7Upwth0",
+      "title": "Ecuación diferencial lineal en y homogenea y no homogenea",
+      "duration": 334,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "jEJ8-n6aQGo",
+      "title": "Solución general de una ecuación diferencial homogenea",
+      "duration": 289,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "qV4xy5qLmg4",
+      "title": "Solución general de una ecuación diferencial no homogenea",
+      "duration": 144,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "se4CaofydSU",
+      "title": "Soluciones de una ecuación diferencial homogenea",
+      "duration": 538,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "R9rxq6YPtgU",
+      "title": "Operador D I Definición",
+      "duration": 226,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "Np8VkITuo-s",
+      "title": "Ecuación diferencial escrita en terminos del operador D y viceversa",
+      "duration": 287,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "1e5qmE-NrTQ",
+      "title": "Operador D I Propiedades I",
+      "duration": 211,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "i-iy2hp6V-M",
+      "title": "Operador D I Propiedades II",
+      "duration": 217,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "fbx7bZbm4xM",
+      "title": "Operador D I Propiedades III",
+      "duration": 391,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "1jjoG1YZ8SI",
+      "title": "Factorizar una ecuación diferencial con el operador D",
+      "duration": 447,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "38gkMkP1ojk",
+      "title": "Propiedad del operador I Demostración",
+      "duration": 459,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "6nHwvB332Go",
+      "title": "Solución de una ecuación diferencial homogenea",
+      "duration": 216,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "pa6fBlxVCAA",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 1",
+      "duration": 297,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "3YSDcZ7f7Fw",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 2",
+      "duration": 319,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "3yZPRV1_hCU",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 3",
+      "duration": 454,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "vxXK-W6-tz4",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 4",
+      "duration": 445,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "SB_sktlEUdU",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 5",
+      "duration": 342,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "9hew6kIYvac",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 6",
+      "duration": 277,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "zfl70Co5obg",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 7",
+      "duration": 377,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "0FVpZ0_hZmQ",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 8",
+      "duration": 686,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "esDTfX-Ekoo",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 9",
+      "duration": 250,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "yFNqWz3dfZc",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 10",
+      "duration": 346,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "4-f53Zofajc",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 11",
+      "duration": 420,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "NJBu1n8AunA",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 12",
+      "duration": 646,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "n_VFIkh157Q",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 13",
+      "duration": 547,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "TNCWR-mCMgA",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 14",
+      "duration": 447,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "X1-sA6QUhfI",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 15",
+      "duration": 339,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "AnTOc0fVB94",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 16",
+      "duration": 268,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "cMGlVs98_yQ",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 17",
+      "duration": 154,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "NGkC1lucgoE",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 18",
+      "duration": 316,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "HHEp0lwZNHU",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 19",
+      "duration": 513,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "VC8Yb1A-J0c",
+      "title": "Solución de una ecuación diferencial homogenea I Método del operador 20",
+      "duration": 620,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "3LdFLZB3cZM",
+      "title": "Método coeficientes indeterminados",
+      "duration": 498,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "et849dSszIU",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 1",
+      "duration": 242,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "mYEyOdL6Fgk",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 2",
+      "duration": 120,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "Qq7X6aBOIyQ",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 3",
+      "duration": 234,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "78tPYwO_VoY",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 4",
+      "duration": 237,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "rOl5Tscqshk",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 5",
+      "duration": 266,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "egAMf6ipRCQ",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 6",
+      "duration": 379,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "bh8MnNfgIHU",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 7",
+      "duration": 517,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "hJVhpQ0ZNUk",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 8",
+      "duration": 760,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "qbJlXibUvL4",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 9",
+      "duration": 237,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "-qzHiTiydb4",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 10",
+      "duration": 188,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "M78lZxQwfCY",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 11",
+      "duration": 373,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "4d9MDvByOWw",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 12",
+      "duration": 171,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "npIzAHgqIPg",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 13",
+      "duration": 259,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "2GBJvqGuXk4",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 14",
+      "duration": 349,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "IhEIbSerSWE",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 15",
+      "duration": 326,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "fC2qcvWI28s",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 16",
+      "duration": 423,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "bUdk6eFXewI",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 17",
+      "duration": 219,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "gOWQjUIobl0",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 18",
+      "duration": 250,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "eJdpqwBTx7w",
+      "title": "Solución de una ecuación diferencial homogenea I Método coeficientes indeterminados 19",
+      "duration": 293,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "jp2qQrO436k",
+      "title": "Ecuación diferencial con condición o valor en la frontera",
+      "duration": 204,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "ZFTgZrMst2U",
+      "title": "Ecuación diferencial con condición o valor inicial",
+      "duration": 236,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "pUTNyidhod0",
+      "title": "Ecuación diferencial con valor inicial I Ejemplo 1",
+      "duration": 212,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "wnCO0WDDaOo",
+      "title": "Ecuación diferencial con valor inicial I Ejemplo 2",
+      "duration": 204,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "yheXN5ulHtQ",
+      "title": "Ecuación diferencial con valor inicial I Ejemplo 3",
+      "duration": 189,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "Iv7wtZwlxsU",
+      "title": "Ecuación diferencial con valor en la frontera I Ejemplo 1",
+      "duration": 205,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "LjQnTBibDeY",
+      "title": "Ecuación diferencial con valor en la frontera I Ejemplo 2",
+      "duration": 260,
+      "section": "Ecuaciones de orden n"
+    },
+    {
+      "id": "Y-cOIi7jKpE",
+      "title": "Método de coeficientes indeterminados I Introducción",
+      "duration": 160,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "5-oQP6Iasjs",
+      "title": "Formas de las soluciones particulares I Método de los coeficientes indeterminados",
+      "duration": 520,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "P2pPALzuFKk",
+      "title": "Solución particular I Método de los coeficientes indeterminados 1",
+      "duration": 408,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "-2TG6N_QfKA",
+      "title": "Solución particular I Método de los coeficientes indeterminados 2",
+      "duration": 405,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "cu_RRFHKspY",
+      "title": "Solución particular I Método de los coeficientes indeterminados 3",
+      "duration": 389,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "xQqieH9CDQM",
+      "title": "Solución particular I Método de los coeficientes indeterminados 4",
+      "duration": 357,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "Yo63Q6zKUag",
+      "title": "Solución particular I Método de los coeficientes indeterminados 5",
+      "duration": 328,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "DAl44cJK72Y",
+      "title": "Solución particular I Método de los coeficientes indeterminados 6",
+      "duration": 591,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "Oxd4EUEda3k",
+      "title": "Soluicón particular I Método de los coeficientes indeterminados 7",
+      "duration": 478,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "Y9u_G2OQ3pI",
+      "title": "Solución particular I Método de los coeficientes indeterminados 8",
+      "duration": 382,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "3k9XovgKr6E",
+      "title": "Solución particular I Método de los coeficientes indeterminados 9",
+      "duration": 268,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "jorZiiTilHs",
+      "title": "Solución particular I Método de los coeficientes indeterminados 10",
+      "duration": 177,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "FKu9gpGz-vI",
+      "title": "Solución particular I Método de los coeficientes indeterminados 11",
+      "duration": 273,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "c7GG4bsVYy8",
+      "title": "Solución particular I Método de los coeficientes indeterminados 12",
+      "duration": 379,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "YSxhV0hH3uI",
+      "title": "Solución particular I Método de los coeficientes indeterminados 13",
+      "duration": 585,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "K58fW9EXhM0",
+      "title": "Solución particular I Método de los coeficientes indeterminados 14",
+      "duration": 308,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "QNHPp4Jspkw",
+      "title": "Solución particular I Método de los coeficientes indeterminados 15",
+      "duration": 360,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "R54orajRdtQ",
+      "title": "Solución particular I Método de los coeficientes indeterminantes 16",
+      "duration": 638,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "lEShgucb-_A",
+      "title": "Solución particular I Método de los coeficientes indeterminados 17",
+      "duration": 226,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "qVV4tMciYO4",
+      "title": "Solución particular I Método de los coeficientes indeterminados 18",
+      "duration": 253,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "9J3lxHb2r9U",
+      "title": "Solución particular I Método de los coeficientes indeterminados 19",
+      "duration": 191,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "o7n13861cEI",
+      "title": "Solución particular I Método de los coeficientes indeterminados 20",
+      "duration": 270,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "LT_fCKzW3bc",
+      "title": "Solución particular I Método de los coeficientes indeterminados 21",
+      "duration": 163,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "Ge1Qfnu6uzg",
+      "title": "Solución particular I Método de los coeficientes indeterminados 22",
+      "duration": 273,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "LctKilBjCS4",
+      "title": "Solución particular I Método de los coeficientes indeterminados 23",
+      "duration": 296,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "FpVxU4bsE_E",
+      "title": "Solución particular I Método de los coeficientes indeterminados 24",
+      "duration": 769,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "FwEErv-2IWs",
+      "title": "Solución particular I Método de los coeficientes indeterminados 25",
+      "duration": 521,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "cgTmPP-fHsc",
+      "title": "Solución particular I Método de los coeficientes indeterminados 26",
+      "duration": 342,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "4VpqPDp8Uxk",
+      "title": "Solución particular I Método de los coeficientes indeterminados 27",
+      "duration": 409,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "VDWML4XL6xs",
+      "title": "Solución particular I Método de los coeficientes particulares 28",
+      "duration": 304,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "LyS_A52GJHc",
+      "title": "Solución particular I Método de los coeficientes indeterminados 29",
+      "duration": 264,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "RBSy_SqRxfU",
+      "title": "Solución particular I Método de los coeficientes indeterminados 30",
+      "duration": 575,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "A96NoNKBz4Y",
+      "title": "Solución particular I Método de los coeficientes indeterminados 31",
+      "duration": 374,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "nZk8atthl2A",
+      "title": "Solución particular I Método de los coeficientes indeterminados 32",
+      "duration": 224,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "t5oVPNw5_Ro",
+      "title": "Solución particular I Método de los coeficientes indeterminados 33",
+      "duration": 467,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "dPh-kYSZoXM",
+      "title": "Solución particular I Método de los coeficientes indeterminados 34",
+      "duration": 301,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "3mnbHOpKNxk",
+      "title": "Solución particular I Método de los coeficientes indeterminados 35",
+      "duration": 449,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "ToyaPmQSVhk",
+      "title": "Solución particular I Método de los coeficientes indeterminados 36",
+      "duration": 325,
+      "section": "Coeficientes indeterminados"
+    },
+    {
+      "id": "qMUX6FecB9Q",
+      "title": "Método del operador I Introducción",
+      "duration": 134,
+      "section": "Método del operador"
+    },
+    {
+      "id": "R7dHkgY-r9Y",
+      "title": "Solución particular I Método del operador 1",
+      "duration": 518,
+      "section": "Método del operador"
+    },
+    {
+      "id": "JKhXiQ2aL_U",
+      "title": "Solución particular I Método del operador 2",
+      "duration": 267,
+      "section": "Método del operador"
+    },
+    {
+      "id": "QX0BQCEkOi8",
+      "title": "Solución particular I Método del operador 4",
+      "duration": 354,
+      "section": "Método del operador"
+    },
+    {
+      "id": "Ssl09OfHohQ",
+      "title": "Solución particular I Método del operador 3",
+      "duration": 209,
+      "section": "Método del operador"
+    },
+    {
+      "id": "rTKUMr_PVM0",
+      "title": "Solución particular I Método del operador 5",
+      "duration": 309,
+      "section": "Método del operador"
+    },
+    {
+      "id": "EOGKZVmrfQc",
+      "title": "Solución particular I Método del operador 6",
+      "duration": 214,
+      "section": "Método del operador"
+    },
+    {
+      "id": "uc5xvWZEJAs",
+      "title": "Solución particular I Método del operador 7",
+      "duration": 210,
+      "section": "Método del operador"
+    },
+    {
+      "id": "KCM_PBrBTNg",
+      "title": "Solución particular I Método del operador 8",
+      "duration": 185,
+      "section": "Método del operador"
+    },
+    {
+      "id": "GnZSiMckCeM",
+      "title": "Solución particular I Método del operador 9",
+      "duration": 217,
+      "section": "Método del operador"
+    },
+    {
+      "id": "V0Ct1gy6x7o",
+      "title": "Solución particular I Método del operador 10",
+      "duration": 387,
+      "section": "Método del operador"
+    },
+    {
+      "id": "NHCnt7lsjVM",
+      "title": "Solución particular I Método del operador 11",
+      "duration": 537,
+      "section": "Método del operador"
+    },
+    {
+      "id": "e9vebTIu4xw",
+      "title": "Solución particular I Método del operador 12",
+      "duration": 379,
+      "section": "Método del operador"
+    },
+    {
+      "id": "SB6XPmr91bg",
+      "title": "Solución particular I Método del operador 13",
+      "duration": 336,
+      "section": "Método del operador"
+    },
+    {
+      "id": "i2G0x4knk-s",
+      "title": "Solución particular I Método del operador 14",
+      "duration": 287,
+      "section": "Método del operador"
+    },
+    {
+      "id": "wYPfvJIXACA",
+      "title": "Solución particular I Método del operador 15",
+      "duration": 380,
+      "section": "Método del operador"
+    },
+    {
+      "id": "ko-2HktXZUU",
+      "title": "Solución particular I Método del operador 16",
+      "duration": 432,
+      "section": "Método del operador"
+    },
+    {
+      "id": "5Sk1lQVss2I",
+      "title": "Solución particular I Método del operador 17",
+      "duration": 290,
+      "section": "Método del operador"
+    },
+    {
+      "id": "KmARG8wuwSM",
+      "title": "Solución particular I Método del operador 18",
+      "duration": 181,
+      "section": "Método del operador"
+    },
+    {
+      "id": "s2TBufIQvPY",
+      "title": "Solución particular I Método del operador 19",
+      "duration": 396,
+      "section": "Método del operador"
+    },
+    {
+      "id": "6e6UvPLyzCw",
+      "title": "Solución particular I Método del operador 20",
+      "duration": 449,
+      "section": "Método del operador"
+    },
+    {
+      "id": "6KtKZTNeqfY",
+      "title": "Solución particular I Método del operador 21",
+      "duration": 388,
+      "section": "Método del operador"
+    },
+    {
+      "id": "AhVgZ-BPpV4",
+      "title": "Solución particular I Método del operador 22",
+      "duration": 379,
+      "section": "Método del operador"
+    },
+    {
+      "id": "mVHSiQegqrI",
+      "title": "Solución particular I Método del operador 23",
+      "duration": 319,
+      "section": "Método del operador"
+    },
+    {
+      "id": "nNy7i9CMB20",
+      "title": "Solución particular I Método del operador 24",
+      "duration": 352,
+      "section": "Método del operador"
+    },
+    {
+      "id": "xfQ-5B793PA",
+      "title": "Solución particular I Método del operador 25",
+      "duration": 273,
+      "section": "Método del operador"
+    },
+    {
+      "id": "IOqQa3SCPgI",
+      "title": "Solución particular I Método del operador 26",
+      "duration": 413,
+      "section": "Método del operador"
+    },
+    {
+      "id": "isYIYCVLU6M",
+      "title": "Solución particular I Método del operador 27",
+      "duration": 388,
+      "section": "Método del operador"
+    },
+    {
+      "id": "pVqRKu4zpSc",
+      "title": "Solución particular I Método del operador 28",
+      "duration": 404,
+      "section": "Método del operador"
+    },
+    {
+      "id": "g90l6WoDdVk",
+      "title": "Solución particular I Método del operador 29",
+      "duration": 469,
+      "section": "Método del operador"
+    },
+    {
+      "id": "zjzW8oIdGYI",
+      "title": "Solución particular I Método del operador 30",
+      "duration": 506,
+      "section": "Método del operador"
+    },
+    {
+      "id": "KHhoPSZKj6E",
+      "title": "Solución particular I Método del operador 31",
+      "duration": 974,
+      "section": "Método del operador"
+    },
+    {
+      "id": "p4XtE9hpWyI",
+      "title": "Solución particular I Método del operador 32",
+      "duration": 294,
+      "section": "Método del operador"
+    },
+    {
+      "id": "_mxJ8DiSO1Q",
+      "title": "Solución particular I Método del operador 33",
+      "duration": 324,
+      "section": "Método del operador"
+    },
+    {
+      "id": "rtb_nmlDN_M",
+      "title": "Solución particular I Método del operador 34",
+      "duration": 207,
+      "section": "Método del operador"
+    },
+    {
+      "id": "-EiVYbb5OlQ",
+      "title": "Solución particular I Método del operador 35",
+      "duration": 319,
+      "section": "Método del operador"
+    },
+    {
+      "id": "wmLVZq5vv7M",
+      "title": "Solución particular I Método del operador 36",
+      "duration": 242,
+      "section": "Método del operador"
+    },
+    {
+      "id": "JZZJWpP-dMk",
+      "title": "Solución particular I Método del operador 37",
+      "duration": 405,
+      "section": "Método del operador"
+    },
+    {
+      "id": "16wpKFOZhpg",
+      "title": "Solución particular I Método del operador 38",
+      "duration": 247,
+      "section": "Método del operador"
+    },
+    {
+      "id": "zldJDmlSiHM",
+      "title": "Solución particular I Método del operador 39",
+      "duration": 601,
+      "section": "Método del operador"
+    },
+    {
+      "id": "RuJsD0Xan3g",
+      "title": "Solución particular I Método del operador 40",
+      "duration": 554,
+      "section": "Método del operador"
+    },
+    {
+      "id": "tcWO4qTFba0",
+      "title": "Solución particular I Método del operador 41",
+      "duration": 1005,
+      "section": "Método del operador"
+    },
+    {
+      "id": "yyhQhDOEfGY",
+      "title": "Solución particular I Método del operador 42",
+      "duration": 241,
+      "section": "Método del operador"
+    },
+    {
+      "id": "1gUIkaVZh5c",
+      "title": "Solución particular I Método del operador 43",
+      "duration": 225,
+      "section": "Método del operador"
+    },
+    {
+      "id": "gvrPqp7f4GI",
+      "title": "Solución particular I Método del operador 44",
+      "duration": 255,
+      "section": "Método del operador"
+    },
+    {
+      "id": "goHQ4dwddqs",
+      "title": "Solución general I Método del anulador 1",
+      "duration": 423,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "yN4SYltdbMU",
+      "title": "Solución general I Método del anulador 2",
+      "duration": 202,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "dWTawznDRzw",
+      "title": "Solución general I Método del anulador 3",
+      "duration": 202,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "6Q7oiRVin7Y",
+      "title": "Solución general I Método del anulador 4",
+      "duration": 150,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "-V1dWKQL0yA",
+      "title": "Solución general I Método del anulador 5",
+      "duration": 177,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "tGzLo9A669U",
+      "title": "Solución general I Método del anulador 6",
+      "duration": 185,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "ABobCzg5JIw",
+      "title": "Solución general I Método del anulador 7",
+      "duration": 285,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "X2PrcP-WF8A",
+      "title": "Solución general I Método del anulador 8",
+      "duration": 189,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "Pq9fqXWopT8",
+      "title": "Solución general I Método del anulador 9",
+      "duration": 282,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "zhTG_X9gaPI",
+      "title": "Solución general I Método del anulador 10",
+      "duration": 328,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "itthOSzH6sE",
+      "title": "Solución general I Método del anulador 11",
+      "duration": 331,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "7Ay5S0XtDWA",
+      "title": "Solución general I Método del anulador 12",
+      "duration": 235,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "RwxtpU6BCIo",
+      "title": "Solución general I Método del anulador 13",
+      "duration": 251,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "SKYX_UZ8DqA",
+      "title": "Solución general I Método del anulador 14",
+      "duration": 414,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "0hmQvOsyq-Y",
+      "title": "Solución general I Método del anulador 15",
+      "duration": 265,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "xH7UOxp1yw4",
+      "title": "Solución general I Método del anulador 16",
+      "duration": 261,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "qaMhvSfO5Wk",
+      "title": "Solución general I Método del anulador 17",
+      "duration": 272,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "ejIgZ-XpOPQ",
+      "title": "Solución general I Método del anulador 18",
+      "duration": 228,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "GLr9CpgcML8",
+      "title": "Solución general I Método del anulador 19",
+      "duration": 373,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "dU2zX2kUBJ8",
+      "title": "Solución general I Método del anulador 20",
+      "duration": 237,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "ZvBc3HOBKY8",
+      "title": "Solución general I Método del anulador 21",
+      "duration": 350,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "Z9ByTSWqzco",
+      "title": "Solución general I Método del anulador 22",
+      "duration": 363,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "y2cedrZyM3A",
+      "title": "Solución general I Método del anulador 23",
+      "duration": 328,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "h3qLtNy94_w",
+      "title": "Solución general I Método del anulador 24",
+      "duration": 386,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "WvzEIdZAyeo",
+      "title": "Solución general I Método del anulador 25",
+      "duration": 188,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "ffy6b6FVsNY",
+      "title": "Solución general I Método del anulador 26",
+      "duration": 180,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "DEXE0chGD00",
+      "title": "Solución general I Método del anulador 27",
+      "duration": 206,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "49CBaC97p_c",
+      "title": "Solución general I Método del anulador 28",
+      "duration": 232,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "dxB4BFHnCaI",
+      "title": "El anulador de varias funciones",
+      "duration": 171,
+      "section": "Método del anulador"
+    },
+    {
+      "id": "R-v8yab7cjU",
+      "title": "Método de variación de parámetros I Deducción",
+      "duration": 829,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "ZBXKYnSFvBU",
+      "title": "Método de variación de parámetros I Ejemplo 1",
+      "duration": 436,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "j1aBvJad7YU",
+      "title": "Método de variación de parámetros I Ejemplo 2",
+      "duration": 517,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "Zga_354Kg1A",
+      "title": "Método de variación de parámetros I Generalización",
+      "duration": 492,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "TWwiqQUb_Wo",
+      "title": "Método de variación de parámetros I Ejemplo 3",
+      "duration": 495,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "1P2H1rK2m0s",
+      "title": "Método de variación de parámetros I Ejemplo 4",
+      "duration": 592,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "0rcppcuPj04",
+      "title": "Método de variación de parámetros I Ejemplo 5",
+      "duration": 514,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "Wqp7dfiW0ok",
+      "title": "Método de variación de parámetros I Ejemplo 6",
+      "duration": 697,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "kAO5vpXJl-M",
+      "title": "Método de variación de parámetros I Ejemplo 7",
+      "duration": 747,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "XxdDK9f62qQ",
+      "title": "Método de variación de parámetros I Ejemplo 8",
+      "duration": 852,
+      "section": "Variación de parámetros"
+    },
+    {
+      "id": "XoZ_HFiiLhk",
+      "title": "Ecuación diferencial de Cauchy I Definición",
+      "duration": 276,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "yPS8JrERg-Y",
+      "title": "Solución ecuación diferencial de Cauchy 1",
+      "duration": 329,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "QY6uLe3sf6E",
+      "title": "Solución ecuación diferencial de Cauchy 2",
+      "duration": 454,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "UmWgcDTxydA",
+      "title": "Solución ecuación diferencial de Cauchy 3",
+      "duration": 390,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "RGtScfXvTqI",
+      "title": "Solución ecuación diferencial de Cauchy 4",
+      "duration": 626,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "R_2hX2LLYPw",
+      "title": "Solución ecuación diferencial de Cauchy 5",
+      "duration": 268,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "jF0qHUEhlpI",
+      "title": "Solución ecuación diferencial de Cauchy 6",
+      "duration": 330,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "578COUlYhyM",
+      "title": "Solución ecuación diferencial de Cauchy 7",
+      "duration": 360,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "6Est98J5LBg",
+      "title": "Conocida una solución de la ecuación, hallar otra solución",
+      "duration": 929,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "LJ21Hhaq5gI",
+      "title": "Solución ecuación diferencial de Cauchy 8",
+      "duration": 230,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "c7Zuu-hIuJ4",
+      "title": "Solución ecuación diferencial de Cauchy 9",
+      "duration": 272,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "1-P_xt08Bz8",
+      "title": "Solución ecuación diferencial de Cauchy 10",
+      "duration": 467,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "aOJU-JyhwcI",
+      "title": "Solución ecuación diferencial de Cauchy 11",
+      "duration": 492,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "cfQuXVyYNeM",
+      "title": "Solución general de la ecuación diferencial conociendo una solución 1",
+      "duration": 292,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "tsXYG4_fAd4",
+      "title": "Solución general de la ecuación diferencial conociendo una solución 2",
+      "duration": 255,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "GJIkfwnqDz0",
+      "title": "Solución general de la ecuación diferencial conociendo una solución 3",
+      "duration": 182,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "sMnpLfQS3Ak",
+      "title": "Hallar ecuación diferencial conociendo la solución general 1",
+      "duration": 354,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "OivOY898n90",
+      "title": "Hallar ecuación diferencial conociendo la solución general 2",
+      "duration": 336,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "zXt7hAwdBB8",
+      "title": "Solución general de una ecuación diferencial de orden 2 conocida una solución 1",
+      "duration": 295,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "mSLHeU-DU7A",
+      "title": "Solución general de una ecuación diferencial de orden 2 conocida una solución 2",
+      "duration": 255,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "Zuerv7whiOI",
+      "title": "Solución general de una ecuación diferencial de orden 2 conocida una solución 3",
+      "duration": 172,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "VOC7kjD7-fY",
+      "title": "Dada la solución general de una ecuación diferencial hallar la ecuación 1",
+      "duration": 354,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "9PBlbbrJpI4",
+      "title": "Dada la solución general de una ecuación diferencial hallar la ecuación 2",
+      "duration": 337,
+      "section": "Ecuación de Cauchy"
+    },
+    {
+      "id": "KZGKJ7NB_VI",
+      "title": "Solución de una ecuación diferencial no lineal 1",
+      "duration": 304,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "ugHoQTHIhuo",
+      "title": "Solución de una ecuación diferencial no lineal 2",
+      "duration": 421,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "kxQQZlwPM1w",
+      "title": "Solución de una ecuación diferencial no lineal 3",
+      "duration": 515,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "r2tI4hMvoXk",
+      "title": "Solución de una ecuación diferencial lineal 1",
+      "duration": 429,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "d5ADPCcdTjw",
+      "title": "Solución de una ecuación diferencial no lineal 4",
+      "duration": 266,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "fGNi6YoGp5c",
+      "title": "Solución de una ecuación diferencial no lineal 5",
+      "duration": 171,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "bBe6caLhRiE",
+      "title": "Solución de una ecuación diferencial no lineal 6",
+      "duration": 500,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "cf0M7Poqjdo",
+      "title": "Solución de una ecuación diferencial lineal 2",
+      "duration": 213,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "0nh6Vw3yV4g",
+      "title": "Solución de una ecuación diferencial no lineal 7",
+      "duration": 557,
+      "section": "Ecuaciones no lineales"
+    },
+    {
+      "id": "6MQ8ZGZNOIg",
+      "title": "Método de Series I Introducción",
+      "duration": 150,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "dhh37bE25IY",
+      "title": "Función analítica y Serie de Taylor",
+      "duration": 544,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "rDMuYw7ON8M",
+      "title": "Funciones analíticas I Ejemplo 1",
+      "duration": 326,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "KrnQHqE4i0g",
+      "title": "Funciones analíticas I Ejemplo 2",
+      "duration": 207,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "iu5yVYkqUic",
+      "title": "Serie de Taylor de una función 1",
+      "duration": 386,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "x2dZfJuDje8",
+      "title": "Serie de Taylor para la función exponencial 2",
+      "duration": 427,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "YLYxQKMRqsY",
+      "title": "Serie de Taylor de una función 3",
+      "duration": 268,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "gRnnnLJMaOM",
+      "title": "Serie de Taylor para la función senx 4",
+      "duration": 533,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "hz2hbNdlfxA",
+      "title": "Serie de Taylor para la función cosx 5",
+      "duration": 390,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "5bFC9F-VGM0",
+      "title": "Serie de Taylor para la función senx y cosx 6",
+      "duration": 319,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "T8Iq3rEaNic",
+      "title": "Serie Binomial 1",
+      "duration": 549,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "8Hf0ke8vl98",
+      "title": "Serie Binomial 2",
+      "duration": 267,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "bfTdwA93gBg",
+      "title": "Serie Geométrica",
+      "duration": 332,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "87Tvs3vG3Gg",
+      "title": "Serie de Taylor de una función 7",
+      "duration": 340,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "yU-5gMlVXbk",
+      "title": "Serie de Taylor de una función 8",
+      "duration": 330,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "POeGe-8Q-Bs",
+      "title": "Serie de Taylor para las funciones ln1+x y arctanx 9",
+      "duration": 353,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "rychfLa1myA",
+      "title": "Punto ordinario y singular de una ecuación diferencial I Definición",
+      "duration": 303,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "Jpm02h7C4m0",
+      "title": "Solución de una ecuación diferencial en un punto ordinario",
+      "duration": 258,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "wAFUhzkJWX4",
+      "title": "Solución ecuación diferencial I Método de series 1",
+      "duration": 510,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "0FwruGpqV6Y",
+      "title": "Solución ecuación diferencial I Método de series 2",
+      "duration": 673,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "kKHT1wdunF8",
+      "title": "Solución ecuación diferencial I Método de series 3",
+      "duration": 576,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "jIuObbEwTD0",
+      "title": "Solución ecuación diferencial I Método de series 4",
+      "duration": 777,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "I5ezkd02CUw",
+      "title": "Solución ecuación diferencial I Método de series 5",
+      "duration": 767,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "GH1f4l1IA-A",
+      "title": "Solución ecuación diferencial I Método de series 6",
+      "duration": 625,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "c6eaotmzTr8",
+      "title": "Solución ecuación diferencial I Método de series 7",
+      "duration": 644,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "DRtP_W5ckXY",
+      "title": "Solución ecuación diferencial I Método de series 8",
+      "duration": 624,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "tc2f03Jw2yM",
+      "title": "Solución ecuación diferencial I Método de series 9",
+      "duration": 295,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "k5NmNr4WGtI",
+      "title": "Solución de la ecuación diferencial de Legendre",
+      "duration": 1379,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "2mkjdr8FPA4",
+      "title": "Polinomios de Legendre I Deducción",
+      "duration": 1298,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "zFfItoDpabM",
+      "title": "Cálculo de los polinomios de Legendre",
+      "duration": 399,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "iHknNFuzU30",
+      "title": "Formula de Rodriguez I Deducción",
+      "duration": 413,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "1G87fxH4pCY",
+      "title": "Propiedad para explicar la deducción de la formula de Rodriguez 1",
+      "duration": 266,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "RqXLkpIIoao",
+      "title": "Propiedad para explicar la deducción de la formula de Rodriguez 2",
+      "duration": 302,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "GA5hGRD0SuY",
+      "title": "Polinomios de Legendre I Propiedad 1",
+      "duration": 592,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "kj-z5JVVnbI",
+      "title": "Polinomios de Legendre I Propiedad 2",
+      "duration": 367,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "bzh0xOrVlCo",
+      "title": "Polinomios de Legendre I Propiedad 3",
+      "duration": 169,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "2ts64xqsoVs",
+      "title": "Polinomios de Legendre I Propiedad 4",
+      "duration": 385,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "sk_2fKe7AZ4",
+      "title": "Solución de la ecuación diferencial de Hermite",
+      "duration": 1372,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "mNjyk22dt8w",
+      "title": "Fórmula para calcular polinomios de Hermite I Deducción",
+      "duration": 1518,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "VX0e7r7TsmE",
+      "title": "Polinomios de Hermite I Ejemplos",
+      "duration": 263,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "zd0tzSK2fmk",
+      "title": "Fórmula de Rodriguez",
+      "duration": 594,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "RF_vQQkKsAg",
+      "title": "Punto singular I Deducción",
+      "duration": 201,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "c0sykFEHDGk",
+      "title": "Método de Frobenius",
+      "duration": 195,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "kCRqR2zz51g",
+      "title": "Solución de una ecuación diferencial de Frobenius 1",
+      "duration": 414,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "3cLb85gpe6s",
+      "title": "Solución de una ecuación diferencial de Frobenius 2",
+      "duration": 694,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "PAVo8SG5QQU",
+      "title": "Solución de una ecuación diferencial de Frobenius 3",
+      "duration": 345,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "KMSD86VxXBY",
+      "title": "Solución de una ecuación diferencial de Frobenius 4",
+      "duration": 639,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "C8djUuztdHc",
+      "title": "Solución de una ecuación diferencial de Frobenius 5",
+      "duration": 957,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "Dpa8Uzlflso",
+      "title": "Solución de la ecuación diferencial de Bessel",
+      "duration": 1489,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "Lez8Khx6Aww",
+      "title": "Ecuación diferencial de Bessel I Ejemplos",
+      "duration": 358,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "BsmqfbGiLFY",
+      "title": "Solución de una ecuación diferencial 1",
+      "duration": 317,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "WmSXN94rk0g",
+      "title": "Solución de una ecuación diferencial 2",
+      "duration": 403,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "-KyMcWhYDUU",
+      "title": "Solución de una ecuación diferencial 3",
+      "duration": 391,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "FOawB9kR6No",
+      "title": "Aplicación ecuación diferencial de Bessel",
+      "duration": 629,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "joOGRUXKhSs",
+      "title": "Dependencia lineal con las funciones de Bessel",
+      "duration": 352,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "ZYch6zTehng",
+      "title": "Función de Bessel I Propiedad 1",
+      "duration": 330,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "CvHWJFOQ1UU",
+      "title": "Función de Bessel I Propiedad 2",
+      "duration": 375,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "rtLWY6e2a-w",
+      "title": "Función de Bessel I Propiedad 3",
+      "duration": 156,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "r-BMI7NbL3o",
+      "title": "Función de Bessel I Propiedad 4",
+      "duration": 191,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "cSq7ZI69CQY",
+      "title": "Ecuación de Bessel modificada",
+      "duration": 499,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "-wBb0tRy3yg",
+      "title": "Dependencia lineal con las funciones de Bessel modificas",
+      "duration": 218,
+      "section": "Soluciones en series"
+    },
+    {
+      "id": "ZDcOI941g08",
+      "title": "Solución de un sistema de ecuaciones 1",
+      "duration": 285,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "KlpNz7MMpcg",
+      "title": "Solución de un sistema de ecuaciones 2",
+      "duration": 920,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "5dTxyX-GPck",
+      "title": "Solución de un sistema de ecuaciones 3",
+      "duration": 1164,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "Cl5CXoAtBAs",
+      "title": "Cálculo de la exponencial de una matriz diagonal",
+      "duration": 641,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "IqWO4l2Gi9g",
+      "title": "Cálculo de la exponencial de una matriz diagonalizable",
+      "duration": 342,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "4vmR4xTrPD4",
+      "title": "Procedimiento para solucionar un sistema de ecuaciones",
+      "duration": 192,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "9csZTrsaDEI",
+      "title": "Solución de un sistema de ecuaciones 4",
+      "duration": 315,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "jugZfVbKvl0",
+      "title": "Solución de un sistema de ecuaciones 5",
+      "duration": 266,
+      "section": "Sistemas de ecuaciones lineales"
+    },
+    {
+      "id": "aQeyYIlKyFY",
+      "title": "Ecuación diferencial escrita como un sistema de ecuaciones",
+      "duration": 318,
+      "section": "Sistemas de ecuaciones lineales"
+    }
+  ]
+}

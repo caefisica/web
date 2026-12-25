@@ -77,19 +77,23 @@
 			</ol>
 			{{- with $call.days }}<p class="text-muted">El cronograma dura {{ . }} días, de la publicación al último paso.</p>{{ end }}
 		{{- end }}
-		{{- if $page }}
-			{{- $others := where (where (where hugo.Data.opportunities "physics" true) "employer" $call.employer) "id" "ne" $call.id }}
-			{{- with first 4 (sort $others "published" "desc") }}
-				<h2 id="otras">Otras convocatorias de {{ $employer }}</h2>
-				<ul class="rows rows-tight">
-					{{- range . }}{{ partial "oportunidades/past-row.html" . }}{{ end }}
-				</ul>
-				<p class="text-muted"><a href="{{ $page.RelPermalink }}">Qué pide {{ $employer }} y cuándo publica</a></p>
-			{{- end }}
-		{{- end }}
 		<p class="person-note text-muted">
 			{{ with index hugo.Data.calls $call.id }}Copia guardada el {{ partial "ui/date.html" (time.AsTime .read) }}, con las palabras {{ if $isAd }}del aviso{{ else }}de las bases{{ end }}.{{ else }}No pudimos leer las bases completas, así que esto es solo un extracto.{{ end }}{{ if not $online }} El empleador ya retiró el original.{{ end }} Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 	</div>
+	{{- if $page }}
+		{{- $others := where (where (where hugo.Data.opportunities "physics" true) "employer" $call.employer) "id" "ne" $call.id }}
+		{{- with first 4 (sort $others "published" "desc") }}
+			<div class="related">
+				<section class="section-group band" id="otras">
+					<h2>Otras convocatorias de {{ $employer }}</h2>
+					<ul class="rows">
+						{{- range . }}{{ partial "oportunidades/past-row.html" . }}{{ end }}
+						<li><a href="{{ $page.RelPermalink }}">Qué pide {{ $employer }} y cuándo publica</a></li>
+					</ul>
+				</section>
+			</div>
+		{{- end }}
+	{{- end }}
 </article>
 {{ end }}

@@ -14,10 +14,30 @@
   description: >-
     52 videos que van de la mecánica de Newton y el momento a las formulaciones
     de Lagrange y de Hamilton, con derivaciones y ejemplos. En español.
-- title: Curso de Mecánica Clásica, temas 1 a 18
+- title: "Mecánica clásica: cinemática, dinámica y estática"
   channel: Marcelino Jesús Barrio Escrich
   lecturer: Marcelino Jesús Barrio Escrich
   url: https://www.youtube.com/channel/UCkoVroaduejCTqE5Uad5DFQ/playlists
+  lists:
+    - PLRzgTkdw_7KKx0JPvtzfQOfhSc8EOYbyX: Álgebra vectorial
+    - PLRzgTkdw_7KIPahxvomZbIZH4x_sLJqmO: Sistemas de coordenadas
+    - PLRzgTkdw_7KJzUvP8l5oDoje20VRaLQQ5: Campos escalares y vectoriales
+    - PLRzgTkdw_7KK07bXEtrLlrCDid41Pdq2e: Cálculo tensorial
+    - PLRzgTkdw_7KIFn08ikyPsM9xFPS_USRR_: Cinemática del punto
+    - PLRzgTkdw_7KJ6NxXhKgroqoSpdgP4plO4: Cinemática del sólido rígido
+    - PLRzgTkdw_7KLEmoGdFMnFkS1F2SJuLeVa: Movimiento relativo del punto
+    - PLRzgTkdw_7KIK354P20rObh5SLbuUSNWP: Movimiento relativo del sólido
+    - PLRzgTkdw_7KLNY7duRNBPGZm4C53OcYjt: Principios de la dinámica
+    - PLRzgTkdw_7KKjYfQIdRuCF7FZkmVj2V-X: Dinámica de la partícula
+    - PLRzgTkdw_7KKjgMH1kaI_2jWJVmR9PK4A: Problemas de dinámica de la partícula
+    - PLRzgTkdw_7KKL2zN9Pz547OahIF5l40Ep: Momentos y productos de inercia
+    - PLRzgTkdw_7KJnM_lxnw6jSmg7LG0kWTxe: Dinámica de sistemas
+    - PLRzgTkdw_7KLyxZmAEzSmorZ6B5tASfsh: Dinámica del sólido rígido
+    - PLRzgTkdw_7KJTkAnu-EemgU6ji2QsIjIb: Equilibrio de la partícula
+    - PLRzgTkdw_7KJIWan9rte0XTJE1uLAEcG5: Equilibrio de sistemas de partículas
+    - PLRzgTkdw_7KJc3q6CDg-bULNqs1mx5hhM: Equilibrio del sólido rígido
+    - PLRzgTkdw_7KIzyddNWpzqau3OOU8Biwa9: Equilibrio de sistemas de sólidos
+    - PLRzgTkdw_7KKIxHX7mk7mZSZZCVIiyxFz: Equilibrio de los hilos
   description: >-
     Una lista por tema: vectores y tensores, cinemática y dinámica de la
     partícula, movimiento relativo, sistemas, momentos de inercia, sólido rígido

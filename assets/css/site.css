@@ -349,17 +349,27 @@
     letter-spacing: -0.022em;
   }
 
-  h2,
-  h3 {
+  h2 {
     font-size: var(--text-xl);
     letter-spacing: -0.012em;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    letter-spacing: -0.008em;
   }
 
   h4,
   h5,
   h6 {
-    font-size: var(--text-lg);
-    letter-spacing: -0.008em;
+    font-size: 1rem;
+  }
+
+  /* A subheading right under its heading belongs to it, so no section gap splits them. */
+  h2 + h3,
+  h2 + .markdown > h3:first-child,
+  h3 + h4 {
+    margin-top: 1.25rem;
   }
 
   p {
@@ -475,7 +485,7 @@
       border-color 0.15s ease,
       box-shadow 0.2s var(--ease-snap);
 
-    &:focus-within {
+    &:has(:focus-visible) {
       border-color: var(--link);
     }
 

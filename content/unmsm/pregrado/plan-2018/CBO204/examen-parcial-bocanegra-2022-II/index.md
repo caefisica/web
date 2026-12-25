@@ -3,6 +3,7 @@ title: "Cálculo II: examen parcial 2022-II (Bocanegra)"
 layout: "exam"
 exam: "Examen parcial (Bocanegra)"
 semester: "2022-II"
+author: "lito-bocanegra"
 original: "https://drive.google.com/file/d/13CDAlho-BxtdAiR5CfzwkIxGhozuPXu2/view"
 date: 2026-12-22
 draft: false
