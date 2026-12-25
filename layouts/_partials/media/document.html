@@ -1,14 +1,15 @@
 {{- /*
-A PDF as a document: a row with its title, size and actions, over a viewer that js/pdf-viewer.ts draws.
+A PDF as a document: a row with its title, size and actions, over a viewer that document.ts draws.
 Context: dict with
-  page   the page that shows it; scripts.html loads the viewer when the page holds one
+  page   the page that shows it
   pdf    the PDF resource
   title  the document's name; optional on a page whose own title names it
   open   show the viewer without a click, for a page whose content is the document
 The first /MediaBox in the file gives the page its shape before pdf.js draws, so a landscape page does not wait in a portrait box. A PDF that keeps its page tree in compressed object streams has no readable /MediaBox; it stays A4 until the viewer reads the page. The count, hidden until then, holds the room of a real one so that the pager does not wrap later.
 */ -}}
 {{- partial "css.html" (dict "page" .page "styles" (slice "media/document" "ui/disclosure" "ui/file-button" "ui/file-head" "ui/icon-button")) -}}
-{{- .page.Store.Set "pdf" true -}}
+{{- partial "js.html" (dict "page" .page "scripts" "ui/disclosure") -}}
+{{- partial "js.html" (dict "page" .page "scripts" "media/document" "params" (partialCached "inline/document-modules.html" "build")) -}}
 {{- $url := .pdf.RelPermalink -}}
 {{- $size := len .pdf.Content -}}
 {{- $id := printf "pdf-%s" (substr (md5 $url) 0 8) -}}
@@ -72,3 +73,12 @@ The first /MediaBox in the file gives the page its shape before pdf.js draws, so
 		</div>
 	</div>
 </figure>
+
+{{- /* The addresses of pdf.js and of the text selection, which document.ts imports when a viewer opens. */ -}}
+{{- define "_partials/inline/document-modules.html" -}}
+{{- $lib := resources.Get "js/vendor/pdfjs/build/pdf.min.mjs" | fingerprint -}}
+{{- $worker := resources.Get "js/vendor/pdfjs/build/pdf.worker.min.mjs" | fingerprint -}}
+{{- $build := dict "targetPath" "js/media/document-selection.js" "target" "es2022" "format" "esm" "minify" hugo.IsProduction -}}
+{{- $selection := resources.Get "layouts/_partials/media/document-selection.ts" | js.Build $build | fingerprint -}}
+{{- return (dict "lib" $lib.RelPermalink "worker" $worker.RelPermalink "selection" $selection.RelPermalink) -}}
+{{- end -}}

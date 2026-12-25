@@ -1,4 +1,4 @@
-/* A ball in a loop. home-problems.ts moves it; here it rests at its start. */
+/* A ball in a loop. problems.ts moves it; here it rests at its start. */
 @layer components {
   .scene-rizo {
     & .level {

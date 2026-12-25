@@ -69,9 +69,9 @@ recordings, and a personal channel does not count.
 
 `/fisicos/` draws a globe with the institutions where the people in
 `data/physicists.json` studied or worked. Above it, a search box finds a person
-by name, institution or area (`assets/js/people-search.ts`). Below it are the
-institutions with the most people; the full list of each one's people is on its
-[page](organizaciones.md).
+by name, institution or area (`layouts/_partials/fisicos/people-search.ts`).
+Below it are the institutions with the most people; the full list of each one's
+people is on its [page](organizaciones.md).
 
 `data/physicists.json` is not edited by hand: it is generated outside this
 repository. To correct a person, open an issue. `fetched` keeps the date of the
@@ -171,9 +171,10 @@ and the box around each place abroad switch to 0.01°, about a kilometre.
 
 ### The globe on other pages
 
-Every map of the site is the same globe, `assets/js/globe.ts`, so dots, markers
-and labels match. `physicists-map.ts` adds the panel, the search and the paths
-of `/fisicos/`. `place-map.ts` puts the globe beside a list of places, through
+Every map of the site is the same globe, `layouts/_partials/ui/globe.ts`, so
+dots, markers and labels match. `layouts/fisicos/list.ts` adds the search, the
+paths and the panel (`_partials/fisicos/map-panel.ts`) of `/fisicos/`.
+`ui/place-map.ts` puts the globe beside a list of places, through
 `layouts/_partials/ui/place-map.html`: on the home page, on each area and on
 each institution abroad. That one lights the countries of the list and names
 their capitals. A place with a `code` shows only while its country is lit, so
@@ -181,8 +182,8 @@ the home page shows the institutions of one country at a time.
 
 ### Format of `land.bin`
 
-`assets/js/globe.ts` draws the globe from these land masks. The file is
-little-endian:
+`layouts/_partials/ui/globe.ts` draws the globe from these land masks. The file
+is little-endian:
 
 | Field         | Type     | Content                                       |
 | ------------- | -------- | --------------------------------------------- |

@@ -1,6 +1,6 @@
 # The points and levels of the Reglamento RENACYT, Resolución de Presidencia
 # 090-2021-CONCYTEC-P, Anexo 1, tables 1 and 3. The table of
-# /investigacion/renacyt/ prints them and assets/js/renacyt.ts adds them up.
+# /investigacion/renacyt/ prints them and renacyt-points.ts adds them up.
 # `max` caps a group, and `work` marks what the regulation calls production.
 source: https://servicio-renacyt.concytec.gob.pe/normativas/reglamento/
 checked: 2026-12-25

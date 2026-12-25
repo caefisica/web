@@ -19,13 +19,14 @@ target = "assets/transcripts"
 [[mounts]]
 source = "layouts"
 target = "layouts"
-files = ["! **.css"]
+files = ["! **.css", "! **.ts"]
 
-# The stylesheet of a component sits beside its template; layouts/_partials/css.html.
+# The stylesheet and the script of a component sit beside its template;
+# layouts/_partials/css.html and layouts/_partials/js.html.
 [[mounts]]
 source = "layouts"
 target = "assets/layouts"
-files = ["**.css"]
+files = ["**.css", "**.ts"]
 
 [[mounts]]
 source = "hugo_stats.json"

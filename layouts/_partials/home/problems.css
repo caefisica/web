@@ -229,7 +229,7 @@
     .home-answer {
       display: contents;
 
-      /* As tall as the buttons beside it (home-gallery.css). */
+      /* As tall as the buttons beside it (gallery.css). */
       & .home-go {
         grid-row: 5;
         align-self: end;

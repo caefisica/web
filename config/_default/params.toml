@@ -55,11 +55,8 @@ lastMod = true
 giscus = false
 
 [options]
-clipBoard = true
-instantPage = true
 darkMode = true
 breadCrumb = true
-highLight = true
 
 [Author]
 name = "David Duran"

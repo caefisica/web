@@ -3,7 +3,6 @@
 {{- partial "css.html" "ui/story" -}}
 {{- $drive := eq .Params.host "drive" }}
 {{- $nptel := eq .Params.host "nptel" }}
-{{- .Store.Set "player" true }}
 <article class="story py-page">
 	{{ partial "article/breadcrumbs.html" . }}
 	<h1>{{ .Title }}</h1>

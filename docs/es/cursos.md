@@ -268,9 +268,9 @@ serie numerada del mismo docente ocupa una sola fila. Escribe cada problema como
 índice.
 
 Un examen y un tema se imprimen con sus soluciones o sin ellas.
-`assets/js/print.ts` las abre o las cierra mientras imprime, y `docs/exam.css`
-deja fuera las cerradas. Lo que no sirve en papel, como la navegación, lleva la
-utilidad `print:hidden`.
+`layouts/_partials/docs/print.ts` las abre o las cierra mientras imprime, y
+`docs/exam.css` deja fuera las cerradas. Lo que no sirve en papel, como la
+navegación, lleva la utilidad `print:hidden`.
 
 - Publica solo el enunciado en blanco. Un examen resuelto por un estudiante, con
   nombre o con nota, no se publica.

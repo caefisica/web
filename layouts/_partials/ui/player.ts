@@ -1,5 +1,3 @@
-import site from "@params";
-
 // Plays a lesson in the page's player. Each link opens the lesson on YouTube
 // or Drive until this runs, and still does on a modified click.
 const player = document.querySelector<HTMLElement>(".player");
@@ -10,9 +8,9 @@ const lessons = [
 // A Drive file plays in the drive index's embed page, which sends the frame
 // to Google's player when the index does not hold the file.
 function source(player: HTMLElement, id: string): [string, string] {
-  if (player.dataset.host === "drive") {
+  if (player.dataset.drive) {
     return [
-      `${site.driveIndex}/embed/${id}?autoplay=1`,
+      `${player.dataset.drive}/embed/${id}?autoplay=1`,
       "Reproductor del drive de @caefisica",
     ];
   }

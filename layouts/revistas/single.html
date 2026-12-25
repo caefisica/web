@@ -1,10 +1,10 @@
 {{ define "main" }}
-{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/person-note" "ui/rows" "ui/story" "ui/text-links") -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/person-note" "ui/rows" "ui/rows-more" "ui/story" "ui/text-links") -}}
 {{- $data := hugo.Data.venues -}}
 {{- $id := .Params.venue -}}
 {{- $v := index $data.venues $id -}}
 {{- $level := index (where (partialCached "revistas/levels.html" "") "id" $v.level) 0 -}}
-{{- .Store.Set "more" true -}}
+{{- partial "js.html" "ui/rows-more" -}}
 {{- $intro := "Revista científica" -}}
 {{- with $v.publisher }}{{ $intro = printf "%s de %s" $intro . }}{{ end -}}
 {{- with $v.country }}{{ $intro = printf "%s, %s" $intro (partial "fisicos/country.html" .) }}{{ end -}}

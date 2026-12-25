@@ -79,8 +79,9 @@ aniversario, el canal de la propia persona ni la copia que sube un tercero.
 
 `/fisicos/` dibuja un globo con las instituciones donde estudiaron o trabajaron
 las personas de `data/physicists.json`. Encima, un buscador encuentra a una
-persona por nombre, institución o área (`assets/js/people-search.ts`). Debajo
-van las instituciones con más personas; la lista completa de cada una está en su
+persona por nombre, institución o área
+(`layouts/_partials/fisicos/people-search.ts`). Debajo van las instituciones con
+más personas; la lista completa de cada una está en su
 [página](organizaciones.md).
 
 `data/physicists.json` no se edita a mano: se genera fuera de este repositorio.
@@ -179,19 +180,20 @@ institución en el extranjero pasan a 0,01°, cerca de un kilómetro.
 
 ### El globo en otras páginas
 
-Todos los mapas del sitio son el mismo globo, `assets/js/globe.ts`, así que los
-puntos, las marcas y los nombres coinciden. `physicists-map.ts` agrega el panel,
-el buscador y las trayectorias de `/fisicos/`. `place-map.ts` pone el globo
-junto a una lista de lugares, con `layouts/_partials/ui/place-map.html`: en la
-portada, en cada área y en cada institución del extranjero. Ese ilumina los
-países de la lista y nombra sus capitales. Un lugar con `code` se muestra solo
-mientras su país está iluminado: así, la portada enseña las instituciones de un
-país a la vez.
+Todos los mapas del sitio son el mismo globo, `layouts/_partials/ui/globe.ts`,
+así que los puntos, las marcas y los nombres coinciden.
+`layouts/fisicos/list.ts` agrega el buscador, las trayectorias y el panel
+(`_partials/fisicos/map-panel.ts`) de `/fisicos/`. `ui/place-map.ts` pone el
+globo junto a una lista de lugares, con `layouts/_partials/ui/place-map.html`:
+en la portada, en cada área y en cada institución del extranjero. Ese ilumina
+los países de la lista y nombra sus capitales. Un lugar con `code` se muestra
+solo mientras su país está iluminado: así, la portada enseña las instituciones
+de un país a la vez.
 
 ### Formato de `land.bin`
 
-`assets/js/globe.ts` dibuja el globo con estas máscaras de tierra. El archivo es
-little-endian:
+`layouts/_partials/ui/globe.ts` dibuja el globo con estas máscaras de tierra. El
+archivo es little-endian:
 
 | Campo        | Tipo     | Contenido                                               |
 | ------------ | -------- | ------------------------------------------------------- |

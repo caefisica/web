@@ -3,7 +3,7 @@
 {{- partial "css.html" (slice "/oportunidades/list" "oportunidades/job-mark" "ui/band" "ui/person-note" "ui/rows" "ui/text-links" "ui/views") -}}
 {{- $all := hugo.Data.opportunities -}}
 {{- $physics := where $all "physics" true -}}
-{{- .Store.Set "pairs" true -}}
+{{- partial "js.html" "ui/pairs" -}}
 <div class="py-page">
 	<div class="views">
 		{{ partial "ui/index-head.html" (dict "page" .

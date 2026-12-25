@@ -1,4 +1,5 @@
 // Counts one page view. docs/en/despliegue.md lists what the Worker stores.
+import params from "@params";
 
 function referrer(): string {
   if (!document.referrer) return "";
@@ -6,13 +7,11 @@ function referrer(): string {
   return host === location.host ? "" : host;
 }
 
-if (!navigator.webdriver) {
+if (params.counter && !navigator.webdriver) {
   navigator.sendBeacon(
-    "/api/visit",
+    params.counter,
     new Blob([JSON.stringify({ path: location.pathname, from: referrer() })], {
       type: "application/json",
     }),
   );
 }
-
-export {};

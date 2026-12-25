@@ -1,3 +1,3 @@
-{{- /* How many professors, with + when the institution's list leaves people out. Nothing without a number. Context: dict with n and least, see posgrado/professors.html. place-finder.ts writes the same markup. */ -}}
+{{- /* How many professors, with + when the institution's list leaves people out. Nothing without a number. Context: dict with n and least, see posgrado/professors.html. posgrado/list.ts writes the same markup. */ -}}
 {{- partial "css.html" "posgrado/count" -}}
 {{- with .n }}<span class="professors"><b>{{ . }}{{ if $.least }}+{{ end }}</b> {{ cond (eq . 1) "profesor" "profesores" }}</span>{{ end -}}

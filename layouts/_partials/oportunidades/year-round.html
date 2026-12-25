@@ -1,5 +1,6 @@
 {{- /* In how many years each employer called interns in each month: a row an employer, a column a month, darker the more years. Only employers with calls in two years or more, since one year shows no habit. Context: every posting. */ -}}
 {{- partial "css.html" (slice "oportunidades/year-round" "oportunidades/calendar") -}}
+{{- partial "js.html" "ui/table-scroll" -}}
 {{- $months := hugo.Data.fixes.months -}}
 {{- $employers := slice -}}
 {{- $byEmployer := dict -}}

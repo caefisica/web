@@ -3,6 +3,7 @@ Small photos of the page side by side, each with its caption; each opens in the 
   {{< photos "door.webp" "First floor" "queue.webp" "The queue" >}}
 */ -}}
 {{- partial "css.html" (dict "page" .Page "styles" "/_shortcodes/photos") -}}
+{{- partial "js.html" (dict "page" .Page "scripts" "media/viewer") -}}
 <div class="photo-row">
 	{{- range seq 0 2 (sub (len .Params) 1) }}
 		{{- $name := index $.Params . }}

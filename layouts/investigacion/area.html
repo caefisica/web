@@ -130,5 +130,6 @@
 		¿Algo está en el área equivocada? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.
 	</p>
 </div>
-{{- .Store.Set "more" true -}}
+{{- partial "css.html" "ui/rows-more" -}}
+{{- partial "js.html" "ui/rows-more" -}}
 {{ end }}

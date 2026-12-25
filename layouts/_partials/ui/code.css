@@ -1,41 +1,20 @@
 @layer components {
-  .hljs {
-    display: block;
-    padding: 1.25rem 1.5rem;
-    overflow-x: auto;
-    background: var(--code-bg);
-    color: var(--fg);
-  }
+  /* Chroma, Hugo's highlighter, names a word by its kind: the classes of a
+     string start with "s", those of a comment with "c" and those of a keyword
+     with "k". */
+  .chroma code {
+    & [class^="s"] {
+      color: var(--string);
+    }
 
-  .hljs-string,
-  .hljs-variable,
-  .hljs-template-variable,
-  .hljs-symbol,
-  .hljs-bullet,
-  .hljs-section,
-  .hljs-addition,
-  .hljs-attribute,
-  .hljs-link {
-    color: var(--string);
-  }
+    /* .cl is a line of code. */
+    & [class^="c"]:not(.cl) {
+      color: var(--muted);
+    }
 
-  .hljs-comment,
-  .hljs-quote,
-  .hljs-meta,
-  .hljs-deletion {
-    color: var(--muted);
-  }
-
-  .hljs-keyword,
-  .hljs-selector-tag,
-  .hljs-section,
-  .hljs-name,
-  .hljs-type,
-  .hljs-strong {
-    font-weight: bold;
-  }
-
-  .hljs-emphasis {
-    font-style: italic;
+    & [class^="k"],
+    & .ow {
+      font-weight: bold;
+    }
   }
 }

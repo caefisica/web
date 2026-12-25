@@ -1,4 +1,4 @@
-/* Tabs over panels (home-tabs.ts). The mark behind the tabs is as large as the list and cut to the chosen tab. */
+/* Tabs over panels (tabs.ts). The mark behind the tabs is as large as the list and cut to the chosen tab. */
 @layer components {
   .home-tablist {
     --mark-radius: 0.625rem;

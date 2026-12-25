@@ -1,10 +1,7 @@
 {{- /* Context: the page. */ -}}
 {{- partial "css.html" (slice "article/post-footer" "ui/copy") -}}
-{{- $copy := site.Params.options.clipBoard -}}
-{{- if $copy }}{{ .Store.Set "copy" true }}{{ end -}}
+{{- partial "js.html" "ui/copy" -}}
 <footer class="post-footer" data-pagefind-ignore="all">
 	{{ partial "article/post-meta.html" . }}
-	{{- if $copy }}
-		<button class="copy-link" type="button" data-clipboard-text="{{ .Permalink }}" data-copied="Enlace copiado">Copiar enlace</button>
-	{{- end }}
+	<button class="copy-link" type="button" data-clipboard-text="{{ .Permalink }}" data-copied="Enlace copiado">Copiar enlace</button>
 </footer>

@@ -1,6 +1,6 @@
 {{- $src := .Get "src" -}}
 {{- with .Page.Resources.GetMatch (printf "*%s*" $src) -}}
-	{{- partial "media/picture.html" (dict "image" . "alt" ($.Get "alt") "imgClass" ($.Get "class") "caption" ($.Get "caption")) -}}
+	{{- partial "media/picture.html" (dict "page" $.Page "image" . "alt" ($.Get "alt") "imgClass" ($.Get "class") "caption" ($.Get "caption")) -}}
 {{- else -}}
 	{{- errorf "The %q shortcode found no image matching %q. See %s" .Name $src .Position -}}
 {{- end -}}

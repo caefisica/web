@@ -4,7 +4,6 @@
 {{- $areas := partialCached "data/areas-of.html" "talks" "talks" -}}
 {{- $years := slice -}}
 {{- range $data.recordings }}{{ $years = $years | append (substr .month 0 4) }}{{ end -}}
-{{- .Store.Set "filter" true -}}
 {{- $series := where $data.series "organiser" "ne" nil -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}

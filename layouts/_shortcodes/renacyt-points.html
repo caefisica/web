@@ -1,7 +1,7 @@
-{{- /* The points of RENACYT as a form that adds them up (renacyt.ts). Without scripts it is still the table of points. */ -}}
+{{- /* The points of RENACYT as a form that adds them up (renacyt-points.ts). Without scripts it is still the table of points. */ -}}
 {{- partial "css.html" (dict "page" .Page "styles" "/_shortcodes/renacyt-points") -}}
 {{- $rules := hugo.Data.renacyt -}}
-{{- .Page.Store.Set "renacyt" $rules -}}
+{{- partial "js.html" (dict "page" .Page "scripts" "/_shortcodes/renacyt-points" "params" $rules) -}}
 <form class="renacyt" autocomplete="off">
 	<div class="renacyt-fields">
 		<fieldset>

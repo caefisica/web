@@ -49,7 +49,7 @@
 {{- end -}}
 {{- $land := resources.Get "maps/land.bin" | fingerprint -}}
 {{- $people := $routes | jsonify | resources.FromString "maps/people.json" | fingerprint -}}
-{{- .Store.Set "physicistsMap" (dict "land" $land.RelPermalink "places" ($pins | jsonify) "people" $people.RelPermalink) -}}
+{{- partial "js.html" (dict "scripts" "/fisicos/list" "params" (dict "land" $land.RelPermalink "places" ($pins | jsonify) "people" $people.RelPermalink)) -}}
 {{- /* Both files load beside the script, not after it. */}}
 <link rel="preload" href="{{ $land.RelPermalink }}" as="fetch" crossorigin />
 <link rel="preload" href="{{ $people.RelPermalink }}" as="fetch" crossorigin />

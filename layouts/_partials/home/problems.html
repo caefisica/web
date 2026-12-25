@@ -1,8 +1,9 @@
 {{- /*
 Problems from real exams (data/home-problems.yaml) in a row that scrolls sideways. The reader picks an option and the
-experiment runs: the styles of each scene start it when an option is checked. home-gallery.ts joins the ends of the row.
+experiment runs: the styles of each scene start it when an option is checked. gallery.ts joins the ends of the row.
 */ -}}
 {{- partial "css.html" (slice "home/problems" "home/gallery" "home/go" "home/scene") -}}
+{{- partial "js.html" (slice "home/problems" "home/gallery") -}}
 <div class="home-gallery" role="region" aria-label="Problemas de exámenes">
 	<div class="home-track">
 		{{- range $problem := index hugo.Data "home-problems" }}

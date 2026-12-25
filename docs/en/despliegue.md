@@ -25,7 +25,7 @@ The Worker marks that 404 `no-store`, so a reload asks for the file again.
 
 ## Search log
 
-When a reader closes the search dialog or leaves the page, `search.ts` sends the
+When a reader closes the search dialog or leaves the page, `report.ts` sends the
 last search to `POST /api/search`: the words, the number of results, and the
 shorter search shown when nothing matched. The prefixes typed on the way are not
 sent. The Worker writes them to the `searches` dataset of Workers Analytics
@@ -99,21 +99,21 @@ bun run deploy
 content of pages inside the container with the `data-pagefind-body` attribute
 ([`layouts/baseof.html`](../../layouts/baseof.html)) and writes the index and
 its API to `public/pagefind/`.
-[`assets/js/search.ts`](../../assets/js/search.ts) queries that API and draws
-the results in the dialog of
+[`search/query.ts`](../../layouts/_partials/search/query.ts) queries that API,
+and `results.ts` draws what it finds in the dialog of
 [`search/dialog.html`](../../layouts/_partials/search/dialog.html). Each page
 except the home page carries the `section` metadata with its section path, which
 the result shows above the title. Where the search loads:
 [architecture](architecture.md).
 
-The page loads only `search.ts`, about 4 KB. The Pagefind engine, its
-WebAssembly, the filter index and `search-words.json` load when a pointer enters
-a search button or the dialog opens, about 155 KB. A search then fetches the
-index chunk that holds its words, about 40 KB, and a fragment for each result
-shown.
+The page loads only `dialog.ts` with its modules, about 4 KB. The Pagefind
+engine, its WebAssembly, the filter index and `search-words.json` load when a
+pointer enters a search button or the dialog opens, about 155 KB. A search then
+fetches the index chunk that holds its words, about 40 KB, and a fragment for
+each result shown.
 
 Pagefind fetches its files in a chain: `pagefind.js`, its worker,
-`pagefind-entry.json`, then the metadata and the WebAssembly. `search.ts`
+`pagefind-entry.json`, then the metadata and the WebAssembly. `pagefind.ts`
 fetches the last four in parallel with `pagefind.js`, and Pagefind reads them
 from the browser cache. Two settings make the URLs match and the files
 cacheable:

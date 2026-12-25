@@ -7,7 +7,6 @@
 {{- $journals = sort (sort $journals "name") "n" "desc" -}}
 {{- $options := slice -}}
 {{- range $levels }}{{ $options = $options | append (dict "id" .id "name" .name "n" (len (where $journals "level" .id))) }}{{ end -}}
-{{- .Store.Set "filter" true -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 	<section class="level-guide" id="niveles">

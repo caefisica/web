@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- /* A person page is either a data page from the content adapter or a written page at content/personas/<slug>/index.md. A person in data/physicists.json gets the record's facts and trajectory; a person in data/people.toml has only a name and a line. */ -}}
-{{- partial "css.html" (slice "/personas/single" "ui/markdown" "ui/person-note" "ui/story" "ui/text-links") -}}
+{{- partial "css.html" (slice "/personas/single" "ui/markdown" "ui/person-note" "ui/rows-more" "ui/story" "ui/text-links") -}}
 {{- $slug := .Params.slug -}}
 {{- with .File }}{{ $slug = $slug | default .ContentBaseName }}{{ end -}}
 {{- $data := hugo.Data.physicists -}}
@@ -20,7 +20,7 @@
 {{- $courses := partial "data/person-courses.html" $slug -}}
 {{- $exams := partial "data/person-exams.html" $slug -}}
 {{- $post := index (partialCached "data/department-posts.html" "") $slug -}}
-{{- .Store.Set "more" true -}}
+{{- partial "js.html" "ui/rows-more" -}}
 {{- /* The intro is written copy only. A record's post and degree are facts, so they sit in the facts row. */ -}}
 {{- $lead := .Params.role -}}
 {{- if not (or $lead $p) -}}

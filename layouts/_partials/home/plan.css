@@ -1,4 +1,4 @@
-/* The map of the study plan. home-plan.ts draws the lines and sets data-role on each course: self, before or after. */
+/* The map of the study plan. plan.ts draws the lines and sets data-role on each course: self, before or after. */
 @layer components {
   :root {
     --home-plan-columns: minmax(0, 1fr) 17rem;

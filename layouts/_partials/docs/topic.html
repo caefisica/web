@@ -13,7 +13,8 @@
 	</section>
 {{- end }}
 {{- with .topic.videos }}
-	{{- $.page.Store.Set "more" true }}
+	{{- partial "css.html" "ui/rows-more" }}
+	{{- partial "js.html" "ui/rows-more" }}
 	<section class="print:hidden">
 		<h2 id="videos">Videos</h2>
 		{{ partial "docs/topic-videos.html" . }}
@@ -26,6 +27,7 @@
 		{{- range . }}
 			{{- $problem := index (partialCached "docs/exam-problems.html" .exam .exam.Path) .index }}
 			{{- with .exam.Store.GetSortedMapValues "contentStyles" }}{{ partial "css.html" . }}{{ end }}
+			{{- range .exam.Store.GetSortedMapValues "contentScripts" }}{{ partial "js.html" (dict "scripts" .name "params" .params) }}{{ end }}
 			{{- $source := printf "%s %s" .exam.Params.exam .exam.Params.semester }}
 			{{- $body := strings.TrimSpace $problem.body }}
 			{{- $statement := $problem.title }}

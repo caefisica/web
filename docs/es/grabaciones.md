@@ -25,10 +25,10 @@ se lee como parte de él.
 
 En la página de una serie, sobre los años, hay una barra con un filtro y un
 enlace por año; desde md queda fija bajo la cabecera. El filtro
-(`assets/js/list-filter.ts`) deja las filas que contienen todas las palabras
-escritas, sin distinguir mayúsculas ni tildes, y esconde los años que quedan
-vacíos con su enlace. Sin JavaScript el campo no aparece y los enlaces siguen
-funcionando.
+(`layouts/_partials/ui/list-tools.ts`) deja las filas que contienen todas las
+palabras escritas, sin distinguir mayúsculas ni tildes, y esconde los años que
+quedan vacíos con su enlace. Sin JavaScript el campo no aparece y los enlaces
+siguen funcionando.
 
 Las sustentaciones y la divulgación no son series: son actos sueltos sin
 organizador común. Sus grabaciones salen solo en la lista completa de la
@@ -41,21 +41,21 @@ la fecha, la serie y el reproductor, y debajo una ficha con el original, la
 invitación y el resumen de Educast. Según el origen:
 
 - **YouTube**, **Facebook** y **Drive** muestran la miniatura con un botón; al
-  pulsarlo `assets/js/player.ts` carga el reproductor de YouTube (sin cookies) o
-  la página `/embed/` del índice de Drive (`driveIndex` en `params.toml`), que
-  empieza a reproducir sin otro clic. Si el índice no tiene el archivo, esa
-  página pasa al reproductor de Google Drive. Hasta entonces la página no pide
-  nada a esos sitios.
+  pulsarlo `layouts/_partials/ui/player.ts` carga el reproductor de YouTube (sin
+  cookies) o la página `/embed/` del índice de Drive (`driveIndex` en
+  `params.toml`), que empieza a reproducir sin otro clic. Si el índice no tiene
+  el archivo, esa página pasa al reproductor de Google Drive. Hasta entonces la
+  página no pide nada a esos sitios.
 - **Educast** reproduce el mp4 en el reproductor del sitio
-  (`assets/js/video.ts`): los controles flotan sobre una sombra y se esconden
-  tras dos segundos sin mover el puntero; la línea de tiempo muestra lo cargado
-  y, al pasar el puntero, el minuto que hay debajo; hay volumen, velocidad,
-  imagen en imagen y pantalla completa. Las teclas son las de YouTube: espacio o
-  K, M, F, P, flechas (5 s), J y L (10 s) y los dígitos (décimas del video). El
-  navegador guarda dónde se quedó cada video, y el botón inicial ofrece
-  continuar desde ahí, porque un coloquio dura una hora o dos. Sin JavaScript
-  quedan los controles del navegador. La miniatura es la imagen de la página de
-  Educast.
+  (`layouts/_partials/ui/video.ts`): los controles flotan sobre una sombra y se
+  esconden tras dos segundos sin mover el puntero; la línea de tiempo muestra lo
+  cargado y, al pasar el puntero, el minuto que hay debajo; hay volumen,
+  velocidad, imagen en imagen y pantalla completa. Las teclas son las de
+  YouTube: espacio o K, M, F, P, flechas (5 s), J y L (10 s) y los dígitos
+  (décimas del video). El navegador guarda dónde se quedó cada video, y el botón
+  inicial ofrece continuar desde ahí, porque un coloquio dura una hora o dos.
+  Sin JavaScript quedan los controles del navegador. La miniatura es la imagen
+  de la página de Educast.
 - **Invitación**: un aviso de que no hay video, con el enlace a la invitación.
   Si hay videos del ponente sobre el mismo tema en otros eventos, la página los
   lista en «Grabaciones en otros eventos». Un video que ya tiene página en el

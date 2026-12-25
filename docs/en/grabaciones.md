@@ -24,9 +24,9 @@ reads as part of it.
 
 On a series page, above the years, there is a bar with a filter and one link per
 year; from `md` up it sticks under the header. The filter
-(`assets/js/list-filter.ts`) keeps the rows that contain all the words typed,
-ignoring case and accents, and hides the years left empty with their link.
-Without JavaScript the field does not appear and the links still work.
+(`layouts/_partials/ui/list-tools.ts`) keeps the rows that contain all the words
+typed, ignoring case and accents, and hides the years left empty with their
+link. Without JavaScript the field does not appear and the links still work.
 
 Defences and outreach are not series: they are single events with no common
 organiser. Their recordings appear only in the full list of the front page.
@@ -38,20 +38,21 @@ and the player, and below it a card with the original, the invitation and the
 Educast summary. By origin:
 
 - **YouTube**, **Facebook** and **Drive** show the thumbnail with a button; when
-  pressed, `assets/js/player.ts` loads the YouTube player (without cookies) or
-  the `/embed/` page of the Drive index (`driveIndex` in `params.toml`), which
-  starts playing at once. When the index does not hold the file, that page hands
-  over to the Google Drive player. Until then the page requests nothing from
-  those sites.
-- **Educast** plays the mp4 in the site's own player (`assets/js/video.ts`): the
-  controls float over a shadow and hide after two seconds without moving the
-  pointer; the timeline shows what has loaded and, on hover, the minute
-  underneath; there are volume, speed, picture-in-picture and full screen. The
-  keys are YouTube's: space or K, M, F, P, arrows (5 s), J and L (10 s) and the
-  digits (tenths of the video). The browser remembers where each video stopped,
-  and the start button offers to continue from there, because a colloquium lasts
-  one or two hours. Without JavaScript the browser's controls remain. The
-  thumbnail is the Educast page's image.
+  pressed, `layouts/_partials/ui/player.ts` loads the YouTube player (without
+  cookies) or the `/embed/` page of the Drive index (`driveIndex` in
+  `params.toml`), which starts playing at once. When the index does not hold the
+  file, that page hands over to the Google Drive player. Until then the page
+  requests nothing from those sites.
+- **Educast** plays the mp4 in the site's own player
+  (`layouts/_partials/ui/video.ts`): the controls float over a shadow and hide
+  after two seconds without moving the pointer; the timeline shows what has
+  loaded and, on hover, the minute underneath; there are volume, speed,
+  picture-in-picture and full screen. The keys are YouTube's: space or K, M, F,
+  P, arrows (5 s), J and L (10 s) and the digits (tenths of the video). The
+  browser remembers where each video stopped, and the start button offers to
+  continue from there, because a colloquium lasts one or two hours. Without
+  JavaScript the browser's controls remain. The thumbnail is the Educast page's
+  image.
 - **Invitation**: a notice that there is no video, with the link to the
   invitation. When there are videos of the speaker on the same subject at other
   events, the page lists them under "Grabaciones en otros eventos". A video that

@@ -14,7 +14,7 @@ for (const pre of Array.from(document.getElementsByTagName("pre"))) {
   btn.type = "button";
   btn.setAttribute("aria-label", "Copiar el código");
   btn.dataset.copied = "Código copiado";
-  btn.innerHTML = `<span class="swap block">${copyIcon}${checkIcon}</span>`;
+  btn.innerHTML = `<span class="swap">${copyIcon}${checkIcon}</span>`;
   pre.insertAdjacentElement("afterbegin", btn);
 }
 
