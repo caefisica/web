@@ -103,6 +103,15 @@ copied by hand before they are deleted.
 | `last`      | How many lunches and dinners to show, from the latest. |
 | `breakfast` | `true` shows the breakfasts instead of the trays.      |
 
+## `photos`
+
+Small photos from the page's folder, two to a row, each with its text. Each one
+opens in the viewer.
+
+```markdown
+{{< photos "entrada.webp" "Entrada del primer piso" "cola.webp" "La cola" >}}
+```
+
 ## `img` and `img-simple`
 
 An image from the page's folder. `src` is matched as a fragment of the file
