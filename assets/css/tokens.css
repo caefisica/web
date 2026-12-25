@@ -70,7 +70,7 @@
   --color-indigo-300: #b5b7ed;
   --color-indigo-500: #5e6ad2;
   --color-indigo-600: #4e59c4;
-  --color-pink-500: #d692b7;
+  --color-pink-700: #9c3f73;
   --color-sky-300: #9dc9d8;
   --color-orange-400: #fb923c;
   --color-orange-700: #c2410c;
@@ -119,7 +119,7 @@
   --hover: rgb(94 106 210 / 0.08);
   --glass: rgb(255 255 255 / 0.76);
   --code-bg: var(--surface);
-  --string: var(--color-pink-500);
+  --string: var(--color-pink-700);
   --figure-warm: var(--color-orange-700);
   --icon-arrow-left: url("/icons/arrow-left.svg");
   --icon-arrow-right: url("/icons/arrow-right.svg");

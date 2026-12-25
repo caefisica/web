@@ -2,7 +2,7 @@
 {{- partial "css.html" (slice "ui/view-switch" "ui/views") -}}
 {{- $syllabi := where (partial "data/offering-syllabi.html" .) "pdf" "ne" nil -}}
 {{- if gt (len $syllabi) 1 -}}
-	{{- .Store.Set "more" true }}
+	{{- partial "js.html" "ui/views" }}
 	<div class="views">
 		<fieldset class="view-switch print:hidden">
 			<legend class="sr-only">Sílabo de</legend>

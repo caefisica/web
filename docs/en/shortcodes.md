@@ -92,9 +92,9 @@ Soy [nombre completo]. Solicito la apertura del curso [curso].
 | `subject` | The subject. It can hold blanks. It names the file.    |
 | `signers` | `true` adds a sheet with the list for a group to sign. |
 
-`assets/js/letter-docx.ts` writes the Word file in the browser, and
-`assets/js/letter-print.ts` prepares the sheet to print or save as PDF. When you
-change the design of one, change the other too.
+`layouts/_shortcodes/letter-docx.ts` writes the Word file in the browser, and
+`letter-print.ts` prepares the sheet to print or save as PDF. When you change
+the design of one, change the other too.
 
 ## `meals`
 

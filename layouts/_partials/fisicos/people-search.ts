@@ -1,7 +1,7 @@
 // The search box of /fisicos/. It looks in the people the map already carries:
 // their name, area, current post and every place of their path. A place or an
 // area works as well as a name, so "ictp" finds everyone who was there.
-import { fold } from "./fold";
+import { fold } from "../search/fold";
 
 export interface Person {
   slug: string;

@@ -25,7 +25,7 @@ baseName = "_headers"
 isPlainText = true
 notAlternative = true
 
-# The words a misspelt search is corrected to; see correct() in assets/js/search.ts.
+# The words a misspelt search is corrected to; see correct() in layouts/_partials/search/dialog.ts.
 [outputFormats.WORDS]
 mediaType = "application/json"
 baseName = "search-words"

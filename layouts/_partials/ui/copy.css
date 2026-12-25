@@ -1,5 +1,5 @@
 @layer components {
-  /* The button clipboard.ts adds to every code block. */
+  /* The button copy.ts adds to every code block. */
   .copy-button {
     position: absolute;
     top: 0.25rem;
@@ -16,7 +16,7 @@
       color 0.15s ease;
 
     @media (width >= 48rem) {
-      display: block;
+      display: grid;
     }
 
     pre:hover &,
@@ -29,7 +29,7 @@
     }
   }
 
-  /* The copy confirmation clipboard.ts shows. `role="status"` makes it a live region. */
+  /* The copy confirmation copy.ts shows. `role="status"` makes it a live region. */
   .toast {
     position: fixed;
     inset: auto 0 1.5rem;

@@ -1,0 +1,19 @@
+{{- /*
+Asks for the scripts of the components that a template writes, as css.html does for their stylesheets. site/scripts.html loads each one once, after the page.
+Context: a name or a slice of names, each the path of a .ts file under _partials/, or under layouts/ when it starts with "/".
+Or a dict with
+  scripts  the same
+  params   optional dict the script reads with `import params from "@params"`
+  page     the page, in a shortcode, a render hook or a partial they call; css.html says why
+*/ -}}
+{{- $asked := . -}}
+{{- $params := dict -}}
+{{- $page := page -}}
+{{- $key := "scripts" -}}
+{{- if reflect.IsMap . -}}
+	{{- $asked = .scripts -}}
+	{{- $params = .params | default dict -}}
+	{{- with .page }}{{ $page = . }}{{ $key = "contentScripts" }}{{ end -}}
+{{- end -}}
+{{- if not (reflect.IsSlice $asked) }}{{ $asked = slice $asked }}{{ end -}}
+{{- range $asked }}{{ $page.Store.SetInMap $key . (dict "name" . "params" $params) }}{{ end -}}

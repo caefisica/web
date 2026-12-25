@@ -52,7 +52,7 @@
     }
   }
 
-  /* The page keeps one size from the first paint: --page-ratio comes from media/document.html and pdf-viewer.ts corrects it (A4 without it). Its own stacking context keeps the selection's blend on the canvas. */
+  /* The page keeps one size from the first paint: --page-ratio comes from media/document.html and document.ts corrects it (A4 without it). Its own stacking context keeps the selection's blend on the canvas. */
   .doc-page {
     --textglide-color: var(--accent);
     --textglide-opacity: 0.24;

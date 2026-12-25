@@ -1,6 +1,6 @@
 @layer components {
   /*
-   * The site's own video player (assets/js/video.ts): the controls float over a
+   * The site's own video player (video.ts): the controls float over a
    * shade at the bottom and slide away when idle, a hairline track grows while dragged, and a
    * hover line shows the time under the pointer. Without the script the video keeps its own controls.
    */

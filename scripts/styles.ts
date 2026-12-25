@@ -56,19 +56,15 @@ for await (const file of new Glob("**/*.html").scan(PUBLIC)) {
 }
 
 const scripts: string[] = [];
-for await (const file of new Glob("**/*.ts").scan("assets/js")) {
-  scripts.push(await Bun.file(`assets/js/${file}`).text());
+for await (const file of new Glob("**/*.ts").scan("layouts")) {
+  scripts.push(await Bun.file(`layouts/${file}`).text());
 }
 const code = scripts.join("\n");
-// highlight.js writes its own classes, and Typst those of a formula.
-const HIGHLIGHT = /^hljs/;
+// Typst writes the classes of a formula.
 const FORMULA = "_partials/math/formula.css";
 const unused = [...owners].filter(
   ([name, files]) =>
-    !written.has(name) &&
-    !HIGHLIGHT.test(name) &&
-    !files.includes(FORMULA) &&
-    !code.includes(name),
+    !written.has(name) && !files.includes(FORMULA) && !code.includes(name),
 );
 
 for (const [name, file] of unstyled) {

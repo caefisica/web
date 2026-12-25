@@ -93,9 +93,9 @@ Soy [nombre completo]. Solicito la apertura del curso [curso].
 | `subject` | El asunto. Puede tener espacios. Da nombre al archivo.      |
 | `signers` | `true` agrega una hoja con la lista para que firmen varios. |
 
-`assets/js/letter-docx.ts` escribe el Word en el navegador, y
-`assets/js/letter-print.ts` prepara la hoja que se imprime o se guarda como PDF.
-Si cambias el diseño de una, cambia también la otra.
+`layouts/_shortcodes/letter-docx.ts` escribe el Word en el navegador, y
+`letter-print.ts` prepara la hoja que se imprime o se guarda como PDF. Si
+cambias el diseño de una, cambia también la otra.
 
 ## `meals`
 

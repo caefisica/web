@@ -1,4 +1,5 @@
 import params from "@params";
+import { fold } from "./fold";
 
 type Found = { results: { id: string; data(): Promise<Result> }[] };
 
@@ -160,15 +161,6 @@ async function relax(
     const rarest = kept.reduce((a, b) => (hits.get(b)! < hits.get(a)! ? b : a));
     kept.splice(kept.indexOf(rarest), 1);
   }
-}
-
-// The same form layouts/_partials/search/fold.html gives a page's exact names.
-function fold(text: string): string {
-  return text
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/\p{M}/gu, "")
-    .replace(/\s+/g, " ");
 }
 
 type Word = { word: string; folded: string };

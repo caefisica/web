@@ -1,72 +1,12 @@
-{{- /* The copy, pdf and toc marks are set while the main block renders, before this partial runs. */ -}}
-{{- $hasCode := strings.Contains .Content "<pre" -}}
-{{- if $hasCode }}{{ partial "css.html" (slice "ui/code" "ui/copy") }}{{ end -}}
-{{- $build := dict "target" "es2020" "minify" hugo.IsProduction "sourceMap" (cond hugo.IsProduction "none" "inline") -}}
+{{- /* The search and the script of every page, then those of the components that asked through js.html while the main block rendered. */ -}}
+{{- partial "site/script.html" (dict "name" "search/dialog" "load" "after-load" "params" (dict "bundlePath" ("pagefind/" | relURL) "cacheTag" (partialCached "search/cache-tag.html" "build"))) -}}
 
-{{- partial "site/script.html" (dict "src" "js/search.ts" "load" "after-load" "params" (dict "bundlePath" ("pagefind/" | relURL) "cacheTag" (partialCached "search/cache-tag.html" "build"))) -}}
+{{- $isCounted := and hugo.IsProduction (ne .Kind "404") -}}
+{{- partial "site/script.html" (dict "name" "site/page" "load" "after-load" "params" (dict "counter" (cond $isCounted "/api/visit" ""))) -}}
 
-{{- /* navigation.ts and its companions ship as one file. Hugo caches resources.Concat by target name, so each combination needs its own name. The parts join with "-": Cloudflare answers a "+" in a path with a 307 to "%2B", an extra round trip. */ -}}
-{{- $parts := slice "navigation" "scroll-focus" -}}
-{{- if and site.Params.options.clipBoard (or $hasCode (.Store.Get "copy")) }}{{ $parts = $parts | append "clipboard" }}{{ end -}}
-{{- if site.Params.options.instantPage }}{{ $parts = $parts | append "instant-page" }}{{ end -}}
-{{- if and hugo.IsProduction (ne .Kind "404") }}{{ $parts = $parts | append "visit" }}{{ end -}}
-{{- $bundle := slice -}}
-{{- range $parts }}{{ $bundle = $bundle | append (resources.Get (printf "js/%s.ts" .) | js.Build $build) }}{{ end -}}
-{{- partial "site/load-after.html" ($bundle | resources.Concat (printf "js/%s.js" (delimit $parts "-"))) -}}
-
-{{- if and site.Params.options.highLight $hasCode -}}
-	{{- partial "site/script.html" (dict "src" "js/highlight.ts") -}}
+{{- $asked := dict -}}
+{{- range slice "scripts" "contentScripts" -}}
+	{{- range $.Store.GetSortedMapValues . }}{{ $asked = merge $asked (dict .name .params) }}{{ end -}}
 {{- end -}}
-{{- if .Store.Get "math" -}}
-	{{- partial "site/script.html" (dict "src" "js/math.ts") -}}
-{{- end -}}
-{{- if .Store.Get "pdf" -}}
-	{{- $lib := resources.Get "js/vendor/pdfjs/build/pdf.min.mjs" | fingerprint -}}
-	{{- $worker := resources.Get "js/vendor/pdfjs/build/pdf.worker.min.mjs" | fingerprint -}}
-	{{- $selection := resources.Get "js/pdf-selection.ts" | js.Build (dict "target" "es2022" "format" "esm" "minify" hugo.IsProduction) | fingerprint -}}
-	{{- partial "site/script.html" (dict "src" "js/pdf-viewer.ts" "params" (dict "lib" $lib.RelPermalink "worker" $worker.RelPermalink "selection" $selection.RelPermalink)) -}}
-{{- end -}}
-{{- if strings.Contains .Content "data-photo" -}}
-	{{- partial "media/viewer.html" . -}}
-	{{- partial "site/script.html" (dict "src" "js/viewer.ts") -}}
-{{- end -}}
-{{- if .Store.Get "toc" -}}
-	{{- partial "site/script.html" (dict "src" "js/toc.ts") -}}
-{{- end -}}
-{{- if .Store.Get "print" -}}
-	{{- partial "site/script.html" (dict "src" "js/print.ts") -}}
-{{- end -}}
-{{- if .Store.Get "filter" -}}
-	{{- partial "site/script.html" (dict "src" "js/list-filter.ts") -}}
-{{- end -}}
-{{- if .Store.Get "more" -}}
-	{{- partial "css.html" "ui/rows-more" -}}
-	{{- partial "site/script.html" (dict "src" "js/rows-more.ts") -}}
-{{- end -}}
-{{- if .Store.Get "pairs" -}}
-	{{- partial "site/script.html" (dict "src" "js/pairs.ts") -}}
-{{- end -}}
-{{- if .Store.Get "finder" -}}
-	{{- partial "site/script.html" (dict "src" "js/place-finder.ts") -}}
-{{- end -}}
-{{- if .Store.Get "letter" -}}
-	{{- partial "site/script.html" (dict "src" "js/letter.ts") -}}
-{{- end -}}
-{{- with .Store.Get "renacyt" -}}
-	{{- partial "site/script.html" (dict "src" "js/renacyt.ts" "params" .) -}}
-{{- end -}}
-{{- range .Store.Get "home" -}}
-	{{- partial "site/script.html" (dict "src" (printf "js/%s.ts" .)) -}}
-{{- end -}}
-{{- if .Store.Get "player" -}}
-	{{- partial "site/script.html" (dict "src" "js/player.ts" "params" (dict "driveIndex" site.Params.driveIndex)) -}}
-{{- end -}}
-{{- if .Store.Get "video" -}}
-	{{- partial "site/script.html" (dict "src" "js/video.ts") -}}
-{{- end -}}
-{{- if .Store.Get "placeMap" -}}
-	{{- partial "site/script.html" (dict "src" "js/place-map.ts") -}}
-{{- end -}}
-{{- with .Store.Get "physicistsMap" -}}
-	{{- partial "site/script.html" (dict "src" "js/physicists-map.ts" "params" .) -}}
-{{- end -}}
+{{- if isset $asked "media/viewer" }}{{ partial "media/viewer.html" . }}{{ end -}}
+{{- range $name, $params := $asked }}{{ partial "site/script.html" (dict "name" $name "params" $params) }}{{ end -}}

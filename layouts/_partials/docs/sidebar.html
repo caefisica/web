@@ -3,6 +3,7 @@ The section navigation, rendered once. Context: dict with page, title (the secti
 Below lg a bar under the header names the section and folds the menu open; from lg the menu is a sticky column under the section name.
 */ -}}
 {{- partial "css.html" (slice "docs/sidebar" "ui/disclosure" "ui/icon-button" "ui/swap") -}}
+{{- partial "js.html" "ui/disclosure" -}}
 <div class="docs-sidebar print:hidden" data-pagefind-ignore="all">
 	<div class="docs-bar">
 		<p class="m-0 mr-auto truncate font-medium">

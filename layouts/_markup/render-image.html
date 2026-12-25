@@ -5,7 +5,7 @@
 	{{- $image = .Page.Resources.GetMatch .Destination -}}
 {{- end -}}
 {{- with $image -}}
-	{{- partial "media/picture.html" (dict "image" . "alt" $.Text "caption" $.Title) -}}
+	{{- partial "media/picture.html" (dict "page" $.Page "image" . "alt" $.Text "caption" $.Title) -}}
 {{- else -}}
 	{{- erroridf "image-not-found" "Image not found: %s in %s" .Destination .Page.File.Path -}}
 {{- end -}}

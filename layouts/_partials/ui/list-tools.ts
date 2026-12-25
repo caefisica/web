@@ -6,7 +6,7 @@
 //
 // A list with data-keep shows only that many rows until someone filters it or
 // asks for the rest.
-import { fold } from "./fold";
+import { fold } from "../search/fold";
 
 const root = document.querySelector<HTMLElement>(".filtered");
 const input = root?.querySelector<HTMLInputElement>(".list-filter");

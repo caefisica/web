@@ -15,7 +15,6 @@
 	{{- $rows = $rows | append (dict "place" . "n" $who.n "peru" (eq .country "PE")) -}}
 {{- end -}}
 {{- $rows = sort (sort (sort $rows "place.name") "n" "desc") "peru" "desc" -}}
-{{- .Store.Set "filter" true -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 	<div class="filtered" data-keep="30">

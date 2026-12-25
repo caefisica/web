@@ -1,4 +1,4 @@
-{{- /* Returns the HTML of one LaTeX formula, or an empty string when Typst could not read it. Params: page, the page that shows it; type, "block" or "inline"; tex; anchor, true to let \eqref link to the formula. The key repeats the one in scripts/math.ts. assets/js/math.ts copies data-tex. Search leaves formulas out: their letters in a row are not words. */ -}}
+{{- /* Returns the HTML of one LaTeX formula, or an empty string when Typst could not read it. Params: page, the page that shows it; type, "block" or "inline"; tex; anchor, true to let \eqref link to the formula. The key repeats the one in scripts/math.ts. formula.ts copies data-tex. Search leaves formulas out: their letters in a row are not words. */ -}}
 {{- partial "css.html" (dict "page" .page "styles" "math/formula") -}}
 {{- $file := resources.Get "math.json" -}}
 {{- if not $file }}{{ errorf "assets/math.json is missing: run bun run math" }}{{ end -}}
@@ -6,7 +6,7 @@
 {{- $tex := strings.TrimSpace (replaceRE `\s+` " " .tex) -}}
 {{- $html := "" -}}
 {{- with index $math.formulas (sha1 (printf "%s %s" .type $tex)) -}}
-	{{- $.page.Store.Set "math" true -}}
+	{{- partial "js.html" (dict "page" $.page "scripts" "math/formula") -}}
 	{{- $attributes := printf ` data-tex="%s" data-pagefind-ignore` (htmlEscape $tex) -}}
 	{{- $number := "" -}}
 	{{- with .tag -}}
@@ -14,6 +14,7 @@
 		{{- if $.anchor }}{{ $attributes = printf `%s id="ec-%s"` $attributes (htmlEscape .) }}{{ end -}}
 	{{- end -}}
 	{{- if eq $.type "block" -}}
+		{{- partial "js.html" (dict "page" $.page "scripts" "ui/table-scroll") -}}
 		{{- $html = printf `<span class="math-block"%s><span class="math-scroll">%s</span>%s</span>` $attributes .html $number -}}
 	{{- else -}}
 		{{- /* The span and the word joiner (U+2060) keep the punctuation after a formula on the same line. Chrome ignores the joiner outside a span that does not wrap. */ -}}

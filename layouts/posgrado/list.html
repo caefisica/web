@@ -1,10 +1,9 @@
-{{- /* Where to keep studying: the institutions abroad, found by area and listed from the nearest to Lima (place-finder.ts), then what San Marcos and the short programmes offer. */ -}}
+{{- /* Where to keep studying: the institutions abroad, found by area and listed from the nearest to Lima (list.ts), then what San Marcos and the short programmes offer. */ -}}
 {{ define "main" }}
 {{- partial "css.html" (slice "/posgrado/list" "ui/band" "ui/card-link" "ui/rows") -}}
 {{- $institutions := hugo.Data.abroad.institutions -}}
 {{- $menu := (index (where site.Menus.main "Identifier" "posgrado") 0).Children -}}
-{{- .Store.Set "finder" true -}}
-{{- .Store.Set "pairs" true -}}
+{{- partial "js.html" (slice "/posgrado/list" "ui/pairs") -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 

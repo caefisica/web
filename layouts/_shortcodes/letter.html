@@ -9,8 +9,7 @@ A request to fill in on the page and take away as Word, PDF or text (letter.ts).
 Each paragraph names its part of the letter in data-part, which letter-docx.ts and the print styles read.
 */ -}}
 {{- partial "css.html" (dict "page" .Page "styles" (slice "/_shortcodes/letter" "/_shortcodes/letter-print" "ui/copy" "ui/file-button")) -}}
-{{- .Page.Store.Set "copy" true -}}
-{{- .Page.Store.Set "letter" true -}}
+{{- partial "js.html" (dict "page" .Page "scripts" (slice "/_shortcodes/letter" "ui/copy")) -}}
 
 {{- $parts := slice
 	(dict "part" "date" "text" "Lima, [fecha]")

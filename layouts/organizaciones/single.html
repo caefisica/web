@@ -1,12 +1,12 @@
 {{ define "main" }}
-{{- partial "css.html" (slice "ui/person-note" "ui/story" "ui/text-links") -}}
+{{- partial "css.html" (slice "ui/person-note" "ui/rows-more" "ui/story" "ui/text-links") -}}
 {{- $data := hugo.Data.physicists -}}
 {{- $p := index (where $data.places "id" .Params.place) 0 -}}
 {{- $kind := index (where (partial "organizaciones/kinds.html") "id" $p.kind) 0 -}}
 {{- $who := partialCached "fisicos/place-groups.html" $p $p.id -}}
 {{- $map := site.GetPage "/fisicos" -}}
 {{- $from := time.AsTime $data.research_from -}}
-{{- .Store.Set "more" true -}}
+{{- partial "js.html" "ui/rows-more" -}}
 <article class="story py-page">
 	{{ partial "article/breadcrumbs.html" . }}
 	<h1>{{ .Title }}</h1>

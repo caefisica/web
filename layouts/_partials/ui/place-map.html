@@ -8,7 +8,7 @@ Context: dict with
   label     what the map shows, for assistive technology
 */ -}}
 {{- partial "css.html" (slice "ui/place-map" "ui/globe") -}}
-{{- .page.Store.Set "placeMap" true -}}
+{{- partial "js.html" "ui/place-map" -}}
 {{- $towns := slice -}}
 {{- range $code := .lit -}}
 	{{- with index hugo.Data.capitals $code -}}

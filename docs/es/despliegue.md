@@ -25,7 +25,7 @@ recargar la página el navegador pide el archivo otra vez.
 
 ## Registro de búsquedas
 
-Cuando el lector cierra el diálogo de búsqueda o sale de la página, `search.ts`
+Cuando el lector cierra el diálogo de búsqueda o sale de la página, `dialog.ts`
 envía la última búsqueda a `POST /api/search`: las palabras, el número de
 resultados y la búsqueda más corta que se mostró cuando nada coincidía. Los
 prefijos que escribió en el camino no se envían. El Worker las escribe en el
@@ -100,21 +100,21 @@ bun run deploy
 indexa el contenido de las páginas dentro del contenedor con el atributo
 `data-pagefind-body` ([`layouts/baseof.html`](../../layouts/baseof.html)) y
 escribe el índice y su API en `public/pagefind/`.
-[`assets/js/search.ts`](../../assets/js/search.ts) consulta esa API y dibuja los
-resultados en el diálogo de
+[`search/dialog.ts`](../../layouts/_partials/search/dialog.ts) consulta esa API
+y dibuja los resultados en el diálogo de
 [`search/dialog.html`](../../layouts/_partials/search/dialog.html). Cada página
 sin portada lleva el metadato `section` con su ruta de secciones, que el
 resultado muestra sobre el título. Dónde se carga el buscador:
 [arquitectura](architecture.md).
 
-La página carga solo `search.ts`, unos 4 KB. El motor de Pagefind, su
+La página carga solo `dialog.ts`, unos 4 KB. El motor de Pagefind, su
 WebAssembly, el índice de filtros y `search-words.json` se cargan cuando el
 puntero entra en un botón de búsqueda o se abre el diálogo, unos 155 KB.
 Después, cada búsqueda pide el bloque del índice que tiene sus palabras, unos 40
 KB, y un fragmento por cada resultado que muestra.
 
 Pagefind pide sus archivos en cadena: `pagefind.js`, su worker,
-`pagefind-entry.json`, y luego los metadatos y el WebAssembly. `search.ts` pide
+`pagefind-entry.json`, y luego los metadatos y el WebAssembly. `dialog.ts` pide
 los cuatro últimos en paralelo con `pagefind.js`, y Pagefind los lee de la caché
 del navegador. Dos ajustes hacen que las URL coincidan y que los archivos se
 guarden en caché:

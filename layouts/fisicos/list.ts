@@ -1,6 +1,10 @@
 import params from "@params";
-import { Globe, loadMasks, type Place } from "./globe";
-import { avatar, startSearch, type Person as Found } from "./people-search";
+import { Globe, loadMasks, type Place } from "../_partials/ui/globe";
+import {
+  avatar,
+  startSearch,
+  type Person as Found,
+} from "../_partials/fisicos/people-search";
 
 // The map of /fisicos/ and its panel; see docs/en/fisicos.md.
 

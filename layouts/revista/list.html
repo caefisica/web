@@ -1,7 +1,6 @@
 {{- /* Every article by issue, newest first, with a search box and the areas. */ -}}
 {{ define "main" }}
 {{- partial "css.html" (slice "ui/band" "ui/list-tools" "ui/person-note" "ui/rows" "ui/text-links") -}}
-{{- .Store.Set "filter" true }}
 {{- $data := hugo.Data.journal -}}
 {{- $areas := partialCached "data/areas-of.html" "journal" "journal" -}}
 <div class="py-page">

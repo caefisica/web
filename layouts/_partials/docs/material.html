@@ -20,7 +20,8 @@ Front matter `videos` is a sentence or two on where to start with the video cour
 {{- end }}
 
 {{- if .Resources.Get "playlists.yaml" }}
-	{{- .Store.Set "more" true }}
+	{{- partial "css.html" "ui/rows-more" }}
+	{{- partial "js.html" "ui/rows-more" }}
 	<h2 id="videos">Videos</h2>
 	{{- with .Params.videos }}<div class="markdown">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}
 	{{ partial "docs/playlists.html" . }}

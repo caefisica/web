@@ -6,7 +6,7 @@
 {{- $years := slice -}}
 {{- range $rows }}{{ $years = $years | append (substr .month 0 4) }}{{ end -}}
 {{- $years = $years | uniq -}}
-{{- .Store.Set "filter" true -}}
+{{- partial "js.html" "ui/list-tools" -}}
 <div class="py-page">
 	{{ partial "ui/page-head.html" (dict "page" . "lead" (printf "%s. %s, desde %s." $series.organiser (partial "grabaciones/count.html" $series) $series.first)) }}
 	<div class="filtered" data-keep="30">

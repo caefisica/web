@@ -1,7 +1,6 @@
 {{- /* What the site holds, one section at a time, in the order of the main menu. The courses come first, in the hero. */ -}}
 {{- $calls := sort (partial "oportunidades/open.html" .) "closes" -}}
 {{- $places := len hugo.Data.abroad.institutions -}}
-{{- .Store.Set "home" (slice "home-plan" "home-tabs" "home-gallery" "home-problems") }}
 {{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Elige una respuesta y el dibujo te muestra qué ocurre." "body" (partial "home/problems.html" .) "isWide" true) }}
 <div class="mx-auto w-full max-w-page px-gutter">
 	{{- partial "home/section.html" (dict "title" "Qué se investiga hoy." "note" "Tesis, artículos y charlas del Perú, por área." "body" (partial "home/research.html" .)) }}

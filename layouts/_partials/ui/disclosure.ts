@@ -12,8 +12,4 @@ for (const button of document.querySelectorAll<HTMLButtonElement>(
   });
 }
 
-// The main menu is a drawer on narrow screens only.
-const menu = document.getElementById("main-menu");
-window.matchMedia("(width >= 48rem)").addEventListener("change", (event) => {
-  if (event.matches && menu?.matches(":popover-open")) menu.hidePopover();
-});
+export {};
