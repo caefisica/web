@@ -10,7 +10,7 @@ const css = await Bun.file(STYLES).text();
 const missing = new Map<string, string>();
 for await (const file of new Glob("**/*.html").scan(PUBLIC)) {
   await new HTMLRewriter()
-    .on('.views .index-tabs input[type="radio"]', {
+    .on('.views input[name="vista"]', {
       element(el) {
         const value = el.getAttribute("value");
         if (!value || missing.has(value)) return;

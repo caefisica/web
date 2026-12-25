@@ -203,20 +203,33 @@ layout: "offering"
 
 `professor` es el slug de una persona (ver [personas](contenido.md#personas)).
 Sin `professor` el sílabo no nombra al docente. La página se titula «Sílabo
-2022-I» y muestra el docente y cada archivo `silabo*.pdf` en un visor. Sin PDF
+2022-I» y muestra el docente y el archivo `silabo.pdf` en un visor. Sin PDF
 muestra «No hay sílabo disponible para este semestre».
 
-Si dos docentes dictaron el curso ese semestre, cada PDF se llama
-`silabo_<apellido>.pdf`, con el apellido en minúsculas y sin tildes. La página
-titula cada uno «Sílabo de» y el nombre completo del docente, que busca en los
-sílabos y exámenes del curso. Antes de publicar un sílabo, quita del PDF los
-correos personales, también los que quedan en enlaces y metadatos.
+Si el curso tuvo varios sílabos ese semestre, la lista `syllabi` reemplaza a
+`professor`:
+
+```yaml
+syllabi:
+  - file: "silabo_ramirez.pdf"
+    label: "Ramírez"
+    professors: ["soledad-ramirez-carrasco"]
+  - file: "silabo_saldana.pdf"
+    label: "Saldaña"
+    professors: ["jose-saldana-tovar"]
+```
+
+La página muestra un sílabo a la vez y una pestaña por cada uno, con su `label`.
+`#docente-2` al final de la dirección abre el segundo. La compilación falla si
+falta un archivo de la lista o si un PDF de la carpeta no está en ella. Antes de
+publicar un sílabo, quita del PDF los correos personales, también los que quedan
+en enlaces y metadatos.
 
 La página de la persona lista los cursos de los sílabos que la nombran en
-`professor`, con un enlace por semestre, y los exámenes que la nombran en
-`author`. `/unmsm/docentes/` lista a todos los que aparecen en uno de los dos.
-`/para-docentes/` les dice cómo enviar un sílabo, corregir una solución o pedir
-que se retire un examen.
+`professor` o en `syllabi`, con un enlace por semestre, y los exámenes que la
+nombran en `author`. `/unmsm/docentes/` lista a todos los que aparecen en uno de
+los dos. `/para-docentes/` les dice cómo enviar un sílabo, corregir una solución
+o pedir que se retire un examen.
 
 ## Exámenes
 

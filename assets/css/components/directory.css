@@ -1,0 +1,42 @@
+@layer components {
+  /* The contacts of an office stand at the right of its name, and under it where the row is narrow. */
+  .directory {
+    container-type: inline-size;
+
+    & > li {
+      flex-wrap: wrap;
+      gap: 0.25rem 1.5rem;
+    }
+
+    & .row-main {
+      flex-basis: 100%;
+
+      @container (width >= 34rem) {
+        flex-basis: 0;
+      }
+    }
+  }
+
+  .directory-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    margin: 0;
+    font-size: var(--text-sm);
+
+    @container (width >= 34rem) {
+      flex-direction: column;
+      align-items: end;
+    }
+
+    & a {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      overflow-wrap: anywhere;
+
+      &:hover {
+        color: var(--fg);
+      }
+    }
+  }
+}

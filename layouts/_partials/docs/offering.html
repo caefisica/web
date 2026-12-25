@@ -1,12 +1,25 @@
-{{- /*
-The body of an offering page: each syllabus PDF. Context: the offering page.
-A second syllabus in one semester is named silabo_<surname>.pdf, and then each document names its teacher.
-*/ -}}
-{{- range $i, $pdf := .Resources.Match "silabo*.pdf" }}
-	{{- $surname := path.BaseName .Name | strings.TrimPrefix "silabo" | strings.TrimPrefix "_" -}}
-	{{- $title := "" -}}
-	{{- with $surname }}{{ $title = printf "Sílabo de %s" (partial "docs/teacher-name.html" (dict "course" $.Parent "surname" .)) }}{{ end -}}
-	{{ partial "media/document.html" (dict "page" $ "pdf" . "title" $title "open" (eq $i 0)) }}
-{{- else }}
-	<p class="text-muted">No hay sílabo disponible para este semestre.</p>
+{{- /* The body of an offering page: its syllabus or, when the semester had several, a tab for each. Context: the offering page. */ -}}
+{{- $syllabi := where (partial "data/offering-syllabi.html" .) "pdf" "ne" nil -}}
+{{- if gt (len $syllabi) 1 -}}
+	{{- .Store.Set "more" true }}
+	<div class="views">
+		<fieldset class="view-switch">
+			<legend class="sr-only">Sílabo de</legend>
+			{{- range $i, $syllabus := $syllabi }}
+				<label><input type="radio" name="vista" value="docente-{{ add $i 1 }}"{{ if eq $i 0 }} checked{{ end }} /><span>{{ .label }}</span></label>
+			{{- end }}
+		</fieldset>
+		{{- range $i, $syllabus := $syllabi }}
+			{{- $title := printf "Sílabo de %s" (partial "data/person-links.html" .professors) | safeHTML }}
+			<div class="view" data-view="docente-{{ add $i 1 }}">
+				{{ partial "media/document.html" (dict "page" $ "pdf" .pdf "title" $title "open" true) }}
+			</div>
+		{{- end }}
+	</div>
+{{- else -}}
+	{{- with $syllabi }}
+		{{ partial "media/document.html" (dict "page" $ "pdf" (index . 0).pdf "open" true) }}
+	{{- else }}
+		<p class="text-muted">No hay sílabo disponible para este semestre.</p>
+	{{- end -}}
 {{- end -}}

@@ -202,17 +202,30 @@ layout: "offering"
 
 `professor` is a person's slug (see [people](contenido.md#people)). Without
 `professor` the syllabus names no lecturer. The page is titled "Sílabo 2022-I"
-and shows the lecturer and each `silabo*.pdf` file in a viewer. Without a PDF it
+and shows the lecturer and the `silabo.pdf` file in a viewer. Without a PDF it
 shows "No hay sílabo disponible para este semestre".
 
-When two lecturers taught the course that term, each PDF is named
-`silabo_<surname>.pdf`, with the surname in lower case and without accents. The
-page titles each one "Sílabo de" and the lecturer's full name, which it finds in
-the course's syllabi and exams. Before publishing a syllabus, remove personal
-emails from the PDF, including those left in links and metadata.
+When the course had several syllabi that term, the `syllabi` list replaces
+`professor`:
 
-The person's page lists the courses of the syllabi that name them in
-`professor`, with one link per term, and the exams that name them in `author`.
+```yaml
+syllabi:
+  - file: "silabo_ramirez.pdf"
+    label: "Ramírez"
+    professors: ["soledad-ramirez-carrasco"]
+  - file: "silabo_saldana.pdf"
+    label: "Saldaña"
+    professors: ["jose-saldana-tovar"]
+```
+
+The page shows one syllabus at a time and a tab for each, named by its `label`.
+`#docente-2` at the end of the address opens the second. The build fails when a
+listed file is missing or a PDF in the folder is not listed. Before publishing a
+syllabus, remove personal emails from the PDF, including those left in links and
+metadata.
+
+The person's page lists the courses of the syllabi that name them in `professor`
+or `syllabi`, with one link per term, and the exams that name them in `author`.
 `/unmsm/docentes/` lists everyone named in either. `/para-docentes/` tells them
 how to send a syllabus, correct a solution or ask for an exam to be removed.
 

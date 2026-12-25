@@ -1,0 +1,26 @@
+{{- /* The offices of the faculty by group, each with who leads it, its extension and its mail. Context: the page; the facts are in data/directory.yaml. */ -}}
+{{- $directory := hugo.Data.directory -}}
+{{- $phone := $directory.phone -}}
+<p>
+	Marca el <a href="tel:{{ $phone.dial }}">{{ $phone.shown }}</a> y luego el anexo de la oficina. Los datos son los del
+	<a href="{{ $directory.source }}">directorio de la facultad</a> al {{ partial "ui/date.html" (time.AsTime $directory.checked) }}.
+</p>
+{{- range $directory.groups }}
+	<h2 id="{{ .name | anchorize }}">{{ .name }}</h2>
+	<ul class="rows rows-tight directory">
+		{{- range .offices }}
+			<li>
+				<div class="row-main">
+					<span>{{ .office }}</span>
+					<p>
+						{{- if .person }}<a href="{{ (partial "data/person.html" .person).RelPermalink }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end -}}
+					</p>
+				</div>
+				<p class="directory-contact">
+					{{- with .mail }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+					<a href="tel:{{ $phone.dial }},{{ .extension }}">Anexo {{ .extension }}</a>
+				</p>
+			</li>
+		{{- end }}
+	</ul>
+{{- end -}}

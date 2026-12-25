@@ -1,0 +1,11 @@
+{{- /* The offerings of each teacher, newest semester first: a dict from the person's slug to a slice of offering pages. Call it with partialCached. */ -}}
+{{- $taught := dict -}}
+{{- range sort (where site.RegularPages "Layout" "offering") "Params.semester" "desc" -}}
+	{{- $offering := . -}}
+	{{- $slugs := slice -}}
+	{{- range partial "data/offering-syllabi.html" . }}{{ $slugs = $slugs | append .professors }}{{ end -}}
+	{{- range $slugs | uniq -}}
+		{{- $taught = merge $taught (dict . (index $taught . | default slice | append $offering)) -}}
+	{{- end -}}
+{{- end -}}
+{{- return $taught -}}

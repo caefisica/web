@@ -1,36 +1,29 @@
-{{- /* The teachers of the courses: everyone an offering names as professor or an exam as author, by name, with their courses and how many exams they set. */ -}}
+{{- /* The teachers of the courses: everyone an offering names as professor or an exam as author, with their courses and how many exams they set. Those whom another faculty lends to the school (data/people.toml) stand under its name. */ -}}
 {{ define "main" }}
+{{- $home := "Facultad de Ciencias Físicas" }}
 {{- $slugs := slice }}
-{{- range where site.RegularPages "Params.professor" "!=" nil }}{{ $slugs = $slugs | append .Params.professor }}{{ end }}
-{{- $exams := dict }}
-{{- range partialCached "data/exam-authors.html" "" }}
-	{{- if .Key }}
-		{{- $slugs = $slugs | append .Key }}
-		{{- $exams = merge $exams (dict .Key (len .Pages)) }}
+{{- range $slug, $offerings := partialCached "data/offerings-by-teacher.html" "" }}{{ $slugs = $slugs | append $slug }}{{ end }}
+{{- range partialCached "data/exam-authors.html" "" }}{{ with .Key }}{{ $slugs = $slugs | append . }}{{ end }}{{ end }}
+{{- $own := slice }}
+{{- $lent := dict }}
+{{- range $slugs | uniq }}
+	{{- $person := partial "data/person.html" . }}
+	{{- $faculty := (index (where hugo.Data.people.people "slug" .) 0).faculty | default $home }}
+	{{- if eq $faculty $home }}
+		{{- $own = $own | append $person }}
+	{{- else }}
+		{{- $lent = merge $lent (dict $faculty (index $lent $faculty | default slice | append $person)) }}
 	{{- end }}
 {{- end }}
-{{- $people := slice }}
-{{- range $slugs | uniq }}{{ $people = $people | append (partial "data/person.html" .) }}{{ end }}
 <div class="py-page">
 	{{ partial "ui/page-head.html" (dict "page" .) }}
-	<ul class="rows rows-2">
-		{{- range sort $people "Title" }}
-			{{- $titles := slice }}
-			{{- range partial "data/person-courses.html" .Params.slug }}{{ $titles = $titles | append .course.Title }}{{ end }}
-			{{- range partial "data/person-exams.html" .Params.slug }}{{ $titles = $titles | append .course.Title }}{{ end }}
-			{{- $titles = $titles | uniq }}
-			<li class="group">
-				{{ partial "ui/avatar.html" (dict "page" . "size" 32) }}
-				<div class="row-main">
-					<a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
-					<p>
-						{{- delimit (first 2 $titles) ", " }}{{ with after 2 $titles }} y {{ len . }} más{{ end -}}
-						{{- with index $exams .Params.slug }} · {{ . }}&nbsp;{{ cond (eq . 1) "examen" "exámenes" }}{{ end -}}
-					</p>
-				</div>
-			</li>
-		{{- end }}
-	</ul>
+	{{ partial "docentes/rows.html" $own }}
+	{{- range $faculty, $people := $lent }}
+		<section class="section-group">
+			<h2>{{ $faculty }}</h2>
+			{{ partial "docentes/rows.html" $people }}
+		</section>
+	{{- end }}
 	<p class="mt-8 text-muted">
 		Si enseñas en la facultad, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">enviar un sílabo, corregir una solución o pedir que retiremos un examen</a>.
 	</p>

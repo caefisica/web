@@ -41,14 +41,20 @@ for (const { lists, items, keep, min } of cuts)
   for (const list of document.querySelectorAll<HTMLElement>(lists))
     cut(list, items, keep, min);
 
+// The address follows the open view, so a copied link opens the same one.
+const tabs = document.querySelectorAll<HTMLInputElement>(
+  '.views input[name="vista"]',
+);
+for (const tab of tabs)
+  tab.addEventListener("change", () =>
+    history.replaceState(history.state, "", `#${tab.value}`),
+  );
+
 // A link to an item the cut hid shows that item, and one to a view, such as /oportunidades/#calendario,
 // opens it.
 const follow = () => {
   const id = decodeURIComponent(location.hash.slice(1));
-  for (const tab of document.querySelectorAll<HTMLInputElement>(
-    ".index-tabs input",
-  ))
-    if (tab.value === id) tab.checked = true;
+  for (const tab of tabs) if (tab.value === id) tab.checked = true;
   const target = id && document.getElementById(id);
   if (!target) return;
   for (const reveal of reveals) reveal(target);

@@ -1,8 +1,5 @@
-{{- /* Who teaches the course that semester, under the title. Nothing when each syllabus names its own teacher (docs/offering.html). Context: the offering page. */ -}}
+{{- /* Who teaches the course that semester, under the title. Nothing when each syllabus names its own teachers (docs/offering.html). Context: the offering page. */ -}}
+{{- $syllabi := partial "data/offering-syllabi.html" . -}}
 {{- $lead := "" -}}
-{{- if not (.Resources.Match "silabo_*.pdf") -}}
-	{{- with .Params.professor -}}
-		{{- with partial "data/person.html" . }}{{ $lead = printf `<a href="%s">%s</a>` .RelPermalink .Title }}{{ end -}}
-	{{- end -}}
-{{- end -}}
+{{- if eq (len $syllabi) 1 }}{{ $lead = partial "data/person-links.html" (index $syllabi 0).professors }}{{ end -}}
 {{- return $lead -}}

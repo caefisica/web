@@ -1,14 +1,16 @@
 ---
 title: "David Durán"
 description:
-  "Estudiante de física. Coordina el Centro de Apoyo al Estudiante de Física."
+  "Desarrollador de software y estudiante de física. Coordina el Centro de Apoyo
+  al Estudiante de Física."
 images: ["/images/personas/david-duran.webp"]
 date: 2020-10-06T08:50:45+00:00
 draft: false
 ---
 
-Estudio Física y me interesan la materia condensada y la física computacional.
-Uso Python y análisis de datos para estudiar la materia a escala nanométrica.
+Trabajo como desarrollador de software _full stack_ y estudio Física en San
+Marcos. Me interesan la materia condensada y la física computacional.
 
 Coordino el centro: organizo los proyectos, reviso y escribo guías y desarrollo
-este sitio.
+este sitio. También representé a los estudiantes en el Consejo de Facultad de
+Ciencias Físicas, hasta junio de 2025.

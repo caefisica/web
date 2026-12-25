@@ -2,6 +2,9 @@
 # who teach a course, authors and team members. A person in both would have
 # two pages, so a person who joins physicists.json leaves this file.
 # about: one line on who they are, shown under the name.
+# faculty: the UNMSM faculty a teacher belongs to, taken from an official list.
+# Other faculties lend teachers to the physics courses. Without it the site
+# claims none.
 
 [[people]]
 slug = "aldo-arquimedes-salinas-encinas"
@@ -10,30 +13,41 @@ name = "Aldo Arquimedes Salinas Encinas"
 [[people]]
 slug = "alfredo-sotelo-pejerrey"
 name = "Alfredo Sotelo Pejerrey"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "angel-guillermo-bustamante-dominguez"
 name = "Ángel Guillermo Bustamante Domínguez"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "armando-marcelino-taco-llave"
 name = "Armando Marcelino Taco Llave"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "blanca-delia-pasco-barriga"
 name = "Blanca Delia Pasco Barriga"
 
 [[people]]
+slug = "carlos-ortiz-blas"
+name = "Carlos Ortiz Blas"
+faculty = "Facultad de Ciencias Matemáticas"
+
+[[people]]
 slug = "cesar-santiago-rojas-romero"
 name = "César Santiago Rojas Romero"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "elvira-leticia-zeballos-velasquez"
 name = "Elvira Leticia Zeballos Velásquez"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "garin-fedor-janampa-ananos"
 name = "Garin Fedor Janampa Añaños"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "isidro-quiroz-zarabia"
@@ -42,6 +56,7 @@ name = "Isidro Quiroz Zarabia"
 [[people]]
 slug = "jesus-felix-sanchez-ortiz"
 name = "Jesús Félix Sánchez Ortiz"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "jesus-virgilio-luque-rivera"
@@ -50,6 +65,7 @@ name = "Jesús Virgilio Luque Rivera"
 [[people]]
 slug = "jorge-aurelio-bravo-cabrejos"
 name = "Jorge Aurelio Bravo Cabrejos"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "jose-kenyn-rodriguez-briceno"
@@ -58,6 +74,7 @@ name = "José Kenyn Rodríguez Briceño"
 [[people]]
 slug = "jose-saldana-tovar"
 name = "José Saldaña Tovar"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "juan-pedro-arguelles-torres"
@@ -70,22 +87,27 @@ name = "Lito E. Bocanegra R."
 [[people]]
 slug = "luis-alberto-macha-collotupa"
 name = "Luis Alberto Macha Collotupa"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "luis-guillermo-huamanlazo-ricci"
 name = "Luis Guillermo Huamanlazo Ricci"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "marco-rubio"
 name = "Marco Rubio"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "marinoli-rivas-chamorro"
 name = "Marinoli Rivas Chamorro"
+faculty = "Facultad de Ciencias Biológicas"
 
 [[people]]
 slug = "maruja-yolanda-gavilan-gonzales"
 name = "Maruja Yolanda Gavilán Gonzales"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "maximo-poma-torres"
@@ -94,10 +116,12 @@ name = "Máximo Poma Torres"
 [[people]]
 slug = "miriam-pescoran-florencio"
 name = "Miriam Pescorán Florencio"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "raul-felix-carita-montero"
 name = "Raúl Félix Carita Montero"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "renato-tovar-landeo"
@@ -114,18 +138,22 @@ name = "Ronald Juven Reyes Narváez"
 [[people]]
 slug = "sofia-irena-duran-quinones"
 name = "Sofía Irena Durán Quiñones"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "soledad-ramirez-carrasco"
 name = "Soledad Ramírez Carrasco"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "walter-flores-vega"
 name = "Walter Flores Vega"
+faculty = "Facultad de Ciencias Físicas"
 
 [[people]]
 slug = "wilfredo-mendoza-quispe"
 name = "Wilfredo Mendoza Quispe"
+faculty = "Facultad de Ciencias Matemáticas"
 
 [[people]]
 slug = "alvaro-siesquen"
@@ -139,7 +167,7 @@ name = "Andrea Palacios"
 [[people]]
 slug = "david-duran"
 name = "David Durán"
-about = "Estudiante de física"
+about = "Desarrollador de software y estudiante de física"
 
 [[people]]
 slug = "israel-santana"

@@ -22,7 +22,11 @@
 {{- /* The intro is written copy only. A record's post and degree are facts, so they sit in the facts row. */ -}}
 {{- $lead := .Params.role -}}
 {{- if not (or $lead $p) -}}
-	{{- $lead = $row.about | default (cond (gt (add (len $courses) (len $exams)) 0) "Docente de la Facultad de Ciencias Físicas, UNMSM" "") -}}
+	{{- $lead = $row.about -}}
+	{{- if and (not $lead) (or $courses $exams) -}}
+		{{- $lead = "Docente de la carrera de Física en la UNMSM" -}}
+		{{- with $row.faculty }}{{ $lead = printf "Docente de la %s, UNMSM" . }}{{ end -}}
+	{{- end -}}
 {{- end -}}
 {{- $degree := "" -}}
 {{- with $p }}

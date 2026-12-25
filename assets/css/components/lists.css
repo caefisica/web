@@ -176,7 +176,10 @@
   .views:has([value="abiertas"]:checked) > [data-view="abiertas"],
   .views:has([value="calendario"]:checked) > [data-view="calendario"],
   .views:has([value="habilidad"]:checked) > [data-view="habilidad"],
-  .views:has([value="empleador"]:checked) > [data-view="empleador"] {
+  .views:has([value="empleador"]:checked) > [data-view="empleador"],
+  .views:has([value="docente-1"]:checked) > [data-view="docente-1"],
+  .views:has([value="docente-2"]:checked) > [data-view="docente-2"],
+  .views:has([value="docente-3"]:checked) > [data-view="docente-3"] {
     display: block;
   }
 

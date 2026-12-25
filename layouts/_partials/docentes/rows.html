@@ -1,0 +1,21 @@
+{{- /* Teachers as rows, by name, each with their courses and how many exams they set. Context: a slice of person pages. */ -}}
+{{- $exams := dict -}}
+{{- range partialCached "data/exam-authors.html" "" }}{{ if .Key }}{{ $exams = merge $exams (dict .Key (len .Pages)) }}{{ end }}{{ end -}}
+<ul class="rows rows-2">
+	{{- range sort . "Title" }}
+		{{- $titles := slice }}
+		{{- range partial "data/person-courses.html" .Params.slug }}{{ $titles = $titles | append .course.Title }}{{ end }}
+		{{- range partial "data/person-exams.html" .Params.slug }}{{ $titles = $titles | append .course.Title }}{{ end }}
+		{{- $titles = $titles | uniq }}
+		<li class="group">
+			{{ partial "ui/avatar.html" (dict "page" . "size" 32) }}
+			<div class="row-main">
+				<a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+				<p>
+					{{- delimit (first 2 $titles) ", " }}{{ with after 2 $titles }} y {{ len . }} más{{ end -}}
+					{{- with index $exams .Params.slug }} · {{ . }}&nbsp;{{ cond (eq . 1) "examen" "exámenes" }}{{ end -}}
+				</p>
+			</div>
+		</li>
+	{{- end }}
+</ul>

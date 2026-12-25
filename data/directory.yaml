@@ -1,0 +1,135 @@
+# The offices of the Facultad de Ciencias Físicas, for
+# content/unmsm/tramites/directorio.md. Every line comes from `source`, read on
+# `checked`. `person` is the slug of someone with a page on the site, `name` the
+# name as shown, `extension` the number after the switchboard's `phone`.
+# An office whose only address is somebody's own has no `mail`.
+source: https://fisica.unmsm.edu.pe/directorio
+checked: 2026-12-25
+phone:
+  shown: (01) 619-7000
+  dial: "+5116197000"
+
+groups:
+  - name: Decanato
+    offices:
+      - office: Decanato
+        name: Dr. Fulgencio Villegas Silva
+        person: fulgencio-villegas-silva
+        extension: 3801
+        mail: decano.fisica@unmsm.edu.pe
+      - office: Trámite Documentario
+        name: Lic. R. Inés Tello Pireta
+        extension: 3831
+        mail: mesadepartes.fcf@unmsm.edu.pe
+
+  - name: Estudios
+    offices:
+      - office: Unidad de Matrícula, Registros Académicos, Grados y Títulos
+        name: Lic. Sandra J. Zavaleta Domínguez
+        extension: 3804
+        mail: matriculafis@unmsm.edu.pe
+      - office: Escuela Profesional de Física
+        name: Dr. Jesús Sánchez Ortiz
+        person: jesus-felix-sanchez-ortiz
+        extension: 3805
+        mail: eapfis@unmsm.edu.pe
+      - office: Escuela Profesional de Ingeniería Mecánica de Fluidos
+        name: Dra. Beatriz Salvador Gutiérrez
+        extension: 3806
+        mail: epimf.fcf@unmsm.edu.pe
+      - office: Vicedecanato Académico de Pregrado
+        name: Dr. César Jiménez Tintaya
+        person: cesar-omar-jimenez-tintaya
+        extension: 3804
+        mail: viceacademico.fcf@unmsm.edu.pe
+      - office: Unidad de Bienestar
+        name: Mg. María Elena Carrasco Marroquín
+        extension: 3814
+        mail: bienestarfis@unmsm.edu.pe
+      - office: Unidad de Asesoría y Orientación del Estudiante
+        name: Lic. Sandro Raymundo Lázaro Reyes
+        extension: 3814
+        mail: unayoefis@unmsm.edu.pe
+      - office: Biblioteca
+        name: Lic. Daniel Guerra Caballero
+        extension: 3816
+        mail: bibliofis@unmsm.edu.pe
+      - office: Coordinación Curricular
+        name: Javier Gómez Barria
+        person: jose-javier-gomez-barria
+        extension: 3808
+
+  - name: Investigación y posgrado
+    offices:
+      - office: Vicedecanato de Investigación y Posgrado
+        name: Dr. Justo Alcides Rojas Tapia
+        person: justo-rojas-tapia
+        extension: 3810
+        mail: vicedecanatoinvestigacion.fcf@unmsm.edu.pe
+      - office: Unidad de Posgrado
+        name: Dr. Julio Andrés Fabián Salvador
+        person: julio-andres-fabian-salvador
+        extension: 3802
+        mail: postfis@unmsm.edu.pe
+      - office: Instituto de Investigación
+        name: Dr. Julio Andrés Fabián Salvador
+        person: julio-andres-fabian-salvador
+        extension: 3810
+        mail: iifis@unmsm.edu.pe
+
+  - name: Departamentos académicos
+    offices:
+      - office: Física del Estado Sólido
+        name: Dr. Pablo Héctor Rivera Riofano
+        person: pablo-rivera
+        extension: 3807
+        mail: depfis@unmsm.edu.pe
+      - office: Física Atómica, Nuclear y Molecular
+        name: Mg. Óscar Santiago Monroy Cárdenas
+        extension: 3807
+        mail: depfis@unmsm.edu.pe
+      - office: Física Interdisciplinaria
+        name: Mg. Lucas Arnaldo Alvarado Pinedo
+        person: lucas-arnaldo-alvarado-pinedo
+        extension: 3807
+        mail: depfis@unmsm.edu.pe
+      - office: Ingeniería Mecánica de Fluidos
+        name: Dr. Arístides Serruto Colque
+        extension: 3811
+        mail: daimf@unmsm.edu.pe
+
+  - name: Administración
+    offices:
+      - office: Dirección Administrativa
+        name: Lic. Carmen Cano Gonzales
+        extension: 3818
+        mail: diradmin.fisica@unmsm.edu.pe
+      - office: Unidad de Economía
+        name: C. P. Ana María Lama More
+        extension: 3808
+        mail: economiafis@unmsm.edu.pe
+      - office: Unidad de Personal
+        name: Guillermo Huaringa Salcedo
+        extension: 3815
+        mail: personalfis@unmsm.edu.pe
+      - office: Unidad de Planificación, Presupuesto y Racionalización
+        name: Lic. Lidia Anita Pacco Loaiza
+        extension: 3818
+        mail: planificacion.fisica@unmsm.edu.pe
+      - office: Unidad de Servicios Generales
+        name: Lic. Jesús Herrera Huamaní
+        extension: 3813
+        mail: usgymfis@unmsm.edu.pe
+      - office: Unidad de Estadística e Informática
+        name: Lic. Claudio Dionicio Segundo
+        extension: 3812
+        mail: informatica.fisica@unmsm.edu.pe
+      - office: Tecnología Educativa
+        name: Mg. John Miranda Ramos
+        person: john-godofredo-miranda-ramos
+        extension: 3813
+      - office: CERSEU, extensión y responsabilidad social
+        name: Mg. Silvia Espinoza Suárez
+        person: silvia-espinoza-suarez
+        extension: 3809
+        mail: cerseu.fisica@unmsm.edu.pe
