@@ -1,0 +1,76 @@
+/* Where physicists of Peru did a postgraduate degree: the rows at the left, the globe at the right. */
+@layer components {
+  .home-abroad-count {
+    margin: 0 0 1.5rem;
+    color: var(--muted);
+  }
+
+  .home-abroad {
+    @media (width >= 62rem) {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(24rem, 42vw, 36rem);
+      gap: 4rem;
+    }
+
+    & ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    & a {
+      display: grid;
+      grid-template-columns: 2.5rem auto minmax(0, 1fr);
+      gap: 0.125rem 0.75rem;
+      align-items: center;
+      padding-block: 1rem;
+      border-top: 1px solid var(--edge);
+      color: var(--fg);
+      user-select: none;
+    }
+
+    & b {
+      font-size: 1.125rem;
+      font-weight: 400;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.3;
+    }
+
+    & .flag {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    & strong {
+      font-size: 1.125rem;
+      font-weight: 500;
+      line-height: 1.3;
+      transition: color 150ms ease;
+    }
+
+    & a:hover strong {
+      color: var(--link);
+    }
+
+    & small {
+      grid-column: 3;
+      color: var(--muted);
+      font-size: var(--text-sm);
+      line-height: 1.35;
+    }
+
+    /* On a phone the rows say it all, and a map under the thumb would only slow the page. */
+    & .place-map {
+      @media (width < 62rem) {
+        display: none;
+      }
+    }
+
+    & canvas {
+      @media (width >= 62rem) {
+        height: 100%;
+        aspect-ratio: auto;
+      }
+    }
+  }
+}

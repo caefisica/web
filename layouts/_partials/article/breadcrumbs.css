@@ -1,0 +1,58 @@
+@layer components {
+  .breadcrumbs {
+    margin-bottom: 0.45rem;
+  }
+
+  /* One line. A long section title truncates; below md only the parent shows, as a back link. */
+  .breadcrumbs ol {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    list-style: none;
+
+    & li {
+      min-width: 0;
+      max-width: 16rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    & li + li::before {
+      margin-inline: 0.5rem;
+      content: "/";
+      opacity: 0.6;
+    }
+
+    @media (width < 48rem) {
+      & li:not(:last-child) {
+        display: none;
+      }
+
+      & li:last-child {
+        max-width: none;
+
+        &::before {
+          display: inline-block;
+          width: 1em;
+          height: 1em;
+          margin-inline: 0 0.375rem;
+          background: currentcolor;
+          content: "";
+          mask: var(--icon-arrow-left) center / contain no-repeat;
+          vertical-align: -0.125em;
+        }
+      }
+    }
+
+    & a {
+      color: var(--muted);
+
+      &:hover {
+        color: var(--link);
+      }
+    }
+  }
+}

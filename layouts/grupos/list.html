@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/count" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- $data := hugo.Data.groups -}}
 {{- $places := hugo.Data.physicists.places -}}
 <div class="py-page">
@@ -15,7 +16,7 @@
 		</section>
 	{{- end }}
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		Datos del <a href="https://vrip.unmsm.edu.pe/">Vicerrectorado de Investigación de la UNMSM</a>, del <a href="https://investigacion.pucp.edu.pe/grupos-vri/directorio-de-grupos/">directorio de grupos de la PUCP</a> y de <a href="https://openalex.org/">OpenAlex</a>. Si falta un grupo, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 	</p>
 </div>

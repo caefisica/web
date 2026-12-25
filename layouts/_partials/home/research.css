@@ -1,0 +1,183 @@
+/* The newest works of each research area: the areas at the left and one panel at the right. A phone shows the areas as a row that scrolls. */
+@layer components {
+  .home-research {
+    @media (width >= 62rem) {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 9fr);
+      gap: 2.5rem;
+    }
+
+    & .home-tablist {
+      display: flex;
+      margin-bottom: 1rem;
+      padding-right: 2rem;
+      overflow-x: auto;
+      mask-image: linear-gradient(to left, transparent, #000 2rem);
+      scrollbar-width: none;
+
+      @media (width >= 62rem) {
+        flex-direction: column;
+        padding-right: 0;
+        mask-image: none;
+        margin-bottom: 0;
+        overflow: visible;
+      }
+    }
+
+    & .home-tab {
+      flex: none;
+      padding: 0.625rem 0.875rem;
+      line-height: 1.5rem;
+
+      @media (width >= 62rem) {
+        padding-block: 0.6875rem;
+        font-size: 1.0625rem;
+      }
+    }
+  }
+
+  .home-area {
+    padding: clamp(1.25rem, 3.5vw, 2.75rem);
+    border-radius: 1.25rem;
+    background: var(--surface);
+
+    & header {
+      display: grid;
+      gap: 1.5rem;
+      margin-bottom: 1.75rem;
+
+      @media (width >= 48rem) {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+        gap: 2.5rem;
+      }
+    }
+
+    & .area-drawing {
+      align-self: center;
+    }
+
+    & h3 {
+      margin: 0;
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+      text-wrap: balance;
+    }
+
+    & p {
+      margin: 0.625rem 0 0;
+      color: var(--muted);
+      font-size: 1.0625rem;
+      line-height: 1.45;
+      text-wrap: pretty;
+    }
+
+    & .home-go {
+      margin-top: 1.25rem;
+    }
+
+    & ul {
+      margin: 0 -0.75rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    & li a {
+      display: grid;
+      gap: 0.125rem 1.5rem;
+      padding: 0.75rem;
+      border-radius: 0.625rem;
+      color: var(--fg);
+      transition: background-color 150ms ease-out;
+
+      @media (width >= 48rem) {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+      }
+
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          background: var(--hover);
+          transition-duration: 0s;
+        }
+      }
+    }
+
+    & li span {
+      display: -webkit-box;
+      overflow: hidden;
+      line-height: 1.4;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+
+    & small {
+      color: var(--muted);
+      font-size: var(--text-sm);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+  }
+
+  /* On a phone an area fits the screen: a small drawing beside the name, and one work of each kind. */
+  @media (width < 48rem) {
+    .home-area {
+      padding: 1.25rem;
+
+      & header {
+        grid-template-columns: minmax(0, 1fr) 6.5rem;
+        gap: 1rem;
+        margin-bottom: 0.75rem;
+      }
+
+      & .area-drawing {
+        align-self: start;
+      }
+
+      & h3 {
+        font-size: 1.375rem;
+      }
+
+      & p {
+        margin-top: 0.5rem;
+        font-size: 0.9375rem;
+      }
+
+      & .home-go {
+        margin-top: 0.75rem;
+      }
+
+      & li a {
+        padding-block: 0.5rem;
+      }
+
+      & li.is-extra {
+        display: none;
+      }
+    }
+  }
+
+  /* A chosen area draws itself, and its works come in one after another. */
+  @media (prefers-reduced-motion: no-preference) {
+    .home-research.is-seen .home-area.is-on {
+      & .area-drawing .lit {
+        stroke-dasharray: 1 1.1;
+        animation: area-draw 1100ms cubic-bezier(0.165, 0.84, 0.44, 1);
+      }
+
+      & li {
+        animation: home-rise 400ms cubic-bezier(0.23, 1, 0.32, 1) backwards;
+        animation-delay: calc(80ms + var(--n) * 45ms);
+      }
+    }
+  }
+
+  @keyframes home-rise {
+    from {
+      filter: blur(2px);
+      opacity: 0;
+      transform: translateY(0.5rem);
+    }
+  }
+}

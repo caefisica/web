@@ -1,10 +1,11 @@
 {{- /* The pages of a course that list what it has: its topics, exams, study material and syllabi. Nothing on a page that is not one of them. Context: the page. */ -}}
+{{- partial "css.html" "ui/view-switch" -}}
 {{- $lists := slice "exams" "material" "syllabi" -}}
 {{- $course := false -}}
 {{- if partial "docs/is-course.html" . }}{{ $course = . }}{{ else if in $lists .Layout }}{{ $course = .Parent }}{{ end -}}
 {{- with $course -}}
 	{{- with (where .Pages "Layout" "in" $lists).ByWeight }}
-		<nav class="view-switch course-tabs" aria-label="Páginas del curso" data-pagefind-ignore="all">
+		<nav class="view-switch course-tabs print:hidden" aria-label="Páginas del curso" data-pagefind-ignore="all">
 			<a href="{{ $course.RelPermalink }}"{{ if $.Eq $course }} aria-current="page"{{ end }}>Temario</a>
 			{{- range . }}
 				<a href="{{ .RelPermalink }}"{{ if $.Eq . }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>

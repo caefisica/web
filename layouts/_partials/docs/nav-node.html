@@ -2,6 +2,7 @@
 One item of the section tree. Context: dict with page (the page being read) and node (a section or page).
 A section whose subsections carry a semester is a curriculum: its courses group under one "Ciclo N" branch per semester. Another section with children is a branch; a page, or a section whose only children are offerings, is a link.
 */ -}}
+{{- partial "css.html" "docs/nav-tree" -}}
 {{- $page := .page -}}
 {{- $node := .node -}}
 {{- $active := or ($page.Eq $node) ($page.IsDescendant $node) -}}

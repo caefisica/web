@@ -1,4 +1,5 @@
 {{- /* Context: the page. */ -}}
+{{- partial "css.html" (slice "article/post-footer" "ui/copy") -}}
 {{- $copy := site.Params.options.clipBoard -}}
 {{- if $copy }}{{ .Store.Set "copy" true }}{{ end -}}
 <footer class="post-footer" data-pagefind-ignore="all">

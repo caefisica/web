@@ -1,0 +1,65 @@
+@layer components {
+  /* The page of one call: its employer over the title, whether it still takes applications, and the copy of what it asked for. */
+  .call-employer {
+    margin: 0 0 0.625rem;
+    color: var(--muted);
+    text-align: center;
+    text-wrap: balance;
+
+    & a {
+      color: inherit;
+
+      &:hover {
+        color: var(--fg);
+      }
+    }
+
+    @media (width < 40rem) {
+      text-align: left;
+    }
+  }
+
+  /* Employers write titles as long as a sentence. */
+  .story > .call-title {
+    max-width: 48rem;
+    font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+
+  .call-status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin-bottom: 2rem;
+
+    & p {
+      margin: 0;
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+
+    & strong {
+      color: var(--fg);
+      font-weight: 500;
+    }
+
+    & .btn {
+      flex: none;
+    }
+
+    @media (width < 40rem) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  /* Seven short facts, so a phone keeps two columns. */
+  .call-status + .story-info {
+    @media (width < 40rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem 1.5rem;
+    }
+  }
+}

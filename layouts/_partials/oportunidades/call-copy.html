@@ -1,4 +1,5 @@
 {{- /* What a call asked for, from its copy in data/calls: each section with its blocks, a label beside its lines. A line that starts with "- " is a list item. A call whose bases could not be read shows the points in its posting instead. Context: the posting. */ -}}
+{{- partial "css.html" "oportunidades/call-copy" -}}
 {{- $sections := slice -}}
 {{- with index hugo.Data.calls .id -}}
 	{{- $sections = .sections -}}

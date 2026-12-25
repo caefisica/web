@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/person-note" "ui/rows" "ui/story" "ui/text-links") -}}
 {{- $data := hugo.Data.physicists -}}
 {{- $p := index (where $data.programs "id" .Params.program) 0 -}}
 {{- $place := index (where $data.places "id" $p.place) 0 -}}
@@ -47,7 +48,7 @@
 				</li>
 			{{- end }}
 		</ul>
-		<p class="person-note text-muted">
+		<p class="person-note text-links">
 			Las escuelas y estancias vienen de lo que cada persona anota en CTI Vitae y ORCID. Si fuiste y no apareces, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 		{{ partial "article/page-footer.html" . }}

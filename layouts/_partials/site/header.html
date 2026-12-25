@@ -1,6 +1,7 @@
+{{- partial "css.html" "ui/icon-button" -}}
 {{- if site.Params.alert }}{{ partial "site/announcement.html" . }}{{ end -}}
 {{- /* Sticky and exactly h-14 tall: the docs sidebar, the table of contents and table headers stick right below it. */}}
-<header class="sticky top-0 z-1000 border-b border-edge bg-glass backdrop-blur-md lg:z-1025">
+<header class="print:hidden sticky top-0 z-1000 border-b border-edge bg-glass backdrop-blur-md lg:z-1025">
 	{{- /* The bar spans the window on every page, in line with the side columns of the docs. */}}
 	<nav class="flex h-14 w-full items-center gap-1 px-4 md:px-8" aria-label="Navegación principal">
 		{{- /* The first section names the page's list. A section without a page of its own, such as videos, gives way to the menu entry that covers it. */}}

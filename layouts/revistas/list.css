@@ -1,0 +1,29 @@
+@layer components {
+  .level-guide {
+    margin-bottom: 3rem;
+
+    & > p {
+      max-width: 42rem;
+    }
+
+    & dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+      gap: 1.25rem 2rem;
+      margin: 1.5rem 0 0;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--edge);
+    }
+
+    & dt {
+      color: var(--fg);
+      font-weight: 500;
+    }
+
+    & dd {
+      margin: 0.25rem 0 0;
+      color: var(--muted);
+      font-size: var(--text-sm);
+    }
+  }
+}

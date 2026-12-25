@@ -1,4 +1,5 @@
 {{- /* The tree of the section the page belongs to. Context: the page. */ -}}
+{{- partial "css.html" "docs/nav-tree" -}}
 {{- $page := . -}}
 <ul class="nav-tree">
 	{{- range partial "docs/children.html" (partial "docs/menu-root.html" .) }}{{ partial "docs/nav-node.html" (dict "page" $page "node" .) }}{{ end -}}

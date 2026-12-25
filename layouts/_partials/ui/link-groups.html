@@ -1,4 +1,5 @@
 {{- /* Links under headings. Context: list of dict group, links and optional about, a sentence over the links; each link has title, url and optional note. */ -}}
+{{- partial "css.html" (slice "ui/link-groups" "ui/band" "ui/card-link" "ui/rows") -}}
 {{- range . }}
 	<section class="section-group band">
 		<h2>{{ .group }}</h2>

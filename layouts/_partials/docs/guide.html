@@ -1,4 +1,5 @@
 {{- /* The body of a guide or section page: a course by docs/course.html; any other page has its byline, its text and, for a section, cards for what it holds. Context: the page. */ -}}
+{{- partial "css.html" "ui/markdown" -}}
 {{- if partial "docs/is-course.html" . -}}
 	{{ partial "docs/course.html" . }}
 {{- else -}}

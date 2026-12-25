@@ -1,4 +1,5 @@
 {{- /* Two slits and the light on a screen. Each bar is the light of one strip, (1 + cos) of the average. Without interference every bar would end at the dashed line. */ -}}
+{{- partial "css.html" "home/scene/franjas" -}}
 {{- $strips := slice -}}
 {{- range $n := seq 0 51 }}
 	{{- $y := add 29 (mul $n 6) }}

@@ -1,0 +1,44 @@
+@layer components {
+  /* The problems of a topic: rows split by hairlines. A closed row shows two lines of its statement. */
+  .markdown .problem {
+    margin: 0;
+    padding: 0;
+    border-width: 1px 0 0;
+    border-radius: 0;
+
+    &[open] {
+      padding: 0 0 1rem;
+    }
+
+    & > summary {
+      display: grid;
+      grid-template-columns: 1.25rem minmax(0, 1fr);
+      margin: 0;
+      padding: 0.875rem 0;
+      border: 0;
+
+      &::before {
+        grid-row: 1 / 3;
+        margin-top: 0.25rem;
+      }
+    }
+
+    & > :not(summary) {
+      margin-left: 1.25rem;
+    }
+  }
+
+  .problem-source {
+    color: var(--muted);
+    font-size: var(--text-sm);
+  }
+
+  .problem-statement {
+    .problem:not([open]) & {
+      display: -webkit-box;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+    }
+  }
+}

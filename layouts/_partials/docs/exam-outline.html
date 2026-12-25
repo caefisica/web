@@ -1,4 +1,5 @@
 {{- /* The contents column of an exam: its problems as numbers under the name of their section, since every entry would say "Problema". Returns nothing for an exam with other headings, which keeps the usual list. Context: the exam page. */ -}}
+{{- partial "css.html" "article/toc" -}}
 {{- $entries := slice -}}
 {{- range .Fragments.Headings -}}
 	{{- range .Headings -}}

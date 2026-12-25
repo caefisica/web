@@ -1,0 +1,19 @@
+@layer components {
+  /* Cards with a stretched link: the link's ::before covers the card, and later positioned links stay on top. */
+  .card-link {
+    color: var(--fg);
+    font-weight: 500;
+
+    &::before {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      content: "";
+    }
+
+    /* In a row the fill already marks the hover, so its title keeps its colour. */
+    :is(.card, .org-face):hover & {
+      color: var(--link);
+    }
+  }
+}

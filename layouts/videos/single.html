@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{- /* A playlist's page: its player and lessons, then what it covers and where it comes from. */ -}}
+{{- partial "css.html" "ui/story" -}}
 {{- $drive := eq .Params.host "drive" }}
 {{- $nptel := eq .Params.host "nptel" }}
 {{- .Store.Set "player" true }}

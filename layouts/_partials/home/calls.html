@@ -1,4 +1,5 @@
 {{- /* The calls that close first, each with its closing date. The title opens the call's page. Context: the open calls, sorted by closing date. */ -}}
+{{- partial "css.html" "home/calls" -}}
 <ol class="home-calls">
 	{{- range first 5 . }}
 		{{- $closes := time.AsTime .closes }}

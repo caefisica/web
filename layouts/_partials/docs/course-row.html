@@ -1,4 +1,5 @@
 {{- /* A course in the list of courses: its name, code and credits, and a link to each kind of material it has. Context: the course page. */ -}}
+{{- partial "css.html" (slice "docs/course-row" "ui/card-link" "ui/rows") -}}
 <li class="course-row">
 	<div class="row-main">
 		<a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a>

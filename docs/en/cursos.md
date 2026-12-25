@@ -265,9 +265,9 @@ problem as `## Problema 1`: the page draws it as a label and puts its number in
 the table of contents.
 
 An exam and a topic print with their solutions or without them.
-`assets/js/print.ts` opens or closes them while it prints, and
-`components/print.css` leaves out the closed ones and the navigation. What is no
-use on paper takes the `print:hidden` utility.
+`assets/js/print.ts` opens or closes them while it prints, and `docs/exam.css`
+leaves out the closed ones. What is no use on paper, such as the navigation,
+takes the `print:hidden` utility.
 
 - Publish only the blank paper. An exam solved by a student, or one with a name
   or a grade, is not published.

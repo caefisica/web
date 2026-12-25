@@ -1,4 +1,5 @@
 {{- /* Calls per month, one row per year, newest first, then the months that had a call in the most years. Context: a slice of postings with a published date to the month. */ -}}
+{{- partial "css.html" "oportunidades/calendar" -}}
 {{- $rows := . -}}
 {{- $months := hugo.Data.fixes.months -}}
 {{- $ys := slice -}}

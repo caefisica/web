@@ -1,6 +1,7 @@
 {{- /* The print buttons of an exam or a topic. assets/js/print.ts shows them, since they do nothing without it. Context: dict with page and solutions, whether the page has any. */ -}}
+{{- partial "css.html" (slice "docs/print" "ui/file-button") -}}
 {{- .page.Store.Set "print" true -}}
-<div class="print-actions" hidden data-pagefind-ignore="all">
+<div class="print-actions print:hidden" hidden data-pagefind-ignore="all">
 	{{- if .solutions }}
 		<button class="doc-btn" type="button" data-print="closed">Imprimir sin soluciones</button>
 		<button class="doc-btn" type="button" data-print="open">Imprimir con soluciones</button>

@@ -1,4 +1,5 @@
 {{- /* The projects a person takes part in, on their profile, each with the other members. Context: the profile slug. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows") -}}
 {{- $slug := . -}}
 {{- $mine := slice -}}
 {{- range hugo.Data.physicists.projects -}}

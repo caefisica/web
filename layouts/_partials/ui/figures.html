@@ -1,4 +1,5 @@
 {{- /* A band of large numbers, each linking what it counts. Context: a slice of dicts with n, label and url; a zero is left out. */ -}}
+{{- partial "css.html" "ui/figures" -}}
 <ul class="figures">
 	{{- range where . "n" "gt" 0 }}
 		<li>

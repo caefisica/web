@@ -1,4 +1,5 @@
 {{- /* Context: dict place, who (from fisicos/place-groups.html) and from (the start of the research count). */ -}}
+{{- partial "css.html" (slice "ui/count" "ui/rows") -}}
 {{- $p := .place -}}
 {{- $from := .from -}}
 {{- with sort (where hugo.Data.groups.groups "institution" $p.id) "name" }}

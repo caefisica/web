@@ -1,4 +1,5 @@
 {{- /* A researcher's most cited works with few authors, from data/researchers.json. Context: the person's entry there. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows") -}}
 {{- with . }}
 	<h2 id="publicaciones">Publicaciones <span class="count">{{ len .selected }}</span></h2>
 	<p class="text-muted">

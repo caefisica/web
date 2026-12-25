@@ -1,4 +1,5 @@
 {{- /* The calls of an organisation that accept physics. One with its own page under /oportunidades/ gets its latest five and a link to it. Context: the place. */ -}}
+{{- partial "css.html" (slice "ui/count" "ui/rows" "ui/text-links") -}}
 {{- $calls := slice -}}
 {{- $employer := "" -}}
 {{- if eq .country "PE" -}}
@@ -15,7 +16,7 @@
 	{{- $shown := . }}
 	{{- with site.GetPage (printf "/oportunidades/%s" (urlize $employer)) }}
 		{{- $shown = first 5 $shown }}
-		<p class="text-muted">Las más recientes que aceptan física. <a href="{{ .RelPermalink }}">Ver todas y cómo es el proceso</a>.</p>
+		<p class="text-links text-muted">Las más recientes que aceptan física. <a href="{{ .RelPermalink }}">Ver todas y cómo es el proceso</a>.</p>
 	{{- end }}
 	<ul class="rows">
 		{{- range $shown }}{{ partial "oportunidades/past-row.html" . }}{{ end }}

@@ -1,4 +1,5 @@
 {{- /* Two stars that give off the same energy, so they have the same rays. The cold one is --value times as wide, and its temperature is 1/√--value of the other's: the bars below. */ -}}
+{{- partial "css.html" "home/scene/estrellas" -}}
 {{- $rays := seq 0 30 330 -}}
 <svg viewBox="0 0 490 370" role="img" aria-label="Una estrella fría y grande y otra caliente y pequeña, con los mismos rayos">
 	{{- range slice (dict "name" "cold" "x" 155) (dict "name" "hot" "x" 390) }}

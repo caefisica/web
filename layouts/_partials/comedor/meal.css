@@ -1,0 +1,28 @@
+@layer components {
+  .meal {
+    margin: 0;
+
+    & img {
+      width: 100%;
+      height: auto;
+      margin: 0;
+      border: 0;
+      border-radius: 0.5rem;
+    }
+
+    & figcaption {
+      margin: 0.5rem 0 0;
+      color: var(--fg);
+      font-size: var(--text-sm);
+      line-height: 1.45;
+      text-align: start;
+      overflow-wrap: anywhere;
+    }
+
+    & small {
+      display: block;
+      color: var(--muted);
+      font-size: inherit;
+    }
+  }
+}

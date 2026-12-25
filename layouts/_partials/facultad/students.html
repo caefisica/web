@@ -1,4 +1,5 @@
 {{- /* How many students entered and finished each year, for the schools that have graduates. The note gives the first intake of a new school. Context: data/schools.yaml. */ -}}
+{{- partial "css.html" (slice "facultad/students" "facultad/body" "ui/table-scroll") -}}
 {{- $schools := where .schools "graduates" "ne" nil -}}
 {{- $years := slice -}}
 {{- range $year, $_ := (index $schools 0).entrants }}{{ $years = $years | append $year }}{{ end -}}

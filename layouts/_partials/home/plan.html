@@ -2,6 +2,7 @@
 The study plan as a map: a row per cycle, and lines from each course to the ones it needs, which home-plan.ts draws.
 data/home-plan.yaml places the courses. The card at the side describes the chosen one.
 */ -}}
+{{- partial "css.html" (slice "home/plan" "home/go" "home/stack") -}}
 {{- $first := "CFO805" -}}
 {{- $pages := partial "docs/children.html" (site.GetPage "/unmsm/pregrado/plan-2018") -}}
 {{- $courses := slice -}}

@@ -1,0 +1,38 @@
+@layer components {
+  #main-menu::backdrop {
+    background: rgb(15 16 23 / 0.5);
+    opacity: 0;
+    transition:
+      opacity 0.3s ease-out,
+      display 0.3s allow-discrete,
+      overlay 0.3s allow-discrete;
+  }
+
+  #main-menu:popover-open::backdrop {
+    opacity: 1;
+
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  .drawer-heading {
+    margin: 0 0 0.5rem;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    @media (width >= 48rem) {
+      display: none;
+    }
+  }
+
+  .nav-divider {
+    width: 1px;
+    height: 1rem;
+    margin-inline: 0.5rem;
+    background: var(--edge);
+  }
+}

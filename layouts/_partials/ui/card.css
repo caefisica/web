@@ -1,0 +1,27 @@
+@layer components {
+  /* Bordered box. `card-hover` adds the hover and focus state to cards that hold a stretched link. */
+  .card {
+    position: relative;
+    border: 1px solid var(--edge);
+    border-radius: 0.75rem;
+    background: var(--card);
+    box-shadow: var(--shadow-low);
+  }
+
+  .card-hover {
+    transition:
+      border-color 0.15s ease,
+      box-shadow 0.2s var(--ease-snap);
+
+    &:has(:focus-visible) {
+      border-color: var(--link);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        border-color: var(--link);
+        box-shadow: var(--shadow-high);
+      }
+    }
+  }
+}

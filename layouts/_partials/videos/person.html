@@ -1,4 +1,5 @@
 {{- /* A person's "Clases en video": the course playlists they dictate. Context: the person's slug. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows") -}}
 {{- with where (where (site.GetPage "/videos").RegularPages "Params.person" .) "Params.playlist" "!=" nil }}
 	<h2 id="clases">Clases en video <span class="count">{{ len . }}</span></h2>
 	<ul class="rows">

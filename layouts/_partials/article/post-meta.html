@@ -1,4 +1,5 @@
 {{- /* Context: the page. */ -}}
+{{- partial "css.html" "article/post-meta" -}}
 {{- $authors := slice -}}
 {{- range .Params.contributors -}}
 	{{- with partial "data/person.html" . }}{{ $authors = $authors | append (printf `<a href="%s">%s</a>` .RelPermalink .Title) }}{{ end -}}

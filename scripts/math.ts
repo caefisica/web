@@ -37,11 +37,11 @@ const BAR =
   /(\\(?:left|right|middle|[bB]igg?[lrm]?)\s*(?:\\?\||\\vert)|\\begin\{array\}\s*\{[^}]*\})|\\\||\||\\vert(?![a-zA-Z])/g;
 
 // The extra space of a row end such as \\[2pt]. MiTeX prints it as text, and
-// math.css already spaces the rows.
+// formula.css already spaces the rows.
 const ROW_GAP = /\\\\\s*\[\s*-?[\d.]+\s*(?:pt|em|ex|mm|cm)\s*\]/g;
 
 // MiTeX writes some commands with layout elements, which Typst leaves out of
-// MathML. The scope gives those commands a form that MathML has. math.css draws
+// MathML. The scope gives those commands a form that MathML has. formula.css draws
 // the boxed, over-bar and under-bar rows. Typst leaves out the bars of an array
 // too, so a row names the columns that a bar follows and scripts/mathml.ts marks
 // their cells. Typst splits the words of a \text at

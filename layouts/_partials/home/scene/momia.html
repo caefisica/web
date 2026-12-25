@@ -1,4 +1,5 @@
 {{- /* The carbon-14 left after --value years, 2^(−t/5570), as a point on a curve and as the dots in a coffin. */ -}}
+{{- partial "css.html" "home/scene/momia" -}}
 {{- $curve := slice -}}
 {{- range $step := seq 0 50 }}
 	{{- $curve = $curve | append (printf "%d %.1f" (add 45 (mul $step 8)) (sub 310 (mul 240 (math.Pow 2 (mul $step -0.04))))) }}

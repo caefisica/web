@@ -1,0 +1,8 @@
+@layer components {
+  .print-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block: 1.5rem;
+  }
+}

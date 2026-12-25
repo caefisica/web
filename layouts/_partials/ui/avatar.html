@@ -1,4 +1,5 @@
 {{- /* A round portrait from the page's first image, or initials when it has none, so rows stay aligned. Context: dict with page, size (px), optional initials (default: the title's first letter) and optional eager. */ -}}
+{{- partial "css.html" "ui/avatar" -}}
 {{- with .page.Params.images }}
 	<img class="avatar" src="{{ index . 0 | relURL }}" width="{{ $.size }}" height="{{ $.size }}" alt=""{{ if not $.eager }} loading="lazy"{{ end }} />
 {{- else }}

@@ -1,0 +1,14 @@
+@layer components {
+  /* The links of a text outside .markdown look the same as the ones inside it. */
+  .text-links a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--underline);
+    text-decoration-thickness: from-font;
+    text-underline-offset: 0.175em;
+
+    &:hover {
+      text-decoration-color: currentcolor;
+    }
+  }
+}

@@ -1,5 +1,6 @@
 {{- /* The copy, pdf and toc marks are set while the main block renders, before this partial runs. */ -}}
 {{- $hasCode := strings.Contains .Content "<pre" -}}
+{{- if $hasCode }}{{ partial "css.html" (slice "ui/code" "ui/copy") }}{{ end -}}
 {{- $build := dict "target" "es2020" "minify" hugo.IsProduction "sourceMap" (cond hugo.IsProduction "none" "inline") -}}
 
 {{- partial "site/script.html" (dict "src" "js/search.ts" "load" "after-load" "params" (dict "bundlePath" ("pagefind/" | relURL) "cacheTag" (partialCached "search/cache-tag.html" "build"))) -}}
@@ -39,6 +40,7 @@
 	{{- partial "site/script.html" (dict "src" "js/list-filter.ts") -}}
 {{- end -}}
 {{- if .Store.Get "more" -}}
+	{{- partial "css.html" "ui/rows-more" -}}
 	{{- partial "site/script.html" (dict "src" "js/rows-more.ts") -}}
 {{- end -}}
 {{- if .Store.Get "pairs" -}}

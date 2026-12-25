@@ -1,0 +1,56 @@
+@layer components {
+  .nav-branch-row {
+    display: flex;
+    align-items: center;
+    gap: 0.125rem;
+
+    & > .docs-link {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  .nav-branch-toggle {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 0.375rem;
+    color: var(--muted);
+
+    &:hover {
+      background: color-mix(in oklab, var(--fg) 4%, transparent);
+      color: var(--fg);
+    }
+
+    & svg {
+      opacity: 0.7;
+      rotate: -90deg;
+      transition: rotate 0.25s var(--ease-snap);
+    }
+
+    &[aria-expanded="true"] svg {
+      rotate: 0deg;
+    }
+  }
+
+  /* A branch with no page of its own (a semester) is a group label. The whole row is its toggle. */
+  .nav-branch-label {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    /* The narrower right inset puts this chevron in line with the 1.5rem toggles of linked branches. */
+    padding: 0.25rem 0.25rem 0.25rem 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    text-align: left;
+  }
+
+  /* A semester's courses sit under its label, not indented: the label already groups them. */
+  .nav-branch-row:has(> .nav-branch-label) + .disclosure > .nav-tree {
+    padding-left: 0;
+  }
+}

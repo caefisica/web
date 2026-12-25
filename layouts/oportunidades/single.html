@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/person-note" "ui/story" "ui/text-links") -}}
 {{- $name := .Params.employer -}}
 {{- $all := where hugo.Data.opportunities "employer" $name -}}
 {{- $rows := sort (where $all "physics" true) "published" "desc" -}}
@@ -78,7 +79,7 @@
 			</dl>
 		</div>
 		{{ partial "oportunidades/employer-sections.html" (dict "rows" $rows "dated" $dated "fields" $fields "skills" $skills) }}
-		<p class="person-note text-muted">
+		<p class="person-note text-links">
 			Leído de las bases que publicó {{ $name }}. Cada convocatoria abre la copia que guardamos de lo que pidió. Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 		</p>
 		{{ partial "article/page-footer.html" . }}

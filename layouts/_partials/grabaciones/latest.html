@@ -1,4 +1,5 @@
 {{- /* The three most recent YouTube talks as cards, so /grabaciones/ opens on what was just recorded rather than on the list. mqdefault is YouTube's 16:9 thumbnail; hqdefault is 4:3 with black bars. Context: the recordings data. */ -}}
+{{- partial "css.html" (slice "grabaciones/latest" "ui/band" "ui/card-link") -}}
 {{- $now := now.Format "2006-01-02" -}}
 {{- $talks := where (where .recordings "host" "YouTube") "date" "le" $now -}}
 {{- with first 3 (sort $talks "date" "desc") }}

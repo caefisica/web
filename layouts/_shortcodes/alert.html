@@ -1,4 +1,5 @@
 {{- /* A short note with an emoji marker. Params: icon (an emoji), text, or inner Markdown. */ -}}
+{{- partial "css.html" (dict "page" .Page "styles" "ui/callout") -}}
 {{- $body := or (.Get "text" | safeHTML) (.Page.RenderString .Inner) -}}
 {{- if not $body }}{{ errorf "%s: alert needs a text param or inner content" .Position }}{{ end -}}
 <aside class="callout callout-note">

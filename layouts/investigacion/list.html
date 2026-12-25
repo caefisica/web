@@ -1,5 +1,6 @@
 {{- /* The research section: its twelve areas, then the same work by kind. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "/investigacion/list" "ui/card-link") -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 

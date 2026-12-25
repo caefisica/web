@@ -1,3 +1,4 @@
+{{- partial "css.html" (dict "page" .Page "styles" "/_shortcodes/img-simple") -}}
 {{ $image := .Page.Resources.GetMatch (printf "*%s*" (.Get "src")) -}}
 <img
 	class="img-simple{{ with .Get "class" }} {{ . }}{{ end }}"

@@ -1,0 +1,98 @@
+/* Blocks: the push of the water is an arrow as long as the part under the water. */
+@layer components {
+  .scene-hint {
+    margin: 0.75rem 0 0;
+    color: var(--muted);
+    text-align: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 250ms ease-out 700ms;
+
+    .home-problem:has(.home-options :checked) & {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    @media (width < 48rem) {
+      margin-top: 0.25rem;
+    }
+  }
+
+  .scene-tres-bloques {
+    & .water {
+      fill: color-mix(in oklab, var(--accent) 12%, transparent);
+    }
+
+    & .surface {
+      stroke: var(--accent);
+      stroke-width: 1.75;
+      stroke-opacity: 0.6;
+    }
+
+    & .string {
+      stroke: color-mix(in oklab, var(--fg) 35%, transparent);
+      stroke-width: 1.25;
+    }
+
+    & .scene-block {
+      --under: 1;
+
+      transform: translate(var(--x), calc(var(--y) + var(--drop, 0px)));
+      pointer-events: none;
+
+      & .part {
+        fill: color-mix(in oklab, var(--figure-warm) 24%, var(--surface));
+        stroke: var(--figure-warm);
+      }
+
+      & text {
+        fill: var(--fg);
+      }
+
+      &:focus-visible {
+        outline: none;
+
+        & .part {
+          stroke-width: 3.5;
+        }
+      }
+    }
+
+    & .push {
+      stroke: var(--accent);
+      stroke-width: 3.5;
+      fill: var(--accent);
+      transform: scaleY(0);
+    }
+
+    & .head {
+      stroke-width: 1;
+    }
+  }
+
+  .home-problem:has(.home-options :checked) .scene-tres-bloques {
+    & .scene-block {
+      cursor: grab;
+      pointer-events: auto;
+      touch-action: none;
+
+      &:active {
+        cursor: grabbing;
+      }
+    }
+
+    & .push {
+      transform: scaleY(var(--under));
+
+      @media (prefers-reduced-motion: no-preference) {
+        animation: home-push 700ms var(--ease-snap) backwards;
+      }
+    }
+  }
+
+  @keyframes home-push {
+    from {
+      transform: scaleY(0);
+    }
+  }
+}

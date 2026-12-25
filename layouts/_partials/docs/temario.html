@@ -1,4 +1,5 @@
 {{- /* The topics of a course in teaching order, each with its notes and how many exam problems it has. A topic without problems or videos has no page, so its row has no link. Context: the course page. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- with partialCached "data/topics.html" . .Path }}
 	<h2 class="sr-only">Temario</h2>
 	<ol class="rows temario">

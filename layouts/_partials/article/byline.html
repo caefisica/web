@@ -2,12 +2,13 @@
 Date, authors and reading time. Context: dict with page.
 The date is the front matter `date`: the git-derived Lastmod changes with every formatting commit.
 */ -}}
+{{- partial "css.html" (slice "article/byline" "ui/text-links") -}}
 {{- $page := .page -}}
 {{- $authors := slice -}}
 {{- range $page.Params.contributors -}}
 	{{- with partial "data/person.html" . }}{{ $authors = $authors | append (printf `<a class="relative" href="%s">%s</a>` .RelPermalink .Title) }}{{ end -}}
 {{- end -}}
-<p class="byline" data-pagefind-ignore="all">
+<p class="byline text-links" data-pagefind-ignore="all">
 	{{- if not $page.Date.IsZero }}<span>{{ partial "ui/date.html" $page.Date }}</span>{{ end -}}
 	{{- with $authors }}<span>por {{ delimit . ", " " y " | safeHTML }}</span>{{ end -}}
 	{{- with $page.ReadingTime }}<span>{{ . }}&nbsp;min. de lectura</span>{{ end -}}

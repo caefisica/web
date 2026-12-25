@@ -1,6 +1,7 @@
 {{- /*
 The organisation chart from data/team.yaml. The first area is the leadership and shows portraits. The other areas list their groups as rows.
 */ -}}
+{{- partial "css.html" (slice "ui/org-chart" "ui/card-link" "ui/rows") -}}
 {{- $areas := hugo.Data.team.areas }}
 {{- with index $areas 0 }}
 	<section class="org-lead" aria-labelledby="area-0">

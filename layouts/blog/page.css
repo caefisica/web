@@ -1,0 +1,23 @@
+@layer components {
+  .post > h1 {
+    margin-top: 0.75rem;
+  }
+
+  .post-intro {
+    max-width: 39rem;
+    margin: 3.5rem auto 0;
+    color: var(--muted);
+    font-size: 1.0625rem;
+    font-style: italic;
+    line-height: 1.6;
+  }
+
+  .post-body {
+    max-width: 39rem;
+    margin: 4.75rem auto 0;
+
+    .post-intro + & {
+      margin-top: 1.25rem;
+    }
+  }
+}

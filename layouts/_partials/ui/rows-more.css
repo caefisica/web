@@ -1,0 +1,32 @@
+@layer components {
+  .rows-more {
+    margin: -1.25rem 0 2rem;
+    padding: 0.375rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--fg);
+    font-size: var(--text-sm);
+    cursor: pointer;
+
+    &:hover {
+      background: var(--surface);
+    }
+
+    /* On an index the button sits under the rows, in the band's row column. */
+    .band &,
+    .band + & {
+      margin: 1rem 0 0;
+
+      @media (width >= 62rem) {
+        grid-column: 2;
+        justify-self: start;
+      }
+    }
+
+    .band + & {
+      @media (width >= 62rem) {
+        margin-left: 15rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+@layer components {
+  .announcement {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    background: var(--accent);
+    color: var(--color-white);
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+
+    @media (width >= 48rem) {
+      padding-inline: 2rem;
+    }
+
+    & p {
+      flex: 1;
+
+      @media (width >= 62rem) {
+        text-align: center;
+      }
+    }
+
+    & a {
+      color: inherit;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    & .icon-btn {
+      flex: none;
+      color: inherit;
+    }
+  }
+}

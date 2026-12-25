@@ -1,0 +1,78 @@
+@utility text-h3 {
+  font-size: var(--text-xl);
+}
+
+@utility text-h5 {
+  font-size: var(--text-lg);
+}
+
+@utility text-h6 {
+  font-size: var(--text-base);
+}
+
+@utility text-lead {
+  color: var(--muted);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Centered reading column: 10/16 of the row from lg, 8/16 from xl. */
+@utility col-prose {
+  width: 100%;
+  margin-inline: auto;
+
+  @media (width >= 62rem) {
+    width: calc((100% + 3rem) * 0.625 - 3rem);
+  }
+
+  @media (width >= 75rem) {
+    width: calc((100% + 3rem) * 0.5 - 3rem);
+  }
+}
+
+@utility bg-bar {
+  background-color: var(--edge);
+}
+
+/* Side margin of every page container: 16px on a phone, growing with the viewport so content never runs to the edge of a wide screen. */
+@utility px-gutter {
+  padding-inline: 1rem;
+
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+
+  @media (width >= 75rem) {
+    padding-inline: var(--page-gutter, 4rem);
+  }
+}
+
+/* Frame of a stand-alone page below the header, the same as a docs article. The title's own top margin would double the gap. */
+@utility py-page {
+  padding-block: 1.5rem 4rem;
+
+  @media (width >= 62rem) {
+    padding-top: 2rem;
+  }
+
+  & :where(h1) {
+    margin-top: 0;
+  }
+}
+
+@utility py-section {
+  padding-block: 4rem;
+
+  @media (width >= 48rem) {
+    padding-block: 6rem;
+  }
+}
+
+@utility text-title {
+  font-size: var(--text-xl);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}

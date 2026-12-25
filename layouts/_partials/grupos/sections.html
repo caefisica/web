@@ -1,4 +1,5 @@
 {{- /* Context: the group from data/groups. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/markdown" "ui/rows") -}}
 {{- $g := . -}}
 {{- $data := hugo.Data.groups -}}
 <div class="markdown">

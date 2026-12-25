@@ -1,4 +1,5 @@
 {{- /* One journal in a list: its name, its publisher or a note, and its level. Context: dict with venue and optional note, meta (shown instead of the level, which then joins the note) and menu, true where the list has a menu of levels. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $venue := .venue -}}
 <li class="group"{{ if .menu }} data-nivel="{{ $venue.level }}"{{ end }}>
 	<div class="row-main">

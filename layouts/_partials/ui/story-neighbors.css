@@ -1,0 +1,35 @@
+@layer components {
+  .story-neighbors {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    max-width: 39rem;
+    margin: 4rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+
+    & a {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      gap: 0.125rem;
+      min-width: 0;
+      color: var(--fg);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1.5rem;
+      text-decoration: none;
+    }
+
+    & a[rel="next"] {
+      text-align: right;
+    }
+
+    & span {
+      color: var(--muted);
+      font-size: 0.8125rem;
+      font-weight: 400;
+      line-height: 1.2rem;
+    }
+  }
+}

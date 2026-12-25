@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "/revistas/list" "ui/band" "ui/list-tools" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- $data := hugo.Data.venues -}}
 {{- $levels := partial "revistas/levels.html" . -}}
 {{- $journals := slice -}}
@@ -40,7 +41,7 @@
 		</section>
 	</div>
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		Están las revistas donde han publicado tres o más personas del <a href="{{ (site.GetPage "/fisicos").RelPermalink }}">mapa de físicos</a>, o con tres o más trabajos de física firmados desde el Perú a partir de {{ (time.AsTime $data.from).Year }}. No se cuentan los trabajos de más de {{ $data.team }} autores. Los datos y el nivel vienen de <a href="https://openalex.org/">OpenAlex</a>, al {{ time.AsTime $data.fetched | time.Format ":date_long" }}. Si algo está mal, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 	</p>
 </div>

@@ -1,4 +1,5 @@
 {{- /* Where to practise what a page of notes teaches: the exam topics that name it or, with none, the past exams of the courses that name it or the subject it belongs to. Context: the page. */ -}}
+{{- partial "css.html" "ui/markdown" -}}
 {{- $links := slice -}}
 {{- $intro := "Practica con problemas de exámenes pasados:" -}}
 {{- range index (partialCached "data/notes-topics.html" .) .Path -}}

@@ -1,5 +1,6 @@
 {{- /* The teachers of the courses: everyone an offering names as professor or an exam as author, with their courses and how many exams they set. Those whom another faculty lends to the school (data/people.toml) stand under its name. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/text-links") -}}
 {{- $home := "Facultad de Ciencias Físicas" }}
 {{- $slugs := slice }}
 {{- range $slug, $offerings := partialCached "data/offerings-by-teacher.html" "" }}{{ $slugs = $slugs | append $slug }}{{ end }}
@@ -24,7 +25,7 @@
 			{{ partial "docentes/rows.html" $people }}
 		</section>
 	{{- end }}
-	<p class="mt-8 text-muted">
+	<p class="text-links mt-8 text-muted">
 		Si enseñas en la facultad, puedes <a href="{{ (site.GetPage "/para-docentes").RelPermalink }}">enviar un sílabo, corregir una solución o pedir que retiremos un examen</a>.
 	</p>
 </div>

@@ -1,5 +1,6 @@
 {{- /* Where to look for publications: its groups of links, then the text, which says who to ask for access to the paid ones. */ -}}
 {{ define "main" }}
+{{- partial "css.html" "ui/markdown" -}}
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 	<p class="max-w-[42rem] text-lead">{{ .Params.lead }}</p>

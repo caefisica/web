@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "ui/band" "ui/list-jump" "ui/list-tools" "ui/rows") -}}
 {{- $data := hugo.Data.recordings -}}
 {{- $series := index (where $data.series "id" .Params.series) 0 -}}
 {{- $rows := where $data.recordings "series" $series.id -}}

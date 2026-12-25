@@ -1,5 +1,6 @@
 {{- /* An institution abroad: where it is, how to apply, and its groups and professors by research area. A link ends in an area's id to open there. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "/posgrado-extranjero/single" "ui/area-head" "ui/band" "ui/card-link" "ui/list-jump" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- $institution := index (where hugo.Data.abroad.institutions "id" .Params.abroad) 0 -}}
 {{- $lists := index hugo.Data "abroad-people" $institution.id -}}
 {{- range $lists }}
@@ -62,7 +63,7 @@
 		{{- end }}
 	{{- end }}
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		Leímos las páginas oficiales el {{ partial "ui/date.html" (time.AsTime $institution.checked) }}{{ with $lists }}, también {{ if eq (len .) 1 }}<a href="{{ (index . 0).list }}">la lista de profesores</a>{{ else }}las listas de profesores ({{ range $n, $list := . }}{{ if $n }}, {{ end }}<a href="{{ .list }}">{{ add $n 1 }}</a>{{ end }}){{ end }}{{ end }}. Confirma ahí los requisitos y las fechas antes de postular. ¿Algo está mal? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.
 	</p>
 </div>

@@ -1,4 +1,5 @@
 {{- /* One grant in a list: title linking its Observatorio page, then organisation, years, amount and «Líder» on the leader's own profile, then the members with a profile and how many others. Context: dict with grant, optional slug, the profile the list sits on, which the members leave out, and optional areas, the ids the list filters by. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $g := .grant -}}
 {{- $slug := .slug -}}
 {{- $bits := slice -}}

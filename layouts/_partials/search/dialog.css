@@ -1,0 +1,171 @@
+@layer components {
+  /* Search dialog. It hangs from the top third of the viewport, so the results grow downward without moving the input. */
+  #search {
+    width: min(40rem, 100% - 1rem);
+    max-width: none;
+    max-height: min(36rem, 100dvh - 1rem);
+    margin: 0.5rem auto auto;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--edge);
+    border-radius: 0.75rem;
+    background: var(--bg);
+    color: var(--fg);
+    box-shadow: var(--shadow-float);
+    transform-origin: 50% 0;
+
+    &[open] {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &::backdrop {
+      background: rgb(15 16 23 / 0.35);
+      backdrop-filter: blur(4px);
+    }
+
+    @media (width >= 36rem) {
+      max-height: min(36rem, 76dvh);
+      margin-top: 12dvh;
+    }
+  }
+
+  .search-head {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0 0.75rem 0 1rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+
+    & input {
+      flex: 1;
+      min-width: 0;
+      height: 3.5rem;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--fg);
+      font-size: var(--text-lg);
+      outline: none;
+      appearance: none;
+
+      &::placeholder {
+        color: var(--muted);
+      }
+
+      &::-webkit-search-cancel-button {
+        display: none;
+      }
+    }
+  }
+
+  .search-body {
+    flex: 1;
+    min-height: 0;
+    padding: 0.5rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .search-label {
+    margin: 0;
+    padding: 0.5rem 0.75rem 0.375rem;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    user-select: none;
+  }
+
+  .search-option {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 0.75rem;
+    align-items: center;
+    padding: 0.625rem 0.75rem;
+    border-radius: 0.5rem;
+    color: var(--fg);
+    scroll-margin: 0.5rem;
+
+    &[aria-selected="true"] {
+      background: var(--hover);
+    }
+
+    & > :not(svg) {
+      grid-column: 1;
+    }
+
+    & > svg {
+      grid-row: 1 / span 3;
+      grid-column: 2;
+      color: var(--muted);
+      opacity: 0;
+    }
+
+    &[aria-selected="true"] > svg {
+      opacity: 1;
+    }
+  }
+
+  .search-trail {
+    overflow: hidden;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .search-title {
+    font-weight: 500;
+    line-height: 1.35;
+
+    [aria-selected="true"] > & {
+      color: var(--link);
+    }
+  }
+
+  .search-excerpt {
+    display: -webkit-box;
+    margin-top: 0.125rem;
+    overflow: hidden;
+    color: var(--muted);
+    font-size: var(--text-sm);
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+
+    & mark {
+      border-radius: 0.125rem;
+      background: color-mix(in oklab, var(--link) 14%, transparent);
+      color: var(--fg);
+    }
+  }
+
+  .search-empty {
+    margin: 0;
+    padding: 2rem 1rem;
+    color: var(--muted);
+    text-align: center;
+
+    & strong {
+      color: var(--fg);
+      font-weight: 500;
+    }
+  }
+
+  .search-foot {
+    display: flex;
+    flex: none;
+    gap: 1rem;
+    padding: 0.625rem 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: var(--text-sm);
+
+    @media (pointer: coarse) {
+      display: none;
+    }
+  }
+}

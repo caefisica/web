@@ -1,6 +1,7 @@
 {{- /* The right column from xl: the page's headings. Context: dict with page, optional title and optional outline (a rendered nav#TableOfContents, for a page whose headings are not all in its Markdown). */ -}}
+{{- partial "css.html" "article/toc" -}}
 {{- .page.Store.Set "toc" true -}}
-<aside class="toc" aria-labelledby="toc-title" data-pagefind-ignore="all">
+<aside class="toc print:hidden" aria-labelledby="toc-title" data-pagefind-ignore="all">
 	<h2 id="toc-title">{{ .title | default "En esta página" }}</h2>
 	{{ .outline | default .page.TableOfContents }}
 </aside>

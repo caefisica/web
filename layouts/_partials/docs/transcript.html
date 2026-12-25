@@ -1,6 +1,7 @@
 {{- /*
 The original of a chapter: handwritten notes, in English, transcribed in the files transcripts/<source>/pXX-cYY.md that review.rising.sh writes. Reviewed chunks that follow each other read as one text. A chunk without a review shows its status and a link to review it. Context: a page with `source`.
 */ -}}
+{{- partial "css.html" (slice "docs/transcript" "ui/callout" "ui/markdown" "ui/text-links") -}}
 {{- $page := . -}}
 {{- $source := $page.Params.source -}}
 {{- $blocks := slice -}}
@@ -34,7 +35,7 @@ The original of a chapter: handwritten notes, in English, transcribed in the fil
 		{{- $checked := eq .status "checked" }}
 		<section class="transcript-chunk" id="{{ .id }}" data-status="{{ .status }}">
 			{{- if not $checked }}
-				<p class="text-muted">
+				<p class="text-links text-muted">
 					Página {{ .page }} ·
 					{{- if eq .status "blurry" }} Pendiente de revisión: el escaneo es poco legible
 					{{- else if eq .status "disputed" }} Sin revisar: dos lecturas automáticas discrepan

@@ -1,0 +1,19 @@
+@layer components {
+  .avatar {
+    flex: none;
+    border-radius: 50%;
+    background: var(--surface);
+    object-fit: cover;
+  }
+
+  .avatar-initial {
+    display: grid;
+    place-items: center;
+    width: var(--avatar-size);
+    height: var(--avatar-size);
+    border: 1px solid var(--edge);
+    color: var(--muted);
+    font-size: calc(var(--avatar-size) * 0.4);
+    font-weight: 600;
+  }
+}

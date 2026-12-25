@@ -1,0 +1,84 @@
+@layer components {
+  /* A footnote mark is a small round number on the text's baseline; its card opens above it on hover or focus. */
+  .cite {
+    display: inline-flex;
+    gap: 0.125rem;
+    margin-left: 0.25rem;
+    vertical-align: 0.125em;
+    white-space: nowrap;
+  }
+
+  .cite-mark {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    min-width: 1.125rem;
+    height: 1.125rem;
+    padding-inline: 0.25rem;
+    border-radius: 999px;
+    background: var(--hover);
+    color: var(--muted);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      background: var(--link);
+      color: var(--bg);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 2px;
+    }
+  }
+
+  .cite-card {
+    position: absolute;
+    z-index: 3;
+    bottom: calc(100% + 0.5rem);
+    left: 50%;
+    /* Hidden cards leave the layout, so one near the edge cannot widen a narrow page. */
+    display: none;
+    gap: 0.125rem;
+    width: max-content;
+    max-width: min(18rem, 80vw);
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--edge);
+    border-radius: 0.5rem;
+    background: var(--bg);
+    box-shadow: var(--shadow-high);
+    color: var(--fg);
+    font-size: var(--text-sm);
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: left;
+    white-space: normal;
+    opacity: 0;
+    transform: translate(-50%, 0.25rem);
+    transition:
+      opacity 0.15s var(--ease-snap),
+      transform 0.15s var(--ease-snap),
+      display 0.15s allow-discrete;
+    pointer-events: none;
+
+    .cite-mark:is(:hover, :focus-visible) & {
+      display: grid;
+      opacity: 1;
+      transform: translate(-50%, 0);
+
+      @starting-style {
+        opacity: 0;
+        transform: translate(-50%, 0.25rem);
+      }
+    }
+  }
+
+  .cite-card-site {
+    color: var(--muted);
+    font-size: 0.8125rem;
+  }
+}

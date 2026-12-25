@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{- partial "css.html" (slice "fisicos/map-panel" "fisicos/people-search" "ui/band" "ui/globe" "ui/list-tools" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- $data := hugo.Data.physicists -}}
 {{- $byId := dict -}}
 {{- range $data.places }}{{ $byId = merge $byId (dict .id .) }}{{ end -}}
@@ -94,7 +95,7 @@
 		</ul>
 	</section>
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		Datos de <a href="https://ctivitae.concytec.gob.pe/">CTI Vitae</a>, del <a href="https://www.pucp.edu.pe/profesor/">Portal del Profesorado de la PUCP</a>, de ORCID y del <a href="https://renati.sunedu.gob.pe/">RENATI</a>, al {{ time.AsTime $data.fetched | time.Format ":date_long" }}; el área, de OpenAlex. Si apareces aquí y quieres corregir algo o salir del mapa, <a href="{{ "/contacto/" | relURL }}">escríbenos</a>.
 	</p>
 </div>

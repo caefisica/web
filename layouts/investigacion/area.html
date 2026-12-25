@@ -1,5 +1,6 @@
 {{- /* A research area: who works on it in Peru, what they have written, and where to study it abroad. Each list keeps its newest entries and links the section's list, already filtered. */ -}}
 {{ define "main" }}
+{{- partial "css.html" (slice "/investigacion/area" "ui/area-head" "ui/band" "ui/count" "ui/person-note" "ui/rows" "ui/text-links") -}}
 {{- $area := index (where hugo.Data.areas "id" .Params.area) 0 -}}
 {{- $id := $area.id -}}
 {{- $items := partialCached "investigacion/items.html" $area $id -}}
@@ -125,7 +126,7 @@
 		</section>
 	{{- end }}
 
-	<p class="person-note text-muted">
+	<p class="person-note text-links">
 		¿Algo está en el área equivocada? <a href="{{ "/contacto/" | relURL }}">Escríbenos</a>.
 	</p>
 </div>

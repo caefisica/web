@@ -1,4 +1,5 @@
 {{- /* Two particles pulled to a centre with a force that grows with the distance. The one twice as far is pulled twice as hard, so both arrive together. */ -}}
+{{- partial "css.html" "home/scene/caida" -}}
 {{- $falls := slice (dict "y" 110 "distance" 185 "pull" 45 "label" "R") (dict "y" 250 "distance" 370 "pull" 90 "label" "2R") -}}
 <svg viewBox="0 0 490 370" role="img" aria-label="Dos partículas a distancia R y 2R de un centro. La más lejana recibe el doble de fuerza">
 	<path class="wire" d="M60 40V320" />

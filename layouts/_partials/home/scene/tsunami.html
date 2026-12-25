@@ -1,4 +1,5 @@
 {{- /* A wave goes from deep water to the coast. Where the depth is 1/16 it is twice as high, a quarter as wide and four times slower. home-problems.ts moves it. */ -}}
+{{- partial "css.html" "home/scene/tsunami" -}}
 {{- $points := slice -}}
 {{- range $step := seq -30 30 }}
 	{{- $at := div $step 10.0 }}

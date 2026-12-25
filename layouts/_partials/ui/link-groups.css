@@ -1,0 +1,6 @@
+@layer components {
+  .band-about {
+    max-width: 42rem;
+    text-wrap: pretty;
+  }
+}

@@ -1,0 +1,27 @@
+/* A country's outline with a dot on each city. */
+@layer components {
+  .country-outline {
+    display: block;
+    width: 100%;
+    overflow: visible;
+
+    & circle {
+      fill: var(--accent);
+      stroke: var(--bg);
+      stroke-width: 2;
+      transform-box: fill-box;
+      transform-origin: center;
+      transition:
+        opacity 150ms ease,
+        scale 150ms var(--ease-snap);
+
+      &.is-lit {
+        scale: 1.5;
+      }
+
+      &.is-off {
+        opacity: 0;
+      }
+    }
+  }
+}

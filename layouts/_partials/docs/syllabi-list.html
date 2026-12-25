@@ -1,4 +1,5 @@
 {{- /* The syllabi of a course, newest first, each with its teachers. Context: the page that lists them, a child of the course page. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 <ul class="rows rows-tight">
 	{{- range sort (where .Parent.Pages "Layout" "offering") "Params.semester" "desc" }}
 		{{- $syllabi := partial "data/offering-syllabi.html" . }}

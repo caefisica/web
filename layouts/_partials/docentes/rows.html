@@ -1,4 +1,5 @@
 {{- /* Teachers as rows, by name, each with their courses and how many exams they set. Context: a slice of person pages. */ -}}
+{{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $exams := dict -}}
 {{- range partialCached "data/exam-authors.html" "" }}{{ if .Key }}{{ $exams = merge $exams (dict .Key (len .Pages)) }}{{ end }}{{ end -}}
 <ul class="rows rows-2">

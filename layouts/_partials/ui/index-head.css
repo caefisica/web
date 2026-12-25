@@ -1,0 +1,75 @@
+@layer components {
+  /* py-page already gives 2rem of the space above the title. */
+  .index-head {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-block: 0 1.25rem;
+
+    @media (width >= 48rem) {
+      gap: 1.125rem;
+      padding-block: 2rem 2.5rem;
+    }
+
+    @media (width >= 62rem) {
+      padding-top: 3rem;
+    }
+
+    & > h1 {
+      max-width: 22ch;
+      margin: 0 0 0 -0.125rem;
+      font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+      line-height: 1.05;
+      text-wrap: balance;
+    }
+
+    /* A head with only a screen-reader title takes no space. */
+    &:not(:has(> :not(.sr-only))) {
+      display: contents;
+    }
+
+    & ~ .view > .section-group:first-child,
+    & + .section-group {
+      margin-top: 0;
+    }
+  }
+
+  .index-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    align-items: center;
+    min-height: 2.5rem;
+    margin: 0;
+    padding: 0;
+    /* A fieldset is as wide as its content unless told otherwise, so it would not wrap. */
+    min-width: 0;
+    border: 0;
+    white-space: nowrap;
+
+    & input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    & span {
+      color: var(--muted);
+      font-size: 0.9375rem;
+      line-height: 1.5rem;
+      cursor: pointer;
+      transition: color 100ms;
+    }
+
+    & label:hover > span,
+    & input:checked + span {
+      color: var(--fg);
+    }
+
+    & input:focus-visible + span {
+      outline: 2px solid var(--link);
+      outline-offset: 2px;
+      border-radius: 0.25rem;
+    }
+  }
+}

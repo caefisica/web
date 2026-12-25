@@ -1,4 +1,5 @@
 {{- /* The site-wide alert from params. A dismissable one starts hidden; dismissable-alert.ts shows it unless the reader closed this text before. */ -}}
+{{- partial "css.html" (slice "site/announcement" "ui/icon-button") -}}
 {{- $dismissable := site.Params.alertDismissable -}}
 <div
 	{{- if $dismissable }} id="announcement" data-id="global-alert-{{ md5 site.Params.alertText }}"{{ end }}

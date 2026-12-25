@@ -5,6 +5,7 @@ The trays of the dining hall, from data/menu.yaml.
   {{< meals breakfast="true" >}}  every breakfast
 The weeks are Markdown headings, so the page outline lists them: that form needs the percent signs, and its HTML may hold no blank line.
 */ -}}
+{{- partial "css.html" (dict "page" .Page "styles" (slice "/_shortcodes/meals" "comedor/meal")) -}}
 {{- if or (.Get "last") (.Get "breakfast") -}}
 	{{- $meals := cond (eq (.Get "breakfast") "true") (slice "breakfast") (slice "lunch" "dinner" "both") -}}
 	{{- $trays := slice -}}

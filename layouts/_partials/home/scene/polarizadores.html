@@ -1,4 +1,5 @@
 {{- /* Three polarizers in a beam and, below, how much light passes for each angle of the middle one: sin²(2θ)/8. --value turns the disc, lights the beam and moves the dot. */ -}}
+{{- partial "css.html" "home/scene/polarizadores" -}}
 {{- $curve := slice -}}
 {{- range $step := seq 0 90 }}
 	{{- $wave := math.Pow (math.Sin (math.Div (math.Mul $step math.Pi) 45.0)) 2 }}

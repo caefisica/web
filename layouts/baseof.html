@@ -1,9 +1,10 @@
+{{- partial "css.html" "/baseof" -}}
 <!doctype html>
 <html lang="{{ site.Language.Locale | default "es" }}">
 	{{ partial "site/head.html" . }}
 	{{- /* main grows so that a short page still puts the footer at the bottom of the window. */}}
 	<body class="flex min-h-dvh flex-col">
-		<a class="skip-link" href="#main">Saltar al contenido</a>
+		<a class="skip-link print:hidden" href="#main">Saltar al contenido</a>
 		{{ partial "site/header.html" . }}
 		{{- /* The home page lays out full-width bands, so it brings its own containers. Search indexes every page but the home page and the 404. */}}
 		<main id="main" class="flex-1{{ if not .IsHome }} mx-auto w-full max-w-page px-gutter{{ end }}"{{ if not (in (slice "home" "404") .Kind) }} {{ block "search" . }}data-pagefind-body{{ end }}{{ end }}>
