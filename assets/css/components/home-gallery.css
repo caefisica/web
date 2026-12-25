@@ -9,6 +9,8 @@
       calc((100% - var(--container-page)) / 2 + var(--gutter))
     );
 
+    position: relative;
+
     @media (width >= 48rem) {
       --gutter: 2rem;
     }
@@ -43,6 +45,15 @@
     margin-top: 1.25rem;
     padding-inline: var(--side);
 
+    /* On a phone the buttons stay at the foot of the card in view, beside its link, and the cards pass under them. */
+    @media (width < 48rem) {
+      position: absolute;
+      right: calc(var(--side) + 2.25rem);
+      bottom: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+
     &[hidden] {
       display: none;
     }
@@ -59,6 +70,10 @@
       transition:
         background-color 150ms ease-out,
         scale 300ms var(--ease-snap);
+
+      @media (width < 48rem) {
+        background: var(--bg);
+      }
 
       @media (hover: hover) and (pointer: fine) {
         &:hover {

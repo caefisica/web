@@ -147,4 +147,96 @@
     visibility: visible;
     opacity: 1;
   }
+
+  /* On a phone the whole problem fits the screen: the answer takes the place of the detail, and short options share a line. */
+  @media (width < 48rem) {
+    .home-problem {
+      /* The drawing takes what a card has left, so every card has its options at the foot. */
+      grid-template-rows: 1fr auto;
+      gap: 0.75rem;
+      padding: 1rem 1.25rem;
+
+      & h3 {
+        font-size: 1.25rem;
+        line-height: 1.2;
+      }
+
+      & p {
+        font-size: 0.9375rem;
+        line-height: 1.4;
+      }
+
+      & .home-problem-course {
+        margin-bottom: 0.25rem;
+        font-size: var(--text-sm);
+      }
+
+      & h3 + p,
+      & .home-answer p {
+        grid-area: 3 / 1;
+        margin-top: 0.375rem;
+      }
+
+      & h3 + p {
+        transition: opacity 150ms ease-out;
+      }
+
+      &:has(.home-options :checked) h3 + p {
+        visibility: hidden;
+        opacity: 0;
+      }
+    }
+
+    .home-problem-text {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: repeat(4, auto) 1fr;
+    }
+
+    .home-options {
+      display: flex;
+      flex-wrap: wrap;
+      grid-row: 4;
+      margin-top: 0.75rem;
+
+      & label {
+        flex: 1 0 auto;
+        max-width: 100%;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9375rem;
+        line-height: 1.5rem;
+      }
+
+      /* The mark sits on the corner, so it takes no width from the text. */
+      & svg {
+        position: absolute;
+        top: -0.375rem;
+        right: -0.25rem;
+        width: 1.25rem;
+        height: 1.25rem;
+        padding: 0.1875rem;
+        border-radius: 50%;
+        background: var(--fg);
+        color: var(--bg);
+      }
+
+      &:has(:checked) .is-right svg {
+        background: var(--accent);
+        color: #fff;
+      }
+    }
+
+    .home-answer {
+      display: contents;
+
+      /* As tall as the buttons beside it (home-gallery.css). */
+      & .home-go {
+        grid-row: 5;
+        align-self: end;
+        height: 2.75rem;
+        margin-top: 0.75rem;
+        padding: 0;
+      }
+    }
+  }
 }

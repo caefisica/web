@@ -31,7 +31,8 @@
 				</header>
 				<ul>
 					{{- range $n, $work := $works }}
-						<li style="--n: {{ $n }}"><a href="{{ .url }}"><span>{{ .title }}</span><small>{{ .kind }}, {{ .year }}</small></a></li>
+						{{- $isSecondThesis := and (eq $n 1) (eq $work.kind "Tesis") (gt (len $works) 3) }}
+						<li{{ if $isSecondThesis }} class="is-extra"{{ end }} style="--n: {{ $n }}"><a href="{{ .url }}"><span>{{ .title }}</span><small>{{ .kind }}, {{ .year }}</small></a></li>
 					{{- end }}
 				</ul>
 			</article>

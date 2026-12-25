@@ -20,7 +20,7 @@
 				</div>
 				{{- range $stops }}
 					{{- $place := index $places .place }}
-					<p><span class="sr-only">{{ .said }}</span> {{ partial "fisicos/flag.html" $place.country }} <span class="careers-short">{{ $place.short | default $place.name }}</span><span class="careers-full">{{ $place.name }}</span></p>
+					<p><span class="sr-only">{{ .said }}</span> <span class="careers-short">{{ $place.short | default $place.name }}</span><span class="careers-full">{{ $place.name }}</span></p>
 				{{- end }}
 			</li>
 		{{- end }}
