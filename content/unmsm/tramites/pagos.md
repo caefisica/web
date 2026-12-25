@@ -83,7 +83,8 @@ cuándo se usa cada uno.
 La carpeta y el grado son dos conceptos distintos en la lista. Pregunta a la
 [Unidad de Matrícula, Grados y
 Títulos]({{< relref "/unmsm/tramites/directorio" >}}) cuáles te toca pagar antes
-de hacerlo.
+de hacerlo. Los requisitos están en [Bachiller y
+título]({{< relref "/unmsm/tramites/bachiller-y-titulo" >}}).
 
 **Si tienes una beca de PRONABEC**, puedes pedir que te devuelvan los costos
 obligatorios del bachiller y del título. Se hace en la Intranet del
