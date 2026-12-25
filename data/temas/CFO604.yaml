@@ -16,8 +16,9 @@ topics:
   - id: potenciales
     title: "Potenciales termodinámicos"
     videos:
-      "potential|potencial(es)? termo|enthalpy|entalpia|free energy|energia
-      libre|maxwell relation|gibbs (free|function)|thermodynamic identit"
+      "(thermodynamic|chemical) potential|potencial(es)?
+      termo|enthalpy|entalpia|free energy|energia libre|maxwell relation|gibbs
+      (free|function)|thermodynamic identit"
     notes: ["/apuntes/termodinámica/5-potenciales-termodinámicos"]
   - id: equilibrio
     title: "Equilibrio y cambios de fase"

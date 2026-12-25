@@ -41,7 +41,7 @@ data/home-plan.yaml places the courses. The card at the side describes the chose
 							{{- $needs := slice }}
 							{{- range $course.Params.prerequisites }}{{ with index $byTitle . }}{{ $needs = $needs | append .Params.id }}{{ end }}{{ end }}
 							{{- $placed = add $placed 1 }}
-							<li style="--lane: {{ add $lane 1 }}"><a href="{{ $course.RelPermalink }}" data-course="{{ $code }}" data-needs="{{ delimit $needs " " }}">{{ $course.Title | replaceRE ` (\S+) ([IVX]+)$` " $1 $2" }}</a></li>
+							<li style="--lane: {{ add $lane 1 }}"><a href="{{ $course.RelPermalink }}" data-course="{{ $code }}" data-needs="{{ delimit $needs " " }}">{{ $course.Title | replaceRE `(\S+) ([IVX]+)$` "$1 $2" }}</a></li>
 						{{- end }}
 					{{- end }}
 				</ul>

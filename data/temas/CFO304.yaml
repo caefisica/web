@@ -39,7 +39,8 @@ topics:
     title: "Producto interno y espacio dual"
     videos:
       'producto (interno|interior|escalar|punto)|espacio
-      dual|ortogonal|orthogonal|projection|proyeccion|dot
+      dual|(vectores|bases?|conjuntos?|complemento)
+      ortogonal|ortogonaliza|orthogonal|projection|proyeccion|dot
       product|bilineal|gram\b'
     notes: ["/apuntes/álgebra-lineal/5-producto-interno"]
   - id: autovalores

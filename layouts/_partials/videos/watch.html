@@ -12,7 +12,7 @@ Context: dict with list, the playlist's page. A topic page links to a lesson by 
 <div class="course">
 	<div class="player" data-host="{{ cond $drive "drive" "youtube" }}"{{ with $list }} data-playlist="{{ . }}"{{ end }}>
 		<a class="player-start" href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" $first.id "list" $list) }}" data-video="{{ $first.id }}">
-			{{- partial "videos/thumb.html" .list }}
+			{{- partial "videos/thumb.html" (dict "list" .list) }}
 			<span class="player-label">
 				{{ partial "ui/icon.html" (dict "name" "filled/player-play" "size" 20) }}
 				<span>Clase 1 · {{ $first.title }}</span>
