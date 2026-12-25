@@ -12,6 +12,7 @@ content/
 │   ├── pregrado/plan-2018/<CODE>/     course guides
 │   ├── tramites/                      enrolment, payments, requests and directory
 │   ├── comedor.md                     hours and tickets of the dining hall
+│   ├── gobierno.md                    councils, elections and student unions
 │   └── vivienda/                      the residence and its forms
 ├── investigacion/_index.md            what Investigación holds
 ├── investigacion/_content.gotmpl      one page per area in data/areas.yaml

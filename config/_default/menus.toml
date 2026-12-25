@@ -58,6 +58,14 @@ weight = 45
 description = "Las cuatro escuelas, los cuatro departamentos y sus docentes"
 
 [[main]]
+name = "Gobierno y gremios"
+pageRef = "/unmsm/gobierno"
+parent = "cursos"
+weight = 47
+[main.params]
+description = "El Consejo de Facultad, las elecciones y tus representantes"
+
+[[main]]
 name = "Trámites"
 pageRef = "/unmsm/tramites"
 parent = "cursos"
