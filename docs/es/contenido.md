@@ -36,16 +36,16 @@ cursos de `plan-2018/` y lo que tiene cada uno. Las cinco entradas de
 nueva se agrega ahí. Las tarjetas de la lista de cursos
 (`ui/section-links.html`) muestran además su `description`. Una entrada con
 `quiet` no sale en las tarjetas; la lista de cursos la nombra al final. La
-portada no lee el menú: `home/sections.html` escribe sus secciones una por una,
-y los problemas de examen que muestra se eligen a mano en
-`data/home-problems.yaml`. El dibujo de un problema se mueve solo cuando la
-pregunta trata de algo que se mueve, como un gas o una onda; los demás se mueven
-cuando alguien responde. En un celular un problema tiene que caber en una
-pantalla: escribe la pregunta en tres líneas como máximo, la respuesta en
-cuatro, y opciones cortas. `data/careers.yaml` nombra a las personas de «Adónde
-llegaron otros», que necesitan un doctorado y un trabajo en física hoy. Los
-retratos que van debajo son de todos los que tienen foto en `data/photos.yaml`,
-también estudiantes.
+portada no lee el menú: `home/hero.html` la abre con el mapa de los cursos,
+`home/sections.html` escribe las demás secciones una por una, y los problemas de
+examen que muestra se eligen a mano en `data/home-problems.yaml`. El dibujo de
+un problema se mueve solo cuando la pregunta trata de algo que se mueve, como un
+gas o una onda; los demás se mueven cuando alguien responde. En un celular un
+problema tiene que caber en una pantalla: escribe la pregunta en tres líneas
+como máximo, la respuesta en cuatro, y opciones cortas. `data/careers.yaml`
+nombra a las personas de «Adónde llegaron otros», que necesitan un doctorado y
+un trabajo en física hoy. Los retratos que van debajo son de todos los que
+tienen foto en `data/photos.yaml`, también estudiantes.
 
 ## Nombres
 

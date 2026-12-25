@@ -1,13 +1,12 @@
 {{- /*
 A playlist's player beside its lessons. A YouTube list or an NPTEL course plays in YouTube's player, a Drive folder in the drive index's, one file at a time.
 A Drive folder's subfolders become sections of the lesson list, each numbered from 1 as the lecturer numbered them.
-Context: dict with list, the playlist's page. A topic page links to a lesson by its id, `#clase-<video>`. The page that shows it sets "player" in its Store, which loads the script.
+Context: dict with list, the playlist's page. A topic page links to a lesson as `#clase-<video>`, which player.ts reads. The page that shows it sets "player" in its Store, which loads the script.
 */ -}}
 {{- $list := cond (eq .list.Params.host "youtube") .list.Params.playlist "" -}}
 {{- $drive := eq .list.Params.host "drive" -}}
 {{- $lessons := .list.Params.lessons -}}
 {{- $first := index $lessons 0 -}}
-{{- $seen := slice }}{{/* A list can hold a video twice, and an id only once. */ -}}
 {{- $sections := slice }}{{ range $lessons }}{{ $sections = $sections | append (.section | default "") }}{{ end -}}
 <div class="course">
 	<div class="player" data-host="{{ cond $drive "drive" "youtube" }}"{{ with $list }} data-playlist="{{ . }}"{{ end }}>
@@ -28,13 +27,12 @@ Context: dict with list, the playlist's page. A topic page links to a lesson by 
 					{{- if eq (.section | default "") $section }}
 						{{- $n = add $n 1 }}
 						<li>
-							<a{{ if not (in $seen .id) }} id="clase-{{ .id }}"{{ end }} href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" .id "list" $list) }}" data-video="{{ .id }}"{{ if eq .id $first.id }} aria-current="true"{{ end }}>
+							<a href="{{ partial "videos/lesson-url.html" (dict "drive" $drive "id" .id "list" $list) }}" data-video="{{ .id }}"{{ if eq .id $first.id }} aria-current="true"{{ end }}>
 								<span class="lesson-n">{{ $n }}</span>
 								<span class="lesson-title">{{ .title }}</span>
 								<span class="lesson-time">{{ partial "ui/duration.html" (dict "seconds" .duration) }}</span>
 							</a>
 						</li>
-						{{- $seen = $seen | append .id }}
 					{{- end }}
 				{{- end }}
 			</ol>

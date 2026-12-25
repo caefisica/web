@@ -1,16 +1,20 @@
 /* The map of the study plan (home/plan.html). home-plan.ts draws the lines and sets data-role on each course: self, before or after. */
 @layer components {
+  :root {
+    --home-plan-columns: minmax(0, 1fr) 17rem;
+
+    @media (width >= 80rem) {
+      --home-plan-columns: minmax(0, 1fr) 19rem;
+    }
+  }
+
   .home-plan {
     display: grid;
     gap: 2rem;
 
     @media (width >= 72rem) {
-      grid-template-columns: minmax(0, 1fr) 17rem;
+      grid-template-columns: var(--home-plan-columns);
       gap: 2.5rem;
-    }
-
-    @media (width >= 80rem) {
-      grid-template-columns: minmax(0, 1fr) 19rem;
     }
   }
 
@@ -43,14 +47,14 @@
       opacity: 0;
       transition: opacity 150ms ease-out;
 
-      /* The lines that touch the chosen course stand out from the ones further along. */
       &:is([data-role="before"], [data-role="after"]) {
-        opacity: 0.4;
+        opacity: 1;
         transition-duration: 0s;
       }
 
-      &[data-near] {
-        opacity: 1;
+      /* The lines that touch the chosen course stand out from the ones further along. A mixed colour, not opacity, keeps the stretch two lines share even. */
+      &:not([data-near]) {
+        stroke: color-mix(in oklab, var(--accent) 40%, var(--bg));
       }
     }
 

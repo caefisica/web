@@ -62,7 +62,6 @@
       padding: 2rem 0 2rem 0.75rem;
       overflow-y: auto;
       font-size: 0.8125rem;
-      scrollbar-width: thin;
     }
 
     & ul {

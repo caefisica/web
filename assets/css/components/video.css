@@ -450,6 +450,12 @@
     background: var(--surface);
     max-height: 24rem;
     overscroll-behavior: contain;
+    /* A lesson opened from a topic stands clear of the list's edge, or of the name of its section. */
+    scroll-padding-top: 0.5rem;
+
+    &:has(.lessons-head) {
+      scroll-padding-top: 2.5rem;
+    }
 
     & ol {
       margin: 0;

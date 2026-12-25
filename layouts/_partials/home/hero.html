@@ -1,13 +1,15 @@
+{{- /* The opening of the home page: a question, the search and the map of the study plan, which answers it. */ -}}
 <section class="hero mx-auto w-full max-w-page px-gutter">
-	<div class="hero-copy">
-		<h1 class="hero-title enter" style="--i: 0">Física, <span>¿y después qué?</span></h1>
-		<p class="hero-lead enter" style="--i: 1">{{ .Description }}</p>
-		<div class="hero-actions enter" style="--i: 2">
-			<button class="hero-search" type="button" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K /">
-				{{ partial "ui/icon.html" "search" }}
-				<span class="grow">Buscar cursos, tesis, charlas…</span>
-				<span class="hidden gap-1 sm:inline-flex" aria-hidden="true"><kbd class="kbd" data-kbd-mod>Ctrl</kbd><kbd class="kbd">K</kbd></span>
-			</button>
-		</div>
+	<h1 class="hero-title enter" style="--i: 0">Física, <span>¿y después qué?</span></h1>
+	<div class="hero-intro">
+		<p class="hero-lead enter" style="--i: 1">Elige un curso para ver cuáles necesitas antes y cuáles podrás llevar después.</p>
+		<button class="hero-search enter" style="--i: 2" type="button" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K /">
+			{{ partial "ui/icon.html" "search" }}
+			<span class="min-w-0 grow truncate">Buscar cursos, tesis…</span>
+			<span class="hidden gap-1 sm:inline-flex" aria-hidden="true"><kbd class="kbd" data-kbd-mod>Ctrl</kbd><kbd class="kbd">K</kbd></span>
+		</button>
 	</div>
+	<h2 class="sr-only">Los cursos de la carrera</h2>
+	{{ partial "home/plan.html" . }}
+	<a class="home-go" href="{{ (site.GetPage "/unmsm").RelPermalink }}">Todos los cursos{{ partial "ui/icon.html" "arrow-right" }}</a>
 </section>
