@@ -112,8 +112,10 @@ missing ones. Scanned terms and one-page tables have no copy.
 `content/oportunidades/_content.gotmpl` also makes a page per physics call, at
 `/oportunidades/convocatoria/<id>/`. `layouts/oportunidades/call.html` draws it:
 whether it still takes applications, its facts, the copy (`call-copy.html`), the
-selection stages and other calls of the employer. A call with no copy shows its
-`duties`, `knowledge` and `degrees`.
+selection stages and other calls of the employer. The employer's name links its
+[organisation page](organizaciones.md) when it has one
+(`oportunidades/organization.html`). A call with no copy shows its `duties`,
+`knowledge` and `degrees`.
 
 `status.html` decides whether a call is open, for these pages and for the list
 of open calls. A call the portal removed or cancelled is closed, and so is one

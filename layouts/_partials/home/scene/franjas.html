@@ -9,7 +9,7 @@
 	<clipPath id="between"><path d="M112 20H288V350H112Z" /></clipPath>
 	<g class="ripples" clip-path="url(#between)">
 		{{- range $y := slice 163 207 }}
-			{{- range $r := seq 14 22 212 }}<circle cx="110" cy="{{ $y }}" r="{{ $r }}" />{{ end }}
+			{{- range $r := seq 0 22 198 }}<circle style="--r: {{ $r }}px" cx="110" cy="{{ $y }}" />{{ end }}
 		{{- end }}
 	</g>
 	<path class="beam" d="M0 185H108" />

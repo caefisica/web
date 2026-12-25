@@ -1,0 +1,16 @@
+{{- /*
+One page per journal of data/venues.json that has a slug: its standing, who publishes there and its recent works signed from Peru. docs/en/revistas.md says where the data comes from.
+*/ -}}
+{{- $data := hugo.Data.venues -}}
+{{- range $id, $venue := $data.venues -}}
+	{{- if $venue.slug -}}
+		{{- $.AddPage (dict
+			"path" $venue.slug
+			"title" $venue.name
+			"description" (printf "%s: qué nivel tiene, cuánto se cita, cuánto cuesta publicar y qué físicos del Perú publican ahí." $venue.name)
+			"params" (dict "venue" $id)
+			"dates" (dict "lastmod" (time.AsTime $data.fetched))
+			"content" (dict "mediaType" "text/markdown" "value" "")
+		) -}}
+	{{- end -}}
+{{- end -}}

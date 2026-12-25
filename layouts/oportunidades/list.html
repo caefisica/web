@@ -61,7 +61,7 @@
 			{{- range partial "oportunidades/tally.html" (apply $physics "index" "." "employer") }}
 				{{- if ne .name "Confidencial" }}
 					{{- $url := "" }}
-					{{- with site.GetPage (printf "/oportunidades/%s" (urlize .name)) }}{{ $url = .RelPermalink }}{{ end }}
+					{{- with site.GetPage (printf "/oportunidades/%s" (urlize .name)) | default (partialCached "oportunidades/organization.html" .name .name) }}{{ $url = .RelPermalink }}{{ end }}
 					{{- $last := (index (sort (where $physics "employer" .name) "published" "desc") 0).published }}
 					{{- $hirers = $hirers | append (dict "name" (partial "oportunidades/employer-label.html" .name) "n" .n "url" $url "note" (partial "oportunidades/month.html" $last)) }}
 				{{- end }}

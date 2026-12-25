@@ -1,0 +1,11 @@
+# The people of "Adónde llegaron otros" on the home page (home/careers.html), in order: the slug of a person in
+# data/physicists.json who started in Peru, holds a doctorate and works in physics today. The page shows three stops of
+# their path, so pick people whose stops differ: other schools here, other countries, other fields.
+- barton-zwiebach
+- ana-champi
+- ken-takahashi-guevara
+- jorge-melendez
+- laura-natalia-serkovic-loli
+- carlos-arguelles-delgado
+- carlos-vladimir-landauro-saenz
+- jose-alfredo-bellido-caceres

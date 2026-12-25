@@ -1,5 +1,8 @@
 {{- /* The institutions abroad by country, the nearest to Lima first, each country with its outline. An institution is paired with its city's dot. place-finder.ts hides what an area leaves out. */ -}}
 <div class="travel-list">
+	<svg class="travel-dots" width="0" height="0" aria-hidden="true">
+		<pattern id="puntos" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.4" /></pattern>
+	</svg>
 	<p class="travel-order">Del país más cercano a Lima al más lejano</p>
 	<ol class="travel">
 		{{- range partialCached "posgrado/countries.html" "" }}

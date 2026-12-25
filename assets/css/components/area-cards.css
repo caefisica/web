@@ -111,7 +111,7 @@
       text-wrap: pretty;
     }
 
-    & a:not(.place-dot) {
+    & a {
       color: var(--fg);
       text-decoration: underline;
       text-decoration-color: var(--underline);

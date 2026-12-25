@@ -70,4 +70,28 @@
       }
     }
   }
+
+  /* Both stars shine at the same beat, because they give off the same energy. */
+  @media (prefers-reduced-motion: no-preference) {
+    .is-seen .scene-estrellas path {
+      animation: home-shine 1800ms linear infinite;
+    }
+  }
+
+  @keyframes home-shine {
+    from {
+      opacity: 0;
+      translate: -6px 0;
+    }
+
+    35%,
+    55% {
+      opacity: 1;
+    }
+
+    to {
+      opacity: 0;
+      translate: 12px 0;
+    }
+  }
 }

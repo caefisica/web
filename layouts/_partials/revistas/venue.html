@@ -1,0 +1,17 @@
+{{- /* Where a work came out: a journal links its page and shows its level, and a repository or a congress says that it is one. Context: dict with name, as the work gives it, and optional work, its OpenAlex id. */ -}}
+{{- $id := "" -}}
+{{- with .work }}{{ $id = index hugo.Data.venues.works . | default "" }}{{ end -}}
+{{- if not $id }}{{ $id = index (partialCached "revistas/by-name.html" "") (anchorize (replace .name ":" "")) | default "" }}{{ end -}}
+{{- $venue := index hugo.Data.venues.venues $id -}}
+{{- if not $venue -}}
+	{{ .name }}
+{{- else -}}
+	{{- with $venue.slug -}}
+		<a href="{{ (site.GetPage (printf "/revistas/%s" .)).RelPermalink }}">{{ $venue.name }}</a>
+	{{- else -}}
+		{{ $venue.name }}
+	{{- end -}}
+	{{- with $venue.level }} {{ partial "revistas/level.html" . }}{{ end -}}
+	{{- with index (dict "repositorio" "sin revisión por pares" "congreso" "congreso") $venue.kind }}, {{ . }}{{ end -}}
+{{- end -}}
+{{- /**/ -}}

@@ -42,7 +42,7 @@
   }
 
   @media (prefers-reduced-motion: no-preference) {
-    .is-seen:has(.home-options :checked) .atoms {
+    .is-seen .scene-espines .atoms {
       animation: home-atoms 900ms linear infinite;
     }
   }

@@ -1,0 +1,15 @@
+{{- /* Returns the works in data/physicists.json by the journal that published them. A work two places share counts once. Call it with partialCached. */ -}}
+{{- $of := newScratch -}}
+{{- $seen := newScratch -}}
+{{- range hugo.Data.physicists.places -}}
+	{{- with .research -}}
+		{{- range .works -}}
+			{{- $venue := index hugo.Data.venues.works .id -}}
+			{{- if and $venue (not ($seen.Get .id)) -}}
+				{{- $seen.Set .id true -}}
+				{{- $of.Add $venue (slice .) -}}
+			{{- end -}}
+		{{- end -}}
+	{{- end -}}
+{{- end -}}
+{{- return $of.Values -}}

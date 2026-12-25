@@ -161,30 +161,38 @@ surname.
 
 When the JSON gains an institution outside Peru, run `bun run landmask`. It
 rewrites `assets/maps/land.bin` with the detailed coastline around each
-institution. It also writes `assets/maps/land-dots.svg`, the flat map on the
-page of each area and each institution abroad. When `data/abroad.yaml` gains a
-country, add it to `COUNTRY_NUMBERS` in `scripts/atlas.ts` and run
-`bun run landmask` and `bun run outlines`, which writes the outline of each
-country to `data/outlines.json` for `/posgrado/` and the home page. The globe
-draws its first dots about 1° apart, so 0.2° keeps the coast smooth there.
-Zoomed in, Peru and the box around each place abroad switch to 0.01°, about a
-kilometre.
+institution, and with the territory of each country of `data/abroad.yaml`. When
+that file gains a country, add it to `COUNTRY_NUMBERS` in `scripts/atlas.ts` and
+its capital to `data/capitals.yaml`, then run `bun run landmask` and
+`bun run outlines`, which writes the outline of each country to
+`data/outlines.json` for `/posgrado/` and the home page. The globe draws its
+first dots about 1° apart, so 0.2° keeps the coast smooth there. Zoomed in, Peru
+and the box around each place abroad switch to 0.01°, about a kilometre.
+
+### The globe on other pages
+
+Every map of the site is the same globe, `assets/js/globe.ts`, so dots, markers
+and labels match. `physicists-map.ts` adds the panel, the search and the paths
+of `/fisicos/`. `place-map.ts` puts the globe beside a list of places, through
+`layouts/_partials/ui/place-map.html`: on the home page, on each area and on
+each institution abroad. That one lights the countries of the list and names
+their capitals.
 
 ### Format of `land.bin`
 
-`assets/js/physicists-map.ts` draws the globe from these land masks. The file is
+`assets/js/globe.ts` draws the globe from these land masks. The file is
 little-endian:
 
-| Field         | Type  | Content                                       |
-| ------------- | ----- | --------------------------------------------- |
-| count         | `u8`  | Number of masks.                              |
-| `kind`        | `u8`  | `0` land, `1` Peru's territory.               |
-| south, west   | `i32` | Edges of the mask, in hundredths of a degree. |
-| cells         | `u16` | Cells per degree.                             |
-| width, height | `u16` | Size of the mask in cells.                    |
-| length        | `u32` | Bytes its rows take.                          |
-| rows          | —     | South to north; see below.                    |
+| Field         | Type     | Content                                       |
+| ------------- | -------- | --------------------------------------------- |
+| count         | `u8`     | Number of masks.                              |
+| `country`     | 2 × `u8` | Its two-letter code; two zeros for all land.  |
+| south, west   | `i32`    | Edges of the mask, in hundredths of a degree. |
+| cells         | `u16`    | Cells per degree.                             |
+| width, height | `u16`    | Size of the mask in cells.                    |
+| length        | `u32`    | Bytes its rows take.                          |
+| rows          | —        | South to north; see below.                    |
 
-Each mask repeats the fields from `kind`. A row is a run of LEB128 varints:
+Each mask repeats the fields from `country`. A row is a run of LEB128 varints:
 alternate outside and inside run lengths, starting outside and summing to the
 width. A cell is inside when its centre is inside the polygons.

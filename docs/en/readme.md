@@ -22,6 +22,8 @@
   universities outside Peru, their admission and their funding.
 - [Journal](revista.md): the articles of the Revista de Investigación de Física
   since 1998, from Crossref and the sisbib archive.
+- [Journals](revistas.md): where the physicists of Peru publish, and the level
+  of each journal.
 - [Theses](tesis.md): the Cybertesis copy, its views and how a name links to a
   profile.
 - [Opportunities](oportunidades.md): the archive of job calls, its sources, when

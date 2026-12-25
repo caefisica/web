@@ -1,0 +1,23 @@
+{{- /* One of the authors who publish most from a place, with where they work: a person of the map links their page here, and anyone else their ORCID or OpenAlex profile. Context: the author. */ -}}
+{{- $url := .url -}}
+{{- $at := .at -}}
+{{- $country := .country -}}
+{{- with .slug -}}
+	{{- $url = (site.GetPage (printf "/personas/%s" .)).RelPermalink -}}
+	{{- $person := index (where hugo.Data.physicists.people "slug" .) 0 -}}
+	{{- with index $person.works 0 -}}
+		{{- $place := index (partialCached "fisicos/places.html" "") .place -}}
+		{{- $at = $place.name -}}
+		{{- $country = $place.country -}}
+	{{- end -}}
+{{- end -}}
+<li class="group">
+	<div class="row-main">
+		<a class="card-link" href="{{ $url }}">{{ .name }}</a>
+		{{- with $at }}
+			<p>{{ with $country }}{{ partial "fisicos/flag.html" . }}{{ end }}{{ . }}{{ if and $country (ne $country "PE") }}, {{ partial "fisicos/country.html" $country }}{{ end }}</p>
+		{{- end }}
+	</div>
+	<span class="row-meta">{{ .works }} {{ cond (eq .works 1) "publicación" "publicaciones" }}</span>
+</li>
+{{- /**/ -}}

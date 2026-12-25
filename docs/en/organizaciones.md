@@ -17,16 +17,21 @@ names.
 
 A Peruvian place that OpenAlex records also has `research`:
 
-| Field      | Content                                                                                         |
-| ---------- | ----------------------------------------------------------------------------------------------- |
-| `openalex` | The institution in OpenAlex. Its campuses and laboratories count as its own.                    |
-| `count`    | Works since `research_from` with an author of the institution and a main topic in physics.      |
-| `works`    | The most recent: title, DOI, year, journal and the first authors plus those who have a profile. |
-| `authors`  | The authors who appear most in those works, with `slug` if they have a profile.                 |
+| Field      | Content                                                                                                                                                           |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `openalex` | The institution in OpenAlex. Its campuses and laboratories count as its own.                                                                                      |
+| `count`    | Works since `research_from` with an author of the institution and a main topic in physics.                                                                        |
+| `works`    | The most recent: title, DOI, year, journal and the first authors plus those who have a profile.                                                                   |
+| `authors`  | The authors who appear most in those works, with `slug` if they have a profile. The rest have `url` (ORCID or OpenAlex), and `country` and `at`, where they work. |
 
 "Physics" is the subfield of the main topic: physics and astronomy, geophysics,
 atmospheric sciences, planetary sciences and radiology, where medical physics
-falls. The authors include co-authors from other institutions.
+falls.
+
+The authors include co-authors from other institutions, often abroad. They have
+no page, since the map gathers the physics of Peru, so
+`organizaciones/author-row.html` shows the flag and institution of each author
+and links their profile elsewhere.
 
 ## People
 
@@ -43,7 +48,9 @@ The page of an organisation and of a research group follow the contract of a
 person's page (see [people](contenido.md#people)): each section opens with an
 `h2` with its count, and a list of eight rows or more shows five and a button
 with the rest. `organizaciones/sections.html` and `grupos/sections.html` build
-the sections. A group's `summary` is the paragraph under its title.
+the sections. An organisation with [job calls](oportunidades.md) for physicists
+lists them (`organizaciones/calls.html`). A group's `summary` is the paragraph
+under its title.
 
 ## Update
 

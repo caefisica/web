@@ -1,0 +1,28 @@
+{{- /*
+The globe of /fisicos/ with the places of the list beside it. The box around both has data-map-list, so that each responds to the other (place-map.ts).
+Context: dict with
+  page      the page
+  places    slice of dicts with id, name, short, country (its name), url, lat, lon and n
+  lit       slice of the country codes to light
+  opensOn   "country", the first lit one, or "places", all of them
+  label     what the map shows, for assistive technology
+*/ -}}
+{{- .page.Store.Set "placeMap" true -}}
+{{- $towns := slice -}}
+{{- range $code := .lit -}}
+	{{- with index hugo.Data.capitals $code -}}
+		{{- $towns = $towns | append (merge . (dict "country" $code)) -}}
+	{{- else -}}
+		{{- errorf "data/capitals.yaml has no %s" $code -}}
+	{{- end -}}
+{{- end -}}
+{{- $land := resources.Get "maps/land.bin" | fingerprint -}}
+{{- $settings := dict "land" $land.RelPermalink "places" (sort .places "n" "desc") "lit" .lit "towns" $towns "opensOn" .opensOn -}}
+<div class="map place-map" data-map="{{ $settings | jsonify }}">
+	<canvas role="img" aria-label="{{ .label }}"></canvas>
+	<div class="map-controls">
+		<button class="map-btn" type="button" data-zoom="2" aria-label="Acercar">{{ partial "ui/icon.html" (dict "name" "plus" "size" 16) }}</button>
+		<button class="map-btn" type="button" data-zoom="0.5" aria-label="Alejar">{{ partial "ui/icon.html" (dict "name" "minus" "size" 16) }}</button>
+	</div>
+</div>
+{{- /**/ -}}

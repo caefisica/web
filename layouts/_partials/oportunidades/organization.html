@@ -1,0 +1,10 @@
+{{- /*
+Returns the page under /organizaciones/ of an employer, or false when it has none. The employer, as the site writes it, must be the name or the short name of a place in Peru: institutes abroad share initials with ours, such as the IPEN of Brazil.
+Context: the name in data/opportunities.json.
+*/ -}}
+{{- $name := partial "oportunidades/employer-label.html" . -}}
+{{- $places := where hugo.Data.physicists.places "country" "PE" -}}
+{{- $found := where $places "short" $name | default (where $places "name" $name) -}}
+{{- $page := false -}}
+{{- with index $found 0 }}{{ $page = site.GetPage (printf "/organizaciones/%s" .id) }}{{ end -}}
+{{- return $page -}}

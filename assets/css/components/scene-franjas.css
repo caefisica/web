@@ -4,6 +4,10 @@
     & .ripples {
       stroke: color-mix(in oklab, var(--figure-warm) 35%, transparent);
       stroke-width: 1.25;
+
+      & circle {
+        r: calc(var(--r) + 14px);
+      }
     }
 
     & .beam {
@@ -59,6 +63,23 @@
           animation: home-energy 1800ms ease-in-out backwards;
         }
       }
+    }
+  }
+
+  /* Each ring grows until it takes the place of the next one, and a new one leaves the slit. */
+  @media (prefers-reduced-motion: no-preference) {
+    .is-seen .scene-franjas .ripples circle {
+      animation: home-ripple 1600ms linear infinite;
+    }
+  }
+
+  @keyframes home-ripple {
+    from {
+      r: var(--r);
+    }
+
+    to {
+      r: calc(var(--r) + 22px);
     }
   }
 

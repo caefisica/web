@@ -106,6 +106,14 @@ weight = 50
 description = "Los artículos de la Revista de Investigación de Física"
 
 [[main]]
+name = "Revistas científicas"
+pageRef = "/revistas"
+parent = "investigacion"
+weight = 60
+[main.params]
+description = "Dónde publican los físicos del Perú y qué nivel tiene cada revista"
+
+[[main]]
 name = "Posgrado"
 identifier = "posgrado"
 pageRef = "/posgrado"

@@ -20,7 +20,7 @@
 				{{- end -}}
 			</p>
 		</div>
-		{{ partial "posgrado/map.html" (dict "institutions" (slice $institution)) }}
+		{{ partial "posgrado/map.html" (dict "page" . "institutions" (slice $institution)) }}
 	</header>
 
 	<nav class="list-jump" aria-label="Áreas">
