@@ -1431,6 +1431,7 @@ institutions:
     city: Granada
     country: ES
     research: https://famn.ugr.es/investigacion/grupos
+    roster: partial
     checked: 2026-12-23
     study:
       - name: Máster en Física y Matemáticas (FisyMat)
@@ -1594,6 +1595,7 @@ institutions:
     lat: 52.356
     lon: 4.951
     research: https://www.nikhef.nl/en/research/research-themes-nikhef/
+    roster: partial
     checked: 2026-12-23
     study:
       - name: Doctorado
@@ -1893,6 +1895,7 @@ institutions:
     city: La Plata
     country: AR
     research: https://www.iflp.unlp.edu.ar/
+    roster: partial
     checked: 2026-12-24
     study:
       - name: Doctorado de la Facultad de Ciencias Exactas, área Física
@@ -1973,6 +1976,7 @@ institutions:
     lat: 45.76
     lon: 3.111
     research: https://clrwww.in2p3.fr/
+    roster: partial
     checked: 2026-12-24
     study:
       - name: Maestrías

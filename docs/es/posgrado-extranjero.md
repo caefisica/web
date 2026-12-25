@@ -19,6 +19,7 @@ partir de `data/abroad.yaml`.
 | `lat`, `lon` | Dónde está en el mapa, en grados. Solo si no hay `place`, que ya da sus coordenadas.                                                                                           |
 | `country`    | Código del país. Su nombre está en `layouts/_partials/fisicos/country.html`.                                                                                                   |
 | `research`   | La página oficial de investigación.                                                                                                                                            |
+| `roster`     | `partial` si la lista de [profesores](#profesores) no los nombra a todos.                                                                                                      |
 | `study`      | Los posgrados: nombre, página de admisión (`url`) y, en `note`, lo que esa página pide.                                                                                        |
 | `funding`    | La página de becas y lo que dice. Se omite si el instituto no publica una.                                                                                                     |
 | `proof`      | Frases exactas de la página de `url` que sustentan la `note`. Toda nota las necesita.                                                                                          |
@@ -49,6 +50,13 @@ vea en qué trabaja cada uno antes de elegir.
 
 No entran eméritos, profesores adjuntos de otra institución ni quien dice que ya
 no recibe estudiantes. No se guardan correos ni teléfonos.
+
+De estas listas salen los números de profesores de `/posgrado/`, de cada área y
+de cada ficha (`layouts/_partials/posgrado/professors.html`). Dentro de un país
+va primero el instituto que tiene más. Quien trabaja en dos áreas cuenta en las
+dos, y una vez en el total. Si la página oficial no nombra a todos, el instituto
+lleva `roster: partial` en `data/abroad.yaml` y su número se muestra con un `+`.
+Un área con grupos pero sin nadie en la lista no muestra número.
 
 La revisión semanal no mira estas listas: un nombre se corrige a mano cuando
 alguien avisa o relee el instituto.

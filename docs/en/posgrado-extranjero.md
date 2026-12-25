@@ -19,6 +19,7 @@ from `data/abroad.yaml`.
 | `lat`, `lon` | Where it stands on the map, in degrees. Only without `place`, whose coordinates are used otherwise.                                                                     |
 | `country`    | Country code. Its name is in `layouts/_partials/fisicos/country.html`.                                                                                                  |
 | `research`   | The official research page.                                                                                                                                             |
+| `roster`     | `partial` when the list of [professors](#professors) leaves people out.                                                                                                 |
 | `study`      | The degrees: name, admission page (`url`) and, in `note`, what that page asks for.                                                                                      |
 | `funding`    | The funding page and what it says. Left out when the institute does not publish one.                                                                                    |
 | `proof`      | Exact phrases of the page at `url` that support the `note`. A note needs them.                                                                                          |
@@ -49,6 +50,14 @@ each one works on before choosing.
 
 Emeriti, adjuncts from another institution and people who say they no longer
 take students are left out. No email addresses or phone numbers are stored.
+
+The numbers of professors on `/posgrado/`, on each area and on each institute's
+page come from these lists (`layouts/_partials/posgrado/professors.html`).
+Within a country, the institute with most professors goes first. Someone who
+works in two areas counts in both, and once in the total. When the official page
+does not name everyone, the institute has `roster: partial` in
+`data/abroad.yaml` and its number is shown with a `+`. An area with groups but
+nobody in the list shows no number.
 
 The weekly check does not read these lists: a name is fixed by hand when
 somebody reports it or rereads the institute.

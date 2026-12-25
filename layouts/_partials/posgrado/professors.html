@@ -1,0 +1,13 @@
+{{- /*
+How many full-time professors an institution of data/abroad.yaml has, from data/abroad-people/. Context: the institution. Call it with partialCached.
+Returns a dict with `all`, `areas` (a count per area id) and `least`, true when the lists we could read leave people out.
+*/ -}}
+{{- $people := slice -}}
+{{- range index hugo.Data "abroad-people" .id }}{{ $people = $people | append .people }}{{ end -}}
+{{- $areas := dict -}}
+{{- range $area, $_ := .groups -}}
+	{{- $here := slice -}}
+	{{- range $people }}{{ if in .areas $area }}{{ $here = $here | append .name }}{{ end }}{{ end -}}
+	{{- $areas = merge $areas (dict $area (len $here)) -}}
+{{- end -}}
+{{- return dict "all" (len $people) "areas" $areas "least" (eq .roster "partial") -}}

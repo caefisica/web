@@ -1,0 +1,15 @@
+@layer components {
+  /* How many professors an institution has (posgrado/count.html). */
+  .professors {
+    color: var(--muted);
+    font-size: 0.9375rem;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+
+    & b {
+      color: var(--fg);
+      font-weight: 500;
+    }
+  }
+}

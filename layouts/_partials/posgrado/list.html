@@ -1,6 +1,7 @@
-{{- /* Institutions by country, each paired with its marker on the map of posgrado/map.html. Context: dict with institutions and optional area, the id of the area each link opens at. */ -}}
+{{- /* Institutions by country, each paired with its marker on the map of posgrado/map.html. Context: dict with institutions and optional area, the id of the area each link opens at and whose professors count. */ -}}
+{{- $area := .area -}}
 {{- $hash := "" -}}
-{{- with .area }}{{ $hash = printf "#%s" . }}{{ end -}}
+{{- with $area }}{{ $hash = printf "#%s" . }}{{ end -}}
 {{- $byCountry := dict -}}
 {{- range sort .institutions "name" -}}
 	{{- $country := partial "fisicos/country.html" .country -}}
@@ -12,8 +13,12 @@
 		<section id="pais-{{ lower $code }}" data-country="{{ $code }}">
 			<h3>{{ partial "fisicos/flag.html" $code }}{{ $country }}</h3>
 			<ul>
-				{{- range $here }}
-					<li data-place="{{ .id }}"><a href="{{ (site.GetPage (printf "/posgrado/%s" .id)).RelPermalink }}{{ $hash }}">{{ .name }}</a><small>{{ .city }}</small></li>
+				{{- range partial "posgrado/ranked.html" (dict "institutions" $here "area" $area) }}
+					<li data-place="{{ .at.id }}">
+						<a href="{{ (site.GetPage (printf "/posgrado/%s" .at.id)).RelPermalink }}{{ $hash }}">{{ .at.name }}</a>
+						<small>{{ .at.city }}</small>
+						{{ partial "posgrado/count.html" (dict "n" .n "least" .professors.least) }}
+					</li>
 				{{- end }}
 			</ul>
 		</section>

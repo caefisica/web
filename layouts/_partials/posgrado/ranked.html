@@ -1,0 +1,14 @@
+{{- /*
+Institutions of data/abroad.yaml, the one with most professors first and equal ones by name.
+Context: dict with institutions and optional area, the id of the area whose professors count.
+Returns a slice of dicts with at, the institution, professors, see posgrado/professors.html, and n.
+*/ -}}
+{{- $area := .area -}}
+{{- $ranked := slice -}}
+{{- range sort .institutions "name" -}}
+	{{- $professors := partialCached "posgrado/professors.html" . .id -}}
+	{{- $n := $professors.all -}}
+	{{- with $area }}{{ $n = index $professors.areas . }}{{ end -}}
+	{{- $ranked = $ranked | append (dict "at" . "professors" $professors "n" $n) -}}
+{{- end -}}
+{{- return sort $ranked "n" "desc" -}}
