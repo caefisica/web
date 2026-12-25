@@ -1,5 +1,8 @@
 {{- /*
-Hugo's embedded link hook (v0.172), which resolves a relative link to a page or resource, plus one change: a Google Drive link leads to the drive index (site/drive-url.html).
+Hugo's embedded link hook (v0.172), which resolves a relative link to a page or resource, plus three changes:
+- a Google Drive link leads to the drive index (site/drive-url.html);
+- a single-file page also finds the files of its section, as the pdf shortcode does;
+- a relative link to a file that is not found fails the build. `bun run links` cannot see it, since it reads the sources and not the built pages. A relref arrives here as a placeholder without an extension.
 */ -}}
 {{- $u := urls.Parse .Destination -}}
 {{- $href := $u.String -}}
@@ -7,11 +10,20 @@ Hugo's embedded link hook (v0.172), which resolves a relative link to a page or 
 	{{- $href = printf "%s#%s" .PageInner.RelPermalink $u.EscapedFragment -}}
 {{- else if and $href (not $u.IsAbs) -}}
 	{{- $path := strings.TrimPrefix "./" $u.Path -}}
-	{{- with or
-		($.PageInner.GetPage $path)
-		($.PageInner.Resources.Get $path)
+	{{- $target := or
+		(.PageInner.GetPage $path)
+		(.PageInner.Resources.Get $path)
 		(resources.Get $path)
 	-}}
+	{{- if not $target -}}
+		{{- with .PageInner.Parent -}}
+			{{- $target = .Resources.Get $path -}}
+		{{- end -}}
+	{{- end -}}
+	{{- if and (not $target) (path.Ext $path) (not (strings.HasPrefix $path "/")) -}}
+		{{- errorf "link: %q is not a file of %s or its section" $path .PageInner.Path -}}
+	{{- end -}}
+	{{- with $target -}}
 		{{- $href = .RelPermalink -}}
 		{{- with $u.RawQuery -}}
 			{{- $href = printf "%s?%s" $href . -}}
