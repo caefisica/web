@@ -1,32 +1,15 @@
-{{- /* The sections of the main menu as tiles: the name, a shortcut into what the section holds, and its pages, without the quiet ones. */ -}}
+{{- /* What the site holds, one section at a time, in the order of the main menu. */ -}}
+{{- $calls := sort (partial "oportunidades/open.html" .) "closes" -}}
+{{- $places := len hugo.Data.abroad.institutions -}}
+{{- $physicists := len hugo.Data.physicists.people -}}
 <div class="mx-auto w-full max-w-page px-gutter">
-	<div class="home-tiles enter" style="--i: 3">
-		{{- range site.Menus.main }}
-			<section class="home-tile">
-				<h2><a href="{{ .URL }}">{{ .Name }}{{ partial "ui/icon.html" "arrow-right" }}</a></h2>
-				<div class="home-picture">
-					{{- if eq .Identifier "cursos" }}
-						{{ partial "home/cycles.html" . }}
-					{{- else if eq .Identifier "investigacion" }}
-						{{ partial "home/areas.html" . }}
-					{{- else if eq .Identifier "posgrado" }}
-						{{ partial "posgrado/map.html" (dict "institutions" hugo.Data.abroad.institutions) }}
-					{{- else if eq .Identifier "trabajo" }}
-						{{ partial "oportunidades/timeline.html" (dict "rows" (sort (partial "oportunidades/open.html" .) "closes") "url" .URL) }}
-					{{- else if eq .Identifier "fisicos" }}
-						{{ partial "home/faces.html" . }}
-					{{- else }}
-						{{- errorf "home/sections: no picture for the menu entry %q" .Identifier }}
-					{{- end }}
-				</div>
-				<ul class="home-pages">
-					{{- range .Children }}
-						{{- if not .Params.quiet }}
-							<li><a href="{{ .URL }}">{{ .Name }}</a></li>
-						{{- end }}
-					{{- end }}
-				</ul>
-			</section>
-		{{- end }}
-	</div>
+	{{- partial "home/section.html" (dict "title" "Cada curso, con sus exámenes y apuntes." "note" "Elige tu ciclo." "body" (partial "home/cycles.html" .) "label" "Todos los cursos" "page" "/unmsm") }}
+	{{- partial "home/section.html" (dict "title" "Qué se investiga en el Perú." "note" "Doce áreas, con sus tesis, grupos y charlas." "body" (partial "home/areas.html" .) "label" "Investigación" "page" "/investigacion") }}
+	{{- partial "home/section.html" (dict "title" "Dónde seguir estudiando." "note" (printf "%d lugares fuera del Perú." $places) "body" (partial "home/countries.html" .) "label" "Comparar lugares" "page" "/posgrado") }}
+	{{- with $calls }}
+		{{- $note := cond (eq (len .) 1) "Una convocatoria abierta." (printf "%d convocatorias abiertas. Estas cierran primero." (len .)) }}
+		{{- partial "home/section.html" (dict "title" "Quién contrata físicos." "note" $note "body" (partial "home/calls.html" .) "label" "Todas las convocatorias" "page" "/oportunidades") }}
+	{{- end }}
+	{{- partial "home/section.html" (dict "title" "Adónde llegaron otros." "note" (printf "%d físicos y el camino que siguieron." $physicists) "body" (partial "home/faces.html" .) "label" "Ver el mapa de físicos" "page" "/fisicos") }}
 </div>
+{{- /**/ -}}

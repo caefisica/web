@@ -4,8 +4,12 @@
 @source "layouts/baseof.html";
 @source "layouts/_partials/{site,home,ui,search}";
 @import "./site.css";
-@import "./components/place-map.css";
+@import "./components/flag.css";
 @import "./components/mark-tip.css";
-@import "./components/job-chart.css";
-@import "./components/home-tiles.css";
+@import "./components/home-section.css";
+@import "./components/home-cycles.css";
+@import "./components/home-areas.css";
+@import "./components/home-countries.css";
+@import "./components/home-calls.css";
+@import "./components/home-faces.css";
 @import "./landing.css";

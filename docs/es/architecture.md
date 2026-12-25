@@ -110,7 +110,7 @@ vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace
     (`build.buildStats.enable`) y `app.css` lo lee con `@source`: solo se emiten
     las utilidades que usan las plantillas.
   - [`assets/css/home.css`](../../assets/css/home.css), para la portada, importa
-    solo `site.css` y los componentes que dibujan sus recuadros, y toma las
+    solo `site.css` y los componentes que dibujan sus secciones, y toma las
     utilidades de las plantillas que la portada pinta, así la hoja que bloquea
     su primer pintado es pequeña. Una regla que la portada no usa va en el
     archivo de su componente.

@@ -32,11 +32,11 @@ content/
 
 The list of courses is `unmsm/_index.md` (`layout: "courses"`), which takes the
 courses of `plan-2018/` and what each one has. The five entries of
-`config/_default/menus.toml` and their children are the header, the footer and
-the home page: add a new page there. The cards of the course list
-(`ui/section-links.html`) also show its `description`. An entry with `quiet` is
-left out of the home page and of the cards; the course list names it at the end.
-A new section needs its shortcut in `home/sections.html`, or the build stops.
+`config/_default/menus.toml` and their children are the header and the footer:
+add a new page there. The cards of the course list (`ui/section-links.html`)
+also show its `description`. An entry with `quiet` is left out of the cards; the
+course list names it at the end. The home page does not read the menu:
+`home/sections.html` writes its sections one by one.
 
 ## Names
 

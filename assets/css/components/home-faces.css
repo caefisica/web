@@ -1,0 +1,32 @@
+/* The portraits of physicists (home/faces.html). Five or ten to a row, which the side of each name label relies on. */
+@layer components {
+  .home-faces {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(10, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    & a {
+      position: relative;
+    }
+
+    & .avatar {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      object-fit: cover;
+      filter: grayscale(1);
+      transition: filter 150ms ease;
+    }
+
+    & a:hover .avatar {
+      filter: none;
+    }
+  }
+}

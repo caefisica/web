@@ -86,10 +86,9 @@ hay una señal de carrera, como «bachiller», «egresado», «carrera», «doce
 - **Abiertas**: las convocatorias que piden física y siguen abiertas el día de
   la publicación del sitio, en trabajo y prácticas. `open.html` las elige por su
   fecha de cierre y su estado, y cuenta una vez el aviso que un empleador repite
-  con el mismo título. Un gráfico por semanas (`timeline.html`, también en la
-  portada) marca cada fecha de cierre, y las filas de abajo van por el mes en
-  que cierran. Trabajo y Prácticas filtran los dos. Una convocatoria sin
-  `closes` no aparece aquí.
+  con el mismo título. Un gráfico por semanas (`timeline.html`) marca cada fecha
+  de cierre, y las filas de abajo van por el mes en que cierran. Trabajo y
+  Prácticas filtran los dos. Una convocatoria sin `closes` no aparece aquí.
 - **Calendario**: una tabla de empleadores por meses (`year-round.html`) con en
   cuántos años publicó cada uno convocatorias de prácticas, pidan o no física.
 - **Habilidades**: una barra por habilidad con cuántas convocatorias que piden

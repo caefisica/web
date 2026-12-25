@@ -82,9 +82,9 @@ datos físico», «tienda física» and «información geoquímica y geofísica�
 - **Abiertas**: the calls that ask for physics and are still open on the day the
   site is built, in jobs and internships. `open.html` picks them by closing date
   and state, and counts an ad once when an employer repeats it under the same
-  title. A chart by week (`timeline.html`, also on the home page) marks each
-  closing date, and the rows below are grouped by the month they close. Trabajo
-  and Prácticas filter both. A call without `closes` does not appear here.
+  title. A chart by week (`timeline.html`) marks each closing date, and the rows
+  below are grouped by the month they close. Trabajo and Prácticas filter both.
+  A call without `closes` does not appear here.
 - **Calendario**: a table of employers by months (`year-round.html`) with in how
   many years each published internship calls, physics or not.
 - **Habilidades**: a bar per skill with how many physics calls name it. A skill
