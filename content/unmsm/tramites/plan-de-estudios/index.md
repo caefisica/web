@@ -15,6 +15,23 @@ El [plan de estudios completo](EAP_10-02-2020.pdf) (PDF, 35 páginas) explica la
 fundamentación de la carrera y el perfil del egresado. Cada curso tiene su guía
 en la [lista de cursos]({{< relref "unmsm/_index.md" >}}).
 
+## Qué cambió desde 2024
+
+La malla de arriba es la original. La Facultad la actualizó en noviembre de 2024
+y no encontramos publicada la versión nueva completa. Esto es lo que se sabe:
+
+- **Trabajo de Investigación (CFO1003)** reemplaza a Trabajo de Grado II
+  (CFO1002) en el décimo ciclo. Si ya aprobaste CFO1002, te lo convalidan.
+- **Física General I** pasa a ser obligatoria en el primer ciclo.
+- **El total sigue en 210 créditos**: 190 obligatorios y 20 electivos. Está en
+  la [resolución de febrero de 2026](resolucion-rectoral-002527-2026.pdf).
+
+Los dos primeros cambios figuran en el
+[acta 120 del Consejo Universitario](https://consejouniversitario.unmsm.edu.pe/wp-content/uploads/2025/11/ACTA-N%C2%B0-120.pdf),
+páginas 21 y 22. Pide a la
+[Escuela]({{< relref "/unmsm/tramites/directorio" >}}) la tabla de equivalencias
+antes de matricularte.
+
 ## Electivos de primer año
 
 El plan pide 4 créditos de electivos de Estudios Generales. En Física se cumplen

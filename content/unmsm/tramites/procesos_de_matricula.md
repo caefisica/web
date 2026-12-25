@@ -28,16 +28,31 @@ contributors: ["nelson-noa"]
 5. **Descarga tu reporte de matrícula.** Con el sello del Vicedecanato
    Académico, es el único documento que vale para un reclamo.
 
-Las fechas salen en el cronograma de actividades académicas de cada año. No
-debes tener deudas con la Facultad, y una vez al año piden un certificado de
-salud.
+Las fechas salen en el cronograma de actividades académicas de cada año. El
+último publicado es el [de 2026](cronograma-2026.pdf). No debes tener deudas con
+la Facultad, y una vez al año piden un certificado de salud.
 
 ## Cuántos créditos puedes llevar
 
 Entre 12 y 26 por ciclo. Puedes llevar menos de 12 solo si es lo que te falta
-para terminar la carrera. En verano, el máximo es 11.
+para terminar la carrera.
 
 Si desaprobaste un curso, ese va primero en tu matrícula.
+
+## Cursos de verano
+
+Puedes llevar hasta 11 créditos. En el verano de 2027 las clases son virtuales,
+pero los exámenes, laboratorios y talleres son presenciales.
+
+- Necesitas tener aprobados los prerrequisitos.
+- No puedes cambiar ni retirar cursos después de matricularte.
+- No hay examen de aplazados.
+- Con 30&nbsp;% de faltas sin justificar, desapruebas.
+- Si ya desaprobaste el curso dos veces o más, la Escuela te asigna un tutor y
+  tú lo pagas.
+
+Son las [reglas para el verano de 2027](lineamientos-verano-2027.pdf), de
+diciembre de 2026.
 
 ## Si desapruebas un curso
 
@@ -95,8 +110,10 @@ vez.
 
 Puedes dar un examen con **jurado ad hoc** si te faltan tres cursos o menos. Es
 después de tu última matrícula y hay una sola oportunidad. Si desapruebas,
-tienes que llevar el curso en el ciclo siguiente. La Escuela decide qué cursos
-no se pueden evaluar así, por ser prácticos.
+tienes que llevar el curso en el ciclo siguiente.
+
+En Física no se pueden evaluar así Trabajo de Grado I ni Trabajo de Grado II,
+según la [resolución de 2021](resolucion-rectoral-007097-2021.pdf).
 
 La solicitud y la declaración jurada son los anexos 02 y 03 del reglamento.
 
