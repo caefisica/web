@@ -1,0 +1,208 @@
+- list: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/
+  people:
+    - name: Alfonso Zerwekh
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/alfonso-zerwekh/
+      works: Fenomenología en el LHC, Higgs compuesto y materia oscura
+    - name: Antonio Cárcamo
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/antonio-carcamo/
+      works: Modelos con varios Higgs, simetrías de sabor y gran unificación
+    - name: Carlos Contreras
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/carlos-contreras/
+      works: Métodos no perturbativos de renormalización en teoría de campos
+    - name: Carolina Arbelaez
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/carolina-arbelaez/
+    - name: Claudio Dib
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/claudio-dib/
+      works: Neutrinos, interacciones electrodébiles y violación de CP
+    - name: Diego Aristizabal
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/diego-aristizabal/
+      works: Física de neutrinos, del sabor y astropartículas
+    - name: Edson Carquín
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/edson-carquin/
+    - name: Gorazd Cvetic
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/gorazd-cvetic/
+      works: Cromodinámica cuántica a bajas energías y neutrinos pesados
+    - name: Hayk Hakobyan
+      areas: [particulas, nuclear]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/hayk-hakobyan/
+      works:
+        Cromodinámica cuántica no perturbativa, hadronización y confinamiento
+    - name: Marat Siddikov
+      areas: [particulas, nuclear]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/marat-siddikov/
+      works: Distribuciones de partones en nucleones y núcleos
+    - name: Maximiliano Rivera
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/maximiliano-rivera/
+      works: Extensiones del modelo estándar a altas energías
+    - name: Patricio Gaete
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/patricio-gaete/
+    - name: William Brooks
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/campos-y-particulas/william-brooks/
+- list: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/
+  people:
+    - name: Antonio Montero
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/antonio-montero/
+      works: Conexión entre halos y galaxias, y estructura a gran escala
+    - name: Ayan Mukhopadhyay
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/ayan-mukhopadhyay/
+    - name: Cristóbal Sifón
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/cristobal-sifon/
+    - name: Dumitru Astefanesei
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/dumitru-astefanesei/
+      works: Agujeros negros, relatividad general y dualidad gauge/gravedad
+    - name: Joel Saavedra
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/joel-saavedra/
+      works: Cosmología, gravitación y agujeros negros
+    - name: Jorge Noreña
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/jorge-norena/
+      works: Inflación y estructura a gran escala del universo
+    - name: Matthias Schreiber
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/matthias-schreiber/
+      works: Astrofísica observacional
+    - name: Nelson Videla
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/nelson-videla/
+      works: Gravedad modificada, inflación y energía oscura
+    - name: Nicolás Tejos
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/nicolas-tejos/
+      works:
+        Medio intergaláctico, evolución de galaxias y ráfagas rápidas de radio
+    - name: Nicolás Viaux
+      areas: [particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/nicolas-viaux/
+      works: Detectores y análisis de datos del experimento ATLAS
+    - name: Odette Toloza
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/odette-toloza/
+      works: Enanas blancas
+    - name: Olivera Miskovic
+      areas: [astrofisica, particulas]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/olivera-miskovic/
+      works: Supergravedad, agujeros negros y correspondencia AdS/CFT
+    - name: Radouane Gannouji
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/radouane-gannouji/
+      works: Cosmología y agujeros negros
+    - name: Ramón Herrera
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/ramon-herrera/
+      works: Inflación, recalentamiento y energía oscura
+    - name: Raphael Gobat
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/raphael-gobat/
+      works: Cúmulos y evolución de galaxias lejanas
+    - name: Rory Smith
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/rory-smith/
+    - name: Yara Jaffé
+      areas: [astrofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/yara-jaffe/
+- list: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/
+  people:
+    - name: Ariel Norambuena
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/ariel-norambuena/
+    - name: Carlos García
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/carlos-garcia/
+      works: Nanoestructuras magnéticas, ondas de espín y sensores
+    - name: Cristián Acevedo
+      areas: [biofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/cristian-acevedo/
+      works: Biofísica experimental, biopolímeros y biomateriales
+    - name: Eric Suárez
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/eric-suarez/
+      works: Materiales bidimensionales, grafeno y aislantes topológicos
+    - name: Fabiola Pineda
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/fabiola-pineda/
+    - name: Francisco Peña
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/francisco-pena/
+    - name: Jorge Valdés
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/jorge-valdes/
+      works: Interacción de partículas cargadas y radiación con la materia
+    - name: Luis Rosales
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/luis-rosales/
+      works:
+        Transporte electrónico y termoelectricidad en grafeno y otros materiales
+        2D
+    - name: Mónica Pacheco
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/monica-pacheco/
+      works: Teoría de nanoestructuras en campos externos
+    - name: Patricio Vargas
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/patricio-vargas/
+      works: Nanomagnetismo y diseño de materiales multifuncionales
+    - name: Pedro Landeros
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/pedro-landeros/
+      works: Teoría del magnetismo y espintrónica
+    - name: Pedro Orellana
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/pedro-orellana/
+    - name: Ricardo Henríquez
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/ricardo-henriquez/
+      works: Transporte eléctrico en materiales nanoestructurados
+    - name: Rodolfo Gallardo
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/rodolfo-gallardo/
+    - name: Tomás Corrales
+      areas: [materia, biofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/tomas-corrales/
+      works: Polímeros, materia blanda y biofísica experimental
+    - name: Valeria del Campo
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/valeria-del-campo/
+      works: Superficies y nanomateriales para energía solar
+    - name: Vladimir Juricic
+      areas: [materia]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/materia-condensada/vladimir-juricic/
+- list: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/
+  people:
+    - name: Claudia Trejo
+      areas: [complejos, biofisica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/claudia-trejo/
+      works: Microfluídica, fluidos complejos y biorreología
+    - name: Darío Pérez
+      areas: [complejos, cuantica]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/dario-perez/
+      works: Propagación de luz en medios turbulentos y óptica estadística
+    - name: Germán Varas
+      areas: [complejos]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/german-varas/
+      works: Medios granulares y mecánica de fluidos
+    - name: Mónica García
+      areas: [complejos]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/monica-garcia/
+      works: Física no lineal y sistemas dinámicos
+    - name: René Rojas
+      areas: [complejos]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/rene-rojas/
+    - name: Viviana Clavería
+      areas: [complejos]
+      url: https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/viviana-claveria/

@@ -1,0 +1,45 @@
+- list: https://clrwww.in2p3.fr/Les-membres-de-l-equipe-ALICE-du-LPCA.html
+  people:
+    - name: Franck Manso
+      areas: [nuclear]
+      works: Plasma de quarks y gluones (ALICE)
+    - name: Nicole Bastid
+      areas: [nuclear]
+      works: Plasma de quarks y gluones (ALICE)
+    - name: Philippe Crochet
+      areas: [nuclear]
+      works: Plasma de quarks y gluones (ALICE)
+    - name: Sarah Porteboeuf
+      areas: [nuclear]
+      works: Plasma de quarks y gluones (ALICE)
+    - name: Valérie Ramillien
+      areas: [nuclear]
+      works: Plasma de quarks y gluones (ALICE)
+    - name: Xavier Lopez
+      areas: [nuclear]
+      works: Dirige el equipo de ALICE
+- list: https://clrwww.in2p3.fr/-Theorie-.html
+  people:
+    - name: Ana M. Teixeira
+      areas: [particulas]
+      works: Dirige el equipo de teoría
+    - name: Andreas Goudelis
+      areas: [particulas]
+      works: Teoría
+    - name: Jean Orloff
+      areas: [particulas]
+      works: Teoría
+    - name: Salvador Rosauro-Alcaraz
+      areas: [particulas]
+      works: Teoría
+    - name: Vincent Morénas
+      areas: [particulas]
+      works: Teoría
+- list: https://clrwww.in2p3.fr/-Propositions-de-theses-.html
+  people:
+    - name: Olivier Deschamps
+      areas: [particulas]
+      works: Mesones B en LHCb
+    - name: Vincent Tisserand
+      areas: [particulas]
+      works: Mesones B en LHCb

@@ -1,0 +1,458 @@
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/astrophysics
+  people:
+    - name: Marco Baldi
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/marco.baldi5/en
+      works: Cosmología computacional, energía oscura y gravedad modificada
+    - name: Sirio Belli
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/sirio.belli/en
+      works: Formación y evolución de galaxias lejanas
+    - name: Annalisa Bonafede
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/annalisa.bonafede/en
+      works: Cúmulos de galaxias y campos magnéticos a gran escala
+    - name: Fabrizio Brighenti
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/fabrizio.brighenti/en
+      works: Flujos de gas en galaxias y cúmulos
+    - name: Marcella Brusa
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/marcella.brusa3/en
+      works: Evolución de núcleos activos de galaxias
+    - name: Andrea Cimatti
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/a.cimatti/en
+      works: Formación de galaxias y cosmología
+    - name: Luca Ciotti
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/luca.ciotti/en
+      works: Astrofísica teórica
+    - name: Daniele Dallacasa
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/daniele.dallacasa/en
+      works: Radiogalaxias y radioastronomía
+    - name: Simone Dall'Osso
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/simone.dallosso2/en
+      works: Magnetares y fuentes de ondas gravitacionales
+    - name: Francesco Ferraro
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/francesco.ferraro3/en
+      works: Evolución y dinámica estelar
+    - name: Myriam Gitti
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/myriam.gitti/en
+      works: Cúmulos de galaxias y núcleos activos
+    - name: Barbara Lanzoni
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/barbara.lanzoni3/en
+      works: Sistemas estelares y su dinámica
+    - name: Carmela Lardo
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/carmela.lardo2/en
+      works: Cúmulos estelares y formación de la Vía Láctea
+    - name: Federico Marinacci
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/federico.marinacci2/en
+      works: Simulaciones de formación de galaxias
+    - name: Federico Marulli
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/federico.marulli3/en
+      works: Estructura a gran escala y aprendizaje automático
+    - name: Robert Benton Metcalf
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/robertbenton.metcalf/en
+      works: Lentes gravitacionales y simulaciones
+    - name: Andrea Miglio
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/andrea.miglio/en
+      works: Asterosismología y evolución de la Vía Láctea
+    - name: Michele Moresco
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/michele.moresco/en
+      works: Cosmología observacional y cronómetros cósmicos
+    - name: Lauro Moscardini
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/lauro.moscardini/en
+      works: Cosmología, lentes gravitacionales y simulaciones
+    - name: Alessio Mucciarelli
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/alessio.mucciarelli2/en
+      works: Composición química de estrellas y cúmulos globulares
+    - name: Carlo Nipoti
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/carlo.nipoti/en
+      works: Dinámica estelar y de fluidos en galaxias
+    - name: Cristina Pallanca
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/cristina.pallanca3/en
+      works: Cúmulos globulares y púlsares de milisegundo
+    - name: Silvia Pellegrini
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/silvia.pellegrini/en
+      works: Medio interestelar y actividad nuclear de galaxias
+    - name: Francesca Pozzi
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/f.pozzi/en
+    - name: Margherita Talia
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/margherita.talia2/en
+      works: Evolución de galaxias lejanas con espectroscopía
+    - name: Franco Vazza
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/franco.vazza2/en
+      works: Simulaciones cosmológicas, campos magnéticos y rayos cósmicos
+    - name: Cristian Vignali
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/cristian.vignali/en
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+  people:
+    - name: Carlo Battilana
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/carlo.battilana2/en
+      works: Detección de muones y nueva física en CMS
+    - name: Francesca Bellini
+      areas: [nuclear, particulas]
+      url: https://www.unibo.it/sitoweb/f.bellini/en
+      works: Plasma de quarks y gluones en ALICE
+    - name: Daniele Bonacorsi
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/daniele.bonacorsi/en
+      works: Computación e inteligencia artificial en CMS
+    - name: Sylvie Braibant
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/sylvie.braibant/en
+      works: Futuro Colisionador Circular y modelo estándar
+    - name: Angelo Carbone
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/angelo.carbone/en
+      works: Violación de CP en LHCb
+    - name: Viviana Cavaliere
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/viviana.cavaliere2/en
+      works: Modelo estándar y nueva física en el LHC
+    - name: Manuel Colocci
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/manuel.colocci/en
+    - name: Marco Cuffiani
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/marco.cuffiani/en
+      works: Detectores de partículas y CMS
+    - name: Elena Cuoco
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/elena.cuoco/en
+      works: Ondas gravitacionales e inteligencia artificial (Virgo)
+    - name: Angelo Di Canto
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/angelo.dicanto/en
+    - name: Laura Fabbri
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/laura.fabbri11/en
+      works: Medidas de luminosidad y modelo estándar en el LHC
+    - name: Alessandra Fanfani
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/alessandra.fanfani2/en
+      works: Muones y computación en CMS
+    - name: Fabio Ferrari
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/fabio.ferrari17/en
+      works: Física del sabor en LHCb
+    - name: Paolo Finelli
+      areas: [nuclear]
+      url: https://www.unibo.it/sitoweb/paolo.finelli/en
+      works: Hipernúcleos y núcleos exóticos
+    - name: Matteo Franchini
+      areas: [particulas, medica]
+      url: https://www.unibo.it/sitoweb/matteo.franchini5/en
+      works: Bosón de Higgs, quark top y hadronterapia
+    - name: Alessandro Gabrielli
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/alessandro.gabrielli/en
+      works: Electrónica y adquisición de datos para ATLAS y DUNE
+    - name: Domenico Galli
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/domenico.galli/en
+      works: Violación de CP y sistemas de adquisición de datos
+    - name: Luigi Guiducci
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/luigi.guiducci3/en
+      works: Bosón de Higgs y muones en CMS
+    - name: Annarita Margiotta
+      areas: [astrofisica, particulas]
+      url: https://www.unibo.it/sitoweb/annarita.margiotta/en
+      works: Neutrinos astrofísicos y rayos cósmicos
+    - name: Cristian Massimi
+      areas: [nuclear]
+      url: https://www.unibo.it/sitoweb/cristian.massimi/en
+      works: Astrofísica nuclear y física de neutrones
+    - name: Nicoletta Mauri
+      areas: [particulas, astrofisica]
+      url: https://www.unibo.it/sitoweb/nicoletta.mauri2/en
+      works: Oscilaciones de neutrinos (DUNE) y cosmología (Euclid)
+    - name: Claudia Patrignani
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/claudia.patrignani3/en
+      works: Física de partículas
+    - name: Lorenzo Rinaldi
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/lorenzo.rinaldi/en
+      works: Computación y ciencia de datos en ATLAS
+    - name: Tiziano Rovelli
+      areas: [particulas, medica]
+      url: https://www.unibo.it/sitoweb/tiziano.rovelli/en
+      works: Detectores de partículas, imagen y radioterapia metabólica
+    - name: Gilda Scioli
+      areas: [nuclear]
+      url: https://www.unibo.it/sitoweb/gilda.scioli3/en
+      works: Plasma de quarks y gluones, y detectores
+    - name: Nicola Semprini Cesari
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/nicola.semprinicesari/en
+      works: Espectroscopía de mesones
+    - name: Maximiliano Sioli
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/maximiliano.sioli/en
+      works: Neutrinos y nueva física en colisionadores
+    - name: Maurizio Spurio
+      areas: [astrofisica, particulas]
+      url: https://www.unibo.it/sitoweb/maurizio.spurio/en
+      works: Astronomía de neutrinos y multimensajero
+    - name: Sara Valentinetti
+      areas: [particulas, medica]
+      url: https://www.unibo.it/sitoweb/sara.valentinetti2/en
+      works: Luminosidad en ATLAS y hadronterapia
+    - name: Mauro Villa
+      areas: [particulas, medica]
+      url: https://www.unibo.it/sitoweb/mauro.villa/en
+      works: Sabor pesado, bosón de Higgs y hadronterapia
+    - name: Iacopo Vivarelli
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/iacopo.vivarelli/en
+      works: Búsqueda de nueva física y calorimetría en el LHC
+    - name: Antonio Zoccoli
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/antonio.zoccoli/en
+      works: Sabor pesado y sistemas rápidos de selección de datos
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/theoretical-physics
+  people:
+    - name: Fiorenzo Bastianelli
+      areas: [particulas, matematica]
+      url: https://www.unibo.it/sitoweb/fiorenzo.bastianelli/en
+      works: Teoría cuántica de campos, cuerdas e integrales de camino
+    - name: Ilaria Brivio
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/ilaria.brivio/en
+      works: Teorías efectivas y física de colisionadores
+    - name: Roberto Casadio
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/roberto.casadio3/en
+      works: Gravedad cuántica y agujeros negros
+    - name: Michele Cicoli
+      areas: [particulas, astrofisica]
+      url: https://www.unibo.it/sitoweb/michele.cicoli/en
+      works: Fenomenología y cosmología de cuerdas
+    - name: Marcello Dalmonte
+      areas: [cuantica, complejos]
+      url: https://www.unibo.it/sitoweb/marcello.dalmonte/en
+      works: Muchos cuerpos, simulación e información cuántica
+    - name: Elisa Ercolessi
+      areas: [cuantica]
+      url: https://www.unibo.it/sitoweb/elisa.ercolessi/en
+      works: Entrelazamiento, transiciones de fase y computación cuántica
+    - name: Alexandre Kamenchtchik
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/alexand.kamenchtchik/en
+      works: Teoría cuántica, cosmología y gravedad
+    - name: Ling Lin
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/ling.lin/en
+      works: Teoría de cuerdas, gravedad cuántica y simetrías
+    - name: Michele Lucente
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/michele.lucente/en
+    - name: Fabio Maltoni
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/fabio.maltoni/en
+      works: Fenomenología de colisionadores
+    - name: Silvia Pascoli
+      areas: [particulas, astrofisica]
+      url: https://www.unibo.it/sitoweb/silvia.pascoli/en
+      works: Neutrinos y astropartículas
+    - name: Tiziano Peraro
+      areas: [particulas]
+      url: https://www.unibo.it/sitoweb/tiziano.peraro/en
+      works: Fenomenología de las interacciones fundamentales
+    - name: Pierbiagio Pieri
+      areas: [cuantica, materia]
+      url: https://www.unibo.it/sitoweb/pierbiagio.pieri/en
+      works: Gases atómicos ultrafríos, superfluidez y superconductividad
+    - name: Lorenzo Piroli
+      areas: [cuantica, complejos]
+      url: https://www.unibo.it/sitoweb/lorenzo.piroli/en
+      works: Muchos cuerpos e información cuántica
+    - name: Francesco Ravanini
+      areas: [matematica]
+      url: https://www.unibo.it/sitoweb/francesco.ravanini/en
+      works: Teoría conforme de campos e integrabilidad
+    - name: Filippo Sala
+      areas: [particulas, astrofisica]
+      url: https://www.unibo.it/sitoweb/f.sala/en
+      works: Física más allá del modelo estándar y cosmología
+    - name: Francisco Pedro
+      areas: [particulas, astrofisica]
+      url: https://www.unibo.it/sitoweb/francisco.soares/en
+      works: Fenomenología de cuerdas, cosmología y gravedad
+    - name: Gianmassimo Tasinato
+      areas: [astrofisica]
+      url: https://www.unibo.it/sitoweb/gianmassimo.tasinato/en
+    - name: Roberto Zucchini
+      areas: [matematica, particulas]
+      url: https://www.unibo.it/sitoweb/roberto.zucchini/en
+      works: Geometría en teoría de campos y cuerdas
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/physics-of-condensed-matter-atoms-and-molecules
+  people:
+    - name: Laura Basiricò
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/laura.basirico2/en
+      works: Electrónica orgánica flexible y detectores de rayos X
+    - name: Federico Boscherini
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/federico.boscherini/en
+      works: Espectroscopía de rayos X y nanoestructuras
+    - name: Tommaso Calarco
+      areas: [cuantica]
+      url: https://www.unibo.it/sitoweb/tommaso.calarco/en
+      works: Control y tecnologías cuánticas
+    - name: Enrico Campari
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/enrico.campari/en
+      works: Películas delgadas, sensores y nanomateriales
+    - name: Daniela Cavalcoli
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/daniela.cavalcoli/en
+      works: Semiconductores y materiales fotovoltaicos
+    - name: Tobias Cramer
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/tobias.cramer/en
+      works: Biosensores y microscopía de fuerza atómica
+    - name: Domenico Di Sante
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/domenico.disante/en
+      works: Materiales cuánticos y topología electrónica
+    - name: Beatrice Fraboni
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/beatrice.fraboni/en
+      works: Semiconductores orgánicos, perovskitas y detectores de radiación
+    - name: Cesare Franchini
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/cesare.franchini2/en
+      works: Materiales cuánticos computacionales
+    - name: Margherita Marsili
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/margherita.marsili/en
+      works: Métodos de primeros principios (DFT y muchos cuerpos)
+    - name: Raffaello Mazzaro
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/raffaello.mazzaro/en
+      works: Nanomateriales para energía renovable
+    - name: Francesco Minardi
+      areas: [cuantica]
+      url: https://www.unibo.it/sitoweb/francesco.minardi/en
+      works: Gases cuánticos, física atómica y óptica
+    - name: Luca Pasquini
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/luca.pasquini/en
+      works: Hidrógeno en sólidos y nanopartículas
+    - name: Marco Prevedelli
+      areas: [cuantica]
+      url: https://www.unibo.it/sitoweb/marco.prevedelli/en
+      works: Interferometría atómica y metrología óptica
+    - name: Maria Clelia Righi
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/clelia.righi/en
+      works: Simulación de superficies y fricción
+    - name: Samuele Sanna
+      areas: [materia]
+      url: https://www.unibo.it/sitoweb/s.sanna/en
+      works: Superconductividad y magnetismo con muones y resonancia
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/applied-physics-and-complex-systems
+  people:
+    - name: Armando Bazzani
+      areas: [complejos]
+      url: https://www.unibo.it/sitoweb/armando.bazzani/en
+      works: Sistemas complejos, dinámica no lineal y física de la ciudad
+    - name: Paolo Bonifazi
+      areas: [complejos]
+      url: https://www.unibo.it/sitoweb/paolo.bonifazi3/en
+    - name: Leonardo Brizi
+      areas: [medica]
+      url: https://www.unibo.it/sitoweb/leonardo.brizi2/en
+      works: Resonancia magnética en medios porosos y patrimonio cultural
+    - name: Alberto Carrassi
+      areas: [atmosfera, complejos]
+      url: https://www.unibo.it/sitoweb/alberto.carrassi/en
+      works: Asimilación de datos, sistemas dinámicos y aprendizaje automático
+    - name: Mirko Degli Esposti
+      areas: [complejos]
+      url: https://www.unibo.it/sitoweb/mirko.degliesposti/en
+      works: Sistemas urbanos complejos y estadística del lenguaje
+    - name: Marco Lenci
+      areas: [complejos, matematica]
+      url: https://www.unibo.it/sitoweb/marco.lenci/en
+      works: Teoría ergódica, billares y procesos estocásticos
+    - name: Maria Pia Morigi
+      areas: [medica]
+      url: https://www.unibo.it/sitoweb/mariapia.morigi/en
+      works: Tomografía de rayos X y patrimonio cultural
+    - name: Daniel Remondini
+      areas: [complejos, biofisica]
+      url: https://www.unibo.it/sitoweb/daniel.remondini/en
+      works: Redes, biología de sistemas y bioinformática
+    - name: Claudia Testa
+      areas: [medica]
+      url: https://www.unibo.it/sitoweb/claudia.testa/en
+      works: Neuroimagen y resonancia magnética
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/atmospheric-physics
+  people:
+    - name: Erika Brattich
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/erika.brattich/en
+      works: Contaminación del aire y aerosoles
+    - name: Luca De Siena
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/luca.desiena2/en
+      works: Sismología e imagen geofísica
+    - name: Silvana Di Sabatino
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/silvana.disabatino/en
+      works: Meteorología urbana y dinámica atmosférica
+    - name: Laura Sandra Leo
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/laurasandra.leo/en
+      works: Capa límite atmosférica y terreno complejo
+    - name: Tiziano Maestri
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/tiziano.maestri/en
+      works: Teledetección de nubes y aerosoles
+    - name: Federico Porcù
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/federico.porcu/en
+      works: Teledetección de la precipitación
+    - name: Serena Righi
+      areas: [atmosfera]
+      url: https://www.unibo.it/sitoweb/serena.righi2/en
+      works: Radiactividad ambiental y contaminación del aire
+- list: https://fisica-astronomia.unibo.it/en/research/research-areas/physics-education-and-history-of-physics
+  people:
+    - name: Eugenio Bertozzi
+      areas: [ensenanza]
+      url: https://www.unibo.it/sitoweb/eugenio.bertozzi2/en
+    - name: Olivia Levrini
+      areas: [ensenanza]
+      url: https://www.unibo.it/sitoweb/olivia.levrini2/en
+      works: Formación docente e interdisciplinariedad
+    - name: Giulia Tasquier
+      areas: [ensenanza]
+      url: https://www.unibo.it/sitoweb/giulia.tasquier2/en
+      works: Enseñanza de la física y del cambio climático

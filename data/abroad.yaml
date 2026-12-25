@@ -1624,3 +1624,373 @@ institutions:
       nuclear:
         Plasma de quarks y gluones (ALICE):
           https://www.nikhef.nl/en/research/research-themes/alice-the-very-earliest-matter/
+
+  - id: usm
+    short: USM y PUCV
+    name: Universidad Técnica Federico Santa María y PUCV
+    place: utfsm
+    city: Valparaíso
+    country: CL
+    research: https://doctoradofisica.usm.cl/
+    checked: 2026-12-24
+    study:
+      - name: Doctorado en Ciencias Físicas (USM y PUCV)
+        url: https://doctoradofisica.usm.cl/admision/
+        note:
+          Pide licenciatura y dos cartas de recomendación. Se postula en las dos
+          universidades a la vez.
+        proof:
+          - estar en posesión del grado de Licenciado
+          - Dos cartas de recomendación
+          - las postulaciones deben realizarse en ambas instituciones
+      - name: Magíster en Ciencias, mención Física (USM)
+        url: https://postgrado.usm.cl/programas/programas-de-magister/magister-en-ciencias-mencion-fisica/
+    funding:
+      url: https://doctoradofisica.usm.cl/becas/
+    groups:
+      particulas:
+        Campos y partículas:
+          https://fisica.usm.cl/investigacion/fisica-de-particulas-y-campos/
+      astrofisica:
+        Astrofísica: https://fisica.usm.cl/investigacion/astrofisica/
+        Gravitación y cosmología:
+          https://doctoradofisica.usm.cl/profesores-doctorado/gravitacion-y-cosmologia/
+      nuclear:
+        Campos y partículas:
+          https://fisica.usm.cl/investigacion/fisica-de-particulas-y-campos/
+      materia:
+        Materia condensada:
+          https://fisica.usm.cl/investigacion/fisica-de-materia-condensada/
+      cuantica:
+        Sistemas complejos:
+          https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/
+      complejos:
+        Sistemas complejos:
+          https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/
+      biofisica:
+        Materia condensada:
+          https://fisica.usm.cl/investigacion/fisica-de-materia-condensada/
+        Sistemas complejos:
+          https://doctoradofisica.usm.cl/profesores-doctorado/sistemas-complejos/
+
+  - id: albany
+    short: UAlbany
+    name: University at Albany, SUNY
+    place: albany
+    city: Albany
+    country: US
+    research: https://www.albany.edu/physics/physics-research
+    checked: 2026-12-24
+    study:
+      - name: Maestría y doctorado
+        url: https://www.albany.edu/physics/graduate-programs/admission
+        note:
+          Pide tres cartas de recomendación y un certificado de inglés. Postular
+          cuesta 75 dólares.
+        proof:
+          - three letters of recommendation
+          - $75 application fee
+          - evidence of English language proficiency
+    funding:
+      url: https://www.albany.edu/physics/graduate-programs/admission
+      note:
+        Casi todos los estudiantes de doctorado a tiempo completo trabajan como
+        asistentes de docencia o de investigación. La maestría no suele tener
+        financiamiento.
+      proof:
+        - Nearly all full-time PhD students receive financial support as
+          Teaching or Research Assistants
+        - Funding is generally not available for part time or Masters students
+    groups:
+      particulas:
+        Partículas y cuerdas: https://www.albany.edu/physics/physics-research
+      astrofisica:
+        Materia oscura: https://www.albany.edu/physics/faculty/matthew-szydagis
+      materia:
+        Materiales y rayos X: https://www.albany.edu/physics/physics-research
+      cuantica:
+        Fundamentos cuánticos e información:
+          https://www.albany.edu/physics/physics-research
+      complejos:
+        Física de la información:
+          https://www.albany.edu/physics/faculty/kevin-knuth
+      biofisica:
+        Microscopía de células y tejidos:
+          https://www.albany.edu/physics/faculty/alexander-khmaladze
+      medica:
+        Óptica de rayos X:
+          https://www.albany.edu/physics/faculty/carolyn-macdonald
+
+  - id: utep
+    short: UTEP
+    name: University of Texas at El Paso
+    place: utep
+    city: El Paso
+    country: US
+    research: https://www.utep.edu/science/physics/people/Faculty-and-Staff.html
+    checked: 2026-12-24
+    study:
+      - name: Doctorado en Física
+        url: https://www.utep.edu/science/physics/academic-programs/graduate/phd-program-in-physics.html
+        note:
+          Pide tres cartas de recomendación, promedio mínimo de 3.3 y TOEFL iBT
+          de 79.
+        proof:
+          - Three letters of recommendation
+          - minimum 3.3 grade point average
+          - minimum internet-based iBT of 79
+      - name: Maestría en Física
+        url: https://www.utep.edu/science/physics/academic-programs/graduate/graduate-program-in-physics.html
+    groups:
+      astrofisica:
+        Medio interestelar: https://hb2504.utep.edu/Home/Profile?username=mgong2
+      nuclear:
+        Teoría nuclear:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/nuclear%20theory.html
+      materia:
+        Espectroscopía y microscopía óptica:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/optical%20spectroscopy%20and%20microscopy.html
+        Estructura electrónica:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/electronic%20structure.html
+        Magnetismo molecular:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/molecular-magnetism-and-quantum-theory.html
+        Materiales en condiciones extremas:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/materials%20in%20extreme%20environments%20modeling.html
+        Materiales fuertemente correlacionados:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/stronglycorrelatedmaterials.html
+        Nanomagnetismo: https://www.utep.edu/science/physics/research/facultyresearchareas/nanoland.html
+        NICE²: https://www.utep.edu/science/physics/research/facultyresearchareas/nice2.html
+      cuantica:
+        Magnetismo molecular y teoría cuántica:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/molecular-magnetism-and-quantum-theory.html
+      complejos:
+        Física estadística aplicada:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/applied%20statistical%20physics.html
+      biofisica:
+        Biofísica computacional:
+          https://www.utep.edu/science/physics/research/facultyresearchareas/computational%20biophysics1.html
+        Biofotónica: https://www.utep.edu/science/physics/research/facultyresearchareas/biophotonics%20research.html
+      atmosfera:
+        Atmósfera: https://www.utep.edu/science/physics/research/facultyresearchareas/atmospheric%20research.html
+
+  - id: uniandes
+    short: Uniandes
+    name: Universidad de los Andes
+    city: Bogotá
+    country: CO
+    lat: 4.602
+    lon: -74.066
+    research: https://fisica.uniandes.edu.co/investigacion/grupos-de-investigacion
+    checked: 2026-12-24
+    study:
+      - name: Maestría en Ciencias, Física
+        url: https://fisica.uniandes.edu.co/programas/maestria-ciencias-fisica
+        note:
+          Pide dos referencias y un examen de admisión. Inscribirse no cuesta.
+        proof:
+          - La inscripción al programa de Maestría no tendrá ningún costo
+          - Dos referencias académicas o profesionales
+      - name: Doctorado en Ciencias, Física
+        url: https://fisica.uniandes.edu.co/programas/doctorado-ciencias-fisica
+    funding:
+      url: https://fisica.uniandes.edu.co/programas/maestria-ciencias-fisica
+      note:
+        Hay becas que cubren parte o toda la matrícula, y contratos de asistente
+        de docencia.
+      proof:
+        - Consiste en una beca parcial o total del valor de la matrícula
+        - contrato laboral como asistente graduado de docencia
+    groups:
+      particulas:
+        Altas energías: https://hep.uniandes.edu.co/
+        Teoría cuántica de campos y física matemática:
+          https://qft-mathphys.uniandes.edu.co/
+      astrofisica:
+        Astronomía: https://astronomia.uniandes.edu.co/
+      nuclear:
+        Altas energías: https://hep.uniandes.edu.co/
+      materia:
+        Materia condensada: https://fimaco.uniandes.edu.co/
+      cuantica:
+        Óptica cuántica: https://opticacuantica.uniandes.edu.co/es/
+      complejos:
+        Física estadística: https://fisstat.uniandes.edu.co/
+      biofisica:
+        Biofísica: https://biofisica.uniandes.edu.co/
+      matematica:
+        Teoría cuántica de campos y física matemática:
+          https://qft-mathphys.uniandes.edu.co/
+      ensenanza:
+        Educación en física:
+          https://fisica.uniandes.edu.co/investigacion/grupos-de-investigacion
+
+  - id: bologna
+    short: Bolonia
+    name: Università di Bologna
+    place: unibo
+    city: Bolonia
+    country: IT
+    research: https://fisica-astronomia.unibo.it/en/research/research-areas
+    checked: 2026-12-24
+    study:
+      - name: Doctorado en Física
+        url: https://phd.unibo.it/physics/en/phd-programme
+        note: Dura tres años. Se entra con un examen de admisión.
+        proof:
+          - The duration of the PhD in Physics is 3 years
+          - Admissions are via an entry exam
+    funding:
+      url: https://phd.unibo.it/physics/en/phd-programme
+      note: Quienes pasan el examen reciben una beca.
+      proof:
+        - selected candidates receive a scholarship
+    groups:
+      particulas:
+        Física nuclear y de partículas:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+        Física teórica:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/theoretical-physics
+      astrofisica:
+        Astrofísica: https://fisica-astronomia.unibo.it/en/research/research-areas/astrophysics
+        Física teórica:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/theoretical-physics
+      nuclear:
+        Física nuclear y de partículas:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/nuclear-and-subnuclear-physics
+      materia:
+        Materia condensada, átomos y moléculas:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/physics-of-condensed-matter-atoms-and-molecules
+      cuantica:
+        Física teórica:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/theoretical-physics
+        Materia condensada, átomos y moléculas:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/physics-of-condensed-matter-atoms-and-molecules
+      complejos:
+        Física aplicada y sistemas complejos:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/applied-physics-and-complex-systems
+      biofisica:
+        Física aplicada y sistemas complejos:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/applied-physics-and-complex-systems
+      medica:
+        Física aplicada y sistemas complejos:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/applied-physics-and-complex-systems
+      atmosfera:
+        Física de la atmósfera:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/atmospheric-physics
+        Física de la Tierra:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/physics-of-the-earth
+      matematica:
+        Física teórica:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/theoretical-physics
+      ensenanza:
+        Enseñanza e historia de la física:
+          https://fisica-astronomia.unibo.it/en/research/research-areas/physics-education-and-history-of-physics
+
+  - id: unlp
+    short: UNLP
+    name: Universidad Nacional de La Plata
+    place: unlp
+    city: La Plata
+    country: AR
+    research: https://www.iflp.unlp.edu.ar/
+    checked: 2026-12-24
+    study:
+      - name: Doctorado de la Facultad de Ciencias Exactas, área Física
+        url: https://www.exactas.unlp.edu.ar/doctorados-posgrado/
+      - name: Maestría en Física Contemporánea
+        url: https://www.fisica.unlp.edu.ar/carreras/maestria
+        note: Está pensada para docentes de física.
+        proof:
+          - formadores de profesores secundarios
+    groups:
+      particulas:
+        Partículas y campos:
+          https://www.iflp.unlp.edu.ar/particulas-campos-gravitacion-y-cosmologia/
+      astrofisica:
+        Gravitación y cosmología:
+          https://www.iflp.unlp.edu.ar/particulas-campos-gravitacion-y-cosmologia/
+      nuclear:
+        Física nuclear: https://www.iflp.unlp.edu.ar/fisica-nuclear/
+      materia:
+        Materia condensada y materiales:
+          https://www.iflp.unlp.edu.ar/materia-condensada-y-fisica-de-materiales/
+      cuantica:
+        Información cuántica:
+          https://www.iflp.unlp.edu.ar/fisica-estadistica-informacion-cuantica-y-sistemas-complejos/
+      complejos:
+        Física estadística y sistemas complejos:
+          https://www.iflp.unlp.edu.ar/fisica-estadistica-informacion-cuantica-y-sistemas-complejos/
+      biofisica:
+        Neurociencia computacional:
+          https://www.iflp.unlp.edu.ar/fisica-estadistica-informacion-cuantica-y-sistemas-complejos/
+
+  - id: cote-azur
+    short: Côte d'Azur
+    name: Université Côte d'Azur
+    place: univ-cote-azur
+    city: Niza
+    country: FR
+    research: https://inphyni.univ-cotedazur.eu/research
+    checked: 2026-12-24
+    study:
+      - name: Maestría en Ondas, Átomos y Materia
+        url: https://inphyni.univ-cotedazur.eu/master-programs/waves-atoms-matter-oam
+      - name: Maestría en Óptica, Fotónica y Cuántica
+        url: https://inphyni.univ-cotedazur.eu/master-programs/optics-photonics-instrumentation-quantum-optiq
+      - name: Doctorado
+        url: https://inphyni.univ-cotedazur.eu/about-inphyni/jobs-and-interships
+        note:
+          Se entra por el concurso de la escuela doctoral o por las ofertas de
+          tesis del instituto.
+        proof:
+          - Doctoral School Competition
+          - PhD/postdoc offers
+    funding:
+      url: https://inphyni.univ-cotedazur.eu/about-inphyni/jobs-and-interships
+      note: Quienes ganan el concurso reciben un contrato de tesis.
+      proof:
+        - will benefit from a thesis contract
+    groups:
+      materia:
+        Magnetorreología y nanomateriales:
+          https://inphyni.univ-cotedazur.eu/research/nonlinear-physics-complex-fluids-and-biophysics
+      cuantica:
+        Fotónica: https://inphyni.univ-cotedazur.eu/research/photonics
+        Ondas y física cuántica:
+          https://inphyni.univ-cotedazur.eu/research/waves-and-quantum-physics
+      complejos:
+        Física no lineal y fluidos complejos:
+          https://inphyni.univ-cotedazur.eu/research/nonlinear-physics-complex-fluids-and-biophysics
+      biofisica:
+        Microfluídica y biología en interfaces:
+          https://inphyni.univ-cotedazur.eu/research/nonlinear-physics-complex-fluids-and-biophysics
+
+  - id: clermont
+    short: Clermont
+    name: Université Clermont Auvergne
+    city: Clermont-Ferrand
+    country: FR
+    lat: 45.76
+    lon: 3.111
+    research: https://clrwww.in2p3.fr/
+    checked: 2026-12-24
+    study:
+      - name: Maestrías
+        url: https://clrwww.in2p3.fr/-Enseignement-universitaire-56-.html
+      - name: Doctorado
+        url: https://clrwww.in2p3.fr/-Propositions-de-theses-.html
+        note: Los temas de tesis abiertos se postulan en la red ADUM.
+        proof:
+          - Une proposition de thèse à retrouver sur le site réseau adum
+    groups:
+      particulas:
+        ATLAS: https://clrwww.in2p3.fr/ATLAS-20.html
+        LHCb: https://clrwww.in2p3.fr/LHCb-61.html
+        Teoría: https://clrwww.in2p3.fr/-Theorie-.html
+      astrofisica:
+        Cosmología (LSST y ZTF): https://clrwww.in2p3.fr/LSST-ZTF.html
+      nuclear:
+        Plasma de quarks y gluones (ALICE): https://clrwww.in2p3.fr/-ALICE-.html
+      medica:
+        Salud y medio ambiente:
+          https://clrwww.in2p3.fr/-Sante-et-Environnement-.html

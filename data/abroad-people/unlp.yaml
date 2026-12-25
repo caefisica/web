@@ -1,0 +1,56 @@
+- list: https://www.iflp.unlp.edu.ar/fisica-nuclear/
+  people:
+    - name: Alejandro Mariano
+      areas: [nuclear]
+    - name: Eduardo Bauer
+      areas: [nuclear]
+    - name: Osvaldo Civitarese
+      areas: [nuclear]
+    - name: Ricardo Aguirre
+      areas: [nuclear]
+    - name: Tatiana Tarutina
+      areas: [nuclear]
+- list: https://www.iflp.unlp.edu.ar/fisica-estadistica-informacion-cuantica-y-sistemas-complejos/
+  people:
+    - name: Andrés Kowalski
+      areas: [cuantica]
+      works: Mecánica cuántica y teoría de la información
+    - name: Ángel Plastino
+      areas: [cuantica, complejos]
+      works: Mecánica cuántica y teoría de la información
+    - name: Diego Tielas
+      areas: [cuantica]
+      works: Mecánica cuántica y teoría de la información
+    - name: Federico Holik
+      areas: [cuantica]
+      works: Mecánica cuántica y teoría de la información
+    - name: Fernando Montani
+      areas: [complejos, biofisica]
+      works: Neurociencia computacional y teoría de la información
+    - name: Javier García
+      areas: [cuantica]
+      works: Información cuántica y sistemas de muchos cuerpos
+    - name: Lorena Rebón
+      areas: [cuantica]
+      works: Información cuántica y sistemas de muchos cuerpos
+    - name: Mariela Portesi
+      areas: [cuantica]
+      works: Mecánica cuántica y teoría de la información
+    - name: Marta Reboiro
+      areas: [cuantica]
+      works: Mecánica cuántica y teoría de la información
+    - name: Mauricio Matera
+      areas: [cuantica]
+      works: Información cuántica y sistemas de muchos cuerpos
+    - name: Nicolás Gigena
+      areas: [cuantica]
+      works: Información cuántica y sistemas de muchos cuerpos
+    - name: Norma Canosa
+      areas: [cuantica]
+      works: Información cuántica y sistemas de muchos cuerpos
+    - name: Osvaldo Rosso
+      areas: [complejos, biofisica]
+      works: Neurociencia computacional y teoría de la información
+    - name: Raúl Rossignoli
+      areas: [cuantica]
+      works: Información cuántica y sistemas de muchos cuerpos

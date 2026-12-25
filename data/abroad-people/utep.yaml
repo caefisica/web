@@ -1,0 +1,72 @@
+- list: https://www.utep.edu/science/physics/people/Faculty-and-Staff.html
+  people:
+    - name: Ahmed El-Gendy
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/nanoland.html
+      works: Nanomagnetismo
+    - name: Chunqiang Li
+      areas: [biofisica]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/biophotonics%20research.html
+      works: Biofotónica
+    - name: Eunja Kim
+      areas: [materia]
+      url: https://hb2504.utep.edu/Home/Profile?username=ekim4
+      works: Simulación de materiales para energía y dispositivos
+    - name: Felicia Manciu
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/optical%20spectroscopy%20and%20microscopy.html
+      works: Espectroscopía y microscopía óptica
+    - name: Harikrishnan Nair
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/stronglycorrelatedmaterials.html
+      works: Materiales fuertemente correlacionados
+    - name: Hyunchul Nha
+      areas: [cuantica]
+      url: https://hb2504.utep.edu/Home/Profile?username=hnha
+      works: Metrología y entrelazamiento cuánticos
+    - name: Jorge López
+      areas: [nuclear]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/nuclear%20theory.html
+      works: Teoría nuclear
+    - name: José Bañuelos
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/nice2.html
+    - name: Joseph Cuozzo
+      areas: [materia]
+      url: https://hb2504.utep.edu/Home/Profile?username=jjcuozzo
+    - name: Lin Li
+      areas: [biofisica]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/computational%20biophysics1.html
+      works: Biofísica computacional
+    - name: Marian Manciu
+      areas: [complejos]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/applied%20statistical%20physics.html
+      works: Física estadística aplicada
+    - name: Mark Pederson
+      areas: [materia, cuantica]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/molecular-magnetism-and-quantum-theory.html
+      works: Magnetismo molecular y teoría cuántica
+    - name: Md Fhokrul Islam
+      areas: [materia]
+      url: https://hb2504.utep.edu/Home/Profile?username=mfislam
+      works: Materia topológica e imanes moleculares
+    - name: Munan Gong
+      areas: [astrofisica]
+      url: https://hb2504.utep.edu/Home/Profile?username=mgong2
+      works: Química del medio interestelar
+    - name: Rajendra Zope
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/electronic%20structure.html
+      works: Estructura electrónica
+    - name: Ramón Ravelo
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/materials%20in%20extreme%20environments%20modeling.html
+      works: Simulación de materiales en condiciones extremas
+    - name: Rosa Fitzgerald
+      areas: [atmosfera]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/atmospheric%20research.html
+      works: Física de la atmósfera
+    - name: Tunna Baruah
+      areas: [materia]
+      url: https://www.utep.edu/science/physics/research/facultyresearchareas/electronic%20structure.html
+      works: Estructura electrónica

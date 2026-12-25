@@ -1,0 +1,54 @@
+- list: https://www.albany.edu/physics/people
+  people:
+    - name: Alexander Khmaladze
+      areas: [biofisica]
+      url: https://www.albany.edu/physics/faculty/alexander-khmaladze
+      works: Microscopía Raman y holográfica de células y tejidos
+    - name: Carolyn MacDonald
+      areas: [materia, medica]
+      url: https://www.albany.edu/physics/faculty/carolyn-macdonald
+      works: Óptica de rayos X e imagen
+    - name: Cecilia Levy
+      areas: [astrofisica, particulas]
+      url: https://www.albany.edu/physics/faculty/cecilia-levy
+      works: Materia oscura con el experimento LZ
+    - name: Daniel Robbins
+      areas: [particulas]
+      url: https://www.albany.edu/physics/faculty/daniel-robbins
+      works: Teoría de cuerdas y teoría conforme de campos
+    - name: Jesse Ernst
+      areas: [particulas]
+      url: https://www.albany.edu/physics/faculty/jesse-ernst
+      works: Aprendizaje automático y teoría de la información en partículas
+    - name: Jonathan Petruccelli
+      areas: [cuantica]
+      url: https://www.albany.edu/physics/faculty/jonathan-petruccelli
+      works: Imagen computacional y modelos ópticos
+    - name: Keith Earle
+      areas: [biofisica]
+      url: https://www.albany.edu/physics/faculty/keith-earle
+      works: Resonancia de espín electrónico en sistemas biológicos
+    - name: Kevin Knuth
+      areas: [cuantica, complejos]
+      url: https://www.albany.edu/physics/faculty/kevin-knuth
+      works: Física de la información
+    - name: Matthew Szydagis
+      areas: [astrofisica, particulas]
+      url: https://www.albany.edu/physics/faculty/matthew-szydagis
+      works: Búsqueda directa de materia oscura (LZ)
+    - name: Oleg Lunin
+      areas: [particulas]
+      url: https://www.albany.edu/physics/faculty/oleg-lunin
+      works: Teoría de cuerdas y supergravedad
+    - name: Philip Goyal
+      areas: [cuantica]
+      url: https://www.albany.edu/physics/faculty/philip-goyal
+      works: Fundamentos de la mecánica cuántica
+    - name: T. S. Kuan
+      areas: [materia]
+      url: https://www.albany.edu/physics/faculty/ts-kuan
+      works: Microestructura de materiales
+    - name: Vivek Jain
+      areas: [particulas]
+      url: https://www.albany.edu/physics/faculty/vivek-jain
+      works: Neutrinos con el experimento DUNE
