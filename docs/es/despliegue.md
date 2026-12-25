@@ -13,10 +13,15 @@ solo ahí.
 [`wrangler.toml`](../../wrangler.toml) define el Worker:
 
 - `account_id` es la cuenta que recibe el despliegue.
-- `assets.directory = "./public"` sirve el sitio; las rutas inexistentes
-  devuelven `404.html` (`not_found_handling = "404-page"`).
-- `main = "./worker/index.ts"` responde solo `/api/*` (`run_worker_first`). Las
-  demás rutas son archivos estáticos y no ejecutan el script.
+- `assets.directory = "./public"` sirve el sitio.
+- `main = "./worker/index.ts"` responde `/api/*` (`run_worker_first`) y las
+  rutas sin archivo, que devuelven `404.html`. Las demás rutas son archivos
+  estáticos y no ejecutan el script.
+
+Un despliegue tarda unos segundos en llegar a toda la red. En ese lapso, una
+página nueva puede pedir su hoja de estilos donde todavía están los archivos
+anteriores y recibir un 404. El Worker marca ese 404 con `no-store`, así al
+recargar la página el navegador pide el archivo otra vez.
 
 ## Registro de búsquedas
 

@@ -14,10 +14,14 @@ only there.
 [`wrangler.toml`](../../wrangler.toml) defines the Worker:
 
 - `account_id` is the account that receives the deployment.
-- `assets.directory = "./public"` serves the site; missing routes return
-  `404.html` (`not_found_handling = "404-page"`).
-- `main = "./worker/index.ts"` answers only `/api/*` (`run_worker_first`). Every
-  other path is a static file and does not run the script.
+- `assets.directory = "./public"` serves the site.
+- `main = "./worker/index.ts"` answers `/api/*` (`run_worker_first`) and the
+  paths with no file, which return `404.html`. Every other path is a static file
+  and does not run the script.
+
+A deploy takes a few seconds to reach the whole network. Meanwhile a new page
+can ask for its stylesheet where the previous files still are, and get a 404.
+The Worker marks that 404 `no-store`, so a reload asks for the file again.
 
 ## Search log
 

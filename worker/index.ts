@@ -1,5 +1,5 @@
-// The site is static assets; this script answers only the /api/* paths that
-// wrangler.toml routes to it first.
+// The site is static assets. This script answers the /api/* paths that
+// wrangler.toml routes to it first, and the paths that match no file.
 
 type Env = {
   ASSETS: { fetch(request: Request): Promise<Response> };
@@ -80,6 +80,22 @@ async function logVisit(request: Request, env: Env): Promise<Response> {
   return new Response(null, { status: 204 });
 }
 
+// While a deploy spreads, a new page can ask for its stylesheet at a location
+// that still has the old files. The 404 is not stored, so a reload asks again.
+// The page is fetched by its own path: _headers would give a missing .css the
+// one-year cache of a real one.
+async function notFound(request: Request, env: Env): Promise<Response> {
+  const page = await env.ASSETS.fetch(
+    new Request(new URL("/404", request.url)),
+  );
+  const response = new Response(page.body, {
+    status: 404,
+    headers: page.headers,
+  });
+  response.headers.set("cache-control", "no-store");
+  return response;
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(request.url);
@@ -87,6 +103,6 @@ export default {
     if (pathname === "/api/visit") return logVisit(request, env);
     if (pathname.startsWith("/api/"))
       return new Response(null, { status: 404 });
-    return env.ASSETS.fetch(request);
+    return notFound(request, env);
   },
 };
