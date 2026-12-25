@@ -1,0 +1,19 @@
+{{- /*
+Small photos of the page side by side, each with its caption; each opens in the viewer.
+  {{< photos "door.webp" "First floor" "queue.webp" "The queue" >}}
+*/ -}}
+<div class="photo-row">
+	{{- range seq 0 2 (sub (len .Params) 1) }}
+		{{- $name := index $.Params . }}
+		{{- $caption := index $.Params (add . 1) }}
+		{{- $photo := $.Page.Resources.Get $name }}
+		{{- if not $photo }}{{ errorf "The %q shortcode found no image named %q. See %s" $.Name $name $.Position }}{{ end }}
+		<figure>
+			<a href="{{ $photo.RelPermalink }}" data-photo="{{ $caption }}" data-width="{{ $photo.Width }}" data-height="{{ $photo.Height }}">
+				<img loading="lazy" decoding="async" src="{{ $photo.RelPermalink }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" alt="{{ $caption }}">
+			</a>
+			<figcaption>{{ $caption }}</figcaption>
+		</figure>
+	{{- end }}
+</div>
+{{- /**/ -}}

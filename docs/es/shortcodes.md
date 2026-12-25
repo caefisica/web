@@ -104,6 +104,15 @@ que hay que copiar las nuevas a mano antes de que se borren.
 | `last`      | Cuántos almuerzos y cenas mostrar, desde el último.    |
 | `breakfast` | `true` muestra los desayunos en lugar de las bandejas. |
 
+## `photos`
+
+Fotos pequeñas de la carpeta de la página, de dos en dos y con su texto. Cada
+una se abre en el visor.
+
+```markdown
+{{< photos "entrada.webp" "Entrada del primer piso" "cola.webp" "La cola" >}}
+```
+
 ## `img` e `img-simple`
 
 Imagen de la carpeta de la página. `src` se busca como fragmento del nombre de

@@ -57,6 +57,13 @@ No hay tickets de papel. Aunque lo saques en persona, tu ticket aparece en el
 app: ábrelo antes de llegar a la puerta y ten tu documento a la mano. Es
 personal, no puedes pasárselo a otro.
 
+El comedor tiene una entrada en cada piso. Las fotos son del
+[Comité de Comensales](https://www.facebook.com/comitedecomensales.unmsm/photos).
+
+{{< photos
+  "entrada-primer-piso.webp" "Entrada del primer piso"
+  "entrada-segundo-piso.webp" "Entrada del segundo piso" >}}
+
 ## Si te quedaste sin ticket
 
 Todavía puedes comer con los rezagados:
@@ -66,6 +73,10 @@ Todavía puedes comer con los rezagados:
 - **Cena:** no necesitas ticket. Entras desde las 17:30.
 
 Las dos colas son distintas y se forman afuera del comedor, a cada lado.
+
+{{< photos
+  "cola-almuerzo.webp" "Cola de rezagados del almuerzo"
+  "cola-cena.webp" "Cola de rezagados de la cena" >}}
 
 ## Quién entra sin hacer la cola
 
