@@ -5,8 +5,8 @@ on:
   pull_request:
   push:
     branches: [master]
-  # Hugo decide con la fecha del build qué convocatorias siguen abiertas, así
-  # que el sitio se publica de nuevo cada día aunque nada cambie.
+  # Hugo decides with the date of the build which calls are still open, so the
+  # site is published again every day.
   schedule:
     - cron: "0 12 * * *"
 
@@ -32,8 +32,8 @@ jobs:
 
       - run: bun run check
 
-  # Si harvest.yml deja de terminar alguna fuente (docs/es/oportunidades.md),
-  # este job falla y GitHub avisa por correo.
+  # Fails, and GitHub sends a mail, when harvest.yml has stopped finishing a
+  # source.
   harvest-age:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest

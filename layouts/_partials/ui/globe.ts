@@ -1,4 +1,4 @@
-// The globe that every map of the site draws; see docs/en/fisicos.md. This file
+// The globe that every map of the site draws; see docs/physicists.md. This file
 // joins its parts, which are in globe/.
 import { Land } from "./globe/dots";
 import { listenToGestures } from "./globe/gestures";

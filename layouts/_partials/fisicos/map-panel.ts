@@ -1,5 +1,5 @@
 // The panel beside the map of /fisicos/: the people of the places picked, or
-// one person and the path the globe draws; see docs/en/fisicos.md.
+// one person and the path the globe draws; see docs/physicists.md.
 import type { Globe, Place } from "../ui/globe";
 import { avatar, type Person as Found } from "./people-search";
 

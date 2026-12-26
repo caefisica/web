@@ -1,86 +1,74 @@
-# Código de Conducta
+# Code of conduct
 
-En el [@caefisica](https://linktr.ee/caefisica), nos comprometemos a crear un
-entorno abierto, acogedor e inclusivo para todos los miembros de nuestra
-comunidad, independientemente de su género, identidad y expresión de género,
-edad, identidad y orientación sexual, discapacidad, apariencia física, raza,
-etnia, religión (o la falta de ella), o nivel de experiencia.
+At [@caefisica](https://linktr.ee/caefisica) we are committed to an open,
+welcoming and inclusive environment for every member of our community,
+regardless of gender, gender identity and expression, age, sexual orientation,
+disability, physical appearance, race, ethnicity, religion (or lack of it) or
+level of experience.
 
-Así que, hemos creado este Código de Conducta para establecer algunas pautas
-básicas sobre cómo nos tratamos unos a otros. Piensa en ello como una guía para
-ser un miembro estelar de la comunidad.
+## Our standards
 
-## Nuestros Estándares
+Behaviour that contributes to a positive environment:
 
-Aquí hay algunos ejemplos de comportamientos que contribuyen a crear un entorno
-positivo:
+- Respecting different points of view and experiences
+- Accepting constructive criticism
+- Focusing on what is best for the community
+- Showing empathy towards other members of the community
 
-- Ser respetuoso de los diferentes puntos de vista y experiencias
-- Aceptar las críticas constructivas
-- Enfocarse en lo que es mejor para la comunidad
-- Mostrar empatía hacia otros miembros de la comunidad
+Behaviour we do not tolerate:
 
-Y aquí hay algunos comportamientos que no toleramos:
+- Sexualised language or images, and unwelcome sexual attention or advances
+- Trolling, insulting or derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing other people's private information, such as a physical or email
+  address, without explicit permission
+- Any other conduct that could reasonably be considered inappropriate in a
+  professional setting
 
-- El uso de lenguaje o imágenes sexualizadas y atención o avances sexuales no
-  deseados
-- _Trolling_, comentarios insultantes/despectivos y ataques personales o
-  políticos
-- Acoso público o privado
-- Publicar información privada de otros, como una dirección física o
-  electrónica, sin permiso explícito
-- Cualquier otra conducta que razonablemente podría considerarse inapropiada en
-  un entorno profesional
+## Our responsibilities
 
-## Nuestras Responsabilidades
+Project maintainers are responsible for clarifying the standards of acceptable
+behaviour, and are expected to take appropriate and fair corrective action in
+response to any unacceptable behaviour.
 
-Los encargados del proyecto son responsables de aclarar los estándares de
-comportamiento aceptable y se espera que tomen medidas correctivas apropiadas y
-justas en respuesta a cualquier instancia de comportamiento inaceptable.
+Project maintainers have the right and the responsibility to remove, edit or
+reject comments, commits, code, wiki edits, issues and other contributions that
+do not follow this Code of Conduct, and to ban temporarily or permanently any
+contributor for other behaviour they consider inappropriate, threatening,
+offensive or harmful.
 
-Los mantenedores del proyecto tienen el derecho y la responsabilidad de
-eliminar, editar o rechazar comentarios, commits, código, ediciones de wiki,
-issues y otras contribuciones que no estén alineadas con este Código de
-Conducta, o de prohibir temporal o permanentemente a cualquier colaborador por
-otros comportamientos que consideren inapropiados, amenazantes, ofensivos o
-dañinos.
+## Scope
 
-## Alcance
+This Code of Conduct applies within our project spaces, and in public spaces
+when a person represents the project or its community.
 
-Este Código de Conducta se aplica tanto dentro de los espacios nuestros
-proyectos como en los espacios públicos cuando un individuo representa el
-proyecto o su comunidad.
+## Enforcement
 
-## Aplicación
+Report abusive, harassing or otherwise unacceptable behaviour to the
+[Ethics Committee](#ethics-committee). Every complaint is reviewed and
+investigated, and results in the response considered necessary and appropriate
+to the circumstances. The project team must keep the identity of whoever reports
+an incident confidential.
 
-Los casos de comportamiento abusivo, acosador o inaceptable pueden ser
-reportados contactando al [Comité de Ética](#comité-de-ética). Todas las quejas
-serán revisadas e investigadas y resultarán en una respuesta que se considere
-necesaria y apropiada a las circunstancias. El equipo del proyecto está obligado
-a mantener la confidencialidad con respecto a la persona que reporta un
-incidente.
+Project maintainers who do not follow or enforce the Code of Conduct in good
+faith may face temporary or permanent repercussions, as determined by other
+members of the team.
 
-Los mantenedores del proyecto que no sigan o hagan cumplir el Código de Conducta
-de buena fe pueden enfrentar repercusiones temporales o permanentes según lo
-determinen otros miembros del equipo de mantenimiento del proyecto.
+### Ethics Committee
 
-### Comité de Ética
-
-El actual Comité de Ética consiste de:
+The current members are:
 
 - David Duran
-  ([reporte privado en GitHub](https://github.com/caefisica/web/security/advisories/new))
+  ([private report on GitHub](https://github.com/caefisica/web/security/advisories/new))
 - Andrea Palacios
 - Liuba Ramos
 
-Puedes contactar a los miembros del Comité de Ética de forma individual o
-colectiva. Ten en cuenta que si contactas a los miembros individualmente, otros
-miembros aún pueden involucrarse en la resolución del problema.
+You can contact them individually or together. If you contact one of them, the
+others may still take part in resolving the problem.
 
-## Atribución
+## Attribution
 
-Este Código de Conducta está adaptado del Contributor Covenant, versión 1.4,
-disponible en
-[https://www.contributor-covenant.org/version/1/4/code-of-conduct.html](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html),
-y del Código de Conducta de WSSSPE5.1, disponible en
-[http://wssspe.researchcomputing.org.uk/wssspe5-1/wssspe5-1-code-of-conduct/](http://wssspe.researchcomputing.org.uk/wssspe5-1/wssspe5-1-code-of-conduct/).
+This Code of Conduct is adapted from the
+[Contributor Covenant, version 1.4](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html),
+and from the
+[Code of Conduct of WSSSPE5.1](http://wssspe.researchcomputing.org.uk/wssspe5-1/wssspe5-1-code-of-conduct/).

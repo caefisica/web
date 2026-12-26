@@ -1,70 +1,43 @@
-# Contribuir
+# Contributing
 
-Aceptamos guías de estudio, apuntes, correcciones y recursos nuevos. Para
-reportar un error o proponer algo, usa las
-[plantillas de incidencias](https://github.com/caefisica/caefisica.com/issues/new/choose).
+We take study guides, notes, corrections and new resources. To report an error
+or suggest something, open an
+[issue](https://github.com/caefisica/web/issues/new/choose).
 
-## Editar desde el navegador
+Write what the site publishes in Spanish. Write code comments and documentation
+in English.
 
-1. En la página que quieres cambiar, haz clic en «Edita esta página», al final.
-   Se abre el archivo en GitHub.
-2. Pulsa el lápiz para editar. El formato es Markdown.
-3. Pulsa «Commit changes» y describe qué cambiaste. GitHub te guía para abrir un
+## Edit in the browser
+
+1. On the page you want to change, click «Edita esta página» at the end. The
+   file opens on GitHub.
+2. Click the pencil and edit. The format is Markdown.
+3. Click «Commit changes» and describe the change. GitHub guides you to open a
    pull request.
 
-## Trabajar en tu equipo
+## Work on your computer
 
-Necesitas `git` y [mise](https://mise.jdx.dev).
+Install and start the site as the [README](../readme.md) shows. The scripts of
+[`package.json`](../package.json) are the tasks of the project. Always run Hugo
+through them: `bun run` puts the `tailwindcss` binary that Hugo calls on the
+`PATH`.
 
-```bash
-git clone https://github.com/caefisica/caefisica.com.git caefisica
-cd caefisica
-mise install
-bun run dev
-```
+The [manual](../docs/readme.md) has a page for each task, and
+[architecture](../docs/architecture.md) shows where the code is.
 
-`mise install` instala las herramientas de [`mise.toml`](../mise.toml) (Hugo
-extended, Bun, Node, Go y Wrangler). `bun run dev` instala las dependencias de
-`bun.lock`, compila e indexa el sitio y lo sirve en <http://localhost:1313>,
-borradores incluidos. Los scripts de [`package.json`](../package.json) son las
-tareas del proyecto.
-
-Ejecuta Hugo siempre con `bun run`. Hugo llama al binario `tailwindcss` para
-compilar el CSS y `bun run` pone `node_modules/.bin` en el `PATH` del script.
-
-## Comprobar un cambio
+## Check a change
 
 ```bash
 bun run fix
 bun run check
 ```
 
-`fix` da formato a plantillas, Markdown, scripts, YAML y JSON. `check` ejecuta
-lo mismo que CI: lint (`oxlint`, `markdownlint-cli2`, `gotmplfmt`, `actionlint`,
-`oxfmt --check`), `tsc --noEmit` y la compilación completa (`hugo --gc --minify`
+`fix` formats the files. `check` runs the same checks as the pull request.
 
-- `pagefind`). `check` solo comprueba, sin escribir.
+## Send it
 
-## Enviar el cambio
+Open a pull request to `master` that says what changes and why.
+[Workflows](../docs/workflows.md) lists what runs on it.
 
-Abre un pull request a `master` con un título y una descripción claros. El flujo
-[`checks`](workflows/ci.yml) corre en cada pull request:
-
-- `check` ejecuta `bun run check`.
-
-Si el pull request toca `content/`, el flujo
-[`url health`](workflows/check_broken_links.yml) revisa los enlaces de las
-páginas que cambia. Para revisar todos antes, ejecuta `bun run links`.
-
-Al participar aceptas el [Código de Conducta](../CODE_OF_CONDUCT.md) y publicas
-tu aporte bajo la [licencia Apache 2.0](../LICENCE).
-
-## Qué puedes aportar
-
-- [Agregar un curso](../docs/es/cursos.md) con su guía, libros y sílabos.
-- [Agregar una entrada de blog](../docs/es/blog.md).
-- Insertar tablas, avisos, imágenes, PDF o diagramas con los
-  [shortcodes](../docs/es/shortcodes.md).
-- El mapa del código está en [arquitectura](../docs/es/architecture.md) y el
-  resto del manual en [docs](../docs/es/readme.md)
-  ([English](../docs/en/readme.md)).
+By taking part you accept the [Code of Conduct](../CODE_OF_CONDUCT.md) and
+publish your work under the [Apache 2.0 licence](../LICENCE).

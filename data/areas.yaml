@@ -1,5 +1,5 @@
 # The 12 research areas of the site, in the order every page lists them. The
-# rules for sorting an item are in docs/en/investigacion.md.
+# rules for sorting an item are in docs/research.md.
 #
 # `titles` are regular expressions over a title in lowercase and without
 # accents, unless `except` matches it. When no area is left, `sources` gives the area by the

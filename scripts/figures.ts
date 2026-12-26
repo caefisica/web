@@ -1,6 +1,6 @@
 // Compiles every Typst figure in content/ to an SVG in assets/figuras/, which
 // the svg shortcode inlines. With --watch it recompiles a figure when it
-// changes. The pipeline is documented in docs/en/architecture.md.
+// changes. The pipeline is documented in docs/figures.md.
 import { stat, watch } from "node:fs/promises";
 import { dirname, join, relative } from "node:path";
 import { $, Glob } from "bun";

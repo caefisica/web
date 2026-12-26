@@ -1,6 +1,6 @@
 # The areas of what the rules in data/areas.yaml sort wrongly or cannot sort,
 # by the id each list uses. An empty list leaves the item without an area.
-# docs/en/investigacion.md explains when to add one.
+# docs/research.md explains when to add one.
 
 groups:
   unmsm-ecyt: [ensenanza]

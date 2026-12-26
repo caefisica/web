@@ -1,5 +1,5 @@
 // Fails when a built page loads an external origin its Content-Security-Policy
-// blocks. The policy is documented in docs/en/despliegue.md.
+// blocks. The policy is documented in docs/deployment.md.
 import { Glob } from "bun";
 
 const PUBLIC = "public";
