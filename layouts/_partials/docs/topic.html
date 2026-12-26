@@ -1,5 +1,6 @@
 {{- /* The body of a topic page, in the order a student needs it: the notes, the videos, then a row for every exam problem about it, newest exam first. A row shows the start of the statement and opens to the rest and the solution. Search skips the problems, which it finds on their exam. Context: dict with page and topic, an entry of data/topics.html. */ -}}
-{{- partial "css.html" (slice "docs/topic" "docs/exam" "ui/card-link" "ui/markdown" "ui/rows") -}}
+{{- partial "css.html" (slice "docs/topic" "docs/exam" "ui/card-link" "ui/later" "ui/markdown" "ui/rows") -}}
+{{- partial "js.html" "ui/later" -}}
 {{- with .topic.notes }}
 	<section class="print:hidden">
 		<h2 id="apuntes">Apuntes</h2>
@@ -23,7 +24,7 @@
 {{- with .topic.problems }}
 	<h2 id="problemas">Problemas de exámenes</h2>
 	{{ partial "docs/print.html" (dict "page" $.page "solutions" true) }}
-	<div class="markdown print-exam problems" data-pagefind-ignore="all">
+	<div class="markdown print-exam problems later" data-pagefind-ignore="all">
 		{{- range . }}
 			{{- $problem := index (partialCached "docs/exam-problems.html" .exam .exam.Path) .index }}
 			{{- with .exam.Store.GetSortedMapValues "contentStyles" }}{{ partial "css.html" . }}{{ end }}

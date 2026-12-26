@@ -1,11 +1,12 @@
 {{- /* The body of a guide or section page: a course by docs/course.html; any other page has its byline, its text and, for a section, cards for what it holds. Context: the page. */ -}}
-{{- partial "css.html" "ui/markdown" -}}
+{{- partial "css.html" (slice "ui/later" "ui/markdown") -}}
+{{- partial "js.html" "ui/later" -}}
 {{- if partial "docs/is-course.html" . -}}
 	{{ partial "docs/course.html" . }}
 {{- else -}}
 	{{- with .Params.contributors }}{{ partial "article/byline.html" (dict "page" $) }}{{ end }}
 	{{- if .Params.working }}{{ partial "docs/working-notice.html" . }}{{ end }}
-	<div class="markdown">{{ .Content }}</div>
+	<div class="markdown later">{{ .Content }}</div>
 	{{- partial "docs/practice.html" . }}
 	{{- if .IsSection }}{{ partial "docs/section-index.html" . }}{{ end -}}
 {{- end -}}

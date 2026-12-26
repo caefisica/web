@@ -67,6 +67,19 @@ function start(gallery: HTMLElement) {
     scrollToCard(next, calm ? "instant" : "smooth");
   });
 
-  center(0);
   buttons.hidden = false;
+  whenNear(gallery, () => center(0));
+}
+
+/** Putting the cards in order lays them out, which the first paint need not wait for. */
+function whenNear(gallery: HTMLElement, act: () => void) {
+  const near = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      near.disconnect();
+      act();
+    },
+    { rootMargin: "100% 0px" },
+  );
+  near.observe(gallery);
 }

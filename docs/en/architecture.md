@@ -151,7 +151,18 @@ which does `Get` on the YAML inside the bundle and unmarshals it with
 - `module.toml` mounts `pdfjs-dist` from `node_modules` in `assets/js/vendor/`,
   and the Jost fonts (`.woff2` only) in `static/fonts/jost/`.
   `assets/js/vendor/` is not edited. The Jost `@font-face` rules are in
-  `tokens.css`, and `site/head/fonts.html` preloads the upright Jost.
+  `tokens.css`, and `site/head/fonts.html` preloads the upright Jost. Until it
+  arrives the text shows in a font of the device, which `tokens.css` scales to
+  the width and the line of Jost, so the change moves almost nothing.
+- A page with a long body or list puts the class `later` on it and asks for
+  [`ui/later.css`](../../layouts/_partials/ui/later.css) and
+  [`ui/later.ts`](../../layouts/_partials/ui/later.ts). The browser then lays
+  out only what is near the screen before the first paint, and the script lays
+  out the rest after the load, a few items at a time. A jump to a heading lays
+  out everything at once, so it lands in the right place.
+- A control that needs a script is in the page from the start, and its CSS hides
+  it with `@media (scripting: none)`. A script that showed it would push the
+  page down.
 
 **The formulas.** Hugo cannot run Typst, so
 [`scripts/math.ts`](../../scripts/math.ts) runs first. It finds every LaTeX
@@ -199,8 +210,9 @@ and text.
 `.typ` file in `content/` to an SVG under `assets/figuras/`, at the same path,
 which git ignores. It swaps the colours of
 [`assets/typst/colores.typ`](../../assets/typst/colores.typ) for the theme's
-variables, prefixes the SVG's ids so two figures on a page do not clash, and
-sizes it in pixels. It skips a figure whose SVG is newer than the figure and
+variables, prefixes the SVG's ids so two figures on a page do not clash, sizes
+it in pixels and rounds its coordinates to a hundredth of a point, which takes a
+third off its weight. It skips a figure whose SVG is newer than the figure and
 than every file in `assets/typst/`. The `svg` shortcode inlines the result
 ([shortcodes](shortcodes.md#svg)). A figure that Typst cannot compile stops the
 build.

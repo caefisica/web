@@ -153,7 +153,18 @@ vuelca con `transform.Unmarshal` en una fila por libro, con un botón por enlace
 - `module.toml` monta `pdfjs-dist` desde `node_modules` en `assets/js/vendor/`,
   y las fuentes de Jost (solo `.woff2`) en `static/fonts/jost/`.
   `assets/js/vendor/` no se edita. Las `@font-face` de Jost están en
-  `tokens.css`, y `site/head/fonts.html` precarga la Jost recta.
+  `tokens.css`, y `site/head/fonts.html` precarga la Jost recta. Hasta que
+  llega, el texto usa una fuente del dispositivo, que `tokens.css` escala al
+  ancho y a la línea de Jost, y así el cambio casi no mueve nada.
+- Una página con un texto o una lista largos le pone la clase `later` y pide
+  [`ui/later.css`](../../layouts/_partials/ui/later.css) y
+  [`ui/later.ts`](../../layouts/_partials/ui/later.ts). El navegador calcula
+  entonces solo lo que está cerca de la pantalla antes de pintar, y el script
+  calcula el resto después de la carga, de a pocos elementos. Un salto a un
+  título lo calcula todo de una vez, y así llega al lugar correcto.
+- Un control que necesita un script está en la página desde el inicio, y su CSS
+  lo oculta con `@media (scripting: none)`. Si lo mostrara el script, empujaría
+  la página hacia abajo.
 
 **Las fórmulas.** Hugo no puede ejecutar Typst, así que
 [`scripts/math.ts`](../../scripts/math.ts) corre antes. Busca cada fórmula LaTeX
@@ -200,9 +211,10 @@ el MathML de cada fórmula, con una clave que sale de su tipo y su texto.
 archivo `.typ` de `content/` a un SVG en `assets/figuras/`, con la misma ruta,
 que git ignora. Cambia los colores de
 [`assets/typst/colores.typ`](../../assets/typst/colores.typ) por las variables
-del tema y antepone un prefijo a los ids del SVG, para que dos figuras de una
-página no choquen. Omite una figura cuyo SVG es más nuevo que ella y que los
-archivos de `assets/typst/`. El shortcode `svg` inserta el resultado
+del tema, antepone un prefijo a los ids del SVG, para que dos figuras de una
+página no choquen, y redondea sus coordenadas a una centésima de punto, lo que
+le quita un tercio del peso. Omite una figura cuyo SVG es más nuevo que ella y
+que los archivos de `assets/typst/`. El shortcode `svg` inserta el resultado
 ([shortcodes](shortcodes.md#svg)). Una figura que Typst no puede compilar
 detiene la compilación.
 

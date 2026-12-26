@@ -112,10 +112,8 @@ if (root && input) {
     saveInAddress();
   }
 
-  input.hidden = false;
   input.addEventListener("input", onFilter);
   if (menu) {
-    menu.hidden = false;
     menu.addEventListener("change", onFilter);
   }
 

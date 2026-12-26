@@ -11,7 +11,7 @@
 <section class="section-group band" id="{{ .id }}">
 	<h2>{{ .office }} <span class="count">{{ $total }}</span></h2>
 	<div class="faculty-body">
-		<p class="department-head">
+		<p class="department-head text-links">
 			Dirige: {{ partial "facultad/head.html" (partial "data/office.html" .office) }}. {{ sub $total $part }} de sus {{ $total }} docentes trabajan a tiempo completo, según <a href="{{ .source }}">la lista de 2026</a>.
 		</p>
 		<div class="department">

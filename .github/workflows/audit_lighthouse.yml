@@ -2,6 +2,7 @@ name: lighthouse
 
 on:
   workflow_dispatch:
+  # ci.yml audits the site after each deploy.
   workflow_call:
 
 permissions:
@@ -11,6 +12,27 @@ jobs:
   lighthouse:
     runs-on: ubuntu-latest
 
+    # One page of each kind; the heaviest one when a kind has several.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: inicio, path: / }
+          - { name: articulo, path: /blog/becas/ }
+          - { name: curso, path: /unmsm/pregrado/plan-2018/cfo502/ }
+          - name: tema
+            path: /unmsm/pregrado/plan-2018/cfo805/tema-coordenadas/
+          - name: examen
+            path: /unmsm/pregrado/plan-2018/cfe111b/examen-final-2020-ii/
+          - name: apunte
+            path: /apuntes/relatividad-general/1-geometr%C3%ADa-diferencial/
+          - { name: tramite, path: /unmsm/tramites/formato/ }
+          - { name: fisicos, path: /fisicos/ }
+          - { name: charlas, path: /grabaciones/ }
+          - { name: tesis, path: /tesis/ }
+          - { name: convocatoria, path: /oportunidades/senamhi/ }
+          - { name: posgrado, path: /posgrado/ }
+
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -18,10 +40,9 @@ jobs:
 
       - uses: treosh/lighthouse-ci-action@f7fbad214a576787230bb9581f4137bc3cbef008 # 13.9.0
         with:
-          urls: |
-            https://web.caefisica.workers.dev/
-            https://web.caefisica.workers.dev/blog/
+          urls: https://web.caefisica.workers.dev${{ matrix.path }}
           configPath: ./.github/lighthouserc.cjs
           runs: 3
           uploadArtifacts: true
+          artifactName: lighthouse-${{ matrix.name }}
           temporaryPublicStorage: true

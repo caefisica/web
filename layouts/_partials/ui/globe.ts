@@ -1,6 +1,6 @@
 // The globe that every map of the site draws; see docs/en/fisicos.md. This file
 // joins its parts, which are in globe/.
-import { paintDots } from "./globe/dots";
+import { Land } from "./globe/dots";
 import { listenToGestures } from "./globe/gestures";
 import { paintLabels, paintTowns, Room } from "./globe/labels";
 import { Markers, type Cluster } from "./globe/markers";
@@ -34,6 +34,7 @@ const PERU = { lon: -75, lat: -9.3, span: 21 };
 export class Globe {
   private readonly view = new View(() => this.draw());
   private readonly surface: Surface;
+  private readonly land = new Land();
   private readonly markers: Markers;
   private readonly routes: Routes;
   private lit: string[];
@@ -233,7 +234,7 @@ export class Globe {
     const isGathering = this.markers.update(this.view, dt);
 
     paintDisc(this.surface);
-    paintDots(this.surface, this.masks, this.lit);
+    this.land.paint(this.surface, this.masks, this.lit);
     const isTravelling = this.routes.paint(this.surface);
     this.markers.paint(this.surface, (cluster) => this.isOn(cluster));
     const isNaming = this.paintNames();

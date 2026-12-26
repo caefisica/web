@@ -10,7 +10,7 @@
 <div class="py-page">
 	{{ partial "ui/index-head.html" (dict "page" .) }}
 	<section class="level-guide" id="niveles">
-		<p>Una lista larga de publicaciones dice poco si no se mira dónde salieron. El <a href="https://julkaisufoorumi.fi/en">Foro de Publicaciones de Finlandia</a>, un panel de científicos, le da a cada revista un nivel. Describe a la revista, no a cada artículo ni a quien lo firma.</p>
+		<p class="text-links">Una lista larga de publicaciones dice poco si no se mira dónde salieron. El <a href="https://julkaisufoorumi.fi/en">Foro de Publicaciones de Finlandia</a>, un panel de científicos, le da a cada revista un nivel. Describe a la revista, no a cada artículo ni a quien lo firma.</p>
 		<dl>
 			{{- range $levels }}
 				<div>
@@ -28,7 +28,7 @@
 		)
 		}}
 		<section class="section-group">
-			<ul class="rows">
+			<ul class="rows later">
 				{{- range $journals }}
 					{{- $note := slice }}
 					{{- with .publisher }}{{ $note = $note | append . }}{{ end }}

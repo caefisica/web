@@ -25,7 +25,7 @@
 		)
 		}}
 		<section class="section-group">
-			<ul class="rows">
+			<ul class="rows later">
 				{{- range $rows }}
 					{{ partial "organizaciones/row.html" (dict "place" .place "n" .n "kind" (index $names .place.kind) "menu" true) }}
 				{{- end }}

@@ -140,7 +140,7 @@
   question:
     Un imán separa átomos de espín 3/2 en cuatro haces. ¿Cómo se reparten?
   detail:
-    Vienen de otro imán, orientado en x, con espín +ħ/2. Este los separa en z.
+    Vienen de otro imán, orientado en x, con espín +1/2. Este los separa en z.
   options:
     [Los cuatro por igual, Más en los del medio, Más en los de los extremos]
   right: 2

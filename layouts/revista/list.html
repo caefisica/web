@@ -10,7 +10,7 @@
 		{{- range $i := $data.issues }}
 			<section class="section-group band" id="v{{ $i.volume }}-n{{ $i.number }}">
 				<h2>Vol. {{ $i.volume }}, n.º {{ $i.number }}{{ with $i.year }} · {{ . }}{{ end }} {{ partial "ui/count.html" (dict "n" (len $i.articles) "one" "artículo" "many" "artículos") }}</h2>
-				<ul class="rows">
+				<ul class="rows later">
 					{{- range $i.articles }}{{ partial "revista/row.html" (dict "article" . "issue" $i "areas" (index $areas (.doi | default .url))) }}{{ end }}
 				</ul>
 			</section>
