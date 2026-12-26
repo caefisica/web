@@ -40,6 +40,9 @@ export class Land {
 
   /** `lit` and `masks` count as changed when they are another object. */
   paint({ ctx, view, colors }: Surface, masks: Masks, lit: string[]): void {
+    // The first frames come before the masks do.
+    if (!masks.land.length) return;
+
     const { canvas } = this.ctx;
     const { width, height } = ctx.canvas;
     const { lon, lat, zoom } = view;
