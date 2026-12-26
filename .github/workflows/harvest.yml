@@ -1,10 +1,8 @@
 name: harvest
 
-# Recolecta las convocatorias (docs/es/oportunidades.md) y, si pasan las
-# verificaciones, las publica con un commit firmado en master.
 on:
   workflow_dispatch:
-  # Dos horas antes de la publicación diaria de ci.yml.
+  # Two hours before ci.yml publishes the site.
   schedule:
     - cron: "0 10 * * *"
 

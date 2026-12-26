@@ -1,6 +1,6 @@
 # Research groups abroad and how to do a postgraduate degree in each place, for
 # content/posgrado. Every fact comes from the page it links; the
-# rules for adding a place are in docs/en/posgrado-extranjero.md.
+# rules for adding a place are in docs/postgraduate-abroad.md.
 #
 # `groups` maps an area id to its groups, each with its own page. `place` is the
 # id of the institution in physicists.json, when it has one; without it, `lat`

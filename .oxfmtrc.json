@@ -3,18 +3,17 @@
   "printWidth": 80,
   "proseWrap": "always",
   "ignorePatterns": [
-    // Conserva los archivos de terceros en su formato publicado.
     "assets/js/vendor/**",
-    // Cada formateador se encarga de su tipo de archivo.
+    // gotmplfmt formats the templates.
     "layouts/**/*.{html,xml,txt,json,headers}",
-    // El bot de revisión escribe estos fragmentos; el formato cambiaría su LaTeX.
+    // The review site writes these chunks, and formatting would change their LaTeX.
     "transcripts/**",
-    // Los recolectores escriben sus archivos; el formato reescribiría cada uno.
+    // The collectors rewrite these files in their own format.
     "harvest/**/*.json",
     "data/opportunities.json",
     "data/calls/**",
-    // Conserva las acciones de Hugo y los shortcodes del front matter.
+    // Formatting breaks the Hugo actions in the front matter.
     "archetypes/offering.md",
-    "archetypes/professor.md"
+    "archetypes/exam.md"
   ]
 }

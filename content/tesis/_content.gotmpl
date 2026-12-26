@@ -1,6 +1,6 @@
 {{- /*
 One page per thesis in data/theses.json, at its Cybertesis handle number. The page shows the abstract and links the full text on Cybertesis, which holds the PDF.
-docs/en/tesis.md says where the data comes from.
+docs/theses.md says where the data comes from.
 */ -}}
 {{- range hugo.Data.theses.theses -}}
 	{{- /* Abstracts are plain text: read as Markdown, a formula such as "[Y0.8Ca0.2] (Ba0.5Sr0.5)2" becomes a link. Each paragraph goes in as an escaped raw HTML block, which Goldmark (unsafe = true) passes through unparsed; Hugo's security policy refuses "text/html" content. */ -}}

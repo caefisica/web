@@ -1,4 +1,4 @@
-// Writes assets/maps/land.bin, whose format is in docs/en/fisicos.md.
+// Writes assets/maps/land.bin, whose format is in docs/physicists.md.
 import { YAML } from "bun";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import {

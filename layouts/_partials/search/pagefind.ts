@@ -1,5 +1,5 @@
 // The Pagefind engine. It is about 155 KB, so it loads when a reader shows
-// that they are about to search; see docs/en/despliegue.md.
+// that they are about to search.
 import params from "@params";
 import { loadVocabulary } from "./vocabulary";
 

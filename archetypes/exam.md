@@ -4,7 +4,7 @@ exam: ""
 semester: ""
 author: ""
 original: ""
-date: { { .Date } }
+date: {{ .Date }}
 draft: false
 math: true
 layout: "exam"

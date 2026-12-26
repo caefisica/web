@@ -14,7 +14,7 @@
 			{{- with $trail }}<span hidden data-pagefind-meta="section:{{ delimit . " › " }}"></span>{{ end }}
 			{{- $keywords := partial "search/keywords.html" . }}
 			{{- with $keywords }}<span hidden data-pagefind-meta="keywords:{{ delimit . ", " }}"></span>{{ end }}
-			{{- /* A search equal to one of these goes first; see pin() in search/dialog.ts. */}}
+			{{- /* A search equal to one of these goes first; see pin() in search/query.ts. */}}
 			{{- $exact := $keywords }}
 			{{- if and .Params.showInformationBox .Params.id }}{{ $exact = $exact | append .Title }}{{ end }}
 			{{- range uniq (apply $exact "partial" "search/fold.html" ".") }}<span hidden data-pagefind-filter="exact:{{ . }}"></span>{{ end }}

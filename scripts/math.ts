@@ -1,7 +1,7 @@
 // Renders every LaTeX formula in content/, transcripts/ and publication titles
 // to MathML with Typst and writes assets/math.json, which layouts/_partials/math/formula.html reads. With
 // --watch it keeps running and renders the formulas that a change adds. The
-// pipeline is documented in docs/en/architecture.md.
+// pipeline is documented in docs/formulas.md.
 import { watch } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

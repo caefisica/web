@@ -1,4 +1,4 @@
-# Where each photo in static/images/personas/<slug>.webp or .jpg came from, keyed by slug; see docs/fisicos.md.
+# Where each photo in static/images/personas/<slug>.webp or .jpg came from, keyed by slug; see docs/people.md.
 # A photo from Wikimedia Commons has author, license, licenseUrl and source: its licence requires them next to the photo.
 # A photo the person sent us has `sent: true` and shows no credit.
 adolfo-maximo-poma-bernaola:

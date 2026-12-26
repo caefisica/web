@@ -1,4 +1,4 @@
-// Counts one page view. docs/en/despliegue.md lists what the Worker stores.
+// Counts one page view. docs/deployment.md lists what the Worker stores.
 import params from "@params";
 
 function referrer(): string {
