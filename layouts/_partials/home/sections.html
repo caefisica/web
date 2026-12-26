@@ -1,8 +1,12 @@
 {{- /* What the site holds, one section at a time, in the order of the main menu. The courses come first, in the hero. */ -}}
+{{- partial "css.html" "ui/later" -}}
+{{- partial "js.html" "ui/later" -}}
 {{- $calls := sort (partial "oportunidades/open.html" .) "closes" -}}
 {{- $places := len hugo.Data.abroad.institutions -}}
-{{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Elige una respuesta y el dibujo te muestra qué ocurre." "body" (partial "home/problems.html" .) "isWide" true) }}
-<div class="mx-auto w-full max-w-page px-gutter">
+<div class="later">
+	{{- partial "home/section.html" (dict "title" "Practica con exámenes reales." "note" "Elige una respuesta y el dibujo te muestra qué ocurre." "body" (partial "home/problems.html" .) "isWide" true) }}
+</div>
+<div class="later mx-auto w-full max-w-page px-gutter">
 	{{- partial "home/section.html" (dict "title" "Qué se investiga hoy." "note" "Tesis, artículos y charlas del Perú, por área." "body" (partial "home/research.html" .)) }}
 	{{- partial "home/section.html" (dict "title" "Dónde seguir estudiando." "note" (printf "%d universidades e institutos en %d países." $places (len (partialCached "posgrado/countries.html" ""))) "body" (partial "home/abroad.html" .) "label" "Comparar lugares" "page" "/posgrado") }}
 	{{- with $calls }}

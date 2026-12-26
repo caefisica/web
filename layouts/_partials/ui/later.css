@@ -1,0 +1,11 @@
+/* A long page lays out only what is near the screen, so that the first paint does not wait for the rest. later.ts lays out the rest once the page has loaded. */
+@layer components {
+  .later > * {
+    @media screen {
+      content-visibility: auto;
+      contain-intrinsic-block-size: auto 5rem;
+      /* A hover fill or a focus ring that reaches past the item is not cut. */
+      overflow-clip-margin: 1.5rem;
+    }
+  }
+}

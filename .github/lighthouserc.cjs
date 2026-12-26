@@ -1,33 +1,31 @@
-// Lighthouse CI turns a budgets file into assertions that pass when the best run
-// passes. These are the same budgets as assertions on the median of the runs.
-const budgets = require("./budget.json");
+// What a page must reach on Lighthouse's phone, on the median of its runs.
+// The time a runner takes varies, so performance has a margin; the other scores
+// do not vary.
+const KIB = 1024;
 
-const assertMatrix = budgets.map(
-  ({ path, timings = [], resourceSizes = [], resourceCounts = [] }) => {
-    if (path !== "/*")
-      throw new Error(`budget.json path ${path}: only /* is supported`);
-    const assertions = {};
-    for (const { metric, budget } of timings) {
-      assertions[metric] = ["error", { maxNumericValue: budget }];
-    }
-    for (const { resourceType, budget } of resourceCounts) {
-      assertions[`resource-summary:${resourceType}:count`] = [
-        "error",
-        { maxNumericValue: budget },
-      ];
-    }
-    for (const { resourceType, budget } of resourceSizes) {
-      assertions[`resource-summary:${resourceType}:size`] = [
-        "error",
-        { maxNumericValue: budget * 1024 },
-      ];
-    }
-    return {
-      matchingUrlPattern: ".*",
-      aggregationMethod: "median",
-      assertions,
-    };
+const score = (minScore) => ["error", { minScore }];
+const atMost = (maxNumericValue) => ["error", { maxNumericValue }];
+
+const assertions = {
+  "categories:performance": score(0.95),
+  "categories:accessibility": score(1),
+  "categories:best-practices": score(1),
+  "categories:seo": score(1),
+
+  "largest-contentful-paint": atMost(2500),
+  "cumulative-layout-shift": atMost(0.05),
+
+  "resource-summary:script:size": atMost(150 * KIB),
+  "resource-summary:total:size": atMost(500 * KIB),
+  "resource-summary:third-party:count": atMost(10),
+};
+
+module.exports = {
+  ci: {
+    assert: {
+      assertMatrix: [
+        { matchingUrlPattern: ".*", aggregationMethod: "median", assertions },
+      ],
+    },
   },
-);
-
-module.exports = { ci: { assert: { assertMatrix } } };
+};

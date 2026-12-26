@@ -6,7 +6,7 @@
 		{{- range $slug, $_ := hugo.Data.photos }}
 			{{- with site.GetPage (printf "/personas/%s" $slug) }}
 				<li>
-					<a href="{{ .RelPermalink }}">
+					<a href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
 						{{- partial "ui/avatar.html" (dict "page" . "size" 48) -}}
 						<span class="mark-tip">{{ .Title }}</span>
 					</a>

@@ -1,0 +1,7 @@
+{{- /* What a page says of itself to search engines and to whoever shares it. A semester of a course has no text of its own, so its course and its date say it. Context: the page. Returns plain text. */ -}}
+{{- $description := .Description -}}
+{{- if and (not $description) (eq .Layout "offering") -}}
+	{{- $description = printf "Sílabos, docentes y material de %s en el semestre %s." .Parent.Title .Params.semester -}}
+{{- end -}}
+{{- if and (not $description) .IsPage }}{{ $description = .Summary }}{{ end -}}
+{{- return plainify ($description | default site.Params.description) -}}

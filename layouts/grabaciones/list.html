@@ -17,7 +17,7 @@
 			{{- range $data.recordings }}{{ if hasPrefix .month $year }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
 			<section class="section-group band" id="{{ $year }}">
 				<h2>{{ $year }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "charla" "many" "charlas") }}</h2>
-				<ul class="rows">
+				<ul class="rows later">
 					{{- range $rows }}{{ partial "grabaciones/row.html" (dict "recording" . "areas" (index $areas .id)) }}{{ end }}
 				</ul>
 			</section>

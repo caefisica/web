@@ -31,6 +31,14 @@
     }
   }
 
+  /* In the page from the first paint, so that nothing moves when the script arrives. */
+  .list-filter,
+  .list-menu {
+    @media (scripting: none) {
+      display: none;
+    }
+  }
+
   .list-filter {
     flex: 1 1 16rem;
     max-width: 22rem;

@@ -37,5 +37,6 @@ function queue(): void {
 if (links.length) {
   addEventListener("scroll", queue, { passive: true });
   addEventListener("resize", queue, { passive: true });
-  update();
+  // With the first frame, whose layout is due anyway: asking for the positions now would add one.
+  queue();
 }

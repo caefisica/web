@@ -1,10 +1,13 @@
 // Safari does not let the keyboard focus a scrolling box without a tabindex.
 const focusWhenScrollable = new ResizeObserver((entries) => {
-  for (const { target } of entries) {
-    const box = target as HTMLElement;
-    if (box.scrollWidth > box.clientWidth) box.tabIndex = 0;
+  const boxes = entries.map(({ target }) => target as HTMLElement);
+  // All are read before any is written: a write makes the next read lay out the page again.
+  const areWide = boxes.map((box) => box.scrollWidth > box.clientWidth);
+
+  boxes.forEach((box, i) => {
+    if (areWide[i]) box.tabIndex = 0;
     else box.removeAttribute("tabindex");
-  }
+  });
 });
 
 for (const box of document.querySelectorAll(

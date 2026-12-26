@@ -34,7 +34,7 @@
 			</tbody>
 		</table>
 	</div>
-	<p class="students-note">
+	<p class="students-note text-links">
 		{{- range where .schools "graduates" nil }}{{ $name := .name }}{{ with .entrants }}{{ range $year, $n := . }}{{ $name }} recibió {{ $n }} ingresantes en {{ $year }}. {{ end }}{{ end }}{{ end -}}
 		Son las <a href="{{ .numbers }}">cifras de la facultad</a> al {{ partial "ui/date.html" (time.AsTime .checked) }}. Faltan los egresados de 2026, porque el año no había terminado.
 	</p>

@@ -40,6 +40,68 @@
     U+2215, U+FEFF, U+FFFD;
 }
 
+/* What the text shows until Jost arrives: a font of the device, scaled to Jost's average width in Spanish text and to its line, so that the swap moves almost nothing. Arial is on computers and iPhones, Roboto on Android. */
+@font-face {
+  font-family: "Jost Fallback";
+  font-weight: 100 450;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  size-adjust: 95.8%;
+  ascent-override: 111.7%;
+  descent-override: 39.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Jost Fallback";
+  font-weight: 451 550;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  size-adjust: 99.6%;
+  ascent-override: 107.4%;
+  descent-override: 37.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Jost Fallback";
+  font-weight: 551 900;
+  src:
+    local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  size-adjust: 96.3%;
+  ascent-override: 111.1%;
+  descent-override: 38.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Jost Fallback Android";
+  font-weight: 100 450;
+  src: local("Roboto"), local("Roboto-Regular");
+  size-adjust: 96.8%;
+  ascent-override: 110.5%;
+  descent-override: 38.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Jost Fallback Android";
+  font-weight: 451 550;
+  src: local("Roboto Medium"), local("Roboto-Medium");
+  size-adjust: 99.8%;
+  ascent-override: 107.2%;
+  descent-override: 37.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Jost Fallback Android";
+  font-weight: 551 900;
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  size-adjust: 101.8%;
+  ascent-override: 105.1%;
+  descent-override: 36.8%;
+  line-gap-override: 0%;
+}
+
 /* Static, because Tailwind does not see the stylesheets of the components, which read these properties. */
 @theme static {
   --breakpoint-sm: 36rem;
@@ -51,9 +113,10 @@
   --container-page: 82.5rem;
 
   --font-sans:
-    "Jost", system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", roboto,
-    "Helvetica Neue", arial, "Noto Sans", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    "Jost", "Jost Fallback", "Jost Fallback Android", system-ui, -apple-system,
+    blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial,
+    "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
   --font-mono:
     sfmono-regular, menlo, monaco, consolas, "Liberation Mono", "Courier New",
     monospace;

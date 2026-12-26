@@ -4,6 +4,7 @@
 import { stat, watch } from "node:fs/promises";
 import { dirname, join, relative } from "node:path";
 import { $, Glob } from "bun";
+import { optimize } from "svgo";
 
 const CONTENT = "content";
 const OUTPUT = "assets/figuras";
@@ -25,6 +26,9 @@ const PAINT = /\b(fill|stroke)="#([0-9a-f]{6})([0-9a-f]{2})?"/gi;
 // Typst names glyphs and clip paths by their content, so two figures on one
 // page would repeat an id. Each figure prefixes its own.
 const ID = /\bid="([^"]+)"|\bhref="#([^"]+)"|url\(#([^)]+)\)/g;
+// Decimals of a coordinate, in points. Typst writes nine, which made the paths
+// most of the weight of a page with figures; a hundredth of a point is not seen.
+const DECIMALS = 2;
 // Typst sizes the SVG in points. One point is 4/3 of a CSS pixel, so 12pt text
 // prints at the 16px of the page.
 const SIZE =
@@ -58,6 +62,24 @@ export function theme(svg: string, prefix: string): string {
     );
 }
 
+// Shapes keep their transforms, or a stroke would change its width.
+export function shorten(svg: string): string {
+  const { data } = optimize(svg, {
+    plugins: [
+      {
+        name: "convertPathData",
+        params: {
+          floatPrecision: DECIMALS,
+          applyTransforms: false,
+          // An arc in place of curves draws its edge a little differently.
+          makeArcs: { threshold: 0, tolerance: 0 },
+        },
+      },
+    ],
+  });
+  return data;
+}
+
 const target = (source: string) =>
   join(OUTPUT, relative(CONTENT, source)).replace(/\.typ$/, ".svg");
 
@@ -78,7 +100,7 @@ async function compile(source: string): Promise<void> {
   }
   // exam-problems.html knows the ids of a figure by this prefix.
   const prefix = `figura-${Bun.hash(source).toString(36)}`;
-  await Bun.write(output, theme(await Bun.file(raw).text(), prefix));
+  await Bun.write(output, shorten(theme(await Bun.file(raw).text(), prefix)));
   await $`rm -f ${raw}`;
 }
 

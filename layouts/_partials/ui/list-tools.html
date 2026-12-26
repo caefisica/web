@@ -1,6 +1,6 @@
-{{- /* The search box over a .filtered list and an optional menu beside it. list-tools.ts shows both. Context: dict with placeholder, empty (the text when nothing matches) and one of areas (the map data/areas-of.html returns for the list, whose rows carry data-area) or menu (dict with name, label, all and options, each option with id, name and n; rows carry data-<name>). */ -}}
-{{- partial "css.html" "ui/list-tools" -}}
-{{- partial "js.html" "ui/list-tools" -}}
+{{- /* The search box over a .filtered list and an optional menu beside it. Both need the script; list-tools.css hides them without scripting. Context: dict with placeholder, empty (the text when nothing matches) and one of areas (the map data/areas-of.html returns for the list, whose rows carry data-area) or menu (dict with name, label, all and options, each option with id, name and n; rows carry data-<name>). */ -}}
+{{- partial "css.html" (slice "ui/later" "ui/list-tools") -}}
+{{- partial "js.html" (slice "ui/later" "ui/list-tools") -}}
 {{- $menu := .menu -}}
 {{- with .areas -}}
 	{{- $all := . -}}
@@ -13,9 +13,9 @@
 	{{- $menu = dict "name" "area" "label" "Área de investigación" "all" "Todas las áreas" "options" $options -}}
 {{- end -}}
 <div class="list-tools">
-	<input class="list-filter" type="search" placeholder="{{ .placeholder }}" aria-label="{{ .placeholder }}" hidden />
+	<input class="list-filter" type="search" placeholder="{{ .placeholder }}" aria-label="{{ .placeholder }}" />
 	{{- with $menu }}
-		<select class="list-menu" name="{{ .name }}" aria-label="{{ .label }}" hidden>
+		<select class="list-menu" name="{{ .name }}" aria-label="{{ .label }}">
 			<option value="">{{ .all }}</option>
 			{{- range where .options "n" ">" 0 }}
 				<option value="{{ .id }}">{{ .name }} ({{ .n }})</option>

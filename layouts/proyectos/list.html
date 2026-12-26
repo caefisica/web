@@ -16,7 +16,7 @@
 			{{- range $grants }}{{ if hasPrefix .start $year }}{{ $rows = $rows | append . }}{{ end }}{{ end }}
 			<section class="section-group band" id="{{ $year }}">
 				<h2>{{ $year }} {{ partial "ui/count.html" (dict "n" (len $rows) "one" "proyecto" "many" "proyectos") }}</h2>
-				<ul class="rows">
+				<ul class="rows later">
 					{{- range $rows }}{{ partial "proyectos/row.html" (dict "grant" . "areas" (index $areas .id)) }}{{ end }}
 				</ul>
 			</section>

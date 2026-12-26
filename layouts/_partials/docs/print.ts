@@ -41,5 +41,4 @@ for (const button of document.querySelectorAll<HTMLButtonElement>(
   button.addEventListener("click", () => {
     void print(button.dataset.print === "open");
   });
-  button.parentElement?.removeAttribute("hidden");
 }

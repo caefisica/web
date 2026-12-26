@@ -28,8 +28,41 @@ export function evenZoom(zoom: number): number {
   return 2 ** level;
 }
 
+/**
+ * The land on a canvas of its own. Placing its thousands of dots takes far
+ * longer than the rest of a frame, and most frames move only markers and names
+ * over a globe at rest.
+ */
+export class Land {
+  private readonly ctx = document.createElement("canvas").getContext("2d")!;
+  /** What the canvas shows. */
+  private drawn: unknown[] = [];
+
+  /** `lit` and `masks` count as changed when they are another object. */
+  paint({ ctx, view, colors }: Surface, masks: Masks, lit: string[]): void {
+    const { canvas } = this.ctx;
+    const { width, height } = ctx.canvas;
+    const { lon, lat, zoom } = view;
+    const wanted = [width, height, lon, lat, zoom, colors.fg, masks, lit];
+
+    if (wanted.some((value, i) => value !== this.drawn[i])) {
+      this.drawn = wanted;
+      canvas.width = width;
+      canvas.height = height;
+      this.ctx.setTransform(ctx.getTransform());
+      paintDots({ ctx: this.ctx, view, colors }, masks, lit);
+    }
+
+    // Pixel for pixel: the canvases have the same size.
+    ctx.save();
+    ctx.resetTransform();
+    ctx.drawImage(canvas, 0, 0);
+    ctx.restore();
+  }
+}
+
 /** Paints the dots of the land, those of the lit countries brighter than their neighbours'. */
-export function paintDots(
+function paintDots(
   { ctx, view, colors }: Surface,
   masks: Masks,
   lit: string[],
