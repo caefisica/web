@@ -1,4 +1,3 @@
-// The names on the map. Each takes free room beside its marker, or stays out.
 import { LIMB, type Cluster, type Markers } from "./markers";
 import { reducedMotion } from "./motion";
 import type { Town } from "./places";

@@ -1,4 +1,3 @@
-/* Four beams. The atoms of all go at the same speed, and the outer ones carry three times as many. */
 @layer components {
   .scene-espines {
     & .way {

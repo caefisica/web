@@ -1,5 +1,4 @@
 @layer components {
-  /* /oportunidades/: one row per year, one cell per month, a filled cell for a month with a call. */
   .opp-cal-wrap {
     overflow-x: auto;
 

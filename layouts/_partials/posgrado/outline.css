@@ -1,4 +1,3 @@
-/* A country's outline with a dot on each city. */
 @layer components {
   .country-outline {
     display: block;

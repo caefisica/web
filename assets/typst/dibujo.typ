@@ -6,7 +6,6 @@
 #import "@preview/cetz:0.5.3"
 #import "colores.typ": *
 
-// Strokes.
 #let eje = (paint: tinta, thickness: 0.6pt) // axes, arcs and dimensions
 #let guia = (paint: tenue, thickness: 0.6pt, dash: "dashed") // construction and hidden lines
 #let borde = (paint: tinta, thickness: 0.9pt) // the outline of a body
@@ -18,7 +17,6 @@
 
 #let punta(color, escala: 0.8) = (end: "stealth", fill: color, stroke: color + 0.6pt, scale: escala)
 
-// Points.
 #let suma((x, y), (dx, dy)) = (x + dx, y + dy)
 #let polar(r, a, desde: (0, 0)) = suma(desde, (r * calc.cos(a), r * calc.sin(a)))
 /// The point at the fraction `t` of the way from `a` to `b`.
@@ -145,8 +143,6 @@
   if nombre != none { rotulo(suma(centro, (if ancla == "east" { -rx } else { rx }, 0)), nombre, ancla: ancla, sep: 0.15) }
 }
 
-// Mechanics.
-
 /// A fixed wall, floor or ceiling from `a` to `b`, hatched on its left side.
 #let apoyo(a, b, fondo: 0.25, paso: 0.22) = {
   let (l, r) = (distancia(a, b), rumbo(a, b))
@@ -189,8 +185,6 @@
   cetz.draw.circle(centro, radius: radio, fill: relleno, stroke: borde)
   cetz.draw.circle(centro, radius: 0.06, fill: tinta, stroke: none)
 }
-
-// Fluids.
 
 #let agua = acento.transparentize(80%)
 #let aceite = calido.transparentize(80%)

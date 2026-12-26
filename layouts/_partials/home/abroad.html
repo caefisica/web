@@ -1,4 +1,4 @@
-{{- /* The countries where most physicists of Peru did a postgraduate degree, each a link to its places in /posgrado. The globe at the right shows the universities they went to, in the country of the row under the pointer or of the first. Context: the page. */ -}}
+{{- /* The globe shows the country of the row under the pointer, or of the first row. Context: the page. */ -}}
 {{- partial "css.html" "home/abroad" -}}
 {{- $list := (site.GetPage "/posgrado").RelPermalink -}}
 {{- $places := partialCached "fisicos/places.html" . -}}

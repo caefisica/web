@@ -1,6 +1,4 @@
-{{- /*
-One page per institution in data/abroad.yaml: its groups by area, how to apply and its funding. docs/postgraduate-abroad.md says when an institution enters. An area id that `areas` does not name fails the build, since no view would list it.
-*/ -}}
+{{- /* An unknown area id fails the build, since no view would list it. */ -}}
 {{- $data := hugo.Data.abroad -}}
 {{- range $i := $data.institutions -}}
 	{{- range $area, $_ := $i.groups -}}

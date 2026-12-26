@@ -1,5 +1,3 @@
-// The elements of the player's controls. video.ts makes them work.
-
 export const RATES = [0.75, 1, 1.25, 1.5, 1.75, 2];
 
 const ICONS = {

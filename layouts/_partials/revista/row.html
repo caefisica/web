@@ -1,4 +1,4 @@
-{{- /* One article as a row. Context: dict "article" from data/journal.json, "issue" its issue, "issueNote" true to name the issue under the authors, an optional "note" after the issue, and optional "areas", the ids the list filters by. */ -}}
+{{- /* Context: dict "article" from data/journal.json, "issue" its issue, "issueNote" true to name the issue under the authors, an optional "note" after the issue, and optional "areas", the ids the list filters by. */ -}}
 {{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $a := .article -}}
 {{- $i := .issue -}}

@@ -1,4 +1,3 @@
-// The places as markers. Those that would overlap share one, with their count.
 import { chase, reducedMotion } from "./motion";
 import type { Place } from "./places";
 import type { Surface } from "./surface";

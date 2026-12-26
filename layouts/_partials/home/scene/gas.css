@@ -1,4 +1,4 @@
-/* A gas under a piston: 120 units high at 20 °C. */
+/* The gas is 120 units high at 20 °C. */
 @layer components {
   .scene-gas {
     --value: 20;

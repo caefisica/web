@@ -1,5 +1,3 @@
-// The list under the search box: suggestions, results or a message, and which
-// one is selected.
 import type { Result } from "./pagefind";
 
 const input = document.getElementById("search-input") as HTMLInputElement;

@@ -1,4 +1,3 @@
-/* Lamps: the current runs, the lamps with an ammeter light up, and every meter shows its reading. */
 @layer components {
   .scene-bombillas {
     & svg {

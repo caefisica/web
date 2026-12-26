@@ -1,5 +1,4 @@
 @layer components {
-  /* The map of the site: the name beside four even groups of links, over the project's own row. */
   .site-footer {
     border-top: 1px solid var(--edge);
     font-size: var(--text-sm);

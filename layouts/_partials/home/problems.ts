@@ -1,6 +1,3 @@
-// The experiments of the exam problems on the home page, once answered: blocks
-// that move up and down in water, sliders that change a drawing, a ball in a
-// loop and a wave. CSS runs the rest.
 import { startBlock } from "./problems/block";
 import { crossSea, rollLoop } from "./problems/motions";
 import { startSlider } from "./problems/slider";

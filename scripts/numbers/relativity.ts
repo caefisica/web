@@ -1,5 +1,3 @@
-// The calculations behind the worked numbers of the general relativity notes,
-// with the inputs that each chapter states.
 import type { Chapters, Entry } from "../numbers";
 import { c, deg, hbar, kB, n, t } from "./common";
 

@@ -1,4 +1,3 @@
-// The rules of data/renacyt.yaml, applied to what a person has done.
 export interface Rules {
   degrees: { id: string; points: number }[];
   groups: {

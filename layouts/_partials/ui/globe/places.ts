@@ -1,5 +1,3 @@
-// What a map shows.
-
 export interface Place {
   id: string;
   name: string;

@@ -1,5 +1,5 @@
 // Tells the Worker what was searched when the reader is done, and not at every
-// letter; see docs/deployment.md.
+// letter.
 
 export type Searched = {
   query: string;

@@ -1,5 +1,5 @@
 @layer components {
-  /* What a record leads to: other pages, after its own text has ended. It takes the width of the title, not of the text, and its headings are the labels of a list page. */
+  /* It takes the width of the title, not of the text, and its headings are the labels of a list page. */
   .related {
     margin-top: 4rem;
     padding-top: 2.5rem;

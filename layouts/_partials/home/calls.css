@@ -1,4 +1,3 @@
-/* The calls that close first: date, title and place. The title's link covers the row. */
 @layer components {
   .home-calls {
     margin: 0;

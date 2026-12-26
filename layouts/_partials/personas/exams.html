@@ -1,4 +1,4 @@
-{{- /* The exams a person set, by course and semester. Context: what data/person-exams.html returns. */ -}}
+{{- /* Context: what data/person-exams.html returns. */ -}}
 {{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows" "ui/text-links") -}}
 {{- with . }}
 	{{- $count := 0 }}{{ range . }}{{ $count = add $count (len .exams) }}{{ end }}

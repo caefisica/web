@@ -1,5 +1,4 @@
 @layer components {
-  /* A heading in two tones: the span is the muted second line. */
   .tone > span {
     display: block;
     color: var(--muted);

@@ -1,5 +1,4 @@
 @layer components {
-  /* Employers by month: the more years a month had a call, the deeper its cell. */
   .opp-heat {
     table-layout: fixed;
     width: 100%;

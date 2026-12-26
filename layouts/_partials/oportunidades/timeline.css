@@ -58,7 +58,6 @@
     }
   }
 
-  /* The rest of the calls step back while one is lit. */
   .job-chart:has(.is-lit, .job-block:hover)
     .job-block:not(.is-lit, :hover)::before {
     opacity: 0.3;

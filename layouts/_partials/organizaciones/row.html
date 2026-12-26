@@ -1,4 +1,4 @@
-{{- /* One institution in a list: its name linking its page, its country and how many people of the map were there. Context: dict with place, n, optional kind (its Spanish name) and optional menu, true where the list has a menu of kinds. */ -}}
+{{- /* Context: dict with place, n, optional kind (its Spanish name) and optional menu, true where the list has a menu of kinds. */ -}}
 {{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $people := printf "%d %s" .n (cond (eq .n 1) "persona" "personas") -}}
 <li class="group"{{ if .menu }} data-tipo="{{ .place.kind }}"{{ end }}>

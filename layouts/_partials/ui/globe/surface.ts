@@ -1,4 +1,3 @@
-// What every layer of the globe paints on.
 import type { View } from "./view";
 
 const COLORS = ["fg", "bg", "surface", "line", "muted", "accent"] as const;

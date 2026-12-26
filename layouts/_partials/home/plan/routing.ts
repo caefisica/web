@@ -1,4 +1,3 @@
-// Finds a way for each lit line, so that each can be followed by eye.
 import type { Course } from "./courses";
 import type { Line } from "./lines";
 
@@ -38,7 +37,6 @@ function inOrder(lines: Line[]): Line[] {
   );
 }
 
-/** The centre of a course's dot, which its link draws as ::before. */
 function dotOf({ link }: Course, origin: DOMRect): Spot {
   const box = link.getBoundingClientRect();
   const style = getComputedStyle(link, "::before");

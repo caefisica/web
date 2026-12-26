@@ -1,4 +1,4 @@
-{{- /* One thesis in a list on /tesis/: title linking its page, authors and type under it, year on the right. Context: dict with thesis and optional note, which replaces the type, advisors, true to name them, and areas, the ids the list filters by. */ -}}
+{{- /* Context: dict with thesis and optional note, which replaces the type, advisors, true to name them, and areas, the ids the list filters by. */ -}}
 {{- partial "css.html" (slice "ui/card-link" "ui/rows") -}}
 {{- $t := .thesis -}}
 {{- $short := dict "licenciatura" "Licenciatura" "maestria" "Maestría" "trabajo" "Suficiencia profesional" -}}

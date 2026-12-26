@@ -1,4 +1,4 @@
-{{- /* The three most recent YouTube talks as cards, so /grabaciones/ opens on what was just recorded rather than on the list. mqdefault is YouTube's 16:9 thumbnail; hqdefault is 4:3 with black bars. The build copies it, so that the first image of the page does not wait for another host; without it, the page uses the one at YouTube. Context: the recordings data. */ -}}
+{{- /* mqdefault is YouTube's 16:9 thumbnail; hqdefault is 4:3 with black bars. The build copies it, so that the first image of the page does not wait for another host; without it, the page uses the one at YouTube. Context: the recordings data. */ -}}
 {{- partial "css.html" (slice "grabaciones/latest" "ui/band" "ui/card-link") -}}
 {{- $now := now.Format "2006-01-02" -}}
 {{- $talks := where (where .recordings "host" "YouTube") "date" "le" $now -}}

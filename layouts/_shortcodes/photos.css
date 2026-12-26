@@ -1,4 +1,3 @@
-/* Small photos of one place side by side, at the same height. */
 @layer components {
   .photo-row {
     display: grid;

@@ -1,4 +1,3 @@
-/* Two stars with the same rays. The bars are their temperatures. */
 @layer components {
   .scene-estrellas {
     --value: 3;

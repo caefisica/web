@@ -1,4 +1,3 @@
-{{- /* One page per research area of data/areas.yaml. */ -}}
 {{- range hugo.Data.areas -}}
 	{{- $.AddPage (dict
 		"path" .id "title" .name "layout" "area"

@@ -1,4 +1,4 @@
-{{- /* Links to the previous and next sibling: for an exam, in the order the course lists its exams; for a topic, in the order of the course's topics; for any other page, in the order the section tree shows. A top-level section has no siblings: the site's sections are not a reading order. Context: the page. */ -}}
+{{- /* Links to the previous and next sibling, in the order the course or the section tree lists them. A top-level section has no siblings: the site's sections are not a reading order. Context: the page. */ -}}
 {{- partial "css.html" (slice "article/pager" "ui/card") -}}
 {{- $page := . -}}
 {{- $prev := false -}}

@@ -1,5 +1,3 @@
-// The lists of videos that the courses name in their playlists.yaml.
-
 import type { Data } from "./data";
 import type { Part } from "./youtube";
 

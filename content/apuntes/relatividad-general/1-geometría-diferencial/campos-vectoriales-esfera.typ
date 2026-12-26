@@ -16,7 +16,7 @@
     (u.at(0) / n, u.at(1) / n, u.at(2) / n)
   }
 
-  // cámara: e3 apunta casi hacia el observador
+  // e3 points almost at the reader.
   let w = unit((0.35, 0.4, 1))
   let derecha = unit(cross((0, 1, 0), w))
   let arriba = cross(w, derecha)

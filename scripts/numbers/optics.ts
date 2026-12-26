@@ -1,4 +1,3 @@
-// The calculations behind the worked numbers of the optics notes.
 import type { Chapters, Entry } from "../numbers";
 import { c, deg, e, eps0, h, kB, mu0, n, rad, t } from "./common";
 

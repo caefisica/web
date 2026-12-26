@@ -1,4 +1,3 @@
-/* A line drawing in three weights: quiet lines, dots, and one lit stroke that draws itself under the pointer. */
 @layer components {
   .area-drawing {
     display: block;
