@@ -1,5 +1,4 @@
 @layer components {
-  /* The organisation chart. Portraits are grey until the pointer reaches them. */
   .org-title {
     margin: 0 0 1.5rem;
     font-size: var(--text-lg);

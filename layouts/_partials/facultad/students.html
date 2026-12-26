@@ -1,4 +1,4 @@
-{{- /* How many students entered and finished each year, for the schools that have graduates. The note gives the first intake of a new school. Context: data/schools.yaml. */ -}}
+{{- /* Only the schools that have graduates get a table. The note gives the first intake of a new one. Context: data/schools.yaml. */ -}}
 {{- partial "css.html" (slice "facultad/students" "facultad/body" "ui/table-scroll") -}}
 {{- partial "js.html" "ui/table-scroll" -}}
 {{- $schools := where .schools "graduates" "ne" nil -}}

@@ -1,4 +1,3 @@
-/* Professors and what each one researches: a reader scans the second column for a topic. */
 @layer components {
   .roster {
     display: grid;

@@ -1,5 +1,4 @@
 @layer components {
-  /* The places of one area: the list beside a map that stays in view. */
   .place-near {
     display: grid;
     gap: 1.5rem 4rem;

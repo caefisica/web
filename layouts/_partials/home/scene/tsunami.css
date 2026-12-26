@@ -1,4 +1,3 @@
-/* A wave. problems.ts moves it; a faint one stays where it began, to compare. */
 @layer components {
   .scene-tsunami {
     & .water {

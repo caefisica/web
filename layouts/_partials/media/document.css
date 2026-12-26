@@ -1,7 +1,7 @@
 @import "textglide/styles.css" layer(components);
 
 @layer components {
-  /* A PDF as a document: media/document.html. Consecutive documents share borders, so a list of them reads as one list. */
+  /* Consecutive documents share borders, so a list of them reads as one list. */
   .doc {
     margin: 1rem 0;
     border: 1px solid var(--line);

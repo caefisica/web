@@ -85,7 +85,7 @@ class Viewer {
     }
   }
 
-  // Draws run one at a time, so pages reach the screen in order; a newer request cancels the running one and skips the ones queued before it.
+  // Draws run one at a time, so pages reach the screen in order. A newer request cancels the running one and skips the ones queued before it.
   private render(): Promise<void> {
     const generation = ++this.generation;
     this.task?.cancel();
@@ -137,7 +137,6 @@ class Viewer {
     void this.addText(page, canvas).catch(() => undefined);
   }
 
-  // Lays the invisible text of the page over its canvas, for selecting and copying.
   private async addText(
     page: PDFPageProxy,
     canvas: HTMLCanvasElement,

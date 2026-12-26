@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- /* A person page is either a data page from the content adapter or a written page at content/personas/<slug>/index.md. A person in data/physicists.json gets the record's facts and trajectory; a person in data/people.toml has only a name and a line. */ -}}
+{{- /* A person page is either a data page from the content adapter or a written page at content/personas/<slug>/index.md. */ -}}
 {{- partial "css.html" (slice "/personas/single" "ui/markdown" "ui/rows-more" "ui/story" "ui/text-links") -}}
 {{- partial "js.html" "ui/rows-more" -}}
 

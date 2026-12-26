@@ -9,16 +9,13 @@
   let guia = (paint: tenue, thickness: 0.6pt, dash: "dashed")
   let punto(p) = circle(p, radius: 0.07, fill: tinta, stroke: none)
 
-  // esfera
   circle((0, 0), radius: r, fill: acento.transparentize(85%), stroke: (paint: acento, thickness: 0.9pt))
   arc((0, 0), start: 180deg, stop: 360deg, radius: (r, 0.55), anchor: "origin", stroke: (paint: acento, thickness: 0.7pt))
   arc((0, 0), start: 180deg, stop: 0deg, radius: (r, 0.55), anchor: "origin", stroke: (paint: acento, thickness: 0.7pt, dash: "dashed"))
 
-  // plano ecuatorial
   line((-2.5, -0.75), (4.3, -0.75), (5.1, 0.85), (-1.7, 0.85), close: true, fill: tenue.transparentize(80%), stroke: (paint: tenue, thickness: 0.7pt))
   content((4.4, 0.45), $RR^n$, anchor: "east")
 
-  // proyección desde el polo norte
   let (n, c, x, p) = ((0, r), (0, 0), (1.5, 0.995), (3.35, 0))
   line(c, n, stroke: guia)
   line(c, p, stroke: guia)

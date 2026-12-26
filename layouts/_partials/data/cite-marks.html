@@ -1,6 +1,6 @@
 {{- /*
-Renders footnote marks for a list of source keys. Context: dict with page and keys.
-Each mark links its entry in the page's reference list. The link holds a card with the source's title and site, shown on hover and focus, so a reader checks a source without leaving the line; the card's text also names the link for a screen reader.
+Footnote marks for a list of source keys. Context: dict with page and keys.
+The text of the card that opens over a mark also names its link for a screen reader.
 */ -}}
 {{- partial "css.html" (dict "page" .page "styles" "data/cite-marks") -}}
 {{- $sources := .page.Params.sources -}}

@@ -1,5 +1,4 @@
 @layer components {
-  /* An employer's selection stages as numbered rows split by hairlines, the stage on the left and how often it appears on the right. */
   .opp-stages {
     margin: 1rem 0 0.75rem;
     padding: 0;

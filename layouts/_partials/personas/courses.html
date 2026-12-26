@@ -1,4 +1,4 @@
-{{- /* The courses a person taught, each with its semesters. Context: what data/person-courses.html returns. */ -}}
+{{- /* Context: what data/person-courses.html returns. */ -}}
 {{- partial "css.html" (slice "ui/card-link" "ui/count" "ui/rows") -}}
 {{- with . }}
 	<h2 id="cursos">Cursos <span class="count">{{ len . }}</span></h2>

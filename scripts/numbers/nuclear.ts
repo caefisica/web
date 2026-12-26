@@ -1,10 +1,9 @@
-// The calculations behind the worked numbers of the nuclear physics notes. The
-// notes work in MeV, fm and u.
 import type { Chapters, Entry } from "../numbers";
 import { c, e, h, hbar, kB, m, mp, n, NA, t, u } from "./common";
 
 const { PI, sqrt, exp, log, cbrt } = Math;
 
+// The notes work in MeV, fm and u.
 const MeV = 931.494;
 const r0 = 1.2;
 const radius = (A: number) => r0 * cbrt(A);

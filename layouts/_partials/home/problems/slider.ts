@@ -1,5 +1,3 @@
-// The sliders that change a drawing, and what each says about its value.
-
 const READINGS: Record<string, (value: number) => string> = {
   "scene-polarizadores": (degrees) => {
     const passed = Math.sin((degrees * Math.PI) / 90) ** 2 / 8;

@@ -40,7 +40,6 @@
     }
   }
 
-  /* The picture of a playlist beside its row, or a play icon when it opens outside the site. */
   .playlist-thumb {
     display: grid;
     flex: none;

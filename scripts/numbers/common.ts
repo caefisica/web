@@ -1,4 +1,3 @@
-// What the calculations of every subject share.
 import type { Entry } from "../numbers";
 
 // Bun returns accented letters of a raw string as \uXXXX.

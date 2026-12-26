@@ -1,4 +1,3 @@
-// The land as a grid of dots.
 import { inside, type Mask, type Masks } from "./masks";
 import { clamp, RAD } from "./sphere";
 import type { Surface } from "./surface";
@@ -35,7 +34,6 @@ export function evenZoom(zoom: number): number {
  */
 export class Land {
   private readonly ctx = document.createElement("canvas").getContext("2d")!;
-  /** What the canvas shows. */
   private drawn: unknown[] = [];
 
   /** `lit` and `masks` count as changed when they are another object. */

@@ -45,7 +45,6 @@
     line((0, cy - 1), (1, cy), (0, cy + 1), (-1, cy), close: true, fill: acento.transparentize(92%), stroke: none)
   }
 
-  // Exterior and horizon edges.
   for (cx, cy) in ((1, 0), (-1, 0), (1, 4), (-1, 4)) {
     line((cx - 1, cy), (cx, cy + 1), (cx + 1, cy), (cx, cy - 1), close: true, stroke: borde)
   }
@@ -57,7 +56,6 @@
     zigzag(line((sx, 1), (sx, 3)), amplitude: 0.07, segment-length: 0.15, stroke: (paint: tinta, thickness: 0.8pt))
   }
 
-  // A timelike worldline crossing both horizons.
   hobby((0.85, -0.5), (0.5, 0.9), (0.35, 2.2), (0, 3.2), (-0.7, 4.3), stroke: (paint: calido, thickness: 1.1pt), mark: (end: "stealth", fill: calido))
 
   for (x, y) in ((1, 1), (-1, 1), (1, -1), (-1, -1), (1, 3), (-1, 3), (1, 5), (-1, 5), (2, 0), (-2, 0), (2, 4), (-2, 4)) {

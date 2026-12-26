@@ -1,5 +1,3 @@
-// Where the shapes that move by the laws of a problem are, as transforms at equal steps of time.
-
 /**
  * Where the ball of rizo.html is at equal steps of time. It rolls without
  * slipping, so 2/7 of its energy goes to the turn, and it leaves the rail where

@@ -48,7 +48,6 @@
       line-height: 1.3;
     }
 
-    /* The link covers its row. */
     & a::before {
       position: absolute;
       inset: 0 -0.75rem;

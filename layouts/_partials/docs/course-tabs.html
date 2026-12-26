@@ -1,4 +1,4 @@
-{{- /* The pages of a course that list what it has: its topics, exams, study material and syllabi. Nothing on a page that is not one of them. Context: the page. */ -}}
+{{- /* Nothing on a page that is not one of the tabs. Context: the page. */ -}}
 {{- partial "css.html" "ui/view-switch" -}}
 {{- $lists := slice "exams" "material" "syllabi" -}}
 {{- $course := false -}}

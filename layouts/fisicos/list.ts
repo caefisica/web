@@ -1,4 +1,3 @@
-// The map of /fisicos/, its panel and its search; see docs/physicists.md.
 import params from "@params";
 import {
   startPanel,

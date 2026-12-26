@@ -1,4 +1,3 @@
-// The words of the site, and the one closest to a word typed wrong.
 import { fold } from "./fold";
 
 type Word = { word: string; folded: string };

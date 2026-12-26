@@ -1,4 +1,3 @@
-{{- /* A block of code, coloured while the site builds. copy.ts adds its button. */ -}}
 {{- partial "css.html" (dict "page" .Page "styles" (slice "ui/code" "ui/copy" "ui/swap")) -}}
 {{- partial "js.html" (dict "page" .Page "scripts" "ui/copy") -}}
 {{- (transform.HighlightCodeBlock .).Wrapped -}}

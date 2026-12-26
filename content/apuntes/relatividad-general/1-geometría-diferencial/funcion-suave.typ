@@ -9,7 +9,6 @@
   let flecha = (end: "stealth", fill: tinta, scale: 0.8)
   let relleno(color) = (fill: color.transparentize(70%), stroke: (paint: color, thickness: 0.9pt))
 
-  // variedades M y N con un abierto marcado
   let variedad(c, color, nombre) = {
     let (x, y) = c
     catmull((x - 1.8, y + 0.1), (x - 0.9, y + 0.9), (x + 0.4, y + 0.7), (x + 1.8, y + 0.8), (x + 1.6, y - 0.4), (x + 0.2, y - 0.9), (x - 1.2, y - 0.5), close: true, tension: 0.5, stroke: (paint: tinta, thickness: 0.9pt))
@@ -21,13 +20,11 @@
   line((2.0, 5.6), (5.6, 5.6), stroke: hilo, mark: flecha)
   content((3.8, 5.8), $f$, anchor: "south")
 
-  // cartas
   line((0, 4.3), (0, 2.5), stroke: hilo, mark: flecha)
   line((7.5, 4.3), (7.5, 2.5), stroke: hilo, mark: flecha)
   content((0.15, 3.4), $phi$, anchor: "west")
   content((7.65, 3.4), $psi$, anchor: "west")
 
-  // espacios de coordenadas
   let plano(c, color, nombre) = {
     let (x, y) = c
     catmull((x - 1.0, y + 0.1), (x - 0.4, y + 0.7), (x + 0.6, y + 0.6), (x + 1.0, y), (x + 0.5, y - 0.6), (x - 0.5, y - 0.5), close: true, tension: 0.5, ..relleno(color))

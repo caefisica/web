@@ -1,4 +1,3 @@
-// The lines between courses: which ones are lit, and how they draw themselves.
 import type { Course, Reached } from "./courses";
 
 export interface Line {

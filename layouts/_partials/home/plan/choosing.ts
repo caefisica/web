@@ -1,5 +1,3 @@
-// How a reader chooses a course: the pointer, the keyboard or a finger.
-
 const HOVER_INTENT_MS = 70;
 
 export function listen(

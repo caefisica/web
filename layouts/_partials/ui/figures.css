@@ -1,5 +1,4 @@
 @layer components {
-  /* Large numbers split by hairlines, each one a link. */
   .figures {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));

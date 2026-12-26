@@ -1,4 +1,3 @@
-// The paths of people from place to place.
 import { reducedMotion } from "./motion";
 import type { Place, Traveller } from "./places";
 import { between, clamp, RAD, slerp, vec } from "./sphere";

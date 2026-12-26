@@ -1,8 +1,6 @@
-// Replaces the browser's controls on a talk's mp4 with the site's own: play,
-// volume, a timeline with what is buffered and a time preview, speed, picture
-// in picture and full screen. The controls hide after two idle seconds while
-// the video plays. The video remembers where it stopped, so a two-hour talk
-// resumes on the next visit. Without this script the browser's controls stay.
+// Replaces the browser's controls on a talk's mp4. The video remembers where it
+// stopped, so a two-hour talk resumes on the next visit. Without this script
+// the browser's controls stay.
 import {
   addControls,
   clock,

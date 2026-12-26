@@ -1,6 +1,3 @@
-// The map of the study plan on the home page. Pointing at a course, or focusing
-// it, lights every course before it and every one it opens, and the lines
-// between them draw themselves outwards from it.
 import { listen } from "./plan/choosing";
 import { reach, readCourses, type Course, type Reached } from "./plan/courses";
 import { draw, drawOutwards, light, makeCanvas, makeLines } from "./plan/lines";

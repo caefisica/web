@@ -10,7 +10,7 @@ const CODE = "code, pre, script, style, textarea, title";
 // the first one. The last case is a pair of dollar signs with no space inside,
 // as Markdown writes a formula.
 const SOURCE = /\$\$|\$[^$]*\\[a-zA-Z]+|\$[^$\s](?:[^$\n]{0,40}[^$\s])?\$/;
-// Prettier reads two stars in a line as emphasis and writes x^* as x^_.
+// The formatter reads two stars in a line as emphasis and writes x^* as x^_.
 const LOST_STAR = /\^_/;
 
 const shown = new Map<string, string>();

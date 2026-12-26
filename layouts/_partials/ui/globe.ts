@@ -1,5 +1,3 @@
-// The globe that every map of the site draws; see docs/physicists.md. This file
-// joins its parts, which are in globe/.
 import { Land } from "./globe/dots";
 import { listenToGestures } from "./globe/gestures";
 import { paintLabels, paintTowns, Room } from "./globe/labels";
@@ -105,7 +103,6 @@ export class Globe {
     this.view.flyTo({ lon, lat: clamp(lat, -30, 30), zoom: 1 });
   }
 
-  /** Lights a country and flies to it. */
   country(code: string): void {
     this.lit = [code];
     this.view.flyTo(this.countryView(code));
@@ -133,7 +130,6 @@ export class Globe {
     this.draw();
   }
 
-  /** Draws one person's path and flies to show all of it. */
   follow(person: Traveller): void {
     this.selected = new Set(person.path);
     this.routes.show([person], person.slug);
@@ -151,7 +147,6 @@ export class Globe {
     this.view.flyTo({ lon, lat, zoom });
   }
 
-  /** Brings one drawn path to the front, or none. */
   highlight(slug: string | undefined): void {
     if (this.routes.highlight(slug)) this.draw();
   }

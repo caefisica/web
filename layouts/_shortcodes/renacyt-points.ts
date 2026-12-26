@@ -1,4 +1,3 @@
-// Adds up the points of the form on /investigacion/renacyt/ as the reader fills it.
 import rules from "@params";
 import { score, type Rules, type Score } from "./renacyt-score";
 

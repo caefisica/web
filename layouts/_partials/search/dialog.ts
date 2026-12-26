@@ -1,4 +1,3 @@
-// The search dialog: opening it, typing in it and moving with the keyboard.
 import { loadPagefind } from "./pagefind";
 import { find, type Answer } from "./query";
 import { report, settle } from "./report";
@@ -91,7 +90,7 @@ function listenToButtons(box: HTMLDialogElement) {
     close.addEventListener("click", () => box.close());
   }
 
-  // A click on the backdrop lands on the dialog itself; the panel covers every other point of it.
+  // A click on the backdrop lands on the dialog itself. The panel covers every other point of it.
   box.addEventListener("click", (event) => {
     if (event.target === box) box.close();
   });
@@ -105,7 +104,7 @@ function listenToInput(box: HTMLDialogElement) {
       const link = selected();
       if (link) follow(link, event);
     },
-    // A search field spends the first Escape on clearing itself; the footer promises that Escape closes.
+    // A search field spends the first Escape on clearing itself. The footer promises that Escape closes.
     Escape: () => box.close(),
   };
 

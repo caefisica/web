@@ -1,4 +1,4 @@
-{{- /* The past exams of a course by semester, newest first, each with its teacher and how many problems it has. Context: the page that lists them, a child of the course page. */ -}}
+{{- /* Context: the page that lists them, a child of the course page. */ -}}
 {{- partial "css.html" (slice "docs/exams-list" "ui/card-link" "ui/rows") -}}
 {{- range partial "docs/exam-order.html" .Parent }}
 	<h2 class="list-term">{{ .semester }}</h2>

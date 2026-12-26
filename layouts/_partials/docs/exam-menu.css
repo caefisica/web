@@ -1,4 +1,3 @@
-/* The exams in the sidebar of a course, by semester. */
 @layer components {
   .exam-term {
     & > p {

@@ -1,4 +1,3 @@
-// The worked numbers of content/apuntes/sismología.
 import type { Chapters, Entry } from "../numbers";
 import { all, deg, n, rad, t } from "./common";
 

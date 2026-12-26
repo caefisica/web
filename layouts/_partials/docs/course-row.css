@@ -10,7 +10,7 @@
     }
   }
 
-  /* What a course has. The links sit above the link that covers the row. */
+  /* The links sit above the link that covers the row. */
   .course-has {
     display: flex;
     flex-wrap: wrap;

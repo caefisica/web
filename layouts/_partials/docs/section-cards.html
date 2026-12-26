@@ -1,4 +1,4 @@
-{{- /* Numbered index of pages. Context: pages. Each row is a title. A course adds its code, credits and number of past exams on the right; any other page adds its description under the title. Few courses have a description, so a course row never shows one. */ -}}
+{{- /* Numbered index of pages. Context: the pages. Few courses have a description, so a course row never shows one. */ -}}
 {{- partial "css.html" (slice "docs/section-cards" "ui/card-link") -}}
 <ul class="section-cards">
 	{{- range $page := . }}

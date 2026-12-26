@@ -9,7 +9,6 @@
   let (abajo, interfase, arriba) = (0, 2.2, 5)
   let borde = (paint: tinta, thickness: 0.8pt)
 
-  // The liquid fills the cylinder up to the interface.
   merge-path(close: true, fill: acento.transparentize(75%), stroke: none, {
     arc((r, abajo), start: 0deg, stop: -180deg, radius: (r, e))
     line((-r, abajo), (-r, interfase))

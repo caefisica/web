@@ -1,5 +1,3 @@
-// The calculations behind the worked numbers of the statistical physics notes,
-// with the inputs that each chapter states.
 import type { Chapters, Entry } from "../numbers";
 import {
   NA,

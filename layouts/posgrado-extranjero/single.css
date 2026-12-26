@@ -1,5 +1,4 @@
 @layer components {
-  /* An institution's areas: the name and drawing stay in view beside the groups and the professors. */
   .place-area {
     scroll-margin-top: 4.5rem;
 

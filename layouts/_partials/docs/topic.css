@@ -1,5 +1,4 @@
 @layer components {
-  /* The problems of a topic: rows split by hairlines. A closed row shows two lines of its statement. */
   .markdown .problem {
     margin: 0;
     padding: 0;

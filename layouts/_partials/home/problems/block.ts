@@ -1,5 +1,3 @@
-// A block that floats: a hand or the arrow keys move it up and down in the water.
-
 const UNIT = 1000;
 
 /** --drop is how far a block is below its first place, in units of the drawing. */

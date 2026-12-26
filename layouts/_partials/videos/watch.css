@@ -62,7 +62,6 @@
     }
   }
 
-  /* A section's name stays at the top of the list while its lessons scroll under it. */
   .lessons-head {
     position: sticky;
     top: -0.25rem;

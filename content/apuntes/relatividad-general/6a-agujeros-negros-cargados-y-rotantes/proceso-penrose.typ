@@ -5,7 +5,7 @@
 #cetz.canvas(length: 1.1cm, {
   import cetz.draw: *
 
-  // Ecuatorial view: the ergosphere surrounds the horizon and touches it only
+  // Equatorial view: the ergosphere surrounds the horizon and touches it only
   // at the poles, so in this plane the horizon sits strictly inside.
   circle((0, 0), radius: (2.6, 2.2), fill: calido.transparentize(75%), stroke: (paint: calido, thickness: 0.9pt))
   circle((0, 0), radius: 1.3, fill: tinta.transparentize(80%), stroke: (paint: tinta, thickness: 1.2pt))

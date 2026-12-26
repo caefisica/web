@@ -1,4 +1,3 @@
-// The pointer, the wheel and the keys that move the view.
 import type { View } from "./view";
 
 interface Actions {

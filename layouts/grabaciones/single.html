@@ -1,7 +1,4 @@
 {{ define "main" }}
-{{- /*
-One talk of data/recordings.json, found by .Params.recording. A YouTube video, a Facebook video's Drive copy and a Drive video a series published play behind a still, in YouTube's player or the drive index's; an Educast mp4 plays in the site's own player (ui/video.ts), which falls back to the browser's controls without JavaScript. A talk without video shows its invitation instead.
-*/ -}}
 {{- partial "css.html" (slice "/grabaciones/single" "ui/callout" "ui/player" "ui/story" "ui/video") -}}
 {{- $data := hugo.Data.recordings -}}
 {{- $r := index (where $data.recordings "id" .Params.recording) 0 -}}

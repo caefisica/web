@@ -1,4 +1,4 @@
-{{- /* The body of an employer page on /oportunidades/: what its physics calls ask, how its selection runs, when it publishes and each call. Context: dict with rows (its physics calls, newest first), dated (all its calls dated to the month), fields and skills (every career and skill the rows name, repeated). */ -}}
+{{- /* Context: dict with rows (its physics calls, newest first), dated (all its calls dated to the month), fields and skills (every career and skill the rows name, repeated). */ -}}
 {{- partial "css.html" (slice "oportunidades/stages" "ui/count" "ui/facts" "ui/rows" "ui/text-links") -}}
 {{- $rows := .rows -}}
 {{- $fields := partial "oportunidades/tally.html" .fields -}}

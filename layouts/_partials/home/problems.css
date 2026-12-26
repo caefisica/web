@@ -1,4 +1,3 @@
-/* Problems from real exams: the question and its options at one side, the experiment at the other. */
 @layer components {
   .home-problem {
     display: grid;

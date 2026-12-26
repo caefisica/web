@@ -1,5 +1,4 @@
 @layer components {
-  /* The contacts of an office stand at the right of its name, and under it where the row is narrow. */
   .directory {
     container-type: inline-size;
 

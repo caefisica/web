@@ -1,5 +1,4 @@
 @layer components {
-  /* Books and playlists of a course: document rows joined into one bordered list. */
   .shelf {
     margin: 1rem 0 1.5rem;
     padding: 0;

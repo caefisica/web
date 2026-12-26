@@ -1,4 +1,4 @@
-{{- /* One meal of data/menu.yaml: its photo, which opens in the viewer, then the meal and the dish. Context: dict with date (YYYY-MM-DD), meal (a key of the day), dish, and optional dated, which names the day beside the meal. */ -}}
+{{- /* One meal of data/menu.yaml. Context: dict with date (YYYY-MM-DD), meal (a key of the day), dish, and optional dated, which names the day beside the meal. */ -}}
 {{- $names := dict "breakfast" "Desayuno" "lunch" "Almuerzo" "dinner" "Cena" "both" "Almuerzo y cena" -}}
 {{- $name := index $names .meal -}}
 {{- $day := partial "comedor/day.html" .date -}}

@@ -1,5 +1,4 @@
 @layer components {
-  /* An area or an institution opens with its drawing or its map beside the title. */
   .area-head {
     display: grid;
     gap: 1.5rem 4rem;

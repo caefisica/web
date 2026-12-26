@@ -1,5 +1,3 @@
-// The courses of the plan and how they lead to each other.
-
 export type Role = "self" | "before" | "after";
 
 export interface Course {

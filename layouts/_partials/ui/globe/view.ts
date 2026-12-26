@@ -1,4 +1,3 @@
-// Which part of the sphere the canvas shows, and how that moves.
 import { evenZoom } from "./dots";
 import { chase, reducedMotion } from "./motion";
 import { clamp, RAD, wrap, type Point, type Vec } from "./sphere";
