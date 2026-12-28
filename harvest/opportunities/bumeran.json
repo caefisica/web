@@ -1,5 +1,29 @@
 [
  {
+  "id": "bumeran-1118712468",
+  "source": "bumeran",
+  "employer": "john",
+  "kind": "Privado",
+  "number": "",
+  "title": "Docente Universitario (Física/Matemática) - Tiempo Parcial",
+  "published": "2026-12-28",
+  "closes": "2027-02-26",
+  "place": "Ate, Lima, Peru",
+  "unit": "Educación, Docencia e Investigación",
+  "degrees": "Docente Universitario (Física/Matemática) - Tiempo Parcial Resumen del Puesto Buscamos incorporar a nuestro equipo académico a Docentes Universitarios especializados en Física o Matemática para impartir clases a tiempo parcial. El candidato ideal poseerá un título universitario y un grado de magíster, demostrando un profundo conocimiento en su área de especialización y una vocación por la enseñanz",
+  "physics": true,
+  "fields": [
+   "Física"
+  ],
+  "skills": [
+   "Docencia"
+  ],
+  "stipend": 30,
+  "vacancies": 1,
+  "state": "activo",
+  "url": "https://www.bumeran.com.pe/empleos/docente-universitario-fisica-matematica-tiempo-parcial-john-1118712468.html"
+ },
+ {
   "id": "bumeran-1118709869",
   "source": "bumeran",
   "employer": "Confidencial",
@@ -928,7 +952,7 @@
   ],
   "stipend": null,
   "vacancies": 10,
-  "state": "activo",
+  "state": "offline",
   "url": "https://www.bumeran.com.pe/empleos/egresados-en-estadistica-matematica-fisica-deister-s.a.-sucursal-del-peru-1118456720.html"
  },
  {

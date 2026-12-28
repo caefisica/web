@@ -1,5 +1,106 @@
 [
   {
+    "id": "bumeran-1118712468",
+    "source": "bumeran",
+    "employer": "john",
+    "kind": "Privado",
+    "number": "",
+    "title": "Docente Universitario (Física/Matemática) - Tiempo Parcial",
+    "published": "2026-12-28",
+    "closes": "2027-02-26",
+    "place": "Ate, Lima, Peru",
+    "unit": "Educación, Docencia e Investigación",
+    "degrees": "Docente Universitario (Física/Matemática) - Tiempo Parcial Resumen del Puesto Buscamos incorporar a nuestro equipo académico a Docentes Universitarios especializados en Física o Matemática para impartir clases a tiempo parcial. El candidato ideal poseerá un título universitario y un grado de magíster, demostrando un profundo conocimiento en su área de especialización y una vocación por la enseñanz",
+    "physics": true,
+    "fields": [
+      "Física"
+    ],
+    "skills": [
+      "Docencia"
+    ],
+    "stipend": 30,
+    "vacancies": 1,
+    "state": "activo",
+    "url": "https://www.bumeran.com.pe/empleos/docente-universitario-fisica-matematica-tiempo-parcial-john-1118712468.html"
+  },
+  {
+    "id": "gobpe-ingemmet-8926638-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 056-2026 para la Dirección de Laboratorio – DL",
+    "published": "2026-12-26",
+    "stipend": 1400.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114563/8926638-bases-pro-056-2026-dl.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8926637-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 055-2026 para la Dirección de Concesiones Mineras – DCM",
+    "published": "2026-12-26",
+    "stipend": 1400.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114562/8926637-bases-pro-055-2026-dcm.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8926636-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 054-2026 para la Dirección de Concesiones Mineras – DCM",
+    "published": "2026-12-26",
+    "stipend": 1400.0,
+    "vacancies": 4,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114561/8926636-bases-pro-054-2026-dcm.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8926634-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 052-2026 para la Dirección de Laboratorio – DL",
+    "published": "2026-12-26",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114559/8926634-bases-pre-052-2026-dl.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8926633-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 051-2026 para la Dirección de Derecho de Vigencia – DDV",
+    "published": "2026-12-26",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114558/8926633-bases-pre-051-2026-ddv%282%29.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8926632-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 050-2026 para la Dirección de Concesiones Mineras – DCM",
+    "published": "2026-12-26",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114557/8926632-bases-pre-050-2026-dcm.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8926631-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 049-2026 para la Dirección de Catastro Minero - DC",
+    "published": "2026-12-26",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11114556/8926631-bases-pre-049-2026-dc.pdf"
+  },
+  {
     "id": "bumeran-1118709869",
     "source": "bumeran",
     "employer": "Confidencial",
@@ -524,90 +625,6 @@
     "vacancies": 1,
     "state": "activo",
     "url": "https://www.bumeran.com.pe/empleos/asistente-de-metrologia-cercado-de-lima-promelsa-1118699380.html"
-  },
-  {
-    "id": "gobpe-ingemmet-8926638-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 056-2026 para la Dirección de Laboratorio – DL",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1400.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114563/8926638-bases-pro-056-2026-dl.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8926637-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 055-2026 para la Dirección de Concesiones Mineras – DCM",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1400.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114562/8926637-bases-pro-055-2026-dcm.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8926636-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 054-2026 para la Dirección de Concesiones Mineras – DCM",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1400.0,
-    "vacancies": 4,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114561/8926636-bases-pro-054-2026-dcm.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8926634-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 052-2026 para la Dirección de Laboratorio – DL",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1300.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114559/8926634-bases-pre-052-2026-dl.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8926633-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 051-2026 para la Dirección de Derecho de Vigencia – DDV",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1300.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114558/8926633-bases-pre-051-2026-ddv.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8926632-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 050-2026 para la Dirección de Concesiones Mineras – DCM",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1300.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114557/8926632-bases-pre-050-2026-dcm.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8926631-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 049-2026 para la Dirección de Catastro Minero - DC",
-    "published": "2026-12-11",
-    "closes": "2026-12-24",
-    "stipend": 1300.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11114556/8926631-bases-pre-049-2026-dc.pdf"
   },
   {
     "id": "gobpe-ingemmet-8926614-0",
@@ -2803,7 +2820,7 @@
     ],
     "stipend": null,
     "vacancies": 10,
-    "state": "activo",
+    "state": "offline",
     "url": "https://www.bumeran.com.pe/empleos/egresados-en-estadistica-matematica-fisica-deister-s.a.-sucursal-del-peru-1118456720.html"
   },
   {
