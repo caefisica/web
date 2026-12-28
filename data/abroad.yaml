@@ -5,6 +5,11 @@
 # `groups` maps an area id to its groups, each with its own page. `place` is the
 # id of the institution in physicists.json, when it has one; without it, `lat`
 # and `lon` put the institution on the map.
+# `exam` on a degree is the id of the exam it asks for, one of `exams`.
+exams:
+  euf:
+    name: EUF
+    practice: https://euf.caefisica.workers.dev/
 institutions:
   - id: if-usp
     short: IF-USP
@@ -20,6 +25,7 @@ institutions:
         note:
           Tienes que rendir el EUF, el examen de posgrado en física de Brasil, o
           el GRE de Física. Puedes postular en tu último semestre de la carrera.
+        exam: euf
         proof:
           - é necessário realizar um dos seguintes exames
           - Exame Unificado das Pós-Graduações em Física (EUF)
@@ -155,6 +161,7 @@ institutions:
         note:
           Hay admisión cada semestre y se usa el EUF, el examen de posgrado en
           física de Brasil. La beca de doctorado dura 48 meses.
+        exam: euf
         proof:
           - realiza semestralmente processo seletivo
           - Exame Unificado de Pós-Graduações em Física (EUF)
@@ -252,6 +259,7 @@ institutions:
           Con una sola postulación y tu nota del EUF, el examen de posgrado en
           física de Brasil, postulas al CBPF, la PUC-Rio, la UERJ, la UFRJ y la
           UFF.
+        exam: euf
         proof:
           - CBPF, PUC-Rio, UERJ, UFRJ e UFF selecionam juntos
           - usa a nota do EUF
@@ -304,6 +312,7 @@ institutions:
           Con una sola postulación y tu nota del EUF, el examen de posgrado en
           física de Brasil, postulas al CBPF, la PUC-Rio, la UERJ, la UFRJ y la
           UFF.
+        exam: euf
         proof:
           - CBPF, PUC-Rio, UERJ, UFRJ e UFF selecionam juntos
           - usa a nota do EUF
@@ -348,6 +357,7 @@ institutions:
           Con una sola postulación y tu nota del EUF, el examen de posgrado en
           física de Brasil, postulas a la PUC-Rio, el CBPF, la UERJ, la UFRJ y
           la UFF.
+        exam: euf
         proof:
           - CBPF, PUC-Rio, UERJ, UFRJ e UFF selecionam juntos
           - usa a nota do EUF
@@ -412,6 +422,7 @@ institutions:
           Con una sola postulación y tu nota del EUF, el examen de posgrado en
           física de Brasil, postulas a la UFF, el CBPF, la PUC-Rio, la UERJ y la
           UFRJ.
+        exam: euf
         proof:
           - CBPF, PUC-Rio, UERJ, UFRJ e UFF selecionam juntos
           - usa a nota do EUF
@@ -816,6 +827,7 @@ institutions:
           Un profesor del programa tiene que aceptarte antes de que postules.
           Cuentan el EUF, el examen de posgrado en física de Brasil, tu
           currículum y tus notas. Hay admisión dos veces por año.
+        exam: euf
         proof:
           - obtenha o aceite de um orientador para se inscrever
           - Exame Unificado das Pós-Graduações em Física (EUF)

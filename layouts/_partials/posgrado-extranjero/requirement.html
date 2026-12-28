@@ -17,3 +17,12 @@ is sent to the page.
 	{{- end -}}
 {{- end -}}
 <p>{{ if $current }}{{ .note }}{{ else }}Lee la información vigente en la página oficial.{{ end }}</p>
+{{- with and $current .exam -}}
+	{{- with index hugo.Data.abroad.exams . -}}
+		<div class="row-links text-links">
+			<a class="relative" href="{{ .practice }}">Practica con exámenes pasados del {{ .name }}</a>
+		</div>
+	{{- else -}}
+		{{- errorf "data/abroad.yaml: %s asks for the unknown exam %q" $.url . -}}
+	{{- end -}}
+{{- end -}}

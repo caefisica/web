@@ -33,6 +33,10 @@ first. News and events stay out.
 | `groups`     | By [area](research.md) id, each group's name in Spanish and its page. An unknown area stops the build. |
 | `checked`    | Day the institution's pages were read.                                                                 |
 
+A degree that asks for an exam we have practice for takes its id in `exam`. The
+page then links the practice while the note shows. `exams`, at the top of the
+file, holds the name of each exam and the address of its practice.
+
 A `note` says only what its page states. For `proof`, choose the phrase that
 holds the fact: the date, the exam or the amount. When the page has no text to
 quote, leave `note` out.

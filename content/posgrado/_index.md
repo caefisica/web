@@ -14,6 +14,10 @@ lastmod: 2026-12-24T00:00:00-05:00
 draft: false
 images: []
 links:
+  - title: "Exámenes del EUF, para practicar"
+    url: "https://euf.caefisica.workers.dev/"
+    note:
+      "El examen de posgrado en física de Brasil, con soluciones en español."
   - title: "Becas del PRONABEC"
     url: "/blog/becas/"
     note: "Cuáles hay y cómo se postula."
