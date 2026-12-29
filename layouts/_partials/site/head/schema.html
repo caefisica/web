@@ -19,7 +19,7 @@
 	(dict
 		"@type" "Organization"
 		"@id" $org
-		"name" site.Params.schemaName
+		"name" site.Params.title
 		"url" $base
 		"sameAs" (slice site.Params.schemaTwitter site.Params.schemaLinkedIn site.Params.schemaGitHub)
 		"logo" (dict "@type" "ImageObject" "url" (print $base site.Params.schemaLogo) "width" site.Params.schemaLogoWidth "height" site.Params.schemaLogoHeight)

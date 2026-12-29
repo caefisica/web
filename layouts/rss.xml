@@ -1,7 +1,7 @@
 {{- `<?xml version="1.0" encoding="utf-8" standalone="yes" ?>` | safeHTML }}
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>{{ .Title | safeHTML }} ({{ .Site.Params.Title | safeHTML }}-{{ .Site.Params.Subtitle | safeHTML }})</title>
+		<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Params.title }}</title>
 		<link>{{ .Permalink }}</link>
 		<description>{{ .Site.Params.description | safeHTML }}</description>
 		<generator>Hugo -- gohugo.io</generator>
@@ -18,9 +18,7 @@
 			<managingEditor>{{ . }}</managingEditor>
 			<webMaster>{{ . }}</webMaster>
 		{{- end }}
-		{{- with .Site.Params.copyRight }}
-			<copyright>{{ . }}</copyright>
-		{{- end }}
+		<copyright>Copyright (c) 2023 {{ site.Params.title }}</copyright>
 		{{- if not .Date.IsZero }}
 			<lastBuildDate>{{ now.Format $rfc822 | safeHTML }}</lastBuildDate>
 		{{- end }}

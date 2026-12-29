@@ -1,4 +1,4 @@
-# caefisica
+# @caefisica
 
 [![checks](https://github.com/caefisica/web/actions/workflows/ci.yml/badge.svg)](https://github.com/caefisica/web/actions/workflows/ci.yml)
 [![url health](https://github.com/caefisica/web/actions/workflows/check_broken_links.yml/badge.svg)](https://github.com/caefisica/web/actions/workflows/check_broken_links.yml)

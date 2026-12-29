@@ -29,6 +29,6 @@ channels:
     url: "https://www.instagram.com/caefisica/"
   - name: "Facebook"
     note: "Anuncios de la escuela y del centro."
-    handle: "caefisica"
+    handle: "@caefisica"
     url: "https://www.facebook.com/caefisica"
 ---
