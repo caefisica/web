@@ -168,9 +168,10 @@ $(n-1)\frac{\pi}{a}$ y $n\frac{\pi}{a}$, a los dos lados del origen.
 - **Periódico.** El esquema reducido se repite en todas las zonas, porque $k$ y
   $k+G$ describen el mismo estado.
 
-**Dónde se abren los _gaps_.** Un potencial débil separa los estados que tienen
-la misma energía y difieren en un vector recíproco: $k^2 = (k-G)^2$, o sea $k =
-G/2 = \pm n\pi/a$. Son los puntos marcados en la figura.
+**Dónde pueden abrirse los _gaps_.** Dos ondas que difieren en un vector
+recíproco $G\ne 0$ tienen la misma energía si $k^2 = (k-G)^2$, o sea $k = G/2 =
+\pm n\pi/a$. En esos cruces se abre una brecha de primer orden solo si $V_G\ne
+0$, como se demuestra en el [problema 7](#problema-7).
 
 | Bandas | Esquema extendido |   Esquema reducido   | Energía |
 | :----: | :---------------: | :------------------: | :-----: |
@@ -224,8 +225,8 @@ $$
 E_g = E_+-E_- = 2|V_G|.
 $$
 
-**Interpretación.** Si $V_G$ es real, las ecuaciones dan $C_{G/2} = \pm
-C_{-G/2}$. Los estados son ondas estacionarias, $\cos(Gx/2)$ y
+**Interpretación.** Si $V_G$ es real y no nulo, las ecuaciones dan $C_{G/2} =
+\pm C_{-G/2}$. Los estados son ondas estacionarias, $\cos(Gx/2)$ y
 $\operatorname{sen}(Gx/2)$, que acumulan la carga en lugares distintos de la
 celda. Por eso el potencial les da energías diferentes.
 
@@ -257,7 +258,8 @@ $$
 E\,c_A = \left(\beta_1+\beta_2e^{-2ika}\right)c_B, \qquad E\,c_B = \left(\beta_1+\beta_2e^{2ika}\right)c_A.
 $$
 
-Al multiplicarlas,
+Para que exista una solución con amplitudes no ambas nulas, el determinante del
+sistema debe anularse. Así se obtiene
 
 $$
 E_{\pm}(k) = \pm\left[\beta_1^2+\beta_2^2+2\beta_1\beta_2\cos(2ka)\right]^{1/2} = \pm\left[(\beta_1-\beta_2)^2+4\beta_1\beta_2\cos^2(ka)\right]^{1/2}.
@@ -268,8 +270,15 @@ $-\frac{\pi}{2a}$ a $\frac{\pi}{2a}$, la mitad que en la cadena sin dimerizar.
 
 **(b) y (c)** Es la relación del
 [problema 8 de la práctica dirigida 5 de 2022-II](../practica-dirigida-5-landauro-2022-ii/#problema-8),
-donde están la gráfica de las bandas y el cálculo de $v_g$. En la frontera queda
-un _gap_ $2|\beta_1-\beta_2|$ y la velocidad de grupo es cero.
+donde están la gráfica de las bandas y el cálculo de $v_g$. En la frontera, si
+$\beta_1\ne\beta_2$, queda un _gap_ $2|\beta_1-\beta_2|$ y la velocidad de grupo
+es cero.
+
+¿Qué cambia si se elimina la dimerización? Con $\beta_1=\beta_2=\beta\ne 0$ las
+bandas se tocan. Cerca de $k=\pi/(2a)$, escribe $k=\pi/(2a)+q$. Entonces
+$E_\pm=\pm 2|\beta\operatorname{sen}(qa)|\approx\pm 2|\beta|a|q|$. Las
+pendientes laterales de cada banda tienen signos opuestos. En el cruce no se
+puede dividir por $E_\pm$ para obtener la velocidad.
 
 {{< /details >}}
 

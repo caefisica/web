@@ -1,11 +1,19 @@
 {{ define "main" }}
 {{- partial "css.html" (slice "/404" "ui/button") -}}
+{{- $chapters := slice -}}
+{{- with site.GetPage "/apuntes" -}}
+	{{- range .RegularPagesRecursive -}}
+		{{- $chapters = $chapters | append .RelPermalink -}}
+	{{- end -}}
+{{- end -}}
+{{- partial "js.html" (dict "scripts" "/404" "params" (dict "chapters" (delimit $chapters "\n"))) -}}
 <section class="not-found">
 	{{ partial "site/ghost.html" . }}
 	<div>
 		<h1>No encontramos esta página {{ ":pensive:" | emojify }}</h1>
 		<p class="text-lead">Puede que se haya movido. Búscala o vuelve al inicio.</p>
 		<p class="m-0 flex flex-wrap gap-3">
+			<a id="chapter-link" class="btn hidden">Ir al capítulo</a>
 			<button class="btn" type="button" data-search-open aria-haspopup="dialog">Buscar en el sitio</button>
 			<a class="btn" href="{{ "/" | relURL }}">Ir al inicio</a>
 		</p>

@@ -95,8 +95,8 @@ $$
 
 pequeña salvo que $\varepsilon_k \simeq \varepsilon_{k - G}$. Eso ocurre cuando
 $|k| = |k - G|$, que es la condición de Bragg. En el borde, $k = \pi/a$, se
-mezclan $e^{ikx}$ y $e^{i(k - G)x}$, con $G = 2\pi/a$, por débil que sea el
-potencial.
+mezclan $e^{ikx}$ y $e^{i(k - G)x}$, con $G = 2\pi/a$, si el coeficiente $V_G$
+es distinto de cero, por pequeño que sea.
 
 Conserva solo esas dos ondas en (1). El determinante del sistema debe ser cero:
 
@@ -118,20 +118,24 @@ $$
 E_g = 2|V_G|. \tag{5}
 $$
 
-Ningún estado tiene una energía entre ellas. Ese intervalo es una **banda
-prohibida**, o **gap**.
+Si $V_G \ne 0$, ningún estado de esta cadena tiene una energía entre ellas. Ese
+intervalo es una **banda prohibida**, o **gap**. Si $V_G = 0$, las dos ondas no
+se acoplan directamente. Para saber si se abre una brecha hay que considerar
+también las demás ondas de (1).
 
 {{< svg src="gap.typ" alt="Energía contra k. La parábola del electrón libre, a trazos, y dos bandas continuas que la siguen lejos del borde de la zona. En k igual a más y menos pi sobre a las bandas se separan y dejan un intervalo sin estados." caption="El potencial separa la parábola del electrón libre (a trazos) en el borde de la zona. La separación es $2|V_G|$." >}}
 
+Pon un ion en $x = 0$ y toma un potencial simétrico con $V_G$ real y negativo.
 En $k = \pi/a$, las soluciones son dos ondas estacionarias:
 
 $$
 \psi_- \propto \cos\frac{\pi x}{a}, \qquad \psi_+ \propto \operatorname{sen}\frac{\pi x}{a}.
 $$
 
-Pon un ion en $x = 0$. La primera onda acumula la carga sobre los iones, que la
-atraen, y tiene menor energía. La segunda la acumula entre ellos y tiene mayor
-energía. El gap es la diferencia entre las dos.
+La primera onda acumula la carga sobre los iones y tiene energía
+$\varepsilon_k + V_G$. La segunda la acumula entre ellos y tiene energía
+$\varepsilon_k - V_G$. Si cambia el signo de $V_G$, se invierte el orden de las
+energías.
 
 {{< svg src="ondas.typ" alt="Densidad de probabilidad de dos ondas estacionarias sobre una fila de iones. Una tiene sus máximos en los iones y la otra, a mitad de camino entre ellos." caption="Las densidades de las dos ondas en $k = \pi/a$. Los puntos son los iones." >}}
 

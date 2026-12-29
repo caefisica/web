@@ -62,6 +62,10 @@ Hugo lowercases addresses: `CBE013` is published at
 
 A page that moves leaves no redirect. Change the links to it in the same commit.
 
+Reorder published lecture notes by changing `weight`. Keep each chapter's
+folder, including any existing number, so bookmarks still work. Give new
+chapters a descriptive folder name without a sequence number.
+
 ## Titles and descriptions
 
 `description` says in one sentence what the page holds, such as "Las ecuaciones

@@ -7,9 +7,20 @@ const dialog = Object.assign(new EventTarget(), {
 });
 const failure = mock(() => {});
 const nothing = mock(() => {});
+const display = mock(() => {});
+const hit = {
+  id: "course",
+  data: async () => ({ url: "/curso/", meta: {}, excerpt: "" }),
+};
+const lookup = mock(async (word: string, options?: object) => ({
+  results: !options && ["aa", "bb"].includes(word) ? [hit] : [],
+}));
 const settle = mock(() => {});
 const init = mock(async () => {});
 const delayed = Promise.withResolvers<never>();
+const dictionary = mock(async () => {
+  throw new Error("dictionary unavailable");
+});
 
 async function download(query: string) {
   if (query === "old") return delayed.promise;
@@ -27,15 +38,22 @@ Object.defineProperty(globalThis, "document", {
 });
 
 mock.module("@params", () => ({ default: { bundlePath: "test-search/" } }));
+mock.module("./vocabulary", () => ({
+  loadVocabulary: dictionary,
+  startsWord: dictionary,
+  closestWord: dictionary,
+}));
 mock.module("test-search/pagefind.js", () => ({
   init,
   options: async () => {},
   filters: async () => ({}),
-  search: async () => ({ results: [] }),
+  search: lookup,
   debouncedSearch: async (query: string) => ({
     results: ["bad", "old"].includes(query)
       ? [{ id: "1", data: () => download(query) }]
-      : [],
+      : query === "curso"
+        ? [hit]
+        : [],
   }),
 }));
 mock.module("./report", () => ({ settle, report() {} }));
@@ -45,7 +63,7 @@ mock.module("./results", () => ({
   showSuggestions() {},
   moveSelection() {},
   selected() {},
-  showResults() {},
+  showResults: display,
 }));
 
 afterAll(() => {
@@ -84,4 +102,24 @@ test("a late failure leaves the current search visible", async () => {
   delayed.reject(new Error("offline"));
   await Bun.sleep(0);
   expect(failure).not.toHaveBeenCalled();
+});
+
+test("a dictionary outage leaves the requested results available", async () => {
+  await import("./dialog");
+  display.mockClear();
+  dictionary.mockClear();
+  await type("curso");
+  expect(dictionary).toHaveBeenCalled();
+  expect(display).toHaveBeenCalledTimes(1);
+});
+
+test("dropping the rarest word reuses the searches for each word", async () => {
+  await import("./dialog");
+  lookup.mockClear();
+  display.mockClear();
+  await type("aa bb");
+  expect(display).toHaveBeenCalledTimes(1);
+  expect(
+    lookup.mock.calls.filter(([, options]) => !options).map(([word]) => word),
+  ).toEqual(["aa", "bb"]);
 });
