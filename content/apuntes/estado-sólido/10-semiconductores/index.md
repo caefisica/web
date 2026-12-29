@@ -8,7 +8,7 @@ lead:
   funcionan un diodo, una celda solar y un transistor."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 70
+weight: 100
 types: ["física"]
 ---
 
@@ -18,7 +18,7 @@ cada millón de átomos multiplica su conductividad por más de un millón. Ese
 control permite fabricar diodos y transistores.
 
 Partimos de dos resultados del capítulo de
-[bandas]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}): cerca del
+[bandas]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}): cerca del
 borde de una banda, los portadores se mueven como partículas libres de masa
 efectiva $m^\ast$, y los estados vacíos de la banda de valencia se comportan
 como **huecos** de carga $+e$.
@@ -86,7 +86,7 @@ ligeros, que tiene menos estados.
 
 Cambia un átomo de silicio por uno de fósforo. El fósforo tiene cinco electrones
 de valencia, y solo cuatro caben en los
-[enlaces]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}). El quinto
+[enlaces]({{< relref "/apuntes/estado-sólido/1-enlace-químico" >}}). El quinto
 queda atraído por la carga $+e$ del ion, pero el cristal debilita esa atracción
 con su constante dieléctrica $\varepsilon$. Es un átomo de hidrógeno con otra
 masa y otra constante:
@@ -318,7 +318,7 @@ espesor, así que el fabricante decide el color de un láser. Y si los donadores
 se ponen solo en el AlGaAs, los electrones caen al GaAs, lejos de las impurezas.
 A temperatura baja, su movilidad es miles de veces mayor. En esa capa se
 midieron los [pasos de la
-conductancia]({{< relref "/apuntes/estado-sólido/5-transporte#la-conductancia-avanza-a-pasos" >}}).
+conductancia]({{< relref "/apuntes/estado-sólido/9-transporte#la-conductancia-avanza-a-pasos" >}}).
 
 ## En el libro
 

@@ -10,9 +10,13 @@ lead:
   mecánica cuántica."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 10
+weight: 60
 types: ["física"]
 ---
+
+Los capítulos anteriores tratan de dónde están los átomos. Desde aquí importa
+qué hacen sus electrones. El modelo más simple olvida que los iones están
+ordenados, y aun así explica buena parte de lo que hace un metal.
 
 ## El gas de Drude
 
@@ -210,18 +214,44 @@ bien la ecuación (5)?
 
 En 1927, Arnold Sommerfeld conservó las reglas de Drude y cambió una sola cosa:
 los electrones son fermiones. Por el principio de exclusión de Pauli, en cada
-estado de momento $\hbar\mathbf{k}$ caben dos, uno por cada espín. A temperatura
-cero llenan los estados de menor energía, que forman una esfera de radio
+estado de momento $\hbar\mathbf{k}$ caben dos, uno por cada espín.
+
+### Contar los estados
+
+Pon los electrones en un cubo de lado $L$. Sus estados son ondas planas,
+$\psi_{\mathbf{k}} \propto e^{i\mathbf{k}\cdot\mathbf{r}}$, con energía
+$\hbar^2k^2/2m$. Para no tratar con las paredes, pide que la onda se repita al
+salir por una cara y entrar por la opuesta: $\psi(x + L, y, z) = \psi(x, y, z)$,
+y lo mismo en $y$ y en $z$. Son las **condiciones de Born y von Karman**. Exigen
+$e^{ik_xL} = 1$, así que
 
 $$
-k_F = \left(3\pi^2 n\right)^{1/3}.
+k_x = \frac{2\pi}{L}\,n_x, \qquad n_x = 0, \pm 1, \pm 2, \dots
 $$
 
-El capítulo [Gases de
-Fermi]({{< relref "/apuntes/física-estadística/14-gases-de-fermi" >}}) deduce
-esta fórmula y las que siguen. En el cobre, los electrones de la superficie
-tienen una energía $E_F = 7.0\ \text{eV}$ y una velocidad $v_F = \hbar k_F/m =
-1.57\times 10^6\ \text{m/s}$, aun a temperatura cero.
+Los $\mathbf{k}$ permitidos forman una red cúbica, y cada uno ocupa un volumen
+$(2\pi/L)^3$.
+
+### La esfera de Fermi
+
+A temperatura cero, los $N$ electrones llenan los estados de menor energía, que
+están dentro de una esfera de radio $k_F$. Con dos por cada $\mathbf{k}$,
+
+$$
+N = 2\,\frac{\frac{4}{3}\pi k_F^3}{(2\pi/L)^3} = \frac{k_F^3L^3}{3\pi^2}
+\quad\Rightarrow\quad
+k_F = \left(3\pi^2 n\right)^{1/3},
+$$
+
+con $n = N/L^3$. Solo importa la densidad, no el tamaño del metal. De $k_F$
+salen la **energía de Fermi** y la velocidad de los electrones de la superficie:
+
+$$
+E_F = \frac{\hbar^2k_F^2}{2m}, \qquad v_F = \frac{\hbar k_F}{m}.
+$$
+
+En el cobre, $E_F = 7.0\ \text{eV}$ y $v_F = 1.57\times 10^6\ \text{m/s}$, aun a
+temperatura cero. La energía media de los electrones es $\frac{3}{5}E_F$.
 
 Estos son los valores de otros metales (Ibach y Lüth, tabla 6.1). La temperatura
 de Fermi es $T_F = E_F/k_B$:
@@ -244,16 +274,28 @@ f(E) = \frac{1}{e^{(E - \mu)/k_BT} + 1},
 $$
 
 donde $\mu$ es el potencial químico, casi igual a $E_F$ si $T \ll T_F$. El otro
-dato es la densidad de estados por volumen, con los dos espines:
+dato es la **densidad de estados** $g(E)$: cuántos hay por volumen y por
+intervalo de energía, con los dos espines. Si los estados se llenan hasta una
+energía $E$, la densidad de electrones es $n(E) = k^3/3\pi^2$, con $k =
+\sqrt{2mE}/\hbar$. Al derivar,
 
 $$
-g(E) = \frac{1}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{E}, \qquad g(E_F) = \frac{3n}{2E_F}. \tag{6}
+g(E) = \frac{dn}{dE} = \frac{1}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{E}, \qquad g(E_F) = \frac{3n}{2E_F}. \tag{6}
+$$
+
+Con $g$ y $f$ calculas cualquier suma sobre los electrones. Su número fija
+$\mu$, y su energía por volumen es $u$:
+
+$$
+n = \int_0^\infty g(E)\,f(E)\,dE, \qquad u = \int_0^\infty E\,g(E)\,f(E)\,dE.
 $$
 
 Para absorber energía, un electrón necesita un estado vacío cercano. Solo lo
 tienen los que están a unos $k_BT$ de la superficie de la esfera, unos
 $g(E_F)\,k_BT$ por volumen, y cada uno gana cerca de $k_BT$. La energía crece
-como $g(E_F)(k_BT)^2$. El desarrollo de Sommerfeld da el coeficiente exacto:
+como $g(E_F)(k_BT)^2$. El desarrollo de Sommerfeld, en el capítulo [Gases de
+Fermi]({{< relref "/apuntes/física-estadística/14-gases-de-fermi" >}}), da el
+coeficiente exacto de $c_v = du/dT$:
 
 $$
 c_v = \frac{\pi^2}{3}\,k_B^2\,T\,g(E_F) = \frac{\pi^2}{2}\,\frac{T}{T_F}\,nk_B. \tag{7}
@@ -275,7 +317,7 @@ Compara el $\gamma$ medido con el de los electrones libres (Ibach y Lüth, tabla
 
 En los metales simples, el orden de magnitud es correcto. En el hierro y el
 níquel falla, y la razón está en sus electrones $d$. La verás con las [bandas de
-energía]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}).
+energía]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}).
 
 ### El transporte
 
@@ -440,19 +482,21 @@ cuatro preguntas:
 - ¿De qué depende $\tau$, y por qué disminuye cuando el metal se calienta?
 
 El error está en la primera regla de Drude. Los iones sí importan, y además
-están ordenados: forman un
-[cristal]({{< relref "/apuntes/estado-sólido/2-cristales" >}}). Ese orden
-responde las tres primeras preguntas. La última necesita también las
-[vibraciones de la
-red]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}) y se
+están ordenados en un cristal. Las [bandas de
+energía]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}) que
+resultan de ese orden responden las tres primeras preguntas. La última necesita
+también las [vibraciones de la
+red]({{< relref "/apuntes/estado-sólido/8-vibraciones-de-la-red" >}}) y se
 responde en el capítulo de
-[transporte]({{< relref "/apuntes/estado-sólido/5-transporte" >}}).
+[transporte]({{< relref "/apuntes/estado-sólido/9-transporte" >}}).
 
 ## En el libro
 
 Desde la corrección de Sommerfeld, el capítulo sigue el capítulo 6 de Ibach y
 Lüth. El efecto Hall está en su panel XIV. El libro casi no trata el modelo de
-Drude; esa parte sigue el capítulo 1 de Ashcroft y Mermin.
+Drude; esa parte sigue el capítulo 1 de Ashcroft y Mermin. La unidad 4 de las
+clases de Carlos Landauro cubre los dos modelos, con la misma tabla del efecto
+Hall.
 
 ## Preguntas
 
@@ -527,7 +571,7 @@ mol}^{-1}\,\text{K}^{-2}$ y $\Theta_D = 343\ \text{K}$.
 
 A temperatura baja, el calor de la red es $\frac{12\pi^4}{5}R\,(T/\Theta_D)^3$,
 como verás en el capítulo de
-[vibraciones]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
+[vibraciones]({{< relref "/apuntes/estado-sólido/8-vibraciones-de-la-red" >}}).
 Al igualarlo con $\gamma T$,
 
 $$
@@ -556,7 +600,7 @@ $$
 La absorción real es de 2.8 eV. En la molécula se alternan enlaces cortos y
 largos. Ese potencial periódico abre un gap justo entre los niveles llenos y los
 vacíos, como verás en el capítulo de
-[bandas]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}).
+[bandas]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}).
 
 {{< /details >}}
 

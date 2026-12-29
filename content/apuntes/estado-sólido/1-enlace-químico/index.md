@@ -8,15 +8,51 @@ lead:
   el metálico, el de van der Waals y el de hidrógeno, con su energía estimada."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 60
+weight: 10
 types: ["física"]
 ---
 
-Los capítulos anteriores tomaron el cristal como un hecho. Aquí verás por qué se
-forma. El tema va después de las bandas porque usa el [enlace
-fuerte]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía#enlace-fuerte" >}})
-y la energía de los [electrones
-libres]({{< relref "/apuntes/estado-sólido/1-electrones-libres" >}}).
+Los átomos de un sólido se quedan juntos aunque nada los encierre. Aquí verás
+por qué y qué los une.
+
+## Por qué se forma un sólido
+
+Cuando el volumen y la temperatura están fijos, un sistema en equilibrio tiene
+la menor **energía libre** posible,
+
+$$
+F = U - TS.
+$$
+
+Los dos términos compiten. La energía $U$ baja cuando los átomos se acercan y
+forman enlaces. La entropía $S$ sube cuando se desordenan. La temperatura decide
+cuánto pesa cada uno:
+
+- **A temperatura baja** manda $U$, y los átomos forman un sólido.
+- **A temperatura alta** manda $TS$, y el sólido se funde o se evapora.
+
+{{< svg src="fusion.typ" alt="Energía libre contra temperatura para un sólido y su líquido. Las dos curvas bajan. La del sólido está por debajo hasta la temperatura de fusión, donde se cruzan, y después está por debajo la del líquido." caption="La fase estable, en línea continua, es la de menor energía libre. En $T_f$ las dos son iguales." >}}
+
+En la fusión, las dos fases tienen la misma energía libre. A presión constante,
+eso da $T_f = \Delta H/\Delta S$: funde a mayor temperatura el sólido que pierde
+más energía por cada unidad de entropía que gana.
+
+**Ejemplo.** Fundir un mol de cobre cuesta 13.3 kJ, y el cobre funde a 1358 K.
+La entropía crece $\Delta S = 13\,300/1358 = 9.8$ J/mol·K, algo más que la
+constante de los gases, $R = 8.3$ J/mol·K. En muchos metales simples el valor es
+parecido.
+
+### Cristales y amorfos
+
+El estado de menor energía suele ser un **cristal**, donde un mismo patrón se
+repite en todo el sólido. Es un **orden de largo alcance**. Si el líquido se
+enfría muy rápido, los átomos no llegan a ordenarse y queda un sólido
+**amorfo**, como el vidrio. Cada átomo conserva casi los mismos vecinos, a casi
+la misma distancia, pero el patrón se pierde a los pocos átomos. Es un **orden
+de corto alcance**. Un amorfo no está en equilibrio: tiene más energía libre que
+el cristal, pero puede tardar siglos en cambiar.
+
+### La energía de cohesión
 
 La **energía de cohesión** es la que hace falta para separar el cristal en
 partes aisladas y en reposo. Conviene decir siempre cuáles son esas partes:
@@ -72,6 +108,25 @@ lo que baja $E_+$. Si los dos estados están llenos, con cuatro electrones, la
 energía total aumenta. **Dos capas llenas que se traslapan se repelen**. Esta
 repulsión, consecuencia del principio de Pauli, frena el acercamiento de los
 átomos en todos los enlaces que siguen.
+
+### Cuántos electrones enlazan
+
+Cada estado admite dos electrones, de espín opuesto. El **orden de enlace** es
+la mitad de la diferencia entre los electrones que están en estados enlazantes y
+los que están en antienlazantes. Con uno a cuatro electrones resultan estas
+moléculas:
+
+| Molécula        | Enlazantes | Antienlazantes | Orden | Energía de enlace (eV) | Distancia (Å) |
+| --------------- | ---------- | -------------- | ----- | ---------------------- | ------------- |
+| $\text{H}_2^+$  | 1          | 0              | ½     | 2.79                   | 1.06          |
+| $\text{H}_2$    | 2          | 0              | 1     | 4.75                   | 0.74          |
+| $\text{He}_2^+$ | 2          | 1              | ½     | 2.47                   | 1.08          |
+| $\text{He}_2$   | 2          | 2              | 0     | 0.001                  | 3.0           |
+
+El segundo electrón casi duplica el enlace. El tercero ocupa el estado
+antienlazante y lo debilita. Con el cuarto ya no queda enlace covalente: la
+milésima de electronvoltio del $\text{He}_2$ viene de la
+[fuerza de van der Waals](#el-enlace-de-van-der-waals).
 
 ### Cuatro enlaces por átomo
 
@@ -210,6 +265,28 @@ Usar la energía para hallar $n$ es mucho menos preciso. Entre $n = 8$ y $n =
 12$, la ecuación (6) cambia solo un 5 %, así que un error pequeño en la energía
 cambia mucho el exponente.
 
+#### La repulsión de Born y Mayer
+
+La potencia $1/R^n$ es una elección cómoda. La mecánica cuántica sugiere otra:
+la densidad de un átomo cae de forma exponencial, y el traslape también. Si cada
+ion tiene $z$ vecinos,
+
+$$
+U(R) = -\frac{\alpha e^2}{4\pi\varepsilon_0R} + z\lambda\,e^{-R/\rho},
+$$
+
+donde $\lambda$ mide la fuerza de la repulsión y $\rho$, su alcance. Los mismos
+pasos dan
+
+$$
+U(R_0) = -\frac{\alpha e^2}{4\pi\varepsilon_0R_0}\left(1 - \frac{\rho}{R_0}\right), \qquad \frac{R_0}{\rho} = n + 1.
+$$
+
+La segunda igualdad sale de pedir la misma curvatura, es decir, el mismo $K$. En
+el NaCl, $\rho = 2.82/8.8 = 0.32$ Å: la repulsión desaparece en una décima parte
+de la distancia entre iones. La energía es $-7.91$ eV, más cerca del valor
+medido que con la potencia.
+
 ### Qué estructura elige
 
 A igual $R$, la estructura del CsCl tiene la mayor $\alpha$. Aun así, la mayoría
@@ -243,7 +320,8 @@ $$
 
 Los términos son, en orden:
 
-- **La energía cinética**, $\frac{3}{5}E_F$.
+- **La energía cinética**, $\frac{3}{5}E_F$, que sale del modelo de [electrones
+  libres]({{< relref "/apuntes/estado-sólido/6-electrones-libres" >}}).
 - **El intercambio.** Los electrones de igual espín se evitan y se repelen
   menos.
 - **La energía electrostática** de la esfera: la atracción del ion, $-3/r_s$,
@@ -342,9 +420,11 @@ valor medido es 3.4 J/(mol·K).
 
 Este capítulo sigue el capítulo 1 de Ibach y Lüth y la sección 2.5. La
 estimación del módulo de compresión y la entropía del hielo responden a sus
-problemas 1.2 y 1.6. El libro da 3.71 eV para la afinidad del cloro, y aquí se
-usa el valor aceptado, 3.61 eV. La estimación del metal y la del argón no están
-en el libro. Están en los capítulos 19 y 20 de Ashcroft y Mermin.
+problemas 1.2 y 1.6. La energía libre, el orden de enlace y la repulsión de Born
+y Mayer siguen la unidad 1 de las clases de Carlos Landauro. El libro da 3.71 eV
+para la afinidad del cloro, y aquí se usa el valor aceptado, 3.61 eV. La
+estimación del metal y la del argón no están en el libro. Están en los capítulos
+19 y 20 de Ashcroft y Mermin.
 
 ## Preguntas
 

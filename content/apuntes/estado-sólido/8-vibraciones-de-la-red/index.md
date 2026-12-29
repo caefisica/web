@@ -8,14 +8,14 @@ lead:
   explican su calor específico, su dilatación y su conductividad térmica."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 40
+weight: 80
 types: ["física"]
 ---
 
-Queda una pregunta del [primer
-capítulo]({{< relref "/apuntes/estado-sólido/1-electrones-libres" >}}): por qué
-el tiempo entre choques disminuye cuando el metal se calienta. La respuesta está
-en el movimiento de los iones.
+Los [electrones
+libres]({{< relref "/apuntes/estado-sólido/6-electrones-libres" >}}) dejaron
+otra pregunta: por qué el tiempo entre choques disminuye cuando el metal se
+calienta. La respuesta está en el movimiento de los iones.
 
 ## La aproximación armónica
 
@@ -124,6 +124,15 @@ fonones. Si $k_BT \gg \hbar\omega$, resulta $\bar{n} \simeq k_BT/\hbar\omega$, y
 el número de fonones crece en proporción a $T$. Si $k_BT \ll \hbar\omega$, casi
 no hay ninguno.
 
+La ecuación (5) es la distribución de Bose y Einstein con potencial químico
+cero. Los fonones son bosones, porque un modo admite cualquier número de ellos.
+Y su número no se conserva: se crean y desaparecen hasta que la energía libre es
+mínima, y en ese mínimo $\mu = \partial F/\partial N = 0$.
+
+A temperatura cero no queda ningún fonón, pero cada oscilador conserva
+$\frac{1}{2}\hbar\omega$. Es la **energía de punto cero**. Los átomos nunca se
+quedan quietos. Como no depende de $T$, no aporta al calor específico.
+
 ### Cómo se miden las ramas
 
 Lanza neutrones contra el cristal y mide su energía y su dirección al salir. Si
@@ -180,7 +189,7 @@ $$
 
 y lo mismo para los otros ejes. La ley de Hooke dice que cada componente de la
 tensión es una combinación lineal de las seis deformaciones. En un cristal
-cúbico, la [simetría]({{< relref "/apuntes/estado-sólido/7-simetría" >}}) deja
+cúbico, la [simetría]({{< relref "/apuntes/estado-sólido/3-simetría" >}}) deja
 solo tres constantes:
 
 $$
@@ -248,6 +257,27 @@ donde $g(\omega)$ es la densidad de modos. Se calcula igual que la de los
 electrones y también tiene singularidades de van Hove, donde las ramas son
 planas.
 
+### El modelo de Einstein
+
+En 1907, Einstein supuso que cada átomo vibra por su cuenta y que todos los
+modos tienen la misma frecuencia $\omega_E$. La energía de un mol es
+$3N_A\hbar\omega_E\,\bar{n}(\omega_E)$. Con $\Theta_E = \hbar\omega_E/k_B$, su
+derivada es
+
+$$
+C = 3R\left(\frac{\Theta_E}{T}\right)^2\frac{e^{\Theta_E/T}}{\left(e^{\Theta_E/T} - 1\right)^2}.
+$$
+
+A temperaturas altas recuperas $3R$. Al enfriar, $C$ tiende a cero, y esa fue la
+primera prueba de que las vibraciones de un sólido están cuantizadas. Pero cae
+como $e^{-\Theta_E/T}$, y los valores medidos bajan mucho más despacio, como
+$T^3$.
+
+El error está en la frecuencia única. Para excitar cualquier modo hace falta la
+misma energía $\hbar\omega_E$. En un cristal, las ramas acústicas empiezan en
+$\omega = 0$, y siempre hay ondas largas que se excitan con muy poca energía. El
+modelo describe mejor las ramas ópticas, que son casi planas.
+
 ### El modelo de Debye
 
 Debye hizo dos aproximaciones. Usó $\omega = v_s q$ para las tres ramas, con lo
@@ -281,7 +311,10 @@ $\mathbf{q}$ ocupan una esfera de volumen proporcional a $T^3$, y cada uno
 aporta unos $k_B$ al calor específico. En ese límite la ley es exacta, porque
 las ondas largas sí cumplen $\omega = v_s q$.
 
-{{< svg src="calor.typ" alt="Calor específico contra la temperatura dividida entre la de Debye. La curva sale de cero, crece rápido y se acerca a la recta de Dulong y Petit, en 24.9 joules por mol y kelvin." caption="El calor específico según Debye. A la temperatura $\Theta_D$ ya vale el 95 % del valor clásico, la línea a trazos." >}}
+{{< svg src="calor.typ" alt="Calor específico contra la temperatura dividida entre la de Debye. La recta clásica vale siempre 24.9 joules por mol y kelvin. Las curvas de Debye y de Einstein salen de cero y se acercan a ella. A temperaturas altas coinciden, y por debajo de 0.2 la de Einstein cae antes." caption="El calor específico según los modelos clásico, de Debye y de Einstein, con $\Theta_E = \sqrt{3/5}\,\Theta_D$ para que los dos últimos coincidan a temperaturas altas. A la temperatura $\Theta_D$, el de Debye ya vale el 95 % del valor clásico." >}}
+
+A $T = 0.05\,\Theta_D$, el calor específico de Einstein es unas 200 veces menor
+que el de Debye.
 
 La temperatura de Debye mide qué tan rígido es el cristal y qué tan ligeros son
 sus átomos (Ibach y Lüth, tabla 5.1):
@@ -384,14 +417,15 @@ cobre, sin electrones libres.
 
 Un electrón también puede absorber o emitir un fonón. Al calentar un metal hay
 más fonones, y los electrones se desvían más veces. El capítulo
-[siguiente]({{< relref "/apuntes/estado-sólido/5-transporte" >}}) convierte esa
+[siguiente]({{< relref "/apuntes/estado-sólido/9-transporte" >}}) convierte esa
 idea en una resistividad.
 
 ## En el libro
 
 Este capítulo sigue los capítulos 4 y 5 de Ibach y Lüth. El libro usa $f$ para
 la constante del resorte y $\Lambda$ para el recorrido libre medio de los
-fonones.
+fonones. El modelo de Einstein y su comparación con el de Debye siguen la unidad
+5 de las clases de Carlos Landauro.
 
 ## Preguntas
 

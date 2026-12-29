@@ -8,12 +8,12 @@ lead:
   bandas. Según cómo se llenan, el cristal es metal, semiconductor o aislante."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 30
+weight: 70
 types: ["física"]
 ---
 
 Los [electrones
-libres]({{< relref "/apuntes/estado-sólido/1-electrones-libres" >}}) dejaron
+libres]({{< relref "/apuntes/estado-sólido/6-electrones-libres" >}}) dejaron
 tres preguntas: por qué los iones no los frenan, por qué el coeficiente de Hall
 cambia de signo y por qué hay aislantes. Las tres se responden al incluir el
 potencial de los iones.
@@ -139,6 +139,19 @@ En tres dimensiones, un gap en una dirección puede coincidir con estados
 permitidos en otra. Solo hay un gap del cristal si queda un intervalo vacío para
 todos los $\mathbf{k}$.
 
+### El esquema extendido y el reducido
+
+Las energías se repiten con $\mathbf{G}$, así que puedes dibujar las mismas
+bandas de dos formas. En el **esquema extendido**, cada banda ocupa su propia
+zona y se reconoce la parábola. En el **esquema reducido**, trasladas cada pieza
+por un $\mathbf{G}$ hasta la primera zona. A cada $\mathbf{k}$ le corresponde
+entonces una energía por banda.
+
+{{< svg src="esquemas.typ" alt="A la izquierda, tres bandas de una cadena en el esquema extendido. Siguen una parábola que se corta en cada borde de zona, de menos 3 pi sobre a a 3 pi sobre a. A la derecha, las mismas tres bandas llevadas a la primera zona, una encima de otra, separadas por gaps que se alternan entre el borde y el centro." caption="Las tres primeras bandas de una cadena con un potencial débil, en el esquema extendido (izquierda) y en el reducido (derecha)." >}}
+
+En el esquema reducido, los gaps quedan en el borde de la zona o en su centro.
+Las bandas de un cristal real se dibujan siempre así.
+
 ## Enlace fuerte
 
 El extremo opuesto parte de átomos separados. Sirve para electrones que siguen
@@ -200,7 +213,7 @@ El gap tampoco depende de que la red sea periódica. En el silicio, los orbitale
 $sp^3$ de átomos vecinos forman estados enlazantes, llenos, y antienlazantes,
 vacíos. Por eso el silicio amorfo también tiene un gap. El capítulo sobre el
 [enlace
-químico]({{< relref "/apuntes/estado-sólido/6-enlace-químico#cuatro-enlaces-por-átomo" >}})
+químico]({{< relref "/apuntes/estado-sólido/1-enlace-químico#cuatro-enlaces-por-átomo" >}})
 explica esos orbitales.
 
 ## Cómo se llenan las bandas
@@ -291,8 +304,27 @@ El poliacetileno es un ejemplo. Sus enlaces entre carbonos se alternan entre
 
 Las figuras que siguen resuelven la ecuación (1) con 113 ondas planas y un
 **pseudopotencial empírico**: dos o tres coeficientes $V_G$ ajustados a datos
-experimentales. El camino por la zona es el del [capítulo
-anterior]({{< relref "/apuntes/estado-sólido/2-cristales#la-zona-de-brillouin" >}}).
+experimentales. El camino por la zona une los [puntos de alta
+simetría]({{< relref "/apuntes/estado-sólido/4-red-recíproca-y-difracción#la-zona-de-brillouin" >}})
+de la red centrada en las caras.
+
+### Por qué bastan tan pocos coeficientes
+
+Cerca del núcleo, el potencial del ion es muy profundo y la onda de un electrón
+de valencia oscila deprisa, porque debe ser ortogonal a las de los electrones
+internos. Describir esas oscilaciones exige muchísimas ondas planas. Pero los
+electrones internos casi no participan en los enlaces, y puedes quitarlos del
+problema.
+
+Un **pseudopotencial** reemplaza el del ion por otro suave dentro de un radio
+$r_c$ y lo deja igual fuera. Se elige de modo que las energías de valencia no
+cambien y que la onda coincida con la verdadera a partir de $r_c$.
+
+{{< svg src="pseudopotencial.typ" alt="Potencial de un ion y onda de un electrón de valencia según la distancia al núcleo. A trazos, el potencial real cae sin límite cerca del núcleo y la onda oscila. Con línea continua, el pseudopotencial tiene un fondo suave y su onda no oscila. A partir del radio r c, las líneas coinciden." caption="Esquema de un pseudopotencial y de su onda. A trazos, el potencial del ion y la onda verdadera." >}}
+
+La onda suave necesita pocas ondas planas, y el potencial que ve es débil. Por
+eso los electrones de valencia del aluminio parecen casi libres, aunque sus
+iones los atraigan con fuerza.
 
 ### Aluminio
 
@@ -326,6 +358,12 @@ silicio absorbe poco la luz cercana al gap y casi no la emite.
 El cálculo da un gap de 0.82 eV, y el medido a 300 K es 1.12 eV. Un modelo con
 tres coeficientes acierta la forma de las bandas, pero no el valor exacto del
 gap.
+
+El potencial también se puede calcular sin ajustar datos. La **teoría del
+funcional de la densidad** lo obtiene a partir de la densidad de electrones. Las
+ondas dan una densidad, la densidad da un potencial nuevo, y se repite el
+cálculo hasta que los dos concuerdan. Es el método más usado hoy, aunque sus
+aproximaciones más simples dan gaps menores que los medidos.
 
 ## Semiconductores
 
@@ -394,19 +432,26 @@ comportan como huecos. En los tres, $R_H$ es positivo.
 
 Muchas propiedades dependen solo de cuántos estados hay en cada intervalo de
 energía. La **densidad de estados** $g(E)$ los cuenta: $g(E)\,dE$ es el número
-de estados por volumen entre $E$ y $E + dE$. En el espacio de $\mathbf{k}$, esos
-estados están entre dos superficies de energía constante, separadas una
-distancia $dE/|\nabla_{\mathbf{k}}E|$. Con dos espines,
+de estados por volumen entre $E$ y $E + dE$. Con dos espines por cada
+$\mathbf{k}$, en un cristal de volumen $\mathcal{V}$,
+
+$$
+g(E) = \frac{2}{\mathcal{V}}\sum_{n\mathbf{k}}\delta\left(E - E_n(\mathbf{k})\right).
+$$
+
+Así se calcula en la práctica: se recorre una malla de puntos $\mathbf{k}$ y se
+cuenta cuántas energías caen en cada intervalo. En un cristal grande, la suma se
+vuelve una integral. Los estados entre $E$ y $E + dE$ están entre dos
+superficies de energía constante, separadas una distancia
+$dE/|\nabla_{\mathbf{k}}E|$, y
 
 $$
 g(E) = \frac{1}{4\pi^3}\oint_{E(\mathbf{k}) = E}\frac{dS}{|\nabla_{\mathbf{k}}E|}. \tag{11}
 $$
 
-Para electrones libres, la superficie es una esfera y resulta
-
-$$
-g(E) = \frac{1}{2\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{E}.
-$$
+Para electrones libres, la superficie es una esfera y recuperas la [raíz
+cuadrada de $E$]({{< relref "/apuntes/estado-sólido/6-electrones-libres" >}})
+del modelo de Sommerfeld.
 
 En un cristal, $\nabla_{\mathbf{k}}E$ se anula en los máximos, los mínimos y los
 puntos de silla de cada banda. Son los **puntos críticos**. En tres dimensiones,
@@ -464,7 +509,7 @@ E_{\text{cin}} = h\nu - W - E_B, \tag{13}
 $$
 
 donde $W$ es la [función
-trabajo]({{< relref "/apuntes/estado-sólido/1-electrones-libres#cómo-sale-un-electrón-del-metal" >}}).
+trabajo]({{< relref "/apuntes/estado-sólido/6-electrones-libres#cómo-sale-un-electrón-del-metal" >}}).
 El espectro de $E_{\text{cin}}$ reproduce, de forma aproximada, la densidad de
 estados ocupados. Con luz ultravioleta (21.2 eV en una lámpara de helio) se
 estudian las bandas de valencia. Con rayos X (1487 eV con un tubo de aluminio)
@@ -500,7 +545,7 @@ fotón.
 Los iones de este capítulo están quietos. Si el cristal fuera perfecto y sus
 iones no se movieran, un metal no tendría resistencia. Para saber de qué depende
 $\tau$ hay que dejar que [la red
-vibre]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
+vibre]({{< relref "/apuntes/estado-sólido/8-vibraciones-de-la-red" >}}).
 
 ## En el libro
 
@@ -508,7 +553,9 @@ Este capítulo sigue el capítulo 7 de Ibach y Lüth, su panel V y las secciones
 9.1, 9.2 y 12.1. El libro escribe $D(E)$ para la densidad de estados y
 $\mathbf{r}_n$ para los vectores de la red. Las zonas superiores y la distorsión
 de Peierls no están en esas secciones. Las añadimos porque aparecen en las
-prácticas del curso.
+prácticas del curso. Los dos esquemas de las bandas, la explicación del
+pseudopotencial y la densidad de estados como suma siguen la unidad 4 de las
+clases de Carlos Landauro.
 
 ## Preguntas
 

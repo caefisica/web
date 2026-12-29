@@ -8,7 +8,7 @@ lead:
   magnético: pares de Cooper, teoría BCS, vórtices y efecto Josephson."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 100
+weight: 130
 types: ["física"]
 ---
 
@@ -48,7 +48,7 @@ teoría tiene que explicar por qué es tan poca.
 ### El calor específico
 
 En el metal normal, los electrones aportan $\gamma T$ al [calor
-específico]({{< relref "/apuntes/estado-sólido/1-electrones-libres#el-calor-específico" >}}).
+específico]({{< relref "/apuntes/estado-sólido/6-electrones-libres#el-calor-específico" >}}).
 En el superconductor, el calor específico salta hacia arriba en $T_c$ y a baja
 temperatura cae como $e^{-\Delta/k_BT}$.
 
@@ -108,7 +108,7 @@ su repulsión.
 En el lenguaje cuántico, los electrones intercambian un fonón. La atracción
 actúa entre electrones cuya energía está a menos de $\hbar\omega_D$ del nivel de
 Fermi, donde $\omega_D$ es la [frecuencia de
-Debye]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red#el-modelo-de-debye" >}}).
+Debye]({{< relref "/apuntes/estado-sólido/8-vibraciones-de-la-red#el-modelo-de-debye" >}}).
 
 La idea tiene una prueba directa, el **efecto isotópico**. Al cambiar un isótopo
 por otro, los electrones siguen igual y solo cambian los fonones, con
@@ -386,7 +386,7 @@ pasa de 20 T. Con ellos se hacen los imanes de resonancia magnética.
 Queda un problema. Una corriente empuja los vórtices hacia un lado, y al moverse
 producen un voltaje: vuelve a haber resistencia. La solución es estropear el
 material. Los
-[defectos]({{< relref "/apuntes/estado-sólido/8-defectos-y-aleaciones" >}}),
+[defectos]({{< relref "/apuntes/estado-sólido/5-defectos-y-aleaciones" >}}),
 como las dislocaciones y los precipitados, atrapan los vórtices y los dejan
 quietos. Un buen cable superconductor es un cristal malo.
 
@@ -446,7 +446,7 @@ Estos óxidos son distintos en casi todo:
 
 - La corriente va por planos de CuO₂. En la mayoría, los pares son de huecos.
 - El material sin huecos es un [aislante
-  antiferromagnético]({{< relref "/apuntes/estado-sólido/10-magnetismo#antiferromagnetismo" >}}).
+  antiferromagnético]({{< relref "/apuntes/estado-sólido/11-magnetismo#antiferromagnetismo" >}}).
   Al YBa₂Cu₃O₇ hay que quitarle oxígeno para llegar a él.
 - Los pares son pequeños: 2 a 3 nm en el plano y menos de 1 nm entre planos. Con
   (20), eso da campos $B_{c2}$ de cientos de teslas.
