@@ -47,3 +47,7 @@ exams:
   practica-dirigida-5-landauro-2022-II:
     electrones-libres*2 bandas electrones-libres*3 electrones-libres+bandas
     bandas*2 electrones-libres+bandas bandas*2
+  practica-dirigida-3-landauro-2026-II: simetria*9 estructura*9
+  practica-dirigida-4-landauro-2026-II: red-reciproca*16
+  practica-dirigida-5-landauro-2026-II:
+    electrones-libres*4 bandas*5 electrones-libres+bandas bandas*2
