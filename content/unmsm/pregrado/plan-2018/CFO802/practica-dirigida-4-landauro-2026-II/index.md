@@ -363,10 +363,12 @@ $$
 a = \frac{\lambda}{2\sqrt{m}}.
 $$
 
-El ajuste usa todos los picos a la vez y reduce el error de cada medida. Si los
-puntos no quedan en una recta, los índices están mal asignados o el cristal no
-es cúbico. Si la recta no pasa por el origen, hay un error sistemático en los
-ángulos.
+El ajuste combina todos los picos para estimar $a$. No cambia el error de cada
+medida. Si los puntos se apartan de la recta más de lo que permiten sus
+incertidumbres, conviene revisar la indexación y la hipótesis de simetría
+cúbica. Para comprobar el origen, ajusta también una recta con intercepto libre.
+Un intercepto incompatible con cero puede indicar un error de calibración,
+aunque por sí solo no identifica la causa.
 
 {{< /details >}}
 

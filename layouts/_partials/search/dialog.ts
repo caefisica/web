@@ -14,9 +14,11 @@ const LIMIT = 10;
 
 const dialog = document.getElementById("search") as HTMLDialogElement | null;
 const input = document.getElementById("search-input") as HTMLInputElement;
+let revision = 0;
 
 async function search(query: string) {
-  const isCurrent = () => input.value.trim() === query;
+  const current = ++revision;
+  const isCurrent = () => current === revision;
   settle(undefined);
   if (!query) return showSuggestions();
 

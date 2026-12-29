@@ -88,7 +88,7 @@ export function select(option: HTMLAnchorElement | undefined) {
 export function moveSelection(step: 1 | -1) {
   const all = options();
   if (!all.length) return;
-  const at = all.findIndex((o) => o === selected());
+  const at = all.findIndex((o) => o.getAttribute("aria-selected") === "true");
   // With nothing selected, up goes to the last one.
   const from = at < 0 && step < 0 ? 0 : at;
   select(all[(from + step + all.length) % all.length]);
