@@ -8,16 +8,16 @@ lead:
   con la temperatura y la ley de Wiedemann y Franz."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 50
+weight: 90
 types: ["física"]
 ---
 
 Drude supuso que todos los electrones conducen y que chocan con los iones. Las
 dos ideas son falsas, y aun así su fórmula $\sigma = ne^2\tau/m$ funciona. En
 este capítulo la deduces de nuevo con [estados de
-Bloch]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}), el
+Bloch]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}), el
 principio de Pauli y
-[fonones]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red" >}}).
+[fonones]({{< relref "/apuntes/estado-sólido/8-vibraciones-de-la-red" >}}).
 
 ## La ecuación de Boltzmann
 
@@ -80,8 +80,8 @@ f(\mathbf{k}) \simeq f_0(\mathbf{k}) + \frac{e\tau}{\hbar}\,\mathbf{E}\cdot\nabl
 $$
 
 Es la distribución de equilibrio desplazada $\delta\mathbf{k} =
--e\tau\mathbf{E}/\hbar$, la [esfera del primer
-capítulo]({{< relref "/apuntes/estado-sólido/1-electrones-libres" >}}).
+-e\tau\mathbf{E}/\hbar$, la [esfera de los electrones
+libres]({{< relref "/apuntes/estado-sólido/6-electrones-libres" >}}).
 
 Ahora calcula la corriente. Cada estado aporta $-e\mathbf{v}$, y con dos espines
 hay $1/4\pi^3$ estados por volumen y por unidad de volumen en el espacio de
@@ -226,7 +226,7 @@ con un solo parámetro, $\Theta_D$, los datos de muchos metales simples.
 
 Algunos metales, como el plomo, pierden toda la resistencia por debajo de cierta
 temperatura. Son
-[superconductores]({{< relref "/apuntes/estado-sólido/12-superconductividad" >}}),
+[superconductores]({{< relref "/apuntes/estado-sólido/13-superconductividad" >}}),
 y este modelo no los explica.
 
 ## El calor y la ley de Wiedemann y Franz
@@ -347,7 +347,7 @@ Así funcionan los refrigeradores sin partes móviles, hechos de semiconductores
 ## Saltos entre estados localizados
 
 En un [sólido
-amorfo]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía#sólidos-amorfos" >}}),
+amorfo]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía#sólidos-amorfos" >}}),
 el nivel de Fermi puede caer entre estados localizados. A cero kelvin no hay
 corriente. A mayor temperatura, un fonón puede dar a un electrón la energía para
 saltar de un estado a otro.
@@ -448,9 +448,9 @@ El modelo de electrones libres dejó cuatro preguntas. Estas son las respuestas:
 - **De qué depende $\tau$.** De los defectos y de los fonones, y el número de
   fonones crece con la temperatura.
 
-Queda una pregunta anterior a todas: qué mantiene unido el cristal. La responde
-el [capítulo
-siguiente]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}).
+En un metal, el número de portadores está fijo. En un
+[semiconductor]({{< relref "/apuntes/estado-sólido/10-semiconductores" >}}) lo
+eliges tú.
 
 ## En el libro
 

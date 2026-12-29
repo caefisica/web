@@ -89,8 +89,8 @@ function freeElectrons(): Entry[] {
     n(t`= [[1.11\times 10^{-8}]]\ \text{W}`, 1.5 * (kB / e) ** 2),
     n(t`$\frac{3}{2}R = [[12.5]]\ \text{J mol}`, 1.5 * R),
     n(t`es de unos $[[0.21]]\ \text{J`, 0.69e-3 * 300),
-    n(t`una energía $E_F = [[7.0]]\ \text{eV}$`, fermiE(density)),
-    n(t`\hbar k_F/m = [[1.57\times 10^6]]\ \text{m/s}$`, vF),
+    n(t`En el cobre, $E_F = [[7.0]]\ \text{eV}$`, fermiE(density)),
+    n(t`$v_F = [[1.57\times 10^6]]\ \text{m/s}$`, vF),
     ...metal("Sodio   ", 3.14, "3.64", "1.05"),
     ...metal("Litio   ", 4.7, "5.45", "1.29"),
     ...metal("Plata   ", 5.5, "6.38", "1.39"),
@@ -151,19 +151,46 @@ function freeElectrons(): Entry[] {
 }
 
 function crystals(): Entry[] {
+  const copper = 0.3615; // nm
+  const cell = (sqrt(3) / 2) * 1.586 * 2.95 ** 3;
+  return [
+    n(t`= \frac{\pi}{3\sqrt{2}} = [[0.74]].`, PI / (3 * sqrt(2))),
+    n(t`La arista, $a = 2r$        | 6            | [[0.52]] `, PI / 6),
+    n(t`= \frac{\sqrt{3}\,\pi}{8} = [[0.68]].`, (sqrt(3) * PI) / 8),
+    n(t`= \sqrt{\frac{8}{3}} = [[1.633]]`, sqrt(8 / 3)),
+    n(
+      t`\text{cm})^3} = [[8.93]]\ \text{g/cm}^3.`,
+      (4 * 63.546 * u * 1e3) / (copper * 1e-7) ** 3,
+    ),
+    n(t`y hay [[3.91]] por nanómetro`, sqrt(2) / copper),
+    n(t`uno cada $a$, [[2.77]] por nanómetro`, 1 / copper),
+    n(t`| [[17.7]] nm$^{-2}$ |`, 4 / (sqrt(3) * copper ** 2)),
+    n(t`| [[15.3]] nm$^{-2}$ |`, 2 / copper ** 2),
+    n(t`| [[10.8]] nm$^{-2}$ |`, sqrt(2) / copper ** 2),
+    n(t`(2.95\ \text{Å})^3 = [[35.3]]\ \text{Å}^3`, cell),
+    n(
+      t`10^{-24}\ \text{cm}^3) = [[4.51]]\ \text{g/cm}^3$`,
+      (2 * 47.87 * u * 1e3) / (cell * 1e-24),
+    ),
+    n(t`Antes es $a^3/2 = [[12.24]]\ `, 2.904 ** 3 / 2, 0.001),
+    n(t`$a^3/4 = [[12.13]]\ \text{Å}^3$`, 3.647 ** 3 / 4),
+  ];
+}
+
+function diffraction(): Entry[] {
   const line = 1.542;
   const nickel = 3.52 / sqrt(2);
   const aluminium = (2 * 4.05) / sqrt(3);
-  const cell = (sqrt(3) / 2) * 1.586 * 2.95 ** 3;
   const silver = (angle: number, sum: number) =>
     (line * sqrt(sum)) / (2 * sin(rad(angle / 2)));
   const bragg = asin(line / (2 * (5.431 / sqrt(3))));
   const shift = (angle: number) => -deg(2 * tan(rad(angle / 2)) * 0.0017);
+  // The Lorentz and polarization factor of a powder peak at 2θ = angle.
+  const height = (angle: number) => {
+    const theta = rad(angle / 2);
+    return (1 + cos(2 * theta) ** 2) / (sin(theta) ** 2 * cos(theta));
+  };
   return [
-    n(t`= \sqrt{\frac{8}{3}} = [[1.633]]`, sqrt(8 / 3)),
-    n(t`| [[17.7]] nm$^{-2}$ |`, 4 / (sqrt(3) * 0.3615 ** 2)),
-    n(t`| [[15.3]] nm$^{-2}$ |`, 2 / 0.3615 ** 2),
-    n(t`| [[10.8]] nm$^{-2}$ |`, sqrt(2) / 0.3615 ** 2),
     n(t`$d = a/\sqrt{3} = [[3.136]]\ \text{Å}$`, 5.431 / sqrt(3)),
     n(t`\frac{1.542}{2(3.136)} = [[0.246]]`, sin(bragg)),
     n(t`\qquad 2\theta = [[28.5]]^\circ`, deg(2 * bragg)),
@@ -195,10 +222,11 @@ function crystals(): Entry[] {
     n(t`$d_{111} = 4.05/\sqrt{3} = [[2.34]]$ Å`, aluminium / 2),
     n(t`no puede pasar de [[4.68]] Å`, aluminium),
     n(t`$12.4/4.68 = [[2.65]]$ keV`, hc / aluminium / 1e3),
-    n(t`(2.95\ \text{Å})^3 = [[35.3]]\ \text{Å}^3`, cell),
+    n(t`da un factor [[16.0]]. Para`, height(38.2)),
+    n(t`$2\theta = 44.3^\circ$ da [[11.5]]`, height(44.3)),
     n(
-      t`10^{-24}\ \text{cm}^3) = [[4.51]]\ \text{g/cm}^3$`,
-      (2 * 47.87 * u * 1e3) / (cell * 1e-24),
+      t`\frac{6(11.5)}{8(16.0)} = [[0.54]].`,
+      (6 * height(44.3)) / (8 * height(38.2)),
     ),
     n(
       t`(2\operatorname{sen}\theta) = [[3.165]]$ Å`,
@@ -272,7 +300,13 @@ function vibrations(): Entry[] {
   const boltzmann = exp(-phonon / kT(300));
   const power = ((laser + 521) / (laser - 521)) ** 4;
   const debye = cbrt((0.01 * 5) / (4 * PI ** 4));
+  // Both models over 3R at T = 0.05 Θ_D, where Debye's follows the T³ law.
+  const cold = 0.05;
+  const x = sqrt(3 / 5) / cold; // Θ_E / T
+  const einstein = (x ** 2 * exp(-x)) / (1 - exp(-x)) ** 2;
+  const ratio = (4 * PI ** 4 * cold ** 3) / 5 / einstein;
   return [
+    n(t`Einstein es unas [[200]] veces menor`, ratio, 0.1),
     n(t`longitud de onda de [[1.8]] Å`, neutron),
     n(t`tiene unos [[7]] keV`, hc / neutron / 1e3),
     n(t`C = 3R = [[24.9]]\ \text{J mol}`, 3 * R),
@@ -369,6 +403,9 @@ function bonding(): Entry[] {
   const gap = (covalent: number, ionic: number) =>
     sqrt(covalent ** 2 + ionic ** 2);
   return [
+    n(t`13\,300/1358 = [[9.8]]$ J/mol·K`, 13300 / 1358),
+    n(t`\rho = 2.82/8.8 = [[0.32]]$ Å`, 2.82 / (born + 1)),
+    n(t`La energía es $[[-7.91]]$ eV`, -attraction * (1 - 1 / (born + 1))),
     n(t`en $R = [[1.32]]\ \text{Å}$, con`, (molecule.x * a0) / A),
     n(t`energía de enlace de [[1.76]] eV`, -molecule.f * 2 * Ry),
     n(t`$\theta = [[109.5]]^\circ$`, deg(acos(-1 / 3))),
@@ -716,16 +753,17 @@ function superconductors(): Entry[] {
 }
 
 export const solidState: Chapters = {
-  "1-electrones-libres": freeElectrons(),
+  "1-enlace-químico": bonding(),
   "2-cristales": crystals(),
-  "3-bandas-de-energía": bands(),
-  "4-vibraciones-de-la-red": vibrations(),
-  "5-transporte": transport(),
-  "6-enlace-químico": bonding(),
-  "7-simetría": symmetry(),
-  "8-defectos-y-aleaciones": defects(),
-  "9-semiconductores": semiconductors(),
-  "10-magnetismo": magnetism(),
-  "11-propiedades-dieléctricas": dielectrics(),
-  "12-superconductividad": superconductors(),
+  "3-simetría": symmetry(),
+  "4-red-recíproca-y-difracción": diffraction(),
+  "5-defectos-y-aleaciones": defects(),
+  "6-electrones-libres": freeElectrons(),
+  "7-bandas-de-energía": bands(),
+  "8-vibraciones-de-la-red": vibrations(),
+  "9-transporte": transport(),
+  "10-semiconductores": semiconductors(),
+  "11-magnetismo": magnetism(),
+  "12-propiedades-dieléctricas": dielectrics(),
+  "13-superconductividad": superconductors(),
 };

@@ -8,7 +8,7 @@ lead:
   principio de Pauli alinea los espines del hierro."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 80
+weight: 110
 types: ["física"]
 ---
 
@@ -134,7 +134,7 @@ $$
 
 Desde aquí, $J$ es la **constante de intercambio**. Si $J > 0$, los espines
 prefieren ser paralelos. En la molécula de hidrógeno es negativa: el [enlace
-covalente]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}) es un
+covalente]({{< relref "/apuntes/estado-sólido/1-enlace-químico" >}}) es un
 singlete. En muchos óxidos, los iones magnéticos están separados por un oxígeno.
 El intercambio pasa por él y también suele ser negativo.
 
@@ -226,7 +226,7 @@ Para espín 1/2 el cálculo es corto. Llama $|j\rangle$ al estado con el espín 
 invertido. El producto $\mathbf{S}_i\cdot\mathbf{S}_j$ contiene términos que
 intercambian dos espines opuestos, así que $H$ mueve la inversión a un átomo
 vecino. Los estados propios son ondas, como en el [enlace
-fuerte]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}):
+fuerte]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}):
 
 $$
 |\mathbf{k}\rangle = \frac{1}{\sqrt N}\sum_j e^{i\mathbf{k}\cdot\mathbf{r}_j}\,|j\rangle, \qquad E(\mathbf{k}) = 2JS\sum_{\boldsymbol\delta}\bigl[1 - \cos(\mathbf{k}\cdot\boldsymbol\delta)\bigr], \tag{12}

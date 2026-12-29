@@ -32,7 +32,13 @@ exclude = [
   # Accepting 401 above would pass a Drive file that turned private.
   # scripts/drive.ts checks those links without a login.
   '^https://drive\.google\.com/',
+  # Springer: see remap below. Its journal pages have no DOI to look up.
+  '^https?://(link|www)\.springer\.com/',
 ]
+
+# Springer answers 404 to every client that is not a browser, so its DOIs are
+# looked up in the registry, which answers 404 only when one does not exist.
+remap = ['^https://doi\.org/(10\.1007/.+)$ https://doi.org/api/handles/$1']
 
 # A burst from a CI runner's address sends YouTube links to Google's bot wall.
 [hosts."www.youtube.com"]

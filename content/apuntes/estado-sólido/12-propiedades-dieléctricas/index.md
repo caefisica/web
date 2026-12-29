@@ -8,7 +8,7 @@ lead:
   es un espejo y el oro es amarillo."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 90
+weight: 120
 types: ["física"]
 ---
 
@@ -85,7 +85,7 @@ que absorbe, mayor es su constante dieléctrica.
 
 En un cristal iónico con dos átomos por celda, la luz infrarroja mueve los iones
 positivos contra los negativos. Es la [rama
-óptica]({{< relref "/apuntes/estado-sólido/4-vibraciones-de-la-red#dos-átomos-por-celda" >}})
+óptica]({{< relref "/apuntes/estado-sólido/8-vibraciones-de-la-red#dos-átomos-por-celda" >}})
 con vector de onda casi cero. Sea $u$ el desplazamiento relativo, $\mu$ la masa
 reducida y $\pm Z^\ast e$ la carga efectiva de los iones. Entonces
 
@@ -287,7 +287,7 @@ conjunta de estados**.
 La densidad conjunta es grande donde las dos bandas son paralelas, es decir,
 donde $\nabla_{\mathbf{k}}(E_c - E_v) = 0$. Esos puntos críticos producen los
 picos y quiebres del espectro. Así se comprueban las [bandas
-calculadas]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}).
+calculadas]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}).
 
 ### El borde de absorción
 
@@ -322,7 +322,7 @@ eV. Absorben el azul y el verde, y el metal se ve rojizo o amarillo.
 El electrón que sube deja un hueco, y los dos se atraen. Pueden formar un par
 ligado, el **excitón**, con energía menor que el gap. Es otro átomo de
 hidrógeno, como el de un
-[donador]({{< relref "/apuntes/estado-sólido/9-semiconductores#el-dopaje" >}}),
+[donador]({{< relref "/apuntes/estado-sólido/10-semiconductores#el-dopaje" >}}),
 pero con la masa reducida $\mu$:
 
 $$
@@ -505,7 +505,7 @@ con partículas de oro se ve rojo.
 **7.** Imagina que los iones de un metal, de masa $M$ y carga $Ze$, son un
 plasma sin resortes. Los electrones los apantallan con $\varepsilon(q) = 1 +
 1/\lambda^2q^2$, donde $\lambda$ es la [longitud de Thomas y
-Fermi]({{< relref "/apuntes/estado-sólido/1-electrones-libres#una-carga-dentro-del-metal" >}}).
+Fermi]({{< relref "/apuntes/estado-sólido/6-electrones-libres#una-carga-dentro-del-metal" >}}).
 Halla la velocidad del sonido y compárala con la medida: 3200 m/s en el sodio,
 2000 en el potasio y 6420 en el aluminio.
 

@@ -124,7 +124,7 @@ $$
 $$
 
 Es la **ley de Bragg**. Las notas de estado sólido explican de dónde
-[sale]({{< relref "/apuntes/estado-sólido/2-cristales" >}}).
+[sale]({{< relref "/apuntes/estado-sólido/4-red-recíproca-y-difracción" >}}).
 
 ## El límite de un instrumento
 

@@ -16,8 +16,12 @@ images: []
 weight: 95
 ---
 
-Un bot escribió estas notas. Siguen el libro
+Un bot escribió estas notas. Los ocho primeros capítulos cubren el curso de San
+Marcos e incorporan, con su permiso, las clases que Carlos Landauro dictó en el
+semestre 2026-II. Los demás van más allá del curso.
+
+El texto sigue el libro
 [_Solid-State Physics_](https://doi.org/10.1007/978-3-540-93804-0), de Ibach y
-Lüth (4.ª edición, 2009), y toman de él casi todos los valores medidos. Cada
-capítulo indica las secciones que resume y enlaza problemas resueltos del curso
-[Física del Estado Sólido I]({{< relref "/unmsm/pregrado/plan-2018/CFO802" >}}).
+Lüth (4.ª edición, 2009), y toma de él casi todos los valores medidos. Cada
+capítulo indica las secciones que resume y enlaza problemas resueltos de los
+exámenes.

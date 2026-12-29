@@ -8,7 +8,7 @@ lead:
   se dobla y cuándo se mezclan dos elementos en un mismo cristal."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 24
+weight: 50
 types: ["física"]
 ---
 
@@ -66,7 +66,7 @@ $$
 
 El 2 del exponente aparece porque una sola energía paga dos objetos que se
 mueven libremente. Lo mismo pasa en un [semiconductor
-puro]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}): cada
+puro]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}): cada
 excitación crea un electrón y un hueco, y el exponente es $E_g/2k_BT$.
 
 ### La difusión

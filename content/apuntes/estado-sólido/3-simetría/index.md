@@ -10,7 +10,7 @@ lead:
   ecuación."
 date: 2026-12-22T00:00:00-05:00
 draft: false
-weight: 22
+weight: 30
 types: ["física"]
 ---
 
@@ -69,18 +69,39 @@ $\sigma_3$ son las reflexiones que pasan por los vértices superior, izquierdo y
 derecho. En el orden contrario el resultado es otro: $C_3\sigma_1 = \sigma_3$.
 El orden importa, así que este grupo **no es abeliano**. Las traslaciones de la
 red sí conmutan entre sí, y de ahí sale el [teorema de
-Bloch]({{< relref "/apuntes/estado-sólido/3-bandas-de-energía" >}}).
+Bloch]({{< relref "/apuntes/estado-sólido/7-bandas-de-energía" >}}).
+
+La **tabla de multiplicación** reúne todos los productos. En la fila $A$ y la
+columna $B$ está $AB$:
+
+|            | $E$        | $C_3$      | $C_3^2$    | $\sigma_1$ | $\sigma_2$ | $\sigma_3$ |
+| ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
+| $E$        | $E$        | $C_3$      | $C_3^2$    | $\sigma_1$ | $\sigma_2$ | $\sigma_3$ |
+| $C_3$      | $C_3$      | $C_3^2$    | $E$        | $\sigma_3$ | $\sigma_1$ | $\sigma_2$ |
+| $C_3^2$    | $C_3^2$    | $E$        | $C_3$      | $\sigma_2$ | $\sigma_3$ | $\sigma_1$ |
+| $\sigma_1$ | $\sigma_1$ | $\sigma_2$ | $\sigma_3$ | $E$        | $C_3$      | $C_3^2$    |
+| $\sigma_2$ | $\sigma_2$ | $\sigma_3$ | $\sigma_1$ | $C_3^2$    | $E$        | $C_3$      |
+| $\sigma_3$ | $\sigma_3$ | $\sigma_1$ | $\sigma_2$ | $C_3$      | $C_3^2$    | $E$        |
+
+Cada operación aparece una sola vez en cada fila y en cada columna. El producto
+de dos reflexiones es un giro.
 
 Un **subgrupo** es una parte del grupo que ya es un grupo. En $C_{3v}$, los
 giros $\{E, C_3, C_3^2\}$ forman uno. Es **cíclico**: todos sus elementos son
-potencias de uno solo.
+potencias de uno solo. Según el **teorema de Lagrange**, el orden de un subgrupo
+divide al del grupo. $C_{3v}$ puede tener subgrupos de orden 1, 2, 3 y 6, pero
+no de 4 ni de 5.
 
-Dos grupos son **isomorfos** si puedes emparejar sus elementos uno a uno sin
-cambiar los productos: si $A$ va con $A'$ y $B$ con $B'$, entonces $AB$ va con
-$A'B'$. Tienen la misma tabla de multiplicación, aunque sus elementos sean cosas
-distintas. $C_{3v}$ es isomorfo al grupo de las seis permutaciones de tres
-objetos: cada operación reordena los vértices de una manera, y ninguna se
-repite.
+Un **homomorfismo** asigna a cada elemento de un grupo uno de otro y respeta los
+productos: la imagen de $AB$ es la de $A$ por la de $B$. Varios elementos pueden
+compartir imagen. Por ejemplo, el determinante lleva cada giro a $+1$ y cada
+reflexión a $-1$.
+
+Si además la correspondencia es uno a uno, los grupos son **isomorfos**: si $A$
+va con $A'$ y $B$ con $B'$, entonces $AB$ va con $A'B'$. Tienen la misma tabla
+de multiplicación, aunque sus elementos sean cosas distintas. $C_{3v}$ es
+isomorfo al grupo de las seis permutaciones de tres objetos: cada operación
+reordena los vértices de una manera, y ninguna se repite.
 
 ## Por qué no hay ejes de orden 5
 
@@ -138,8 +159,17 @@ Son los símbolos de Schoenflies, y se leen por partes:
 - El subíndice $h$ añade un plano perpendicular al eje principal. Los subíndices
   $v$ y $d$ añaden planos que lo contienen.
 
-El agua es $C_{2v}$. Un cubo es $O_h$, con 48 operaciones, y un tetraedro
-regular es $T_d$, con 24.
+El agua es $C_{2v}$, y un tetraedro regular es $T_d$, con 24 operaciones. Un
+cubo es $O_h$, con 48. La mitad son giros, y la otra mitad, esos mismos giros
+seguidos de la inversión:
+
+| Giros                         | Cantidad | Con la inversión                         | Cantidad |
+| ----------------------------- | -------- | ---------------------------------------- | -------- |
+| $E$                           | 1        | Inversión $i$                            | 1        |
+| $C_3$, sobre las diagonales   | 8        | $S_6$                                    | 8        |
+| $C_4$, por centros de caras   | 6        | $S_4$                                    | 6        |
+| $C_2$, por centros de caras   | 3        | Planos $\sigma_h$, paralelos a las caras | 3        |
+| $C_2$, por centros de aristas | 6        | Planos $\sigma_d$, por aristas opuestas  | 6        |
 
 Para comparar dos grupos se dibuja su **proyección estereográfica**. Se elige
 una dirección cualquiera, se le aplican todas las operaciones y se proyectan los
@@ -174,7 +204,7 @@ y $R\psi$ tiene la misma energía. Hay dos posibilidades:
 - **$R\psi$ es $\psi$ por una constante.** El nivel puede no ser degenerado. Con
   una reflexión, $\sigma^2 = E$ y la constante es $\pm 1$: el estado es par o
   impar. Así son los orbitales del [hidrógeno
-  molecular]({{< relref "/apuntes/estado-sólido/6-enlace-químico" >}}).
+  molecular]({{< relref "/apuntes/estado-sólido/1-enlace-químico" >}}).
 - **$R\psi$ es otro estado.** El nivel es degenerado, y la simetría lo exige.
 
 Una partícula en una caja cuadrada muestra el segundo caso. Al girar la caja
@@ -206,6 +236,22 @@ $$
 La tabla no cuenta el espín. En el silicio, el máximo de la banda de valencia
 está en $\Gamma$ y es un nivel triple, como permite $O_h$. El agua, con
 $C_{2v}$, no tiene niveles que deban ser degenerados.
+
+#### El campo cristalino
+
+En un átomo aislado, los cinco orbitales $d$ tienen la misma energía. Dentro de
+un cristal, el átomo pierde la simetría de la esfera. Si sus vecinos forman un
+octaedro, su grupo es $O_h$, que no admite niveles de cinco estados. El nivel
+$d$ se separa al menos en dos, con $5 = 2 + 3$:
+
+{{< svg src="campo.typ" alt="A la izquierda, cinco niveles d iguales del ion aislado. A la derecha, dos niveles e g suben y tres niveles t 2 g bajan. Entre los dos grupos hay una energía delta cero." caption="El nivel $d$ de un ion rodeado por un octaedro de vecinos negativos, sin contar la subida común a los cinco." >}}
+
+Los dos orbitales $e_g$ apuntan hacia los vecinos, y los electrones se repelen
+más. Los tres $t_{2g}$ apuntan entre ellos. La simetría solo dice en cuántos
+niveles se parte. La separación $\Delta_0$ depende del ion y de la distancia, y
+suele ser de 1 a 3 eV. Por eso muchos cristales con metales de transición
+absorben luz visible y tienen color. En el rubí, los iones $\text{Cr}^{3+}$
+absorben el verde y el violeta.
 
 ### Propiedades de un material
 
@@ -240,12 +286,36 @@ $P$ y no cambia el de $s$, así que $d = -d = 0$. **Un cristal con centro de
 inversión no puede ser piezoeléctrico.** El silicio no lo es. El GaAs y el
 cuarzo, sin centro de inversión, sí.
 
+### Leyes de conservación
+
+Los grupos puntuales son finitos. Otros dependen de un parámetro continuo:
+
+- **$U(1)$**, los cambios de fase $e^{i\varphi}$ de una función de onda.
+- **$SO(3)$**, los giros del espacio con cualquier ángulo y cualquier eje. Cada
+  uno se describe con tres números, como los ángulos de Euler.
+
+Según el **teorema de Noether**, cada simetría continua conserva una cantidad:
+
+| El sistema queda igual al… | Se conserva        |
+| -------------------------- | ------------------ |
+| Trasladarlo                | El momento lineal  |
+| Girarlo                    | El momento angular |
+| Esperar un tiempo          | La energía         |
+| Cambiar la fase, $U(1)$    | La carga           |
+
+Un cristal solo queda igual con las traslaciones $\mathbf{R}$ de su red. Un
+electrón dentro de él no conserva su momento lineal. Conserva una versión más
+débil, $\hbar\mathbf{k}$, que está definida salvo un vector de la [red
+recíproca]({{< relref "/apuntes/estado-sólido/4-red-recíproca-y-difracción" >}}).
+
 ## En el libro
 
 Este capítulo sigue las secciones 2.2 a 2.4 de Ibach y Lüth. El libro usa el eje
 de rotación e inversión donde aquí aparece $S_n$: el de orden 3 del libro es el
-$S_6$ de estas notas. La demostración de la ecuación (1), la suma (3) y la
-piezoelectricidad no están en esas secciones.
+$S_6$ de estas notas. El teorema de Lagrange, los homomorfismos, las 48
+operaciones del cubo, el campo cristalino y las leyes de conservación siguen la
+unidad 2 de las clases de Carlos Landauro. La demostración de la ecuación (1),
+la suma (3) y la piezoelectricidad no están en esas secciones.
 
 ## Preguntas
 
@@ -367,6 +437,28 @@ Las otras tres coordenadas son impares. Dos son la traslación perpendicular al
 eje y el giro, y queda **una vibración impar**. Las pares son el estiramiento
 simétrico y el cambio de ángulo. La impar es el estiramiento en que un enlace se
 alarga mientras el otro se acorta.
+
+{{< /details >}}
+
+**8.** Demuestra la ecuación (1) sin matrices. Usa dos puntos vecinos de una
+fila de la red, separados una distancia $a$: gira la fila un ángulo $\varphi$
+alrededor de uno y $-\varphi$ alrededor del otro.
+
+{{< details "Solución" >}}
+
+Pon los puntos en $x = 0$ y $x = a$. El giro de $\varphi$ alrededor del primero
+lleva el segundo a $x = a\cos\varphi$. El de $-\varphi$ alrededor del segundo
+lleva el primero a $x = a - a\cos\varphi$. Los dos quedan a la misma altura,
+$a\operatorname{sen}\varphi$.
+
+Los dos puntos nuevos son de la red y están en una fila paralela a la primera,
+así que los separa un múltiplo entero de $a$:
+
+$$
+a - 2a\cos\varphi = ma \quad\Rightarrow\quad \cos\varphi = \frac{1 - m}{2}.
+$$
+
+El coseno solo puede ser 0, $\pm\frac{1}{2}$ o $\pm 1$.
 
 {{< /details >}}
 
