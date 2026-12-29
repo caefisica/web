@@ -77,9 +77,11 @@ the tokens, the bare elements and the Tailwind utilities; and the joined styles
 of the page's components, with those of `ui/` first, so that what uses one can
 adjust it.
 
-[`site/scripts.html`](../layouts/_partials/site/scripts.html) builds each script
-once with esbuild. Two go on every page, after the first paint: `site/page.ts`
-and `search/dialog.ts`.
+[`site/scripts.html`](../layouts/_partials/site/scripts.html) builds each
+requested script once with esbuild and loads `site/page.ts` after the first
+paint. [`search/script.html`](../layouts/_partials/search/script.html) puts the
+dialog code beside its markup so a deploy can serve both in one response. The
+search engine and index load on demand.
 
 When you write one:
 
