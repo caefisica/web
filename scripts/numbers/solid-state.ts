@@ -752,6 +752,45 @@ function superconductors(): Entry[] {
   ];
 }
 
+function aluminiumDiffraction(): Entry[] {
+  const spacing = 0.405 / sqrt(3);
+  const sine = 0.154 / (2 * spacing);
+  const theta = deg(asin(sine));
+
+  return [
+    n(t`= [[0{,}2338]]\ \text{nm}`, spacing),
+    n(t`= [[0{,}3293]] \quad`, sine),
+    n(t`\theta = [[19{,}23]]^\circ`, theta),
+    n(t`2\theta = [[38{,}45]]^\circ`, 2 * theta),
+  ];
+}
+
+function copperElectrons(): Entry[] {
+  const density = 4 / 0.361e-9 ** 3;
+  const waveNumber = fermiK(density);
+  const energy = fermiE(density);
+
+  return [
+    n(t`= [[8{,}50\times10^{28}]]\ \text{m}^{-3}`, density),
+    n(t`= [[1{,}36\times10^{10}]]\ \text{m}^{-1}`, waveNumber),
+    n(t`= [[1{,}13\times10^{-18}]]\ \text{J}`, energy * e),
+    n(t`= [[7{,}05]]\ \text{eV}, \qquad`, energy),
+    n(t`= [[1{,}57\times10^6]]\ \text{m/s}`, (hbar * waveNumber) / m),
+  ];
+}
+
+export const solidStateSheets: Chapters = {
+  "practica-dirigida-3-landauro-2026-II": [
+    n(t`\approx [[0{,}866]]\ \text{nm}^2`, sqrt(3) / 2),
+    n(t`\approx [[1{,}732]]\ \text{nm}^2`, sqrt(3)),
+    n(t`= [[0{,}577]]\,a`, 1 / sqrt(3)),
+    n(t`= [[0{,}354]]\,a`, 1 / sqrt(8)),
+    n(t`\alpha = [[35{,}26]]^\circ`, deg(acos(4 / sqrt(24)))),
+  ],
+  "practica-dirigida-4-landauro-2026-II": aluminiumDiffraction(),
+  "practica-dirigida-5-landauro-2026-II": copperElectrons(),
+};
+
 export const solidState: Chapters = {
   "1-enlace-químico": bonding(),
   "2-cristales": crystals(),

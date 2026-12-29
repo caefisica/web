@@ -1,4 +1,4 @@
-import { loadPagefind } from "./pagefind";
+import { loadPagefind, type Result } from "./pagefind";
 import { find, type Answer } from "./query";
 import { report, settle } from "./report";
 import {
@@ -20,14 +20,19 @@ async function search(query: string) {
   settle(undefined);
   if (!query) return showSuggestions();
 
-  let answer: Answer | undefined;
   try {
-    answer = await find(query, isCurrent);
-  } catch {
-    return showFailure();
-  }
-  if (!answer || !isCurrent()) return;
+    const answer = await find(query, isCurrent);
+    if (!answer || !isCurrent()) return;
 
+    const first = answer.found.results.slice(0, LIMIT);
+    const results = await Promise.all(first.map((result) => result.data()));
+    if (isCurrent()) present(query, answer, results);
+  } catch {
+    if (isCurrent()) showFailure();
+  }
+}
+
+function present(query: string, answer: Answer, results: Result[]) {
   const { found, shown } = answer;
   const total = found.results.length;
   const isOther = shown !== query;
@@ -39,9 +44,7 @@ async function search(query: string) {
   });
   if (!total) return showNothing(query);
 
-  const first = found.results.slice(0, LIMIT);
-  const results = await Promise.all(first.map((result) => result.data()));
-  if (isCurrent()) showResults(results, describe(query, answer));
+  showResults(results, describe(query, answer));
 }
 
 function describe(query: string, { found, shown, how }: Answer): string {

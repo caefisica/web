@@ -29,7 +29,10 @@ const cacheTag = document.getElementById("search")?.dataset.build;
 let engine: Promise<Pagefind> | undefined;
 
 export function loadPagefind(): Promise<Pagefind> {
-  engine ??= start();
+  engine ??= start().catch((error: unknown) => {
+    engine = undefined;
+    throw error;
+  });
   return engine;
 }
 
