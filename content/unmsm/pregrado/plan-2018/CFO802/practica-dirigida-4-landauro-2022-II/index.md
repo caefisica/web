@@ -510,8 +510,9 @@ justo diez. Para cada pico se calcula $a =
 | $127{,}29^\circ$ |          $0{,}8029$          |    24    |    422    | $0{,}4215$ |
 | $143{,}77^\circ$ |          $0{,}9033$          |    27    | 511 y 333 | $0{,}4215$ |
 
-El cociente $\operatorname{sen}^2\theta/\Sigma$ es constante, lo que confirma la
-asignación. El parámetro de red es $a = 0{,}4215\ \text{nm}$.
+El cociente $\operatorname{sen}^2\theta/\Sigma$ es casi constante, lo que
+respalda la asignación. La mediana de los diez valores de $a$ es
+$0{,}4215\ \text{nm}$.
 
 {{< /details >}}
 

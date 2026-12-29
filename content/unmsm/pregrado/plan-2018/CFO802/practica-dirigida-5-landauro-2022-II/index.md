@@ -74,7 +74,8 @@ $$
 n = 3\,\frac{\rho N_A}{m_{\text{mol}}} = 3\cdot\frac{(2{,}70)(6{,}022\times 10^{23})}{26{,}98}\ \text{cm}^{-3} = 1{,}81\times 10^{23}\ \text{cm}^{-3}.
 $$
 
-Con $x = 1{,}81$ se tiene $x^{2/3} = 1{,}484$, y
+Con una cifra más en $x$ se obtiene $x \approx 1{,}808$ y $x^{2/3} \approx
+1{,}484$. Por tanto,
 
 $$
 E_F = 11{,}7\ \text{eV}, \qquad T_F = 1{,}35\times 10^5\ \text{K}.
@@ -433,15 +434,19 @@ $$
 -\frac{\pi}{2a} \lt k\le\frac{\pi}{2a}.
 $$
 
-**(b)** En $k = 0$ las bandas valen $\pm(\beta_1+\beta_2)$, y en la frontera
-$\pm|\beta_1-\beta_2|$. Entre ellas queda una brecha $2|\beta_1-\beta_2|$. La
-figura usa $\beta_2 = \beta_1/2$.
+**(b)** En $k = 0$ las energías son $\pm|\beta_1+\beta_2|$ y en la frontera son
+$\pm|\beta_1-\beta_2|$. Si $\beta_1\beta_2 > 0$, la separación mínima ocurre en
+la frontera y la brecha es $2|\beta_1-\beta_2|$. La figura muestra este caso con
+$\beta_2 = \beta_1/2$.
 
 {{< svg src="peierls.typ" alt="Dos bandas simétricas contra k entre menos pi sobre 2a y pi sobre 2a. En el centro valen más y menos 1,5 beta 1; en los bordes se acercan hasta más y menos 0,5 beta 1, con una brecha entre ellas." >}}
 
-Con un electrón por átomo hay dos por celda. La banda inferior se llena, la
-superior queda vacía y la cadena es aislante. Si $\beta_1 = \beta_2$ la brecha
-desaparece.
+En este caso, con un electrón por átomo hay dos por celda. La banda inferior se
+llena, la superior queda vacía y la cadena es aislante. Si $\beta_1 = \beta_2$
+la brecha desaparece.
+
+Si $\beta_1\beta_2 \lt 0$, la separación mínima ocurre en el centro de la zona y
+la brecha es $2|\beta_1+\beta_2|$.
 
 **(c)** Se deriva $E_{\pm}^2 = (\beta_1-\beta_2)^2+4\beta_1\beta_2\cos^2(ka)$:
 
@@ -474,11 +479,11 @@ $$
 g(E) = 2\cdot 2\cdot\frac{1}{2\pi}\left|\frac{dk}{dE}\right| = \frac{2}{\pi}\,\frac{1}{|dE/dk|}.
 $$
 
-La derivada es $dE/dk = 2ta\operatorname{sen}(ka)$. Con $\cos(ka) =
-(E_0-E)/(2t)$,
+La derivada es $dE/dk = 2ta\operatorname{sen}(ka)$. Para $t\ne 0$, con
+$\cos(ka) = (E_0-E)/(2t)$,
 
 $$
-2t\,|\operatorname{sen}(ka)| = \sqrt{4t^2-(E-E_0)^2}.
+2|t|\,|\operatorname{sen}(ka)| = \sqrt{4t^2-(E-E_0)^2}.
 $$
 
 Por tanto,
@@ -487,11 +492,17 @@ $$
 g(E) = \frac{2}{\pi a}\,\frac{1}{\sqrt{4t^2-(E-E_0)^2}}, \qquad |E-E_0| \lt 2|t|,
 $$
 
-y $g(E) = 0$ fuera de la banda. Diverge en los dos bordes, $E = E_0\pm 2t$,
-donde la banda es plana.
+y $g(E) = 0$ fuera de la banda. Diverge en los dos bordes, $E = E_0\pm 2|t|$,
+donde la pendiente se anula.
 
-Como comprobación, la integral sobre toda la banda es $2/a$: dos electrones por
-átomo.
+Con $u = (E-E_0)/(2|t|)$ se comprueba que hay dos estados por átomo:
+
+$$
+\int g(E)\,dE = \frac{2}{\pi a}\int_{-1}^{1}\frac{du}{\sqrt{1-u^2}} = \frac{2}{a}.
+$$
+
+Si $t = 0$, todos los estados tienen energía $E_0$ y $g(E) =
+(2/a)\,\delta(E-E_0)$.
 
 {{< /details >}}
 
