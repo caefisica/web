@@ -1,2 +1,2 @@
-{{- /* Call with partialCached: one value per build, which Pagefind appends to pagefind-entry.json. It goes in the page, because in a script it would rename the script on every deploy. */ -}}
+{{- /* Pagefind and the preload must use the same tag for pagefind-entry.json across the build. */ -}}
 {{- return (string now.Unix) -}}

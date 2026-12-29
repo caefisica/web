@@ -1,6 +1,3 @@
-{{- /* The search and the script of every page, then those of the components that asked through js.html while the main block rendered. */ -}}
-{{- partial "site/script.html" (dict "name" "search/dialog" "load" "after-load" "params" (dict "bundlePath" ("pagefind/" | relURL))) -}}
-
 {{- $isCounted := and hugo.IsProduction (ne .Kind "404") -}}
 {{- partial "site/script.html" (dict "name" "site/page" "load" "after-load" "params" (dict "counter" (cond $isCounted "/api/visit" ""))) -}}
 

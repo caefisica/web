@@ -1,0 +1,6 @@
+{{- /* A deploy can serve the new page before its fingerprinted scripts. Keep the controls with their markup. Pagefind still loads on demand. */ -}}
+{{- $params := dict "bundlePath" ("pagefind/" | relURL) -}}
+{{- $options := dict "target" "es2020" "minify" hugo.IsProduction "params" $params -}}
+{{- with resources.Get "layouts/_partials/search/dialog.ts" | js.Build $options -}}
+	<script>{{ .Content | safeJS }}</script>
+{{- end -}}
