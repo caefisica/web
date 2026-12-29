@@ -765,6 +765,20 @@ function aluminiumDiffraction(): Entry[] {
   ];
 }
 
+function aluminiumElectrons(): Entry[] {
+  const density = (3 * 2.7 * NA) / 26.98;
+  const x = density / 1e23;
+  const energy = fermiE(density * 1e6);
+
+  return [
+    n(t`= [[1{,}81\times 10^{23}]]\ \text{cm}^{-3}`, density),
+    n(t`x \approx [[1{,}808]]`, x),
+    n(t`x^{2/3} \approx [[1{,}484]]`, x ** (2 / 3)),
+    n(t`E_F = [[11{,}7]]\ \text{eV}`, energy),
+    n(t`T_F = [[1{,}35\times 10^5]]\ \text{K}`, (energy * e) / kB),
+  ];
+}
+
 function copperElectrons(): Entry[] {
   const density = 4 / 0.361e-9 ** 3;
   const waveNumber = fermiK(density);
@@ -780,6 +794,7 @@ function copperElectrons(): Entry[] {
 }
 
 export const solidStateSheets: Chapters = {
+  "practica-dirigida-5-landauro-2022-II": aluminiumElectrons(),
   "practica-dirigida-3-landauro-2026-II": [
     n(t`\approx [[0{,}866]]\ \text{nm}^2`, sqrt(3) / 2),
     n(t`\approx [[1{,}732]]\ \text{nm}^2`, sqrt(3)),
