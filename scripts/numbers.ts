@@ -1,4 +1,4 @@
-// Recalculates worked numbers of the notes and fails when the text disagrees.
+// Recalculates worked numbers and fails when the text disagrees.
 // An entry quotes the text with the number in double brackets. The calculation
 // must round to the digits that the text shows.
 import { mechanics } from "./numbers/mechanics";
@@ -7,7 +7,7 @@ import { nuclear } from "./numbers/nuclear";
 import { optics } from "./numbers/optics";
 import { relativity } from "./numbers/relativity";
 import { seismology } from "./numbers/seismology";
-import { solidState } from "./numbers/solid-state";
+import { solidState, solidStateSheets } from "./numbers/solid-state";
 import { statistical } from "./numbers/statistical";
 
 export interface Entry {
@@ -43,6 +43,7 @@ const problems: string[] = [];
 let count = 0;
 for (const [folder, chapters] of Object.entries({
   "content/apuntes/estado-sólido": solidState,
+  "content/unmsm/pregrado/plan-2018/CFO802": solidStateSheets,
   "content/apuntes/física-estadística": statistical,
   "content/apuntes/física-moderna": modern,
   "content/apuntes/física-nuclear": nuclear,
