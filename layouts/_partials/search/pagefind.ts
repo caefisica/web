@@ -24,6 +24,8 @@ export type Pagefind = {
   ): Promise<Found | null>;
 };
 
+const cacheTag = document.getElementById("search")?.dataset.build;
+
 let engine: Promise<Pagefind> | undefined;
 
 export function loadPagefind(): Promise<Pagefind> {
@@ -38,7 +40,7 @@ async function start(): Promise<Pagefind> {
 
   await pagefind.options({
     excerptLength: 16,
-    metaCacheTag: params.cacheTag,
+    metaCacheTag: cacheTag,
     ranking: { metaWeights: { keywords: 10 }, pageLength: 0.2 },
   });
   await pagefind.init();
@@ -54,7 +56,7 @@ async function warm() {
   get("pagefind-worker.js").catch(() => {});
 
   const entry = await fetch(
-    `${params.bundlePath}pagefind-entry.json?ts=${params.cacheTag}`,
+    `${params.bundlePath}pagefind-entry.json?ts=${cacheTag}`,
   ).then((r) => r.json());
   const [language] = Object.values(entry.languages) as {
     hash: string;
