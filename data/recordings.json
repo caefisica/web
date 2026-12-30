@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-30",
   "series": [
     {
       "id": "coloquio",
@@ -18,8 +18,8 @@
       "organiser": "Red LAFMAT de investigadores en materiales",
       "one": "charla",
       "unit": "charlas",
-      "talks": 235,
-      "videos": 234,
+      "talks": 243,
+      "videos": 242,
       "first": "2020",
       "last": "2026"
     },
@@ -29,8 +29,8 @@
       "organiser": "Asociación Estudiantil de Física Teórica de la UNI",
       "one": "charla",
       "unit": "charlas",
-      "talks": 89,
-      "videos": 89,
+      "talks": 90,
+      "videos": 90,
       "first": "2019",
       "last": "2026"
     },
@@ -51,8 +51,8 @@
       "organiser": "Facultad de Ciencias de la UNI",
       "one": "charla",
       "unit": "charlas",
-      "talks": 39,
-      "videos": 39,
+      "talks": 40,
+      "videos": 40,
       "first": "2020",
       "last": "2021"
     },
@@ -157,6 +157,22 @@
     }
   ],
   "recordings": [
+    {
+      "id": "yt-mZwE_6RiHaI",
+      "series": "lafmat",
+      "date": "2026-12-19",
+      "minutes": 80,
+      "url": "https://www.youtube.com/watch?v=mZwE_6RiHaI",
+      "host": "YouTube",
+      "title": "Decoding spatial-functional Dynamics in Complex systems",
+      "speakers": [
+        {
+          "name": "Mercedes B. Muwanguzi",
+          "affiliation": "Cavendish Laboratory, University of Cambridge, UK"
+        }
+      ],
+      "month": "2026-12"
+    },
     {
       "id": "yt-XQ8eQMeKl6w",
       "series": "lafmat",
@@ -763,11 +779,11 @@
       "month": "2026-09"
     },
     {
-      "id": "yt-I9R4R9EiA40",
+      "id": "yt-STAlEZxLMUQ",
       "series": "lafmat",
       "date": "2026-09-13",
       "minutes": 135,
-      "url": "https://www.youtube.com/watch?v=I9R4R9EiA40",
+      "url": "https://www.youtube.com/watch?v=STAlEZxLMUQ",
       "host": "YouTube",
       "title": "Carbon-based materials for gas sensing",
       "speakers": [
@@ -2970,6 +2986,21 @@
         }
       ],
       "invitation": "https://www.facebook.com/photo/?fbid=1152804293530413&set=a.463310019146514",
+      "month": "2025-06"
+    },
+    {
+      "id": "yt-OqSqUeVxERs",
+      "series": "aeft-uni",
+      "date": "2025-06-25",
+      "minutes": 41,
+      "url": "https://www.youtube.com/watch?v=OqSqUeVxERs",
+      "host": "YouTube",
+      "title": "Electrodinámica no lineal en relatividad general",
+      "speakers": [
+        {
+          "name": "Bryan Astuyauri"
+        }
+      ],
       "month": "2025-06"
     },
     {
@@ -5964,7 +5995,8 @@
           "slug": "jose-fernando-marquez-pachas"
         },
         {
-          "name": "Douglas Sarango Julca"
+          "name": "Douglas Sarango Julca",
+          "slug": "douglas-donal-sarango-julca"
         }
       ],
       "post": "https://www.facebook.com/FCFUNMSM/videos/202568319264606/",
@@ -6995,6 +7027,98 @@
       "month": "2022-04"
     },
     {
+      "id": "yt-P1AxaEJk8Lk",
+      "series": "lafmat",
+      "date": "2022-04-10",
+      "minutes": 90,
+      "url": "https://www.youtube.com/watch?v=P1AxaEJk8Lk",
+      "host": "YouTube",
+      "title": "Inversão sísmica com um recozidor quântico da D-Wave",
+      "speakers": [
+        {
+          "name": "Prof: Ivan S. Oliveira",
+          "affiliation": "Centro Brasileiro de Pesquisas Físicas (CBPF), Brasil"
+        }
+      ],
+      "month": "2022-04"
+    },
+    {
+      "id": "yt-YyZFsp38czo",
+      "series": "lafmat",
+      "date": "2022-04-02",
+      "minutes": 94,
+      "url": "https://www.youtube.com/watch?v=YyZFsp38czo",
+      "host": "YouTube",
+      "title": "Characterization of SCFO Ferrite by Transmission Electron Microscopy |",
+      "speakers": [
+        {
+          "name": "William Salazar González",
+          "affiliation": "Universidad Nacional de Colombia"
+        }
+      ],
+      "month": "2022-04"
+    },
+    {
+      "id": "yt-uMUDJEA9iIs",
+      "series": "lafmat",
+      "date": "2022-03-26",
+      "minutes": 100,
+      "url": "https://www.youtube.com/watch?v=uMUDJEA9iIs",
+      "host": "YouTube",
+      "title": "Materiales Luminiscentes y sus aplicaciones",
+      "speakers": [
+        {
+          "name": "Carlos E. Rodríguez García"
+        }
+      ],
+      "month": "2022-03"
+    },
+    {
+      "id": "yt-qcdYG2TyuAM",
+      "series": "lafmat",
+      "date": "2022-03-19",
+      "minutes": 52,
+      "url": "https://www.youtube.com/watch?v=qcdYG2TyuAM",
+      "host": "YouTube",
+      "title": "Nanocomposite 2D material matrix for battery anode materials",
+      "speakers": [
+        {
+          "name": "Pratap Kollu"
+        }
+      ],
+      "month": "2022-03"
+    },
+    {
+      "id": "yt-2V2w_ufY9tE",
+      "series": "lafmat",
+      "date": "2022-03-12",
+      "minutes": 135,
+      "url": "https://www.youtube.com/watch?v=2V2w_ufY9tE",
+      "host": "YouTube",
+      "title": "Propiedades magnéticas y dinámica de vórtices en capas de YBa2Cu3O7-d",
+      "speakers": [
+        {
+          "name": "Henry E. Sanchez Cornejo"
+        }
+      ],
+      "month": "2022-03"
+    },
+    {
+      "id": "yt-4op7Kr5s9Uc",
+      "series": "lafmat",
+      "date": "2022-03-05",
+      "minutes": 115,
+      "url": "https://www.youtube.com/watch?v=4op7Kr5s9Uc",
+      "host": "YouTube",
+      "title": "Electronic structure of topological semimetals",
+      "speakers": [
+        {
+          "name": "Rafael Julián González Hernández"
+        }
+      ],
+      "month": "2022-03"
+    },
+    {
       "id": "yt-_G6Ffs2E2F0",
       "series": "lafmat",
       "date": "2022-02-27",
@@ -7237,6 +7361,21 @@
         }
       ],
       "month": "2022-01"
+    },
+    {
+      "id": "yt-qhwdaedn-SM",
+      "series": "lafmat",
+      "date": "2021-11-14",
+      "minutes": 95,
+      "url": "https://www.youtube.com/watch?v=qhwdaedn-SM",
+      "host": "YouTube",
+      "title": "Intertype superconductivity: On the completeness of theclassification of a superconductor material",
+      "speakers": [
+        {
+          "name": "J. Albino Aguiar"
+        }
+      ],
+      "month": "2021-11"
     },
     {
       "id": "yt-1KxNHqdHuLs",
@@ -8524,6 +8663,17 @@
       "url": "https://www.youtube.com/watch?v=MAUP6Er9qS0",
       "host": "YouTube",
       "title": "Mesa redonda",
+      "speakers": [],
+      "month": "2020-10"
+    },
+    {
+      "id": "yt-lOZgpbiIcqQ",
+      "series": "encuentro",
+      "date": "2020-10-01",
+      "minutes": 18,
+      "url": "https://www.youtube.com/watch?v=lOZgpbiIcqQ",
+      "host": "YouTube",
+      "title": "Erasmus MoP 520p 26/09/2020 15h30",
       "speakers": [],
       "month": "2020-10"
     },
@@ -13445,7 +13595,8 @@
       "speakers": [
         {
           "name": "Ángel Bustamante",
-          "affiliation": "Laboratorio de Cerámicos y Nanomateriales, Universidad Nacional Mayor de San Marcos"
+          "affiliation": "Laboratorio de Cerámicos y Nanomateriales, Universidad Nacional Mayor de San Marcos",
+          "slug": "angel-guillermo-bustamante-dominguez"
         }
       ],
       "summary": "El efecto Mössbauer consiste en la emisión y absorción resonante de rayos gamma nucleares, sin retroceso del núcleo emisor. Con este efecto, y usando la medición de velocidad a través del efecto Doppler, detectamos las interacciones hiperfinas de los emisores, como el corrimiento isomérico, el desdoblamiento cuadrupolar y la interacción magnética.\r\n\r\n[...]\r\n\r\nEn este coloquio presentaremos las partículas superparamagnéticas de la nanomaghemita que fueron sintetizadas en una reacción de co-precipitación de cloruro hierro (II), cloruro de hierro (III) y ácido alifático en medio básico. Se eligieron los ácidos láurico y ácido oleico para la estabilización de las partículas magnéticas en base acuosa, dando un fluido magnético. También presentaremos la nanomagnetita y la nanoferrita de CoFe2O4 cubierta con fucanos, que son polisacáridos sulfatados, y con ácido oleico, cuyo efecto es la separación de las partículas en diferentes tamaños, dando lugar al comportamiento superparamagnético, y las nanohexaferritas BaFe12O19.",
