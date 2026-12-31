@@ -7,7 +7,11 @@ topics:
     about: "Simetría rotacional, dos cuerpos y potenciales centrales."
   - id: perturbaciones
     title: "Teoría de perturbaciones"
-    notes: ["/apuntes/cuántica/2-perturbaciones-estacionarias"]
+    notes:
+      [
+        "/apuntes/cuántica/2-perturbaciones-estacionarias",
+        "/apuntes/cuántica/4-perturbaciones-dependientes-del-tiempo",
+      ]
     videos:
       "perturba|fine.structure|estructura
       fina|stark|zeeman|degenera|darwin|energy corrections|relativistic
@@ -23,6 +27,7 @@ topics:
     title: "Método tight binding"
   - id: dispersion
     title: "Teoría de la dispersión"
+    notes: ["/apuntes/cuántica/3-dispersión-en-ondas-parciales"]
     videos:
       "scattering|scattered|teoria de la dispersion|phase shift|born series|born
       approx|cross section|optical theorem|partial wave|impact parameter"

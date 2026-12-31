@@ -18,6 +18,6 @@ images: []
 weight: 80
 ---
 
-Un bot redactó el capítulo de perturbaciones a partir de soluciones escritas por
-estudiantes del curso. Las series se comprueban con casos exactos y cálculos
-independientes.
+Un bot redactó los capítulos de perturbaciones y de dispersión a partir de
+soluciones escritas por estudiantes del curso. Las series se comprueban con
+casos exactos y cálculos independientes.
