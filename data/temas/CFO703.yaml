@@ -7,6 +7,7 @@ topics:
     about: "Simetría rotacional, dos cuerpos y potenciales centrales."
   - id: perturbaciones
     title: "Teoría de perturbaciones"
+    notes: ["/apuntes/cuántica/2-perturbaciones-estacionarias"]
     videos:
       "perturba|fine.structure|estructura
       fina|stark|zeeman|degenera|darwin|energy corrections|relativistic
