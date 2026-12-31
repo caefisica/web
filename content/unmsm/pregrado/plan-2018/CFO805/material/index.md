@@ -13,6 +13,14 @@ Andrew Fraknoi, David Morrison y Sidney Wolff, porque cubre desde la observació
 y el sistema solar hasta las estrellas, las galaxias y la cosmología en acceso
 abierto.
 
+## Bibliografía
+
+{{< resource-table resource="books-theoretical.yaml" >}}
+
+## Laboratorio virtual
+
+{{< resource-table resource="books-laboratory.yaml" >}}
+
 ## Documentos
 
 {{< resource-table resource="books-documents.yaml" >}}

@@ -1,9 +1,19 @@
 - author: John S. Townsend
   title: A Modern Approach to Quantum Mechanics
   editorial: University Science Books
-  year: "2000"
+  links:
+    - url: https://drive.google.com/file/d/1I4J8qgcjvNpw3o3qIXBT5glmp_LX7w1l/view
+      edition: 2da ed.
+      year: "2012"
+    - url: https://drive.google.com/file/d/12ThPKnipAl7rBtMdqXlOKM8qZo8bp4x1/view
+      edition: 1ra ed.
+      year: "2000"
+- author: David A. B. Miller
+  title: Quantum Mechanics for Scientists and Engineers
+  editorial: Cambridge University Press
+  year: "2008"
   edition: 1ra ed.
-  url: https://drive.google.com/file/d/12ThPKnipAl7rBtMdqXlOKM8qZo8bp4x1/view?usp=share_link
+  url: https://drive.google.com/file/d/1OdvFKOXp_bQre26AMxg6KP7O4lnbZIXe/view
 - author: Sidney Borowitz
   title: Fundamentals of quantum mechanics
   editorial: W. A. Benjamin

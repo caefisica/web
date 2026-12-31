@@ -1,20 +1,36 @@
+- author: Kenneth S. Krane
+  title: Introductory Nuclear Physics
+  editorial: John Wiley & Sons
+  year: "1988"
+  edition: 1ra ed.
+  url: https://drive.google.com/file/d/1NryxW0PxAbRkquoVP36pYSQq3FuHwoII/view
+- author: Virgilio Acosta, Clyde L. Cowan & B. J. Graham
+  title: Curso de física moderna
+  editorial: Harla
+  year: "1975"
+  edition: 1ra ed.
+  url: https://drive.google.com/file/d/1Oyeih26vA32N6fFrotnS_WxIrWTmitx_/view
 - author: Antonio Ferrer
   title: Física nuclear y de partículas
   editorial: Universitat de València
-  year: "2006"
-  edition: 2da ed.
-  url: https://drive.google.com/file/d/1pj56jvtBXoQJ9UJc5S0WWo0qzrS9smPJ/view?usp=sharing
+  links:
+    - url: https://drive.google.com/file/d/1984sFO9R00mIaUUQEUcGrg_TwuU33Brf/view
+      edition: 2da ed.
+      year: "2015"
+    - url: https://drive.google.com/file/d/1i-fWOZoT_C9CHJVol8_kDlL-GC2Nc3Vz/view
+      edition: 1ra ed.
+      year: "2006"
 - author: Emilio Segrè
   title: Nuclei and particles
   editorial: W. A. Benjamin
   year: "1977"
   edition: 2nd ed.
-  url: https://drive.google.com/file/d/1pj56jvtBXoQJ9UJc5S0WWo0qzrS9smPJ/view?usp=sharing
-- author: L' Annunziata
+  url: https://drive.google.com/file/d/1s21jjmJ4fstjP7TJrtNNGXA7zn5uxVB-/view
+- author: Michael F. L'Annunziata
   title:
     "Handbook of Radioactivity Analysis. Volume 1: Radiation Physics and
     Detectors"
   editorial: Academic Press
   year: "2020"
   edition: 4th ed.
-  url: https://drive.google.com/file/d/1pj56jvtBXoQJ9UJc5S0WWo0qzrS9smPJ/view?usp=sharing
+  url: https://drive.google.com/file/d/1WG0XALvgf40WX_6rNNKNWNljlEdrVz0e/view

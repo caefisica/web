@@ -1,0 +1,31 @@
+- author: Rolando Adriano Peña
+  title: "Geofísica General: presentaciones de clase"
+  editorial: UNMSM
+  links:
+    - url: https://drive.google.com/file/d/1EwVWfIxEQ-BXkJcLSIFEeTDUCdPLB_Sg/view
+      edition: Introducción
+      year: "2023"
+    - url: https://drive.google.com/file/d/1OblorfC9AlrZ1n5YBF0va_3jfHqHHfjR/view
+      edition: AGI
+      year: "2023"
+    - url: https://drive.google.com/file/d/1mquO91OQRyEHWdN8HbNqLjhJI2AakSM9/view
+      edition: Gravitación
+      year: "2023"
+    - url: https://drive.google.com/file/d/1SR0b-qvqcyzn-oWdBUkh_2OXb44Mtg_e/view
+      edition: Sismología
+      year: "2023"
+    - url: https://drive.google.com/file/d/1dvbsVsLvhroF6zKCTS20_lQOrKdmmh67/view
+      edition: Tectónica
+      year: "2023"
+- author: César Omar Jiménez Tintaya
+  title: El maremoto notable de 1746
+  editorial: UNMSM
+  year: "2015"
+  edition: Tesis de maestría
+  url: https://cybertesis.unmsm.edu.pe/handle/cybertesis/4188
+- author: Yoshimitsu Okada
+  title: Internal deformation due to shear and tensile faults in a half-space
+  editorial: Bulletin of the Seismological Society of America
+  year: "1992"
+  edition: Artículo
+  url: https://doi.org/10.1785/bssa0820021018
