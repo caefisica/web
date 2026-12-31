@@ -23,7 +23,7 @@ The page is titled "Sílabo 2024-I" and shows the lecturer and the PDF.
 knows. Without a PDF the page says there is no syllabus for that term.
 
 Before you publish a PDF, remove personal emails from it, including those in its
-links and metadata.
+links and metadata. `bun run syllabi` checks every published syllabus.
 
 ## Several syllabi in one term
 
