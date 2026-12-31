@@ -12,7 +12,7 @@ cascade:
       kind: page
       path: /apuntes/cuántica/**
 date: 2023-04-06T08:48:45+00:00
-lastmod: 2026-12-31T12:45:00-05:00
+lastmod: 2026-12-31T17:00:00-05:00
 draft: false
 images: []
 weight: 80

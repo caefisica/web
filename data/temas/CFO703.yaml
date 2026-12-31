@@ -1,6 +1,7 @@
 topics:
   - id: momento-angular
     title: "Momento angular"
+    notes: ["/apuntes/cuántica/8-momento-angular"]
     videos:
       "angular mom|momento angular|spherical harmonic|central
       force|rotation|clebsch|suma de momentos|wigner-eckart"
