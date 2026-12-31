@@ -216,13 +216,75 @@ $$
 El número $l$ mide cuánta energía cinética está en el movimiento angular. A $l$
 mayor, la barrera centrífuga aleja más la función de onda del origen.
 
+## Un ejemplo cilíndrico: el pozo circular
+
+La misma separación aparece en geometría cilíndrica. Para una partícula de masa
+$\mu$ en el pozo
+
+$$
+V(\rho)=\begin{cases}
+0, & \rho<a,\\
+\infty, & \rho>a,
+\end{cases}
+\qquad
+\rho=\sqrt{x^2+y^2}, \tag{21}
+$$
+
+la simetría alrededor del eje $z$ conserva $\hat L_z$. Sus autofunciones
+angulares son $e^{im\phi}$, con $m$ entero y $\hat L_z=m\hbar$. Como el
+potencial no depende de $z$, fijar $p_z=0$ reduce el problema al plano
+transversal. Su parte radial obedece
+
+$$
+\frac{\mathrm d^2R}{\mathrm d\rho^2}
++\frac1\rho\frac{\mathrm dR}{\mathrm d\rho}
++\left(k^2-\frac{m^2}{\rho^2}\right)R=0,
+\qquad
+E=\frac{\hbar^2k^2}{2\mu}. \tag{22}
+$$
+
+La solución regular en el eje es la función de Bessel $R(\rho)=J_{|m|}(k\rho)$;
+la otra solución, $Y_{|m|}$, diverge en $\rho=0$ y no pertenece al espacio de
+estados. La pared infinita exige $J_{|m|}(ka)=0$. Si $j_{|m|,n}$ es el cero
+positivo $n$-ésimo de $J_{|m|}$, los niveles son
+
+$$
+E_{m,n}=\frac{\hbar^2j_{|m|,n}^2}{2\mu a^2}. \tag{23}
+$$
+
+Con $\varepsilon_a=\hbar^2/(2\mu a^2)$, los tres niveles más bajos sin momento
+angular, $m=0$, son
+
+$$
+E_{0,1}=5{,}783\,\varepsilon_a,
+\qquad
+E_{0,2}=30{,}471\,\varepsilon_a,
+\qquad
+E_{0,3}=74{,}887\,\varepsilon_a, \tag{24}
+$$
+
+de los ceros $j_{0,1}=2{,}4048$, $j_{0,2}=5{,}5201$ y $j_{0,3}=8{,}6537$. Si se
+exige $L_z\neq0$ sin fijar su valor, los tres niveles distintos más bajos son
+
+$$
+E_{\pm1,1}=14{,}682\,\varepsilon_a,
+\qquad
+E_{\pm2,1}=26{,}375\,\varepsilon_a,
+\qquad
+E_{\pm3,1}=40{,}706\,\varepsilon_a. \tag{25}
+$$
+
+Cada uno es doblemente degenerado: los sentidos opuestos de rotación, $+m$ y
+$-m$, tienen la misma energía porque el pozo no rompe la simetría bajo
+$\phi\to-\phi$.
+
 ## Armónicos esféricos
 
 La parte angular de los autoestados comunes de $\hat L^2$ y $\hat L_z$ es un
 armónico esférico:
 
 $$
-\langle\theta,\phi|l,m\rangle=Y_l^m(\theta,\phi). \tag{21}
+\langle\theta,\phi|l,m\rangle=Y_l^m(\theta,\phi). \tag{26}
 $$
 
 Los primeros son
@@ -232,7 +294,7 @@ Y_0^0=\frac1{\sqrt{4\pi}},
 \qquad
 Y_1^0=\sqrt{\frac3{4\pi}}\cos\theta,
 \qquad
-Y_1^{\pm1}=\mp\sqrt{\frac3{8\pi}}\operatorname{sen}\theta\,e^{\pm i\phi}. \tag{22}
+Y_1^{\pm1}=\mp\sqrt{\frac3{8\pi}}\operatorname{sen}\theta\,e^{\pm i\phi}. \tag{27}
 $$
 
 Están normalizados sobre la esfera,
@@ -240,7 +302,7 @@ Están normalizados sobre la esfera,
 $$
 \int_0^{2\pi}\mathrm d\phi\int_0^\pi\operatorname{sen}\theta\,\mathrm d\theta\,
 [Y_{l'}^{m'}(\theta,\phi)]^*Y_l^m(\theta,\phi)
-=\delta_{ll'}\delta_{mm'}, \tag{23}
+=\delta_{ll'}\delta_{mm'}, \tag{28}
 $$
 
 y forman una base completa de las funciones angulares. Una combinación angular
@@ -252,7 +314,7 @@ rotor.
 Los armónicos tienen paridad definida:
 
 $$
-Y_l^m(\pi-\theta,\phi+\pi)=(-1)^lY_l^m(\theta,\phi). \tag{24}
+Y_l^m(\pi-\theta,\phi+\pi)=(-1)^lY_l^m(\theta,\phi). \tag{29}
 $$
 
 Por eso los orbitales $s$ y $d$ son pares mientras que los $p$ son impares. El
@@ -260,7 +322,7 @@ teorema de adición,
 
 $$
 P_l(\cos\gamma)=\frac{4\pi}{2l+1}
-\sum_{m=-l}^l[Y_l^m(\theta_2,\phi_2)]^*Y_l^m(\theta_1,\phi_1), \tag{25}
+\sum_{m=-l}^l[Y_l^m(\theta_2,\phi_2)]^*Y_l^m(\theta_1,\phi_1), \tag{30}
 $$
 
 reexpresa el ángulo $\gamma$ entre dos direcciones en términos de los ángulos
@@ -273,13 +335,13 @@ Una molécula diatómica o un ion cuyas vibraciones están congeladas puede
 describirse, a primera aproximación, como un rotor rígido:
 
 $$
-\hat H_{\mathrm{rot}}=\frac{\hat L^2}{2I}. \tag{26}
+\hat H_{\mathrm{rot}}=\frac{\hat L^2}{2I}. \tag{31}
 $$
 
 Sus autofunciones son los armónicos esféricos y sus energías,
 
 $$
-E_l=\frac{\hbar^2l(l+1)}{2I}, \tag{27}
+E_l=\frac{\hbar^2l(l+1)}{2I}, \tag{32}
 $$
 
 tienen degeneración $2l+1$ porque no dependen de $m$. Un campo magnético o
@@ -295,7 +357,7 @@ Como actúan en espacios independientes, sus componentes conmutan entre sí, per
 el observado en la estructura fina es el momento angular total
 
 $$
-\hat{\vec J}=\hat{\vec L}+\hat{\vec S}. \tag{28}
+\hat{\vec J}=\hat{\vec L}+\hat{\vec S}. \tag{33}
 $$
 
 Las componentes de $\hat{\vec J}$ cumplen la misma álgebra (8). Para espín
@@ -304,14 +366,14 @@ $s=1/2$ y $l>0$, los valores posibles son
 $$
 j=l+\frac12
 \qquad\text{o}\qquad
-j=l-\frac12, \tag{29}
+j=l-\frac12, \tag{34}
 $$
 
 cada uno con $2j+1$ proyecciones $m_j$. La identidad
 
 $$
 \hat{\vec L}\cdot\hat{\vec S}
-=\frac12\left(\hat J^2-\hat L^2-\hat S^2\right) \tag{30}
+=\frac12\left(\hat J^2-\hat L^2-\hat S^2\right) \tag{35}
 $$
 
 diagonaliza la interacción espín-órbita en la base acoplada $|l,s;j,m_j\rangle$.
@@ -322,7 +384,7 @@ $$
 \begin{cases}
 \dfrac{\hbar^2l}{2}, & j=l+\dfrac12,\\[8pt]
 -\dfrac{\hbar^2(l+1)}{2}, & j=l-\dfrac12.
-\end{cases} \tag{31}
+\end{cases} \tag{36}
 $$
 
 El signo cambia porque en el estado $j=l+1/2$ los momentos están en promedio

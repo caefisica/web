@@ -83,8 +83,33 @@ $$
 |c_f^{(1)}|^2=\frac{|\langle E_f^{(0)}|\hat V|E_i^{(0)}\rangle|^2}{\hbar^2}\frac{\tau^2}{1+\omega_{fi}^2\tau^2}. \tag{6}
 $$
 
-Un pulso lento, $\omega_{fi}\tau\gg1$, no excita la transición: el sistema sigue
-adiabáticamente al hamiltoniano y vuelve a donde empezó. Los exámenes de
+### Un quantum dot en un pulso exponencial
+
+Para un electrón en un oscilador armónico de frecuencia $\omega$ sometido al
+pulso $\hat H_1(t)=-e\mathcal E_0\hat x e^{-t/\tau}$, la amplitud estática es
+$\hat V=-e\mathcal E_0\hat x$. Si el sistema empieza en $n=3$, la transición a
+$n=2$ tiene la frecuencia $\omega_{23}=-\omega$ y el elemento de matriz
+
+$$
+\langle2|\hat x|3\rangle=\sqrt{\frac{\hbar}{2m\omega}}\sqrt3. \tag{7}
+$$
+
+Al sustituirlo en (6), la probabilidad de hallar el electrón en $n=2$ después
+del pulso es
+
+$$
+P_{3\to2}=\frac{3e^2\mathcal E_0^2}{2m\hbar\omega}\frac{\tau^2}{1+\omega^2\tau^2}. \tag{8}
+$$
+
+El resultado crece como $\tau^2$ para pulsos muy cortos y se acerca al límite
+$3e^2\mathcal E_0^2/(2m\hbar\omega^3)$ cuando $\omega\tau\gg1$. No hay un máximo
+en $\omega\tau=1$: la meseta viene del encendido brusco en $t=0$, cuya frontera
+conserva componentes de alta frecuencia aunque el decaimiento sea lento. Es la
+primera corrección perturbativa, válida cuando $P_{3\to2}\ll1$.
+
+La dependencia en $\omega_{fi}$ muestra la selección espectral de la transición:
+la amplitud es la componente de Fourier del pulso en la frecuencia del sistema.
+Los exámenes de
 [2018-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I/) y
 [2018-II](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II/) aplican esta
 fórmula al oscilador cargado y al pozo infinito en un campo eléctrico.
@@ -106,7 +131,7 @@ interesa la probabilidad de llegar a un estado sino la tasa total. Para una
 perturbación constante en el tiempo, la probabilidad de primer orden es
 
 $$
-|c_f^{(1)}(t)|^2=\frac{|\langle f|\hat H_1|i\rangle|^2}{\hbar^2}\frac{4\operatorname{sen}^2(\omega_{fi}t/2)}{\omega_{fi}^2}. \tag{7}
+|c_f^{(1)}(t)|^2=\frac{|\langle f|\hat H_1|i\rangle|^2}{\hbar^2}\frac{4\operatorname{sen}^2(\omega_{fi}t/2)}{\omega_{fi}^2}. \tag{9}
 $$
 
 A tiempos largos la función $\operatorname{sen}^2(\omega t/2)/\omega^2$ se
@@ -115,7 +140,7 @@ que sobreviven conservan la energía. La tasa de transición por unidad de tiemp
 resulta
 
 $$
-\boxed{w_{i\rightarrow f}=\frac{2\pi}{\hbar}|\langle E_f^{(0)}|\hat H_1|E_i^{(0)}\rangle|^2\rho(E_f^{(0)}).} \tag{8}
+\boxed{w_{i\rightarrow f}=\frac{2\pi}{\hbar}|\langle E_f^{(0)}|\hat H_1|E_i^{(0)}\rangle|^2\rho(E_f^{(0)}).} \tag{10}
 $$
 
 Es la **regla de oro de Fermi**. La conservación de la energía es exacta en la
@@ -129,7 +154,7 @@ amplitud de segundo orden es una integral doble ordenada en el tiempo:
 
 $$
 c_f^{(2)}(t)=\left(-\frac{i}{\hbar}\right)^2\sum_n\int_0^t\mathrm dt'\int_0^{t'}\mathrm dt''\,
-e^{i\omega_{fn}t'}\langle f|\hat H_1(t')|n\rangle e^{i\omega_{ni}t''}\langle n|\hat H_1(t'')|i\rangle. \tag{9}
+e^{i\omega_{fn}t'}\langle f|\hat H_1(t')|n\rangle e^{i\omega_{ni}t''}\langle n|\hat H_1(t'')|i\rangle. \tag{11}
 $$
 
 Para una perturbación armónica de dos frecuencias $\omega_s$ y $\omega_u$, la
@@ -137,7 +162,7 @@ integral interna y luego la externa dan
 
 $$
 c_f^{(2)}(t)=\frac{1}{\hbar^2}\sum_{n,s,u}\frac{\mu_{ni}\mathcal E(\omega_s)\mu_{fn}\mathcal E(\omega_u)}
-{(\omega_{ni}-\omega_s)(\omega_{fi}-\omega_s-\omega_u)}\,e^{i(\omega_{fi}-\omega_s-\omega_u)t}, \tag{10}
+{(\omega_{ni}-\omega_s)(\omega_{fi}-\omega_s-\omega_u)}\,e^{i(\omega_{fi}-\omega_s-\omega_u)t}, \tag{12}
 $$
 
 donde $\mu$ es el momento dipolar y $\mathcal E(\omega)$ la amplitud del campo
