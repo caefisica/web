@@ -35,6 +35,9 @@ topics:
     videos:
       'quantum comput|informacion cuantica|entangle|entrelaza|bell\b|teleport'
 exams:
+  examen-parcial-2016-II: momento-angular*2 perturbaciones*2
+  examen-parcial-2018-I: momento-angular*2 perturbaciones*2
+  examen-parcial-2018-II: momento-angular*2 perturbaciones momento-angular
   examen-final-2015-II: identicas*2 radiacion dispersion*3
   examen-final-2019-I: radiacion tight-binding dispersion ensembles
   examen-final-2022-I: perturbaciones ensembles tight-binding identicas

@@ -32,3 +32,37 @@
   year: "2012"
   edition: 3ra ed.
   url: https://drive.google.com/file/d/1NhlziVgrUWaQQlvCY3UzuIIlehPJzLf9/view?usp=sharing
+- author: Claude Cohen-Tannoudji, Bernard Diu & Franck Laloë
+  title: Quantum Mechanics
+  editorial: John Wiley & Sons
+  links:
+    - url: https://drive.google.com/file/d/1yuVJQSFSf3h-VqqnYMYTRHnshca1T6Pp/view
+      edition: Vol. 1
+      year: "1977"
+    - url: https://drive.google.com/file/d/1PODh_jfSTbayWGPH3edx7yyMzuefjCbr/view
+      edition: Vol. 2
+      year: "1977"
+- author: Nouredine Zettili
+  title: "Quantum Mechanics: Concepts and Applications"
+  editorial: John Wiley & Sons
+  year: "2009"
+  edition: 2da ed.
+  url: https://drive.google.com/file/d/192qnSURCrxNvtGWGr2LTNyF6UZvgjKse/view
+- author: Franz Schwabl
+  title: Quantum Mechanics
+  editorial: Springer-Verlag Berlin Heidelberg
+  year: "2007"
+  edition: 4ta ed.
+  url: https://drive.google.com/file/d/1sk0Gou9Uem2RhwVlQll_hwMKrvnx122_/view
+- author: Richard P. Feynman, Robert B. Leighton & Matthew Sands
+  title: "Física, Vol. 3: Mecánica cuántica"
+  editorial: Fondo Educativo Interamericano
+  year: "1971"
+  edition: 1ra ed.
+  url: https://drive.google.com/file/d/1WCoorGeFU4403UlhasUx577W9Nju-7q4/view
+- author: B. H. Bransden & C. J. Joachain
+  title: Physics of Atoms and Molecules
+  editorial: Longman
+  year: "1990"
+  edition: 1ra ed.
+  url: https://drive.google.com/file/d/1ljiZ_UIIkbHImSsn6GekvLGvtI0KoOT8/view
