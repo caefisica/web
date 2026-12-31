@@ -1,0 +1,61 @@
+{{- /* Interactive figures of the quantum notes. quantum-explorer.ts computes and draws the mode named by the shortcode. */ -}}
+{{- $mode := .Get "mode" -}}
+{{- $titles := dict
+	"spherical" "Armónicos esféricos"
+	"hydrogen" "Probabilidad radial del hidrógeno"
+	"oscillator" "Oscilador armónico"
+-}}
+{{- $title := index $titles $mode -}}
+{{- if not $title }}{{ errorf "quantum-explorer does not know mode %q" $mode }}{{ end -}}
+{{- partial "css.html" (dict "page" .Page "styles" "/_shortcodes/quantum-explorer") -}}
+{{- partial "js.html" (dict "page" .Page "scripts" "/_shortcodes/quantum-explorer") -}}
+<figure class="quantum-explorer" data-mode="{{ $mode }}">
+	<div class="quantum-controls">
+		{{- if eq $mode "spherical" }}
+			<label>
+				<span>momento angular <i>l</i></span>
+				<output data-output="l">2</output>
+				<input data-control="l" type="range" min="0" max="4" step="1" value="2" autocomplete="off" />
+			</label>
+			<label>
+				<span>proyección <i>m</i></span>
+				<output data-output="m">1</output>
+				<input data-control="m" type="range" min="-2" max="2" step="1" value="1" autocomplete="off" />
+			</label>
+		{{- else if eq $mode "hydrogen" }}
+			<label>
+				<span>número principal <i>n</i></span>
+				<output data-output="n">3</output>
+				<input data-control="n" type="range" min="1" max="6" step="1" value="3" autocomplete="off" />
+			</label>
+			<label>
+				<span>momento angular <i>l</i></span>
+				<output data-output="l">1</output>
+				<input data-control="l" type="range" min="0" max="2" step="1" value="1" autocomplete="off" />
+			</label>
+			<label class="quantum-choice">
+				<span>mostrar</span>
+				<select data-control="kind">
+					<option value="probability">probabilidad radial</option>
+					<option value="wavefunction">función radial</option>
+				</select>
+			</label>
+		{{- else }}
+			<label>
+				<span>nivel <i>n</i></span>
+				<output data-output="n">3</output>
+				<input data-control="n" type="range" min="0" max="10" step="1" value="3" autocomplete="off" />
+			</label>
+			<label class="quantum-choice">
+				<span>mostrar</span>
+				<select data-control="kind">
+					<option value="wavefunction">función de onda</option>
+					<option value="probability">probabilidad</option>
+				</select>
+			</label>
+		{{- end }}
+	</div>
+	<canvas tabindex="0" role="img" aria-label="Figura interactiva: {{ $title }}"></canvas>
+	<figcaption><strong>{{ $title }}.</strong> <span data-reading></span></figcaption>
+	<noscript><p>Activa JavaScript para mover los números cuánticos de la figura.</p></noscript>
+</figure>

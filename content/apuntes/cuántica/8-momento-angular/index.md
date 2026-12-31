@@ -216,6 +216,13 @@ $$
 El número $l$ mide cuánta energía cinética está en el movimiento angular. A $l$
 mayor, la barrera centrífuga aleja más la función de onda del origen.
 
+Para el potencial coulombiano la ecuación radial produce además el número
+cuántico principal $n$, con $l=0,1,\ldots,n-1$. La distribución radial no es
+$|R_{nl}|^2$ sola: el volumen de una cáscara esférica aporta el factor $r^2$, de
+modo que la probabilidad por unidad de radio es $r^2|R_{nl}|^2$.
+
+{{< quantum-explorer mode="hydrogen" >}}
+
 ## Un ejemplo cilíndrico: el pozo circular
 
 La misma separación aparece en geometría cilíndrica. Para una partícula de masa
@@ -328,6 +335,8 @@ $$
 reexpresa el ángulo $\gamma$ entre dos direcciones en términos de los ángulos
 esféricos de cada una. Para $l=1$ reproduce la identidad geométrica
 $\cos\gamma=\hat{\vec r}_1\cdot\hat{\vec r}_2$.
+
+{{< quantum-explorer mode="spherical" >}}
 
 ## El rotor rígido
 

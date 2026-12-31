@@ -107,6 +107,13 @@ en $\omega\tau=1$: la meseta viene del encendido brusco en $t=0$, cuya frontera
 conserva componentes de alta frecuencia aunque el decaimiento sea lento. Es la
 primera corrección perturbativa, válida cuando $P_{3\to2}\ll1$.
 
+Las autofunciones del oscilador que entran en el elemento de matriz tienen la
+forma de una gaussiana multiplicada por un polinomio de Hermite. El nivel $n$
+tiene exactamente $n$ nodos y su densidad de probabilidad se extiende un poco
+más allá de los retrocesos clásicos del potencial.
+
+{{< quantum-explorer mode="oscillator" >}}
+
 La dependencia en $\omega_{fi}$ muestra la selección espectral de la transición:
 la amplitud es la componente de Fourier del pulso en la frecuencia del sistema.
 Los exámenes de
