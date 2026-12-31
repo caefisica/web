@@ -18,13 +18,16 @@ topics:
       correction|pauli equation|good basis|golden rule|regla de oro"
   - id: identicas
     title: "Partículas idénticas y segunda cuantización"
+    notes: ["/apuntes/cuántica/6-el-átomo-de-helio"]
     videos:
       "identic|fermionic|permutation|symmetri[zs]|hubbard|segunda
       cuantizacion|creation and annih|jellium|exchange|n particles"
   - id: ensembles
     title: "Ensembles y matriz densidad"
+    notes: ["/apuntes/cuántica/7-ensembles-y-matriz-densidad"]
   - id: tight-binding
     title: "Método tight binding"
+    notes: ["/apuntes/cuántica/5-tight-binding"]
   - id: dispersion
     title: "Teoría de la dispersión"
     notes: ["/apuntes/cuántica/3-dispersión-en-ondas-parciales"]
