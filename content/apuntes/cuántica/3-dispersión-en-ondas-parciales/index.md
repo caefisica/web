@@ -8,7 +8,7 @@ lead:
   "La expansión en ondas parciales de la amplitud de dispersión: la matriz S,
   los corrimientos de fase y la sección eficaz total, con la esfera dura como
   ejemplo."
-date: 2026-12-31T18:00:00-05:00
+date: 2026-12-31T14:00:00-05:00
 draft: false
 weight: 30
 contributors: ["andrea-palacios"]
