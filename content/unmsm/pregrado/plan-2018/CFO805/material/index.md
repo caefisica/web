@@ -17,7 +17,7 @@ abierto.
 
 {{< resource-table resource="books-theoretical.yaml" >}}
 
-## Laboratorio virtual
+## Laboratorio
 
 {{< resource-table resource="books-laboratory.yaml" >}}
 
