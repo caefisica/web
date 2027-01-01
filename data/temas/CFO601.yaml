@@ -20,4 +20,8 @@ exams:
   examen-parcial-2021-II: contorno*4 imagenes
   examen-parcial-2022-II:
     contorno multipolos contorno+dielectricos contorno imagenes
+  tarea-1-2022-II: campo*7
+  tarea-2-2022-II: campo*8
+  tarea-3-2022-II: campo*5 multipolos*6
+  tarea-4-2022-II: contorno*6 imagenes*2
   practica-1-2018-II: campo*2 contorno campo*2

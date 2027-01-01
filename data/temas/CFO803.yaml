@@ -31,6 +31,10 @@ exams:
     particulas+propiedades propiedades particulas reacciones
   examen-parcial-flores-2022-II: particulas interaccion*4
   examen-parcial-soto-2015-II: particulas propiedades radiactividad+propiedades
+  asignacion-1-bravo-2019-II: propiedades*3 reacciones particulas
+  asignacion-2-bravo-2019-II: propiedades reacciones interaccion
+  asignacion-3-bravo-2019-II: reacciones propiedades modelos*3
+  asignacion-4-bravo-2019-II: interaccion*4
   practica-1-bravo-2019-II:
     propiedades particulas momento-magnetico reacciones propiedades
   practica-2-bravo-2019-II: interaccion*2 propiedades interaccion
