@@ -8,6 +8,7 @@ topics:
       ]
   - id: electromagnetismo
     title: "Electromagnetismo covariante"
+    notes: ["/apuntes/relatividad-general/2a-electromagnetismo-covariante"]
   - id: tensores
     title: "Tensores y métrica"
     notes: ["/apuntes/relatividad-general/1-geometría-diferencial"]

@@ -29,6 +29,7 @@ topics:
     notes: ["/apuntes/física-moderna/4-efecto-compton"]
   - id: pares
     title: "Creación y aniquilación de pares"
+    notes: ["/apuntes/física-moderna/4a-creación-y-aniquilación-de-pares"]
   - id: atomo
     title: "Modelos atómicos de Rutherford y Bohr"
     videos: '\bbohr|rutherford|modelos? atomico|espectros? atomico'
