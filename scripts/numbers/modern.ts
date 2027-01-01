@@ -74,8 +74,49 @@ function bohr(): Entry[] {
   ];
 }
 
+function matterWaves(): Entry[] {
+  const mn = 1.6749275e-27; // neutron mass, kg
+  const coulomb = 1 / (4 * PI * eps0);
+  const a0 = (4 * PI * eps0 * hbar ** 2) / (m * e ** 2);
+  const v1 = (coulomb * e ** 2) / hbar;
+  const thermalK = 1.5 * kB * 300;
+  const confinedPc = (hbar * c) / 10e-15 / e / 1e6; // MeV
+  const restNeutron = (mn * c ** 2) / e / 1e6; // MeV
+  const microscopeK = 1e5 * e; // J
+  const microscopePc = sqrt(microscopeK ** 2 + 2 * microscopeK * m * c ** 2);
+  return [
+    n(t`\lambda=\frac{h}{m_ev_1}=[[3{,}32\times10^{-10}]]`, h / (m * v1)),
+    n(t`2\pi a_0=[[3{,}32\times10^{-10}]]`, 2 * PI * a0),
+    n(t`\approx[[2\times10^{-34}]]\ \text m`, h / 3),
+    n(t`K=\tfrac32k_BT=[[38{,}8]]\ \text{meV}`, (thermalK / e) * 1e3),
+    n(
+      t`\frac{h}{\sqrt{2m_nK}}=[[0{,}15]]\ \text{nm}`,
+      (h / sqrt(2 * mn * thermalK)) * 1e9,
+    ),
+    n(t`=[[0{,}167]]\ \text{nm}`, (h / sqrt(2 * m * 54 * e)) * 1e9),
+    n(t`=[[7{,}3\times10^6]]\ \text{m/s}`, h / (m * 1e-10)),
+    n(t`=[[23]]\ \text{m/s}`, hbar / (2 * m * 2.5e-6)),
+    n(
+      t`\Delta f=\frac{1}{4\pi\,\Delta t}=[[2{,}0\times10^6]]\ \text{Hz}`,
+      1 / (4 * PI * 4e-8),
+    ),
+    n(
+      t`(0{,}0529\ \text{nm})^2} =[[13{,}6]]\ \text{eV}`,
+      hbar ** 2 / (2 * m * a0 ** 2) / e,
+    ),
+    n(t`\text{fm}}=[[19{,}7]]\ \text{MeV}`, confinedPc),
+    n(
+      t`K=\frac{(pc)^2}{2m_nc^2}=[[0{,}21]]\ \text{MeV}`,
+      confinedPc ** 2 / (2 * restNeutron),
+    ),
+    n(t`eV\,nm}}{[[3{,}35\times10^5]]\ \text{eV}`, microscopePc / e),
+    n(t`=[[3{,}7]]\ \text{pm}`, (h / (microscopePc / c)) * 1e12),
+  ];
+}
+
 export const modern: Chapters = {
   "2-cuerpo-negro": blackBody(),
   "3-efecto-fotoeléctrico": photoelectric(),
   "5-el-átomo-de-bohr": bohr(),
+  "6-ondas-de-materia": matterWaves(),
 };

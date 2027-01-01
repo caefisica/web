@@ -34,8 +34,10 @@ topics:
     notes: ["/apuntes/física-moderna/5-el-átomo-de-bohr"]
   - id: ondas-de-materia
     title: "Ondas de materia"
+    notes: ["/apuntes/física-moderna/6-ondas-de-materia"]
   - id: incertidumbre
     title: "Principio de incertidumbre"
+    notes: ["/apuntes/física-moderna/6-ondas-de-materia"]
   - id: schrodinger
     title: "Función de onda y ecuación de Schrödinger"
 exams:
