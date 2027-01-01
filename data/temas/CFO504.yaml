@@ -36,6 +36,7 @@ topics:
       ]
   - id: perturbaciones
     title: "Teoría de perturbaciones"
+    notes: ["/apuntes/cuántica/2-perturbaciones-estacionarias"]
   - id: vectores-y-tensores
     title: "Vectores, coordenadas curvilíneas y tensores"
     notes: ["/apuntes/electromagnetismo/1-análisis-vectorial"]

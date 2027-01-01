@@ -1,6 +1,7 @@
 topics:
   - id: cuantica
     title: "Mecánica cuántica"
+    notes: ["/apuntes/física-moderna/7-la-ecuación-de-schrödinger"]
   - id: atomo
     title: "Átomo"
   - id: moleculas
@@ -8,14 +9,18 @@ topics:
     videos: "molecul|born-oppenheimer|orbitales"
   - id: estadistica
     title: "Física estadística"
+    notes: ["/apuntes/física-estadística/6-formalismo-de-gibbs"]
   - id: cristales
     title: "Cristales"
+    notes: ["/apuntes/estado-sólido/2-cristales"]
     lists: ["Fascination of Crystals and Symmetry - Chapter 2"]
   - id: nucleo
     title: "Núcleo atómico"
+    notes: ["/apuntes/física-nuclear/1-propiedades-del-núcleo"]
     about: "Estructura nuclear y aplicaciones."
   - id: particulas
     title: "Partículas elementales"
+    notes: ["/apuntes/física-nuclear/7-partículas-elementales"]
 exams:
   examen-final-2022-II: estadistica cristales cuantica*3
   examen-parcial-2022-II: cuantica*2 atomo moleculas*2

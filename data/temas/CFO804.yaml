@@ -1,6 +1,11 @@
 topics:
   - id: tierra
     title: "Estructura de la Tierra y sismos"
+    notes:
+      [
+        "/apuntes/sismología/8-el-interior-de-la-tierra",
+        "/apuntes/sismología/14-sismos-y-placas",
+      ]
   - id: gravedad
     title: "Gravedad y forma de la Tierra"
   - id: magnetismo

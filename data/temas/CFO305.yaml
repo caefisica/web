@@ -1,6 +1,7 @@
 topics:
   - id: espacio-rn
     title: "Vectores en el espacio"
+    notes: ["/apuntes/cálculo/2-vectorial"]
     lists: ["Cálculo vectorial 1. Superficies"]
     videos:
       'dot product|cross product|producto
@@ -8,12 +9,14 @@ topics:
       plano|interseccion de plano|suma de vectores|1\. superficies'
   - id: funciones-vectoriales
     title: "Funciones vectoriales y curvas"
+    notes: ["/apuntes/cálculo/2-vectorial"]
     lists: ["Cálculo vectorial 15. Parametrización de curvas"]
     videos:
       "parametric equations|parametrizacion de curvas|parametrizar
       curvas|curves, parameter|velocity, acceleration"
   - id: derivadas
     title: "Derivadas parciales"
+    notes: ["/apuntes/cálculo/2-vectorial"]
     lists:
       [
         "Cálculo vectorial 2. Funciones y límites",

@@ -1,6 +1,7 @@
 topics:
   - id: cinematica
     title: "Cinemática y coordenadas curvilíneas"
+    notes: ["/apuntes/mecánica-clásica/6-coordenadas-curvilíneas"]
     videos:
       "cinematica|coordenadas
       (polares|cilindricas|esfericas|curvilineas)|velocidad y aceleracion"
@@ -27,6 +28,7 @@ topics:
     notes: ["/apuntes/mecánica-analítica/7-fuerzas-centrales"]
   - id: gravitacion
     title: "Gravitación"
+    notes: ["/apuntes/mecánica-analítica/7-fuerzas-centrales"]
     videos: "gravita|mareas"
   - id: colisiones
     title: "Colisiones"

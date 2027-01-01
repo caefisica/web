@@ -11,6 +11,7 @@ topics:
     notes: ["/apuntes/relatividad-especial/1-fundamentos"]
   - id: interferencia
     title: "Interferencia de la luz"
+    notes: ["/apuntes/óptica/4-interferencia"]
   - id: radiacion-termica
     title: "Radiación térmica"
     videos: "cuerpo negro|radiacion termica|planck"
