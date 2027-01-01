@@ -20,3 +20,7 @@ videos: >-
 
 1. [Hecht, Coffey y Dolan](https://drive.google.com/file/d/1Aizpho-mNLV011Z4nE2aK6CPKR0o96_Z/view?usp=sharing).
    (2002). _Hecht Optics Solution Manual_(4a ed.). Addison Wesley.
+
+## Documentos
+
+{{< resource-table resource="books-documents.yaml" >}}
