@@ -52,6 +52,7 @@ exams:
   examen-parcial-2022-II:
     ecuaciones-parciales*2 funciones-especiales funciones-especiales+contorno*2
   examen-parcial-guzman-2022-I: green*2
+  problemas-green-2022-I: green*13
   practica-1-2021-I: transformadas*4
   practica-1-2022-I: green*4
   practica-1-2022-II: contorno*5 ecuaciones-parciales
