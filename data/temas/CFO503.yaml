@@ -33,10 +33,13 @@ topics:
       ]
   - id: poisson
     title: "Corchetes de Poisson"
+    notes: ["/apuntes/mecánica-analítica/9-mecánica-hamiltoniana"]
   - id: canonicas
     title: "Transformaciones canónicas"
+    notes: ["/apuntes/mecánica-clásica/4-transformaciones-canónicas"]
   - id: hamilton-jacobi
     title: "Ecuación de Hamilton-Jacobi"
+    notes: ["/apuntes/mecánica-clásica/4-transformaciones-canónicas"]
 exams:
   examen-final-2018-II:
     coordenadas*6 lagrange*7 integrales-de-movimiento*11 oscilaciones*13
