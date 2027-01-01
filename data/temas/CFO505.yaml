@@ -31,6 +31,7 @@ topics:
   - id: atomo
     title: "Modelos atómicos de Rutherford y Bohr"
     videos: '\bbohr|rutherford|modelos? atomico|espectros? atomico'
+    notes: ["/apuntes/física-moderna/5-el-átomo-de-bohr"]
   - id: ondas-de-materia
     title: "Ondas de materia"
   - id: incertidumbre

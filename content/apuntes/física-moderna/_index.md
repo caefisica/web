@@ -2,7 +2,7 @@
 title: "Física Moderna"
 description:
   "La insuficiencia de la física clásica, la radiación de cuerpo negro, el
-  efecto fotoeléctrico y el efecto Compton."
+  efecto fotoeléctrico, el efecto Compton y el átomo de Bohr."
 cascade:
   - params:
       math: true

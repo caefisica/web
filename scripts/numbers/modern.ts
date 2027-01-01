@@ -1,5 +1,5 @@
 import type { Chapters, Entry } from "../numbers";
-import { c, e, h, kB, m, n, t } from "./common";
+import { c, e, eps0, h, hbar, kB, m, mp, n, t } from "./common";
 
 const { PI, sqrt, exp } = Math;
 
@@ -35,7 +35,47 @@ function photoelectric(): Entry[] {
   ];
 }
 
+function bohr(): Entry[] {
+  const coulomb = 1 / (4 * PI * eps0);
+  const coulombEvNm = (coulomb * e ** 2) / (e * 1e-9);
+  const closestNm = (2 * 79 * coulombEvNm) / 5e6;
+  const a0 = (4 * PI * eps0 * hbar ** 2) / (m * e ** 2);
+  const v1 = (coulomb * e ** 2) / hbar;
+  const t1 = (2 * PI * a0) / v1;
+  const energyInfinite =
+    (m * e ** 4) / (2 * (4 * PI * eps0) ** 2 * hbar ** 2) / e;
+  const reducedMass = (m * mp) / (m + mp);
+  const energyHydrogen = energyInfinite * (reducedMass / m);
+  const rydbergHydrogen = (reducedMass * e ** 4) / (8 * eps0 ** 2 * h ** 3 * c);
+  const hAlphaEnergy = energyHydrogen * (1 / 2 ** 2 - 1 / 3 ** 2);
+  const hAlphaNm = ((h * c) / (hAlphaEnergy * e)) * 1e9;
+  const lymanAlphaNm =
+    ((h * c) / (energyHydrogen * (1 - 1 / 2 ** 2) * e)) * 1e9;
+  const closeMev = ((2 * 79 * coulomb * e ** 2) / 1e-14 / e) * 1e-6;
+  const balmerLimitNm = (4 / rydbergHydrogen) * 1e9;
+  return [
+    n(t`$e^2/(4\pi\varepsilon_0)=[[1{,}44]]\ \text{eV nm}$`, coulombEvNm),
+    n(t`\text{eV}} =[[4{,}55\times10^{-5}]]\ \text{nm}`, closestNm),
+    n(
+      t`a_0=\frac{4\pi\varepsilon_0\hbar^2}{m_ee^2} =[[5{,}29\times10^{-11}]]\ \text m`,
+      a0,
+    ),
+    n(t`v_1=[[2{,}19\times10^6]]\ \text{m/s}`, v1),
+    n(t`T_1=[[1{,}52\times10^{-16}]]\ \text s`, t1),
+    n(t`pasa de $[[13{,}6057]]$ eV`, energyInfinite),
+    n(t`infinita a $[[13{,}5983]]$ eV`, energyHydrogen),
+    n(t`aproximadamente $[[54{,}4]]\ \text{eV}$`, 4 * energyInfinite),
+    n(t`R_H=[[1{,}0968\times10^7]]\ \text{m}^{-1}`, rydbergHydrogen),
+    n(t`= [[1{,}889]]\ \text{eV}`, hAlphaEnergy),
+    n(t`= [[656{,}5]]\ \text{nm}`, hAlphaNm),
+    n(t`tiene $\lambda=[[121{,}6]]\ \text{nm}$`, lymanAlphaNm),
+    n(t`\text m)} =[[22{,}8]]\ \text{MeV}`, closeMev),
+    n(t`\lambda_{\min}=\frac4{R_H}=[[364{,}7]]\ \text{nm}`, balmerLimitNm),
+  ];
+}
+
 export const modern: Chapters = {
   "2-cuerpo-negro": blackBody(),
   "3-efecto-fotoeléctrico": photoelectric(),
+  "5-el-átomo-de-bohr": bohr(),
 };
