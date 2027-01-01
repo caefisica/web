@@ -1,5 +1,49 @@
 [
   {
+    "id": "gobpe-ingemmet-8947330-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 061-2026 para la Dirección de Geología Regional – DGR - REPROGRAMACIÓN",
+    "published": "2026-12-31",
+    "stipend": 1400.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142729/8947330-bases-pro-061-2026-dgr%282%29.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8947329-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 060-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR - REPROGRAMACIÓN",
+    "published": "2026-12-31",
+    "stipend": 1400.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142728/8947329-bases-pro-060-2026-dgar.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8947328-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 059-2026 para la Dirección de Geología Regional – DGR - REPROGRAMACIÓN",
+    "published": "2026-12-31",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142727/8947328-bases-pre-059-2026-dgr%282%29.pdf"
+  },
+  {
+    "id": "gobpe-ingemmet-8947327-0",
+    "source": "gobpe-ingemmet",
+    "employer": "INGEMMET",
+    "kind": "Prácticas profesionales",
+    "title": "Convocatoria de Practicantes N° 058-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR - REPROGRAMACIÓN",
+    "published": "2026-12-31",
+    "stipend": 1300.0,
+    "vacancies": 1,
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11142726/8947327-bases-pre-058-2026-dgar.pdf"
+  },
+  {
     "id": "bumeran-1118715931",
     "source": "bumeran",
     "employer": "Universidad Privada del Norte - Docentes",
@@ -646,54 +690,6 @@
     "stipend": 2800.0,
     "vacancies": 1,
     "url": "https://cdn.www.gob.pe/uploads/document/file/11151020/8953289-001-2026-tdr-motorista-r-r-r-r.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8947330-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 061-2026 para la Dirección de Geología Regional – DGR",
-    "published": "2026-12-16",
-    "closes": "2026-12-30",
-    "stipend": 1400.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11142729/8947330-bases-pro-061-2026-dgr.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8947329-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 060-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR",
-    "published": "2026-12-16",
-    "closes": "2026-12-30",
-    "stipend": 1400.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11142728/8947329-bases-pro-060-2026-dgar.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8947328-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 059-2026 para la Dirección de Geología Regional – DGR",
-    "published": "2026-12-16",
-    "closes": "2026-12-30",
-    "stipend": 1300.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11142727/8947328-bases-pre-059-2026-dgr.pdf"
-  },
-  {
-    "id": "gobpe-ingemmet-8947327-0",
-    "source": "gobpe-ingemmet",
-    "employer": "INGEMMET",
-    "kind": "Prácticas profesionales",
-    "title": "Convocatoria de Practicantes N° 058-2026 para la Dirección de Geología Ambiental y Riesgo Geológico – DGAR",
-    "published": "2026-12-16",
-    "closes": "2026-12-30",
-    "stipend": 1300.0,
-    "vacancies": 1,
-    "url": "https://cdn.www.gob.pe/uploads/document/file/11142726/8947327-bases-pre-058-2026-dgar.pdf"
   },
   {
     "id": "gobpe-ingemmet-8795689-0",
@@ -2937,6 +2933,7 @@
     "closes": "2026-10-07",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F354%2FPRACTICANTES__BASE_PERFIL.pdf"
   },
   {
@@ -3525,6 +3522,7 @@
     "closes": "2026-09-01",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F353%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -3538,6 +3536,7 @@
     "closes": "2026-09-01",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F352%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -3808,6 +3807,7 @@
     "closes": "2026-08-04",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F351%2FPRACTICANTES_024_BASE_.pdf"
   },
   {
@@ -3821,6 +3821,7 @@
     "closes": "2026-08-04",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F350%2FPRACTICANTES_023_BASE_.pdf"
   },
   {
@@ -4557,6 +4558,7 @@
     "closes": "2026-06-09",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F348%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -4570,6 +4572,7 @@
     "closes": "2026-06-09",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F347%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -5221,6 +5224,7 @@
     "closes": "2026-05-07",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F346%2FPRACTICANTES_020_BASE_.pdf"
   },
   {
@@ -5234,6 +5238,7 @@
     "closes": "2026-05-07",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F345%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -5247,6 +5252,7 @@
     "closes": "2026-05-07",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F344%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -5260,6 +5266,7 @@
     "closes": "2026-05-07",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F343%2FPRACTICANTES__BASE_.pdf"
   },
   {
@@ -6278,7 +6285,7 @@
     ],
     "stipend": 1130.0,
     "vacancies": 1,
-    "state": "",
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F342%2FPRACTICANTES__BASE_.pdf",
     "duties": [],
     "knowledge": [],
@@ -6674,6 +6681,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F291%2FPRACTICANTES_015_BASE_.pdf"
   },
   {
@@ -6687,6 +6695,7 @@
     "closes": "2026-03-25",
     "stipend": 1130.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F290%2FPRACTICANTES_014_BASE_.pdf"
   },
   {
@@ -6700,6 +6709,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F289%2FPRACTICANTES_013_BASE_.pdf"
   },
   {
@@ -6713,6 +6723,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F288%2FPRACTICANTES_012_BASE_.pdf"
   },
   {
@@ -6726,6 +6737,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F287%2FPRACTICANTES_011_BASE_.pdf"
   },
   {
@@ -6739,6 +6751,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F286%2FPRACTICANTES_010_BASE_.pdf"
   },
   {
@@ -6752,6 +6765,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F285%2FPRACTICANTES_009_BASE_.pdf"
   },
   {
@@ -6765,6 +6779,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 1,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F284%2FPRACTICANTES_008_BASE_.pdf"
   },
   {
@@ -6778,6 +6793,7 @@
     "closes": "2026-03-25",
     "stipend": 1200.0,
     "vacancies": 2,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F283%2FPRACTICANTES_007_BASE_.pdf"
   },
   {
@@ -7471,6 +7487,7 @@
     "published": "2026-02-24",
     "closes": "2026-03-10",
     "stipend": 1130.0,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F280%2FPRACTICANTES_006_BASE_.pdf"
   },
   {
@@ -7483,6 +7500,7 @@
     "published": "2026-02-24",
     "closes": "2026-03-10",
     "stipend": 1200.0,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F279%2FPRACTICANTES_005_BASE_.pdf"
   },
   {
@@ -7495,6 +7513,7 @@
     "published": "2026-02-24",
     "closes": "2026-03-10",
     "stipend": 1200.0,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F278%2FPRACTICANTES_004_BASE_.pdf"
   },
   {
@@ -7507,6 +7526,7 @@
     "published": "2026-02-24",
     "closes": "2026-03-10",
     "stipend": 1200.0,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F277%2FPRACTICANTES_003_BASE_.pdf"
   },
   {
@@ -7519,6 +7539,7 @@
     "published": "2026-02-24",
     "closes": "2026-03-10",
     "stipend": 1200.0,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F276%2FPRACTICANTES_002_BASE_.pdf"
   },
   {
@@ -7867,6 +7888,7 @@
     "published": "2026-01-22",
     "closes": "2026-02-05",
     "stipend": 1130.0,
+    "state": "retirado",
     "url": "https://convocatorias.itp.gob.pe/postulacion/HistItp/DescargarPortalPostulacion?pFileName=%2FPRACTICANTES%2F2026%2F168%2FPRACTICANTES_001_BASE_.pdf"
   },
   {
