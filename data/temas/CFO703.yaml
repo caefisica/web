@@ -42,6 +42,7 @@ topics:
     about: "Fotones y átomos."
   - id: informacion
     title: "Información cuántica"
+    notes: ["/apuntes/cuántica/10-información-cuántica"]
     videos:
       'quantum comput|informacion cuantica|entangle|entrelaza|bell\b|teleport'
 exams:
