@@ -60,3 +60,10 @@ exams:
   practica-dirigida-2-2020-I: lagrange*3
   practica-dirigida-3-2020-I: variacional*5
   practica-dirigida-4-2020-I: hamilton*4
+  tarea-1-2022-I: integrales-de-movimiento oscilaciones coordenadas no-inercial
+  tarea-2-2022-I:
+    variacional*3 lagrange*2 oscilaciones integrales-de-movimiento lagrange
+    integrales-de-movimiento
+  tarea-3-2022-I: integrales-de-movimiento*2 lagrange*2
+  tarea-4-2022-I: hamilton*4
+  tarea-5-2022-I: canonicas*2 poisson*2

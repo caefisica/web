@@ -19,6 +19,11 @@ topics:
   - id: maxwell-boltzmann
     title: "Distribución de Maxwell-Boltzmann"
     videos: "boltzman|teoria cinetica|kinetic"
+    notes:
+      [
+        "/apuntes/física-estadística/6-formalismo-de-gibbs",
+        "/apuntes/física-estadística/4-distribuciones-multivariadas",
+      ]
   - id: microcanonica
     title: "Colectividad microcanónica"
     videos: "microcanon"
