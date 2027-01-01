@@ -1,8 +1,10 @@
 topics:
   - id: coordenadas
     title: "Coordenadas y vectores"
+    notes: ["/apuntes/mecánica-clásica/6-coordenadas-curvilíneas"]
   - id: dalembert
     title: "Trabajo virtual y principio de D'Alembert"
+    notes: ["/apuntes/mecánica-clásica/1-principios-fundamentales"]
   - id: lagrange
     title: "Ecuaciones de Lagrange"
     notes:
