@@ -95,8 +95,8 @@ $$
 $$
 
 La amplitud de transición a primer orden es la de una perturbación armónica del
-capítulo de
-[perturbaciones dependientes del tiempo](/apuntes/cuántica/4-perturbaciones-dependientes-del-tiempo/).
+capítulo de [perturbaciones dependientes del
+tiempo]({{< relref "/apuntes/cuántica/4-perturbaciones-dependientes-del-tiempo" >}}).
 El elemento de matriz relevante es el **momento dipolar de transición**
 
 $$
@@ -239,9 +239,11 @@ energía total conservada solo entre el estado inicial y el final del proceso.
 
 ## Problemas de práctica
 
-- [Examen final 2019-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2019-I/),
+- [Examen final
+  2019-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2019-I" >}}),
   problema 1: el hamiltoniano del campo de radiación y la cancelación de sus
   términos oscilantes.
-- [Examen final 2015-II](/unmsm/pregrado/plan-2018/CFO703/examen-final-2015-II/),
+- [Examen final
+  2015-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2015-II" >}}),
   problema 3: la vida media del estado $2p$ del hidrógeno a partir del momento
   dipolar de transición.

@@ -215,7 +215,9 @@ nota.
 
 Los exámenes del curso aplican estas ideas:
 
-- [Examen final 2015-II](/unmsm/pregrado/plan-2018/CFO703/examen-final-2015-II/):
+- [Examen final
+  2015-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2015-II" >}}):
   problemas 4, 5 y 6.
-- [Examen final 2023-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2023-I/):
+- [Examen final
+  2023-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2023-I" >}}):
   problema 1.

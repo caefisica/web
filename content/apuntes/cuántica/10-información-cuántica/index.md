@@ -39,7 +39,8 @@ $$
 Los ángulos $\theta$ y $\varphi$ son las coordenadas de un punto de la esfera de
 Bloch. Los polos son $|0\rangle$ y $|1\rangle$; el ecuador contiene las
 superposiciones con igual probabilidad y distinta fase. En la matriz densidad
-del capítulo de [ensembles](/apuntes/cuántica/7-ensembles-y-matriz-densidad/),
+del capítulo de
+[ensembles]({{< relref "/apuntes/cuántica/7-ensembles-y-matriz-densidad" >}}),
 
 $$
 \hat\rho=|\psi\rangle\langle\psi|

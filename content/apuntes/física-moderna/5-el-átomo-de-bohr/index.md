@@ -374,16 +374,20 @@ la segunda unidad corresponden a temas posteriores y no se repiten aquí.
 
 ## Problemas de práctica
 
-- [Examen final 2022-I](/unmsm/pregrado/plan-2018/cfo505/examen-final-2022-i/#problema-3),
+- [Examen final
+  2022-I]({{< relref "/unmsm/pregrado/plan-2018/CFO505/examen-final-2022-I#problema-3" >}}),
   problema 3: la rapidez, el periodo orbital y el número de órbitas de Bohr en
   los niveles $n=1,2,3$.
-- [Examen final 2022-I](/unmsm/pregrado/plan-2018/cfo505/examen-final-2022-i/#problema-2),
+- [Examen final
+  2022-I]({{< relref "/unmsm/pregrado/plan-2018/CFO505/examen-final-2022-I#problema-2" >}}),
   problema 2: la energía interna de un átomo después de absorber o emitir un
   fotón.
-- [Examen final 2020-I A](/unmsm/pregrado/plan-2018/cfo505/examen-final-a-2020-i/#problema-7),
+- [Examen final 2020-I
+  A]({{< relref "/unmsm/pregrado/plan-2018/CFO505/examen-final-a-2020-I#problema-7" >}}),
   problemas 7 y 8: las consecuencias de la radiación clásica y los postulados de
   Bohr.
-- [Práctica 2, 2020-I](/unmsm/pregrado/plan-2018/cfo505/practica-2-2020-i/#problema-4),
+- [Práctica 2,
+  2020-I]({{< relref "/unmsm/pregrado/plan-2018/CFO505/practica-2-2020-I#problema-4" >}}),
   problema 4: el escalamiento del número de partículas dispersadas en la fórmula
   de Rutherford.
 

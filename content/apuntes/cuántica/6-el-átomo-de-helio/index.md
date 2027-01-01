@@ -153,10 +153,13 @@ usar la carga desnuda.
 
 Los exámenes del curso trabajan las mismas herramientas:
 
-- [Examen final 2022-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2022-I/),
+- [Examen final
+  2022-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2022-I" >}}),
   problema 4: el valor esperado de la interacción coulombiana de dos fermiones
   en segunda cuantización, con las integrales directa y de intercambio.
-- [Examen final 2015-II](/unmsm/pregrado/plan-2018/CFO703/examen-final-2015-II/),
+- [Examen final
+  2015-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2015-II" >}}),
   problemas 1 y 2: autoestados de varios fermiones.
-- [Examen parcial 2012-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2012-I/),
+- [Examen parcial
+  2012-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2012-I" >}}),
   problema 4: el vector de estado de partículas indistinguibles.

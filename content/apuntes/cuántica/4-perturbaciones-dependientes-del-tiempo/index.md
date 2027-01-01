@@ -117,9 +117,11 @@ más allá de los retrocesos clásicos del potencial.
 La dependencia en $\omega_{fi}$ muestra la selección espectral de la transición:
 la amplitud es la componente de Fourier del pulso en la frecuencia del sistema.
 Los exámenes de
-[2018-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I/) y
-[2018-II](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II/) aplican esta
-fórmula al oscilador cargado y al pozo infinito en un campo eléctrico.
+[2018-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I" >}})
+y
+[2018-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II" >}})
+aplican esta fórmula al oscilador cargado y al pozo infinito en un campo
+eléctrico.
 
 ### Perturbación armónica
 
@@ -186,7 +188,9 @@ amplitudes.
 
 Los exámenes del curso aplican estas ideas:
 
-- [Examen parcial 2018-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I/),
+- [Examen parcial
+  2018-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I" >}}),
   problema 3: el oscilador cargado en un pulso de campo.
-- [Examen parcial 2018-II](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II/),
+- [Examen parcial
+  2018-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II" >}}),
   problema 3: el pozo infinito en un pulso de campo.

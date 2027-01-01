@@ -142,10 +142,13 @@ contiene ese resultado como caso particular del formalismo.
 
 ## Problemas de práctica
 
-- [Examen final 2022-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2022-I/),
+- [Examen final
+  2022-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2022-I" >}}),
   problema 2: el ensemble mezclado de espines $1/2$ en el campo magnético, el
   mismo modelo de este capítulo.
-- [Examen final 2019-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2019-I/),
+- [Examen final
+  2019-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2019-I" >}}),
   problema 4: los valores esperados de un ensemble de bosones de espín 1.
-- [Examen parcial 2012-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2012-I/),
+- [Examen parcial
+  2012-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2012-I" >}}),
   problema 6: la composición de ensembles de espín 1.

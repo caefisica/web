@@ -156,10 +156,13 @@ de enlace fuerte es la base sobre la que se construyen.
 
 Los exámenes del curso aplican estas ideas:
 
-- [Examen final 2022-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2022-I/),
+- [Examen final
+  2022-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2022-I" >}}),
   problema 3: las cadenas de cuatro y cinco átomos, con las tablas completas de
   autovalores, autoestados y ocupación, y el programa que las calcula.
-- [Examen final 2019-I](/unmsm/pregrado/plan-2018/CFO703/examen-final-2019-I/),
+- [Examen final
+  2019-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-final-2019-I" >}}),
   problema 2.
-- [Examen parcial 2012-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2012-I/),
+- [Examen parcial
+  2012-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2012-I" >}}),
   problema 5.

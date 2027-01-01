@@ -402,19 +402,25 @@ la estructura fina.
 
 ## Problemas de práctica
 
-- [Examen parcial 2023-II](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2023-II/),
+- [Examen parcial
+  2023-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2023-II" >}}),
   problema 1: la identidad entre $\hat L^2$, $\hat r^2\hat p^2$ y $\hat{\vec
   r}\cdot\hat{\vec p}$.
-- [Examen parcial 2023-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2023-I/),
+- [Examen parcial
+  2023-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2023-I" >}}),
   problema 1: construcción de $Y_3^{+3}$ con el operador de subida.
-- [Examen parcial 2022-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2022-I/),
+- [Examen parcial
+  2022-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2022-I" >}}),
   problemas 1 y 2: un armónico esférico del rotor y $\hat L_z$ en operadores de
   creación y aniquilación.
-- [Examen parcial 2018-II](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II/),
+- [Examen parcial
+  2018-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-II" >}}),
   problema 1: evolución de una superposición $|1,+1\rangle$ y $|1,-1\rangle$ en
   un campo magnético.
-- [Examen parcial 2016-II](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2016-II/),
+- [Examen parcial
+  2016-II]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2016-II" >}}),
   problemas 1 y 2: valores esperados de $\hat L^2$ y $\hat L_z$, y precesión de
   un rotor.
-- [Examen parcial 2018-I](/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I/),
+- [Examen parcial
+  2018-I]({{< relref "/unmsm/pregrado/plan-2018/CFO703/examen-parcial-2018-I" >}}),
   problema 1: el teorema de adición de armónicos esféricos para $l=1$.
