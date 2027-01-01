@@ -18,6 +18,7 @@ topics:
     notes: ["/apuntes/mecánica-analítica/4-momento-y-energía"]
   - id: oscilaciones
     title: "Oscilaciones"
+    notes: ["/apuntes/mecánica-clásica/5-oscilaciones-pequeñas"]
   - id: no-inercial
     title: "Sistemas no inerciales"
     notes: ["/apuntes/mecánica-analítica/8-sistemas-no-inerciales"]
