@@ -37,6 +37,7 @@ topics:
       approx|cross section|optical theorem|partial wave|impact parameter"
   - id: radiacion
     title: "Radiación"
+    notes: ["/apuntes/cuántica/9-radiación"]
     videos: "photon|photoproduction|emision|emission|radiation|atom-light|einstein|ionization|fotoelectrico|dipol"
     about: "Fotones y átomos."
   - id: informacion
