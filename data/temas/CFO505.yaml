@@ -40,6 +40,7 @@ topics:
     notes: ["/apuntes/física-moderna/6-ondas-de-materia"]
   - id: schrodinger
     title: "Función de onda y ecuación de Schrödinger"
+    notes: ["/apuntes/física-moderna/7-la-ecuación-de-schrödinger"]
 exams:
   examen-final-2021-I:
     rayos-x*2 efecto-fotoelectrico efecto-compton efecto-fotoelectrico

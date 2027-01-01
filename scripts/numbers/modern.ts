@@ -114,9 +114,20 @@ function matterWaves(): Entry[] {
   ];
 }
 
+function schrodinger(): Entry[] {
+  const cajaL = 5e-10;
+  const e1 = h ** 2 / (8 * m * cajaL ** 2) / e;
+  return [
+    n(t`(5\times10^{-10})^2} =[[1{,}5]]\ \text{eV}`, e1),
+    n(t`E_2-E_1=3E_1=[[4{,}5]]\ \text{eV}`, 3 * e1),
+    n(t`hc/\Delta E=[[275]]\ \text{nm}`, ((h * c) / (3 * e1 * e)) * 1e9),
+  ];
+}
+
 export const modern: Chapters = {
   "2-cuerpo-negro": blackBody(),
   "3-efecto-fotoeléctrico": photoelectric(),
   "5-el-átomo-de-bohr": bohr(),
   "6-ondas-de-materia": matterWaves(),
+  "7-la-ecuación-de-schrödinger": schrodinger(),
 };
