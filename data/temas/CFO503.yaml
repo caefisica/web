@@ -64,6 +64,7 @@ exams:
   tarea-2-2022-I:
     variacional*3 lagrange*2 oscilaciones integrales-de-movimiento lagrange
     integrales-de-movimiento
+  tarea-3-2021-I: variacional*4 integrales-de-movimiento lagrange
   tarea-3-2022-I: integrales-de-movimiento*2 lagrange*2
   tarea-4-2022-I: hamilton*4
   tarea-5-2022-I: canonicas*2 poisson*2
