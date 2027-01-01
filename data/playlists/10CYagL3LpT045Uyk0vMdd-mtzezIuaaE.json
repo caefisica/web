@@ -1,0 +1,36 @@
+{
+  "fetched": "2027-01-01",
+  "host": "drive",
+  "lessons": [
+    {
+      "id": "1zgDISCt6aXLtyIyRAO55NC2CqaToGbY-",
+      "title": "Invariancia traslacional y momento lineal",
+      "duration": 7487
+    },
+    {
+      "id": "1yZ0fXtzhQQ_JskPzsUSOycDR13CNB6Lz",
+      "title": "La ecuación radial de dos cuerpos",
+      "duration": 8479
+    },
+    {
+      "id": "1dyKVOl0K59I8QAZ1hL_TC4jVpRnULBw0",
+      "title": "Momento angular en coordenadas esféricas",
+      "duration": 10108
+    },
+    {
+      "id": "10gWoT5R4khDOezUwKLY7awh98Gn2brb5",
+      "title": "Estados ligados de potenciales centrales",
+      "duration": 7358
+    },
+    {
+      "id": "1tJj_gZhUrzEa-Nd8LJOaVn3Lt770FFjj",
+      "title": "Efecto Stark y molécula de amoniaco",
+      "duration": 8111
+    },
+    {
+      "id": "1iQSKAT4A9uMif3RWfNeQomP_SQfNGbGb",
+      "title": "Correcciones relativísticas del hidrógeno",
+      "duration": 8618
+    }
+  ]
+}

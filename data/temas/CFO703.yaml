@@ -4,7 +4,8 @@ topics:
     notes: ["/apuntes/cuántica/8-momento-angular"]
     videos:
       "angular mom|momento angular|spherical harmonic|central
-      force|rotation|clebsch|suma de momentos|wigner-eckart"
+      force|rotation|clebsch|suma de momentos|wigner-eckart|dos
+      cuerpos|potenciales centrales|invariancia traslacional"
     about: "Simetría rotacional, dos cuerpos y potenciales centrales."
   - id: perturbaciones
     title: "Teoría de perturbaciones"
@@ -16,7 +17,8 @@ topics:
     videos:
       "perturba|fine.structure|estructura
       fina|stark|zeeman|degenera|darwin|energy corrections|relativistic
-      correction|pauli equation|good basis|golden rule|regla de oro"
+      correction|correcciones relativisticas|pauli equation|good basis|golden
+      rule|regla de oro"
   - id: identicas
     title: "Partículas idénticas y segunda cuantización"
     notes: ["/apuntes/cuántica/6-el-átomo-de-helio"]
