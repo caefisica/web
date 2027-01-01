@@ -80,3 +80,7 @@ exams:
   practica-dirigida-12-2018-II: integracion-numerica*7
   practica-dirigida-13-2018-II: impropias*18
   practica-dirigida-14-2018-II: gamma-y-beta*13
+
+  tarea-1-pejerrey-2021-0: racionales*2 integral-definida
+  tarea-2-pejerrey-2021-0:
+    teorema-fundamental integral-definida areas-y-volumenes

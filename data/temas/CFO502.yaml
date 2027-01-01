@@ -44,3 +44,5 @@ exams:
   examen-parcial-rojas-2022-I: ecuaciones-diferenciales
   examen-sustitutorio-2022-I:
     derivacion-e-integracion ecuaciones-diferenciales*2 monte-carlo
+
+  tarea-1-2022-I: interpolacion*2 derivacion-e-integracion*3
